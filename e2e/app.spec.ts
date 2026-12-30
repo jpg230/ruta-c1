@@ -165,7 +165,7 @@ test('gramática: ejercicios con corrección inmediata y tema dominado', async (
 test('buscador, filtros y añadir al repaso con un toque', async ({ page }) => {
   await page.goto('./#/gramatica')
   await page.getByRole('searchbox').fill('echarse atras')
-  await expect(page.getByText('back down')).toBeVisible()
+  await expect(page.locator('.forms', { hasText: 'back down' })).toBeVisible()
   await page.getByRole('searchbox').fill('unless')
   await expect(page.getByRole('link', { name: /Condicionales/ })).toBeVisible()
   await page.goto('./#/gramatica/phrasal')

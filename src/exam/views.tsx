@@ -14,8 +14,13 @@ import { LETTERS } from './info.ts'
 
 function Pane({ c, name, className, children, label }: { c: ExamCtx; name: string; className: string; children: ReactNode; label: string }) {
   const ref = useRef<HTMLElement>(null)
-  useLayoutEffect(() => { ref.current!.scrollTop = c.scroll.get(name) }, [name]) // eslint-disable-line
-  return <section ref={ref} className={`pane ${className}`} aria-label={label} tabIndex={-1} onScroll={(e) => c.scroll.set(name, e.currentTarget.scrollTop)}>{children}</section>
+  useLayoutEffect(() => {
+    const y = c.scroll.get(name), go = () => { if (ref.current) ref.current.scrollTop = y }
+    go()
+    // La tipografía cambia la altura del texto al terminar de cargar.
+    if (y && document.fonts.status !== 'loaded') void document.fonts.ready.then(go)
+  }, [name]) // eslint-disable-line
+  return <section ref={ref} className={`pane ${className}`} aria-label={label} tabIndex={0} onScroll={(e) => c.scroll.set(name, e.currentTarget.scrollTop)}>{children}</section>
 }
 
 export function Split({ c, text, questions, docked, textLabel = 'Texto', qsLabel = 'Preguntas' }: { c: ExamCtx; text: ReactNode; questions?: ReactNode; docked?: boolean; textLabel?: string; qsLabel?: string }) {

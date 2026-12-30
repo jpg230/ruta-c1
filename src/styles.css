@@ -163,6 +163,7 @@ mark.hl { cursor: pointer; }
 .runner .bar h1 { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: 1.08rem; }
 .split { display: grid; min-height: 0; grid-template: minmax(0, 1fr) / minmax(0, 1fr); margin-inline: calc(-1 * max(1rem, env(safe-area-inset-left))); }
 .pane { grid-area: 1 / 1; overflow-y: auto; overscroll-behavior: contain; padding: .75rem max(1rem, env(safe-area-inset-left)) calc(2rem + env(safe-area-inset-bottom)); min-width: 0; position: relative; }
+.pane:focus-visible { outline-offset: -3px; }
 .split[data-tab='preguntas'] > .text, .split[data-tab='texto'] > .qs { visibility: hidden; }
 .split.solo > .text { visibility: visible; }
 .paneswitch { display: flex; justify-content: center; padding-bottom: .5rem; }
