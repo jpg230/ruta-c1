@@ -1,0 +1,41 @@
+{
+  "id": "rue1-004", "part": "rue1", "level": "examen",
+  "title": "The neighbour with the tail", "topic": "Animales y ciudad",
+  "text": [
+    "Few animals divide a street as {{0}} as the fox. It first took up {{1}} in British cities between the wars, when new suburbs with large gardens offered it food and shelter, and it has never left. Nobody knows quite how many there are today, so the alarming figures that appear in the newspapers every winter should be taken with a {{2}} of salt.",
+    "Much of the hostility {{3}} from noise. In January, when the mating season is in full {{4}}, foxes can be heard screaming long after midnight, and more than one newcomer to the city has rung the police. Rubbish is another {{5}} of contention, although cats, crows and neighbours who put their bags out too early are just as often at {{6}}.",
+    "Other residents are so charmed by their visitors that they leave out cooked chicken every evening. Many wildlife groups advise against it. A fox that is no longer {{7}} of people may one day stroll into a kitchen, and that rarely ends well for either party. All things {{8}}, it is probably kinder to enjoy the view from the window and eat the chicken yourself."
+  ],
+  "example": { "options": ["sharply", "heavily", "severely", "steeply"], "answer": "A" },
+  "questions": [
+    { "n": 1, "options": ["household", "settlement", "residence", "housing"], "answer": "C",
+      "why": "«Take up residence» significa instalarse, establecerse en un lugar. Es una expresión algo formal que aquí se aplica con humor a los zorros.",
+      "others": { "A": "«Household» es el conjunto de personas que viven en una casa, no el hecho de instalarse.", "B": "«Settlement» es un asentamiento o un acuerdo. Tienta por «settle in a city», pero no se combina con «take up».", "D": "«Housing» es la vivienda en general, como en «social housing», y tampoco va con «take up»." } },
+    { "n": 2, "options": ["pinch", "dash", "touch", "handful"], "answer": "A",
+      "why": "«Take something with a pinch of salt» significa no creérselo del todo. Las cifras son poco fiables porque nadie sabe cuántos zorros hay.",
+      "others": { "B": "«A dash of salt» puede aparecer en una receta, pero la expresión fija lleva «pinch».", "C": "«A touch of» es un toque de algo («a touch of humour») y no forma esta expresión.", "D": "«A handful of» es un puñado, y tampoco entra en la expresión." } },
+    { "n": 3, "options": ["owes", "causes", "bases", "stems"], "answer": "D",
+      "why": "«Stem from» significa provenir de, tener su origen en. Es el único de los cuatro que admite «from».",
+      "others": { "A": "Se construye de otra forma: «it owes much to noise», con objeto y «to».", "B": "Invierte la relación. El ruido causa la hostilidad: «it is caused by noise».", "C": "«Base» necesita un objeto o la pasiva, y va con «on»: «it is based on»." },
+      "grammar": "prepositions" },
+    { "n": 4, "options": ["speed", "swing", "pace", "volume"], "answer": "B",
+      "why": "«In full swing» significa en pleno apogeo, en su momento de mayor actividad.",
+      "others": { "A": "Se dice «at full speed» (a toda velocidad), con «at», y se refiere a un movimiento.", "C": "«Pace» aparece en «at a steady pace», pero no con «in full».", "D": "Encaja con los gritos de la misma frase, pero es «at full volume», y el sujeto aquí es la época de celo." },
+      "grammar": "prepositions" },
+    { "n": 5, "options": ["stone", "bone", "knot", "thorn"], "answer": "B",
+      "why": "«A bone of contention» es la manzana de la discordia: un motivo habitual de disputa.",
+      "others": { "A": "No forma esta expresión, aunque aparezca en otras, como «a stone's throw» (a dos pasos).", "C": "«Knot» es un nudo. Se usa en «tie the knot» (casarse), pero no con «contention».", "D": "La expresión con «thorn» es otra: «a thorn in somebody's side», una molestia constante." } },
+    { "n": 6, "options": ["fault", "blame", "guilt", "error"], "answer": "A",
+      "why": "«Be at fault» significa tener la culpa. La preposición «at» descarta las demás.",
+      "others": { "B": "Es la que más tienta, pero se dice «be to blame», con «to».", "C": "«Guilt» es la culpabilidad o el sentimiento de culpa y no forma expresión con «at».", "D": "Va con «in»: «in error» (por equivocación). Con «at» no se usa." },
+      "grammar": "prepositions" },
+    { "n": 7, "options": ["hostile", "hesitant", "wary", "alarmed"], "answer": "C",
+      "why": "«Wary of» significa receloso de, que desconfía de. Un zorro que pierde el recelo se acerca demasiado.",
+      "others": { "A": "Lleva «to» o «towards»: «hostile to people». Además, el peligro no está en que el zorro deje de ser agresivo, sino en que pierda el recelo.", "B": "Va con «about» o con infinitivo: «hesitant to approach».", "D": "Va con «by» o «at»: «alarmed by people»." },
+      "grammar": "prepositions" },
+    { "n": 8, "options": ["thought", "considered", "reflected", "regarded"], "answer": "B",
+      "why": "«All things considered» significa bien mirado, teniéndolo todo en cuenta. Introduce la conclusión después de sopesar las dos posturas.",
+      "others": { "A": "«Think» necesitaría «about», y la expresión fija no lo admite.", "C": "«Reflect» lleva «on» para aquello sobre lo que se piensa.", "D": "«Regard» es considerar en el sentido de tener por: «regarded as a pest». No significa sopesar." },
+      "grammar": "linkers" }
+  ]
+}

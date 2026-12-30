@@ -1,0 +1,86 @@
+{
+  "id": "rue2-006",
+  "part": "rue2",
+  "level": "exigente",
+  "title": "In defence of boredom",
+  "topic": "Psicología",
+  "text": [
+    "Boredom has few defenders. We treat it as a gap to be filled, and since the arrival of the smartphone we have had plenty {{0}} things to fill it with. Yet, unpleasant {{1}} it undoubtedly is, the feeling may be doing us a service. Some psychologists regard it as a signal, rather like hunger: a nudge towards something more rewarding, {{2}} it a conversation, a walk or a change of career.",
+    "The trouble is that we rarely let it do its work. {{3}} sooner does a queue stop moving than out come the phones. Take those away and the mind, left to its {{4}} devices, soon begins to wander. This is {{5}} to say that staring at a wall will turn anyone into a novelist. I spent whole childhood Sundays watching rain run down a caravan window, and the first sentence of my novel has {{6}} to be written.",
+    "They did teach me to wait, however. {{7}} it not for those afternoons, I doubt whether I could sit through a school concert today. So when my daughter announces that there is nothing to do, I try not to come up with a suggestion. The {{8}} I help, the better."
+  ],
+  "example": "of",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "as",
+        "though"
+      ],
+      "why": "«Unpleasant as it is» equivale a «although it is unpleasant». El adjetivo se adelanta para darle fuerza y detrás va «as» o «though». «Yet» y la segunda parte de la frase confirman que es una concesión.",
+      "others": "«Although» no admite este orden: iría delante de todo, «although it undoubtedly is unpleasant». «However» se coloca antes del adjetivo, no después.",
+      "grammar": "linkers"
+    },
+    {
+      "n": 2,
+      "answers": [
+        "be"
+      ],
+      "why": "«Be it X, Y or Z» significa ya sea X, Y o Z. Es un subjuntivo con inversión, propio de un texto cuidado.",
+      "others": "«Whether» necesitaría un verbo («whether it is a conversation…») y no puede ir seguido solo de «it a conversation». «Is» formaría una pregunta.",
+      "grammar": "subjunctive"
+    },
+    {
+      "n": 3,
+      "answers": [
+        "no"
+      ],
+      "why": "«No sooner… than…» significa en cuanto. Al ir al principio obliga a invertir: «does a queue stop». Fíjate en el «than» que cierra la estructura.",
+      "others": "«Hardly» y «scarcely» tienen el mismo sentido, pero van con «when» y no se combinan con «sooner».",
+      "grammar": "inversion"
+    },
+    {
+      "n": 4,
+      "answers": [
+        "own"
+      ],
+      "why": "«Leave somebody to their own devices» significa dejar a alguien a su aire, que se las arregle solo. Aquí es la mente la que se queda sin nada que la entretenga.",
+      "others": "No te despistes con «devices»: después de hablar de teléfonos parece que se trate de aparatos, pero aquí forma parte de la expresión fija."
+    },
+    {
+      "n": 5,
+      "answers": [
+        "not"
+      ],
+      "why": "«This is not to say that…» significa esto no quiere decir que. El autor se adelanta a una conclusión exagerada, y su propio ejemplo la desmiente.",
+      "others": "Sin negación el sentido se invierte: anunciaría que mirar una pared te convierte en novelista, justo lo que niega la frase siguiente."
+    },
+    {
+      "n": 6,
+      "answers": [
+        "yet",
+        "still"
+      ],
+      "why": "«Have yet to + infinitivo» significa que algo todavía no se ha hecho: la primera frase de la novela sigue sin escribirse. «Have still to» es una variante británica. La forma es afirmativa, pero el sentido es negativo.",
+      "others": "«Never» exigiría un participio («has never been written»). «Only» diría que ya solo falta escribirla y «got», que hay que escribirla: ninguna de las dos sirve como prueba de que aburrirse no convierte a nadie en novelista."
+    },
+    {
+      "n": 7,
+      "answers": [
+        "were"
+      ],
+      "why": "«Were it not for…» equivale a «if it were not for…»: de no ser por aquellas tardes. Es una condicional sobre el presente, como muestran «could» y «today».",
+      "others": "«Had» necesitaría «been»: «had it not been for». Con «if» el orden sería «if it were not for».",
+      "grammar": "conditionals"
+    },
+    {
+      "n": 8,
+      "answers": [
+        "less"
+      ],
+      "why": "«The less…, the better» significa cuanto menos, mejor. Encaja con la frase anterior: se esfuerza por no proponerle nada a su hija.",
+      "others": "«More» respeta la estructura, pero contradice «I try not to come up with a suggestion».",
+      "grammar": "comparatives"
+    }
+  ]
+}

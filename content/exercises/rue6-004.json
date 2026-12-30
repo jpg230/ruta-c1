@@ -1,0 +1,84 @@
+{
+  "id": "rue6-004",
+  "part": "rue6",
+  "level": "exigente",
+  "title": "Updating the classics on stage",
+  "topic": "Teatro",
+  "intro": "You are going to read four extracts in which writers on theatre discuss modernised productions of classic plays.",
+  "sections": [
+    {
+      "id": "A",
+      "body": "Put the Montagues in tracksuits and a certain kind of reviewer will start composing the obituary of civilisation before the interval. The reflex is tiresome, because the tracksuit does useful work: an audience with no idea what a ruff once signified can tell at a glance, from a uniform or a wristwatch, who gives the orders and who takes them. I would go further. A joke that needs a footnote is no longer a joke, and the director who quietly replaces it with one that gets a laugh is serving the author better than the purist who preserves the corpse. What I cannot endorse is the claim, repeated in every application for funding, that all this fills the stalls with teenagers. I have sat in those stalls. The teenagers are there when a teacher has brought them, exactly as they were in my own youth, when everybody on stage wore tights."
+    },
+    {
+      "id": "B",
+      "body": "The first duty of a production is to be followed, and a contemporary setting is often the shortest way there. Nobody needs telling what is at stake when Creon holds a press conference. Nor do I mourn the odd archaic word exchanged for a living one; Sophocles reaches most of us in translation, after all, and we do not feel cheated. My complaint is with the reception. Give a tired staging of Ibsen a smartphone and a kitchen island, and half the press will call it fearless. Directors would do better work if they were told more often that a prop is not an idea. They might also be asked to stop invoking the young. At the theatre where I spent eleven years, the average age of the audience barely shifted between our most traditional season and our most radical. What did bring it down, briefly, was cheap tickets."
+    },
+    {
+      "id": "C",
+      "body": "It is fashionable to be world-weary about the power of a modern-dress Hamlet to win over anybody under twenty-five. I can only report what I have seen in the regional houses I write about, where such productions draw a crowd that does not turn up for doublet and hose, and that comes back. Part of the reason is plain enough: a recognisable world spares them the labour of decoding the furniture and leaves their attention free for the words. All the more reason, then, to leave the words alone. The strangeness of a four-hundred-year-old sentence was not left there by an oversight, and the effort it demands is where the thinking happens. I notice that my fellow critics seldom raise this. So anxious are they not to seem old-fashioned that a director may now rewrite a soliloquy and be congratulated on her nerve."
+    },
+    {
+      "id": "D",
+      "body": "We are told that a familiar setting lets audiences in. In my experience it more often leaves them behind, since they spend the first act wondering why a man with a telephone in his pocket should entrust a letter to a servant. Every updating tears a hole of this kind, which the director must then patch, generally by tinkering with the text: an 'email' here, a 'prime minister' there, until the lines have lost their old music without acquiring any new vigour. And for whose sake? The young people in whose name it is done remain, as far as I can tell, at home. All the same, I take no pleasure in the treatment these productions receive in the papers. Too many notices have evidently been half written on the way to the theatre, and a director with something to say is entitled to be heard before being sentenced."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Which writer has a different view from the others on whether a contemporary setting helps audiences to understand a classic play?",
+      "answer": "D",
+      "evidence": [
+        "In my experience it more often leaves them behind, since they spend the first act wondering why a man with a telephone in his pocket should entrust a letter to a servant."
+      ],
+      "why": "D es el único que lo niega: la ambientación moderna deja atrás al público («leaves them behind»), que se pasa el primer acto intentando resolver incoherencias.",
+      "others": {
+        "A": "Cree que ayuda: por un uniforme o un reloj se ve al instante quién manda.",
+        "B": "Cree que ayuda: suele ser el camino más corto para que se siga la obra.",
+        "C": "Cree que ayuda: un mundo reconocible ahorra el esfuerzo de descifrar el decorado."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Which writer shares A's opinion about making changes to the original wording of a play?",
+      "answer": "B",
+      "evidence": [
+        "Nor do I mourn the odd archaic word exchanged for a living one",
+        "the director who quietly replaces it with one that gets a laugh is serving the author better than the purist"
+      ],
+      "why": "A defiende cambiar un chiste que ya no se entiende por otro que haga reír. B tampoco lamenta («mourn») que se sustituya alguna palabra arcaica: a Sófocles lo leemos traducido y nadie se siente estafado.",
+      "others": {
+        "C": "Se opone: pide dejar las palabras como están, porque es en el esfuerzo que exigen donde se piensa. Su apoyo se limita a la ambientación.",
+        "D": "Se opone: esos retoques («tinkering with the text») quitan a los versos su música sin darles fuerza nueva."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Which writer takes a different view from D on whether updated productions attract a younger audience?",
+      "answer": "C",
+      "evidence": [
+        "such productions draw a crowd that does not turn up for doublet and hose, and that comes back",
+        "The young people in whose name it is done remain, as far as I can tell, at home."
+      ],
+      "why": "Según D, los jóvenes se quedan en casa. C ha visto lo contrario en los teatros de provincias: acude un público menor de veinticinco años que no va a los montajes de época, y además repite.",
+      "others": {
+        "A": "Coincide con D: solo hay adolescentes cuando los lleva un profesor, igual que antes.",
+        "B": "Coincide con D: la edad media apenas cambió de una temporada a otra; lo que la bajó fueron las entradas baratas."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Which writer shares C's opinion of the way critics respond to modernised productions?",
+      "answer": "B",
+      "evidence": [
+        "Give a tired staging of Ibsen a smartphone and a kitchen island, and half the press will call it fearless.",
+        "So anxious are they not to seem old-fashioned that a director may now rewrite a soliloquy and be congratulated on her nerve."
+      ],
+      "why": "C reprocha a sus colegas que aplaudan cualquier atrevimiento por miedo a parecer anticuados. B se queja de la misma indulgencia: basta un móvil en escena para que media prensa hable de valentía («fearless»).",
+      "others": {
+        "A": "Critica a la prensa por lo contrario: hay reseñistas que se escandalizan por reflejo ante unos chándales.",
+        "D": "También la ve demasiado hostil: muchas críticas van medio escritas antes de la función y condenan al director sin escucharlo. Que a D no le gusten estos montajes no significa que apruebe ese trato."
+      }
+    }
+  ]
+}

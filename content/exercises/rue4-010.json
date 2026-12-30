@@ -1,0 +1,174 @@
+{
+  "id": "rue4-010",
+  "part": "rue4",
+  "level": "examen",
+  "title": "Transformaciones 10",
+  "topic": "Gramática y léxico",
+  "questions": [
+    {
+      "n": 1,
+      "lead": "He can't even boil an egg, so there's no way he could cook a meal for ten people.",
+      "key": "ALONE",
+      "before": "He can't even boil an egg,",
+      "after": "for ten people.",
+      "sets": [
+        {
+          "first": [
+            "let alone"
+          ],
+          "second": [
+            "cook a meal",
+            "cook",
+            "cook dinner",
+            "cook a dinner",
+            "make a meal",
+            "make dinner",
+            "prepare a meal",
+            "prepare dinner",
+            "be able to cook",
+            "cater"
+          ]
+        }
+      ],
+      "why": "«Let alone» (y mucho menos) sigue a una negación y añade algo todavía más difícil. El verbo depende también de «can't», por eso va en infinitivo sin «to»: «cook».",
+      "others": "«Let alone cooking» y «let alone to cook» no respetan el paralelismo con «boil». «Let alone a meal» dependería de «boil», y una comida no se hierve. «Leave alone» es dejar en paz. Tampoco añadas otra negación («let alone he can't»): la expresión ya la lleva.",
+      "grammar": "ellipsis"
+    },
+    {
+      "n": 2,
+      "lead": "I don't remember anyone asking me to sign anything.",
+      "key": "RECOLLECTION",
+      "before": "I have no",
+      "after": "sign anything.",
+      "sets": [
+        {
+          "first": [
+            "recollection of"
+          ],
+          "second": [
+            "being asked to",
+            "having been asked to",
+            "ever being asked to",
+            "anyone asking me to",
+            "anybody asking me to",
+            "someone asking me to",
+            "somebody asking me to"
+          ]
+        },
+        {
+          "first": [
+            "recollection that"
+          ],
+          "second": [
+            "anyone asked me to",
+            "anybody asked me to",
+            "I was asked to"
+          ]
+        }
+      ],
+      "why": "«Have no recollection of something» es no recordarlo en absoluto. Tras «of» va una forma en «-ing» y, como eres tú a quien se lo piden, en pasiva: «being asked to».",
+      "others": "«Recollection of asking to» diría que eras tú quien pedía firmar. «Recollection to be asked» cambia la preposición por un infinitivo. No escribas «recollection of nobody asking»: «no» ya niega la frase.",
+      "grammar": "passive"
+    },
+    {
+      "n": 3,
+      "lead": "If nothing is done soon, the species will die out.",
+      "key": "EXTINCT",
+      "before": "The species",
+      "after": "done soon.",
+      "sets": [
+        {
+          "first": [
+            "will become extinct",
+            "will go extinct",
+            "will be extinct"
+          ],
+          "second": [
+            "unless something is",
+            "unless something's",
+            "if nothing is",
+            "if nothing's",
+            "unless something gets",
+            "if nothing gets"
+          ]
+        }
+      ],
+      "why": "«Unless» equivale a «if not», así que «if nothing» pasa a «unless something». «Extinct» es un adjetivo y necesita un verbo delante: «become extinct», extinguirse.",
+      "others": "«Unless nothing is done» niega dos veces y dice lo contrario. «Will extinct» usa el adjetivo como si fuera un verbo, y el verbo «extinguish» se dice de un fuego. «Unless something will be» pone un futuro donde va presente.",
+      "grammar": "conditionals"
+    },
+    {
+      "n": 4,
+      "lead": "This year's festival attracted far fewer visitors than last year's.",
+      "key": "MANY",
+      "before": "This year's festival did not attract",
+      "after": "last year's.",
+      "sets": [
+        {
+          "first": [
+            "nearly",
+            "anywhere near",
+            "anything like"
+          ],
+          "second": [
+            "as many visitors as",
+            "so many visitors as",
+            "as many people as"
+          ]
+        }
+      ],
+      "why": "«Not nearly as many… as» equivale a «far fewer… than»: ni de lejos tantos como. «Nearly» conserva la gran diferencia que marca «far», y «many» va con «visitors», que es contable.",
+      "others": "«As many visitors as» sin «nearly» solo dice que hubo menos, no que hubiera muchos menos. «Almost as many» no se usa así tras una negación. «As many visitors than» mezcla dos comparaciones. Sin «visitors», «last year's» se queda sin nada con que compararse.",
+      "grammar": "comparatives"
+    },
+    {
+      "n": 5,
+      "lead": "'I'm paying the bill, and I won't hear another word about it,' said Grace.",
+      "key": "PICKING",
+      "before": "Grace insisted",
+      "after": "the bill.",
+      "sets": [
+        {
+          "first": [
+            "on",
+            "upon",
+            "that she was",
+            "she was",
+            "that she would be",
+            "she would be"
+          ],
+          "second": [
+            "picking up"
+          ]
+        }
+      ],
+      "why": "«Insist on doing something» es empeñarse en hacerlo. «Pick up the bill» es hacerse cargo de la cuenta, pagar por todos. Si cuentas lo que dijo con «that», «I'm paying» retrocede a «she was picking up».",
+      "others": "«Insisted in» es el calco típico del español: la preposición es «on». «Insisted to pick up» no es posible con «insist». «Picking out» es elegir y «picking on», meterse con alguien.",
+      "grammar": "reported-speech"
+    },
+    {
+      "n": 6,
+      "lead": "The company almost went bankrupt last year.",
+      "key": "VERGE",
+      "before": "The company",
+      "after": "bankrupt last year.",
+      "sets": [
+        {
+          "first": [
+            "was on the verge",
+            "came to the verge",
+            "teetered on the verge"
+          ],
+          "second": [
+            "of going",
+            "of becoming",
+            "of being"
+          ]
+        }
+      ],
+      "why": "«Be on the verge of doing something» es estar a punto de hacerlo, al borde de algo. Lleva artículo y, tras «of», la forma en «-ing». «Go bankrupt» es quebrar.",
+      "others": "«Was on the verge to go» usa un infinitivo donde va «of» con «-ing». «Was in the verge» cambia la preposición. «Was on the verge of bankruptcy» es muy natural, pero aquí después del hueco está «bankrupt».",
+      "grammar": "verb-patterns"
+    }
+  ]
+}

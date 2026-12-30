@@ -1,0 +1,38 @@
+{
+  "id": "rue1-005", "part": "rue1", "level": "examen",
+  "title": "Follow your nose", "topic": "Ciudad y sentidos",
+  "text": [
+    "'Close your eyes and tell me where we are,' says Nora Pell, a retired chemistry teacher who leads smell walks around our city. It may {{0}} an odd way to spend a Sunday morning, but it {{1}} on you. Few of us {{2}} much heed to smells unless something is burning, and we are not very good at describing them. Nora therefore {{3}} on her walkers being precise. 'Nice' will not do. 'Wet cardboard with a {{4}} of orange peel' earns you a nod of approval.",
+    "The route depends on the weather. In damp, still air the smell of the bakery in Fenner Street {{5}} as far as the river, while a sweetish fog of malt {{6}} over the houses around the brewery. The people who live there say they cannot smell a thing, since the brain soon stops reporting whatever does not change. By the same {{7}}, hardly any of us know what our own homes smell like.",
+    "I can now vouch for that. When I opened my front door after the walk, I caught a {{8}} of candle wax and elderly dog. We have not had a dog for six years."
+  ],
+  "example": { "options": ["sound", "hear", "listen", "ring"], "answer": "A" },
+  "questions": [
+    { "n": 1, "options": ["dawns", "grows", "gains", "rises"], "answer": "B",
+      "why": "«Grow on somebody» significa ir gustándole a alguien poco a poco. «But» lo confirma: al principio suena raro, pero acaba gustando.",
+      "others": { "A": "«Dawn on somebody» existe, pero significa caer en la cuenta de algo: «it dawned on me that…». Una actividad no «dawns on you».", "C": "«Gain on somebody» es ir recortando distancia en una carrera o persecución.", "D": "«Rise» no forma un phrasal verb con «on» que tenga este sentido." } },
+    { "n": 2, "options": ["hold", "draw", "keep", "pay"], "answer": "D",
+      "why": "«Pay heed to» significa hacer caso de, prestar atención a. Sigue el mismo modelo que «pay attention to».",
+      "others": { "A": "«Hold» forma «hold somebody's attention» (mantener el interés), pero no va con «heed».", "B": "«Draw attention to» existe, pero significa llamar la atención sobre algo, y «draw» no se combina con «heed».", "C": "No se combina con «heed»; con «to» aparece en «keep to the path» (no salirse del camino)." } },
+    { "n": 3, "options": ["insists", "demands", "urges", "requires"], "answer": "A",
+      "why": "«Insist on somebody doing something» significa exigir que alguien haga algo. «On» y la forma «being» solo encajan con este verbo.",
+      "others": { "B": "«Demand» no lleva «on» como verbo: «she demands that her walkers be precise». Sí lo lleva el sustantivo, «demands on somebody».", "C": "«Urge» lleva persona e infinitivo: «she urges them to be precise».", "D": "También lleva persona e infinitivo: «she requires them to be precise»." },
+      "grammar": "verb-patterns" },
+    { "n": 4, "options": ["clue", "tip", "hint", "cue"], "answer": "C",
+      "why": "«A hint of» es un toque muy leve de algo, sobre todo de un sabor, un olor o un color.",
+      "others": { "A": "Es una pista para averiguar algo («a clue to the mystery»), no una pequeña cantidad.", "B": "«A tip» es un consejo práctico; coincide con «hint» solo en ese otro sentido.", "D": "Es la señal para que alguien actúe, por ejemplo en el teatro." } },
+    { "n": 5, "options": ["carries", "brings", "sends", "leads"], "answer": "A",
+      "why": "«Carry» sin objeto se dice de sonidos y olores que llegan lejos: el olor se nota hasta el río.",
+      "others": { "B": "«Bring» necesita un objeto: algo trae el olor, pero el olor no «brings» sin más.", "C": "También es transitivo: haría falta decir qué envía.", "D": "Se dice de un camino o de una puerta que conduce a un lugar: «the path leads to the river». No expresa hasta dónde llega un olor." } },
+    { "n": 6, "options": ["stands", "leans", "sticks", "hangs"], "answer": "D",
+      "why": "«Hang over» se usa con olores, humo o niebla que se quedan suspendidos en el aire sobre un lugar.",
+      "others": { "A": "«Stand» describe algo erguido o quieto, como un edificio, y no se aplica a un olor en el aire.", "B": "«Lean over» es inclinarse hacia delante sobre algo.", "C": "Un olor se te puede pegar a la ropa, pero entonces se dice «stick to». Con «over» no describe algo que flota en el aire." } },
+    { "n": 7, "options": ["reason", "cause", "sense", "token"], "answer": "D",
+      "why": "«By the same token» significa por la misma razón, del mismo modo. Aplica a nuestras casas lo que ya se ha dicho del barrio.",
+      "others": { "A": "El sentido es el que buscas, pero con «reason» la preposición es otra: «for the same reason».", "B": "«Cause» es la causa de un hecho y no se usa con «by the same».", "C": "Va con «in»: «in the same sense» (en el mismo sentido)." },
+      "grammar": "linkers" },
+    { "n": 8, "options": ["glimpse", "snatch", "whiff", "sight"], "answer": "C",
+      "why": "«Catch a whiff of» significa percibir un olor de pasada.",
+      "others": { "A": "«Catch a glimpse of» es la expresión paralela para la vista: alcanzar a ver algo un instante.", "B": "«Catch a snatch of» se dice de lo que se oye: un fragmento de «conversation» o de una canción.", "D": "«Catch sight of» es divisar algo. Va sin artículo y se refiere a la vista." } }
+  ]
+}

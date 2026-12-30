@@ -3,7 +3,7 @@ import { beforeEach, describe, expect, it, vi } from 'vitest'
 import { mergeProgress } from '../src/lib/merge.ts'
 import { interval, isDue, newCard, preview, Rating, registerFailure, review } from '../src/lib/srs.ts'
 import { parseMarks, askPrompt } from '../src/lib/claude.ts'
-import { nextExercise, partFraction, skillFraction, topicStatus, weakest } from '../src/lib/stats.ts'
+import { nextExercise, suggestion, partFraction, skillFraction, topicStatus, weakest } from '../src/lib/stats.ts'
 import { parentOf } from '../src/lib/nav.ts'
 import type { Attempt, Progress } from '../src/lib/types.ts'
 
@@ -113,6 +113,9 @@ describe('estadísticas y navegación', () => {
     expect(skillFraction('listening', list)).toBeNull()
     expect(weakest(list, []).map((w) => w.id)).toEqual(['rue5'])
     expect(nextExercise(['rue1-001', 'rue1-002'], list)).toBe('rue1-002')
+    const all = ['rue1-001', 'rue1-002', 'rue2-001'].map((id) => ({ id, part: id.slice(0, 4) }))
+    expect(suggestion(all, [])?.id).toBe('rue1-001')
+    expect(suggestion(all, list)?.id).toBe('rue2-001')
   })
   it('siempre hay una pantalla superior', () => {
     expect(parentOf('/ejercicio/rue1-001')).toBe('/examen')

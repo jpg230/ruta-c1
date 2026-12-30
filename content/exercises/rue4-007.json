@@ -1,0 +1,219 @@
+{
+  "id": "rue4-007",
+  "part": "rue4",
+  "level": "examen",
+  "title": "Transformaciones 7",
+  "topic": "Gramática y léxico",
+  "questions": [
+    {
+      "n": 1,
+      "lead": "The court suspended his driving licence because he had been speeding.",
+      "key": "AWAY",
+      "before": "He",
+      "after": "for speeding.",
+      "sets": [
+        {
+          "first": [
+            "had his driving licence",
+            "had his licence",
+            "had his driver's licence",
+            "got his driving licence",
+            "got his licence",
+            "got his driver's licence"
+          ],
+          "second": [
+            "taken away"
+          ]
+        }
+      ],
+      "why": "«Have something done» también sirve para lo malo que otros te hacen: le retiraron el carné. «Take away» es retirar o quitar.",
+      "others": "«Was taken away» diría que se lo llevaron a él, no el carné. «Had taken away his licence» es un pluscuamperfecto: sería él quien se la quitó a otro. El orden de la causativa es objeto y luego participio.",
+      "grammar": "passive"
+    },
+    {
+      "n": 2,
+      "lead": "Nina is the ideal person for this job.",
+      "key": "SUITED",
+      "before": "Nobody",
+      "after": "this job than Nina.",
+      "sets": [
+        {
+          "first": [
+            "is",
+            "could be",
+            "would be",
+            "can be",
+            "is any",
+            "could be any"
+          ],
+          "second": [
+            "better suited to",
+            "more suited to",
+            "better suited for",
+            "more suited for",
+            "better suited to do",
+            "better suited to doing"
+          ]
+        },
+        {
+          "first": [
+            "is"
+          ],
+          "second": [
+            "more ideally suited to"
+          ]
+        }
+      ],
+      "why": "«Nobody… than» pide un comparativo que equivalga al superlativo de la primera frase: nadie es más adecuado que Nina. «Be suited to something» es ser apto para algo, y su comparativo habitual es «better suited».",
+      "others": "«Is as suited to» no encaja con «than», que exige comparativo. «Is the best suited to» deja sin sentido el «than» final. «Isn't better suited» suma dos negaciones, porque «nobody» ya niega.",
+      "grammar": "comparatives"
+    },
+    {
+      "n": 3,
+      "lead": "The last time I went into that restaurant was the night of our argument.",
+      "key": "FOOT",
+      "before": "I",
+      "after": "that restaurant since the night of our argument.",
+      "sets": [
+        {
+          "first": [
+            "have not",
+            "have never",
+            "have not once"
+          ],
+          "second": [
+            "set foot in",
+            "set foot inside"
+          ]
+        }
+      ],
+      "why": "«Since» marca el punto de partida de algo que llega hasta hoy, así que hace falta el present perfect. «Not set foot in a place» es no pisar un sitio. «Set» tiene el participio igual al infinitivo.",
+      "others": "«Didn't set foot in» usa el pasado simple, que no combina con este «since». «Put foot in» y «set the foot in» calcan el español: la expresión es «set foot», sin artículo. «Haven't gone on foot» habla de ir a pie.",
+      "grammar": "tenses"
+    },
+    {
+      "n": 4,
+      "lead": "The judge dismissed the case because there was not enough evidence.",
+      "key": "GROUNDS",
+      "before": "The judge dismissed the case",
+      "after": "evidence.",
+      "sets": [
+        {
+          "first": [
+            "on the grounds of",
+            "on grounds of"
+          ],
+          "second": [
+            "insufficient",
+            "inadequate",
+            "a lack of",
+            "lack of",
+            "too little"
+          ]
+        },
+        {
+          "first": [
+            "on the grounds",
+            "on grounds that"
+          ],
+          "second": [
+            "there was insufficient",
+            "there was inadequate"
+          ]
+        },
+        {
+          "first": [
+            "on the grounds that",
+            "on the grounds",
+            "on grounds that"
+          ],
+          "second": [
+            "it lacked",
+            "it lacked sufficient"
+          ]
+        }
+      ],
+      "why": "«On the grounds of + nombre» introduce el motivo formal de una decisión: por falta de pruebas. «Not enough» se convierte en el adjetivo «insufficient», delante de «evidence».",
+      "others": "«On the grounds that there was insufficient» es la otra construcción posible, pero son siete palabras; si quitas «the» o «that», cabe. «On the ground of» con ese singular no es la forma habitual, y «for the grounds of» cambia la preposición. «On the grounds of not enough evidence» suena forzado.",
+      "grammar": "linkers"
+    },
+    {
+      "n": 5,
+      "lead": "'I wouldn't lend Tom any money if I were you,' my uncle said to me.",
+      "key": "AGAINST",
+      "before": "My uncle",
+      "after": "Tom any money.",
+      "sets": [
+        {
+          "first": [
+            "advised me",
+            "warned me",
+            "cautioned me",
+            "advised",
+            "warned",
+            "recommended",
+            "counselled me"
+          ],
+          "second": [
+            "against lending"
+          ]
+        },
+        {
+          "first": [
+            "advised",
+            "recommended",
+            "warned"
+          ],
+          "second": [
+            "against me lending",
+            "against my lending"
+          ]
+        }
+      ],
+      "why": "«If I were you» es una forma de aconsejar, y aquí el consejo es no hacer algo: «advise somebody against doing something». Tras «against» va la forma en «-ing».",
+      "others": "«Advised me against to lend» falla porque una preposición no lleva infinitivo con «to». «Advised me not to lend» es perfecto, pero no usa la palabra dada. «Against not lending» diría lo contrario.",
+      "grammar": "reported-speech"
+    },
+    {
+      "n": 6,
+      "lead": "They forgot about transport costs when they set the price.",
+      "key": "ACCOUNT",
+      "before": "Transport costs",
+      "after": "when the price was set.",
+      "sets": [
+        {
+          "first": [
+            "were not taken",
+            "were never taken",
+            "had not been taken",
+            "failed to be taken"
+          ],
+          "second": [
+            "into account"
+          ]
+        },
+        {
+          "first": [
+            "were not taken",
+            "were never taken",
+            "had not been taken"
+          ],
+          "second": [
+            "account of"
+          ]
+        },
+        {
+          "first": [
+            "were left"
+          ],
+          "second": [
+            "out of account"
+          ]
+        }
+      ],
+      "why": "«Take something into account» es tener algo en cuenta. «Transport costs» es lo que se olvidó, así que el verbo va en pasiva y en negativo: «were not taken into account».",
+      "others": "«Didn't take into account» haría que los costes fueran quienes calculan. «Were not taken in account» y «on account» cambian la preposición. «On account of» existe, pero significa «a causa de».",
+      "grammar": "passive"
+    }
+  ]
+}

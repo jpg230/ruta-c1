@@ -1,0 +1,89 @@
+{
+  "id": "rue2-007",
+  "part": "rue2",
+  "level": "examen",
+  "title": "Cold water, early mornings",
+  "topic": "Deporte y naturaleza",
+  "text": [
+    "The first rule of swimming in lakes is {{0}} to jump in. Cold water really does take your breath {{1}}, and even in August it can be far colder a metre down than it is at the surface. Experienced swimmers enter slowly and wait for the gasping to stop. Then, and {{2}} then, do they set off for the far side.",
+    "There is nothing new about this. Plenty of British towns had an official bathing place on the river up {{3}} the middle of the last century. After that, dirty water and heated indoor pools between {{4}} put most of these places out of business. Their recent revival owes a good {{5}} to local volunteers, who test the water and write angry letters about what they find in it.",
+    "My own group meets at seven in the morning, all year {{6}}, at a bend in the river. I joined one October, having been talked {{7}} it by a neighbour who described the experience as refreshing. The water was eleven degrees that day, which I was assured was mild. I have been going back every week {{8}} since."
+  ],
+  "example": "not",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "away"
+      ],
+      "why": "«Take your breath away» significa dejarte sin respiración. Suele usarse en sentido figurado (algo impresionante), pero aquí es literal, como indica «really does».",
+      "others": "«Out» u «off» forman otros phrasal verbs con «take». Con «breath» solo se dice «away»."
+    },
+    {
+      "n": 2,
+      "answers": [
+        "only"
+      ],
+      "why": "«Then, and only then» significa entonces, y solo entonces. «Only then» obliga a invertir, y de ahí «do they set off».",
+      "others": "«Not then» también provocaría inversión, pero diría lo contrario de lo que el texto acaba de explicar. «Just then» no la provoca.",
+      "grammar": "inversion"
+    },
+    {
+      "n": 3,
+      "answers": [
+        "until",
+        "till",
+        "to"
+      ],
+      "why": "«Up until», «up till» y «up to» significan hasta y marcan el final de un periodo: hasta mediados del siglo pasado.",
+      "others": "«By» indica un plazo («para mediados de siglo») y no se combina con «up». Lo que pasó después empieza en la frase siguiente, con «after that».",
+      "grammar": "prepositions"
+    },
+    {
+      "n": 4,
+      "answers": [
+        "them"
+      ],
+      "why": "«Between them» significa entre las dos cosas, por la acción conjunta de ambas: el agua sucia y las piscinas climatizadas acabaron con aquellos baños.",
+      "others": "«Between each other» expresaría reciprocidad. «Themselves» sugeriría un reparto o un trato privado entre ellas."
+    },
+    {
+      "n": 5,
+      "answers": [
+        "deal",
+        "bit"
+      ],
+      "why": "«Owe a good deal to somebody» significa deberle mucho a alguien. «A good deal» equivale a mucho y no necesita sustantivo detrás. «A good bit» también es correcto, aunque más coloquial.",
+      "others": "«Lot» no se combina con «good» en este sentido: sería «owes a lot to». «Many» tampoco puede ir detrás de «a good» si no hay un plural contable.",
+      "grammar": "articles-quantifiers"
+    },
+    {
+      "n": 6,
+      "answers": [
+        "round",
+        "long",
+        "around",
+        "through"
+      ],
+      "why": "«All year round» significa durante todo el año. «All year long» es igual de correcto. «Around» y «through» se usan menos, pero también se admiten.",
+      "others": "«During» iría delante, no detrás: «during the whole year»."
+    },
+    {
+      "n": 7,
+      "answers": [
+        "into"
+      ],
+      "why": "«Talk somebody into something» significa convencer a alguien para que haga algo. En pasiva se mantiene la preposición: «having been talked into it».",
+      "others": "«Talk out of» sería disuadir, y el autor sí se apuntó. «Talk about» no funciona aquí: a él lo convencieron, no hablaban de él."
+    },
+    {
+      "n": 8,
+      "answers": [
+        "ever"
+      ],
+      "why": "«Ever since» significa desde entonces, sin interrupción. Refuerza el present perfect continuo «have been going».",
+      "others": "«Long since» quiere decir hace mucho tiempo y va con acciones terminadas («they have long since left»).",
+      "grammar": "tenses"
+    }
+  ]
+}

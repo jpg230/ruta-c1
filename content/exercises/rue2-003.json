@@ -1,0 +1,85 @@
+{
+  "id": "rue2-003",
+  "part": "rue2",
+  "level": "examen",
+  "title": "My grandmother's recipes",
+  "topic": "Cocina y familia",
+  "text": [
+    "When my grandmother died, I inherited a biscuit tin full {{0}} recipes, most of them written on the backs of envelopes. I assumed that following them would be easy. It was {{1}} but. 'Add flour until it feels right,' says the card for her seed cake, and that is as precise {{2}} it gets. Quantities, oven temperatures and cooking times are all conspicuous {{3}} their absence.",
+    "I have since come to realise that she was writing purely for herself. It would never have occurred {{4}} her that anybody else might need the cards. She had learnt most of {{5}} she knew by standing next to her own mother and took it {{6}} granted that the rest of us would do the same.",
+    "So I have been carrying out some research of my own. My first three cakes, {{7}} of which rose at all, ended up on the bird table. The fourth was edible, and my aunt pronounced the fifth 'nearly there'. {{8}} she meant by that, I took it as a compliment. I now weigh everything, although I suspect that my grandmother would have found this faintly ridiculous."
+  ],
+  "example": "of",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "anything"
+      ],
+      "why": "«Anything but» significa todo lo contrario, cualquier cosa menos eso. Se sobrentiende «easy»: seguir las recetas no fue nada fácil, como demuestra lo de «hasta que lo notes bien».",
+      "others": "«Nothing but» quiere decir solo o nada más que, y necesitaría algo detrás. «All but» significa casi, que es otra idea."
+    },
+    {
+      "n": 2,
+      "answers": [
+        "as"
+      ],
+      "why": "«As + adjetivo + as it gets» es una expresión fija: más precisa que eso no la vas a encontrar. El primer «as», delante de «precise», ya te anuncia el segundo.",
+      "others": "«Than» necesitaría un comparativo: «more precise than».",
+      "grammar": "comparatives"
+    },
+    {
+      "n": 3,
+      "answers": [
+        "by"
+      ],
+      "why": "«Conspicuous by its absence» significa que algo llama la atención precisamente porque falta, brillar por su ausencia.",
+      "others": "El español también dice «por», pero no vale «for»: la expresión inglesa es fija y lleva «by».",
+      "grammar": "prepositions"
+    },
+    {
+      "n": 4,
+      "answers": [
+        "to"
+      ],
+      "why": "«It occurs to somebody that…» significa que a alguien se le ocurre algo. La persona va siempre con «to».",
+      "others": "Es fácil dejarse la preposición por influencia de «it struck her that…», que no la lleva. «Occur» sí la exige.",
+      "grammar": "prepositions"
+    },
+    {
+      "n": 5,
+      "answers": [
+        "what",
+        "whatever"
+      ],
+      "why": "«Most of what she knew» es la mayor parte de lo que sabía. «What» equivale a «the things that» y sirve a la vez de objeto de «knew» y de unión con «most of». «Whatever» también es gramatical, aunque menos natural.",
+      "others": "«That» y «which» necesitan un antecedente, y detrás de «of» no hay ninguno: sería «most of the things that she knew».",
+      "grammar": "relatives"
+    },
+    {
+      "n": 6,
+      "answers": [
+        "for"
+      ],
+      "why": "«Take it for granted that…» significa dar por hecho que. El «it» anticipa toda la oración con «that».",
+      "others": "«As» acompaña a «take» en otros usos, como «take it as a compliment», que aparece más abajo, pero con «granted» solo cabe «for»."
+    },
+    {
+      "n": 7,
+      "answers": [
+        "none"
+      ],
+      "why": "«None of which rose at all» significa que ninguno de los tres subió lo más mínimo. «At all» pide una negación, y como son tres hace falta «none».",
+      "others": "«Neither» se refiere solo a dos. «All» o «some» chocan con «at all» y con el hecho de que acabaran de comida para los pájaros.",
+      "grammar": "relatives"
+    },
+    {
+      "n": 8,
+      "answers": [
+        "whatever"
+      ],
+      "why": "«Whatever she meant by that» significa quisiera decir lo que quisiera decir. Introduce una concesión: el sentido del comentario da igual, la autora se lo toma como un cumplido.",
+      "others": "«What she meant by that» sería el sujeto o el objeto de otro verbo, y aquí la frase principal ya está completa después de la coma. «However» iría con un adjetivo o un adverbio."
+    }
+  ]
+}

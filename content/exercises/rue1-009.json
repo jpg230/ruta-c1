@@ -1,0 +1,40 @@
+{
+  "id": "rue1-009", "part": "rue1", "level": "examen",
+  "title": "Try not to do it", "topic": "Ciencia y cuerpo",
+  "text": [
+    "If you find yourself yawning before the end of this page, I shall try not to take it {{0}}. Merely reading about yawning is enough to {{1}} off a yawn. Everybody does it, most other vertebrates seem to do it, and yet scientists are still at a {{2}} to explain what it is for, let {{3}} why it should be so catching.",
+    "The theory many of us learnt at school, that a yawn tops up the body's oxygen, does not {{4}} up to scrutiny: volunteers given extra oxygen yawned just as often as anyone else. A more promising {{5}} of enquiry suggests that yawning helps to cool the brain. Others believe that it keeps us alert. Athletes have been seen to yawn shortly before a race, which hardly {{6}} with the idea that it is merely a sign of boredom.",
+    "Then there is the question of contagion. Dogs have been {{7}} to yawn in response to their owners, and people seem to react more readily to a relative's yawn than to a stranger's. Some researchers have {{8}} this down to empathy, while others suspect that we simply look more closely at faces we care about."
+  ],
+  "example": { "options": ["privately", "personally", "individually", "intimately"], "answer": "B" },
+  "questions": [
+    { "n": 1, "options": ["put", "send", "set", "turn"], "answer": "C",
+      "why": "«Set off» significa desencadenar, provocar que algo empiece: leer sobre el bostezo ya te hace bostezar.",
+      "others": { "A": "«Put off» es aplazar algo o quitar las ganas, lo contrario de provocarlo.", "B": "«Send off» es enviar algo o expulsar a un jugador.", "D": "«Turn off» es apagar." } },
+    { "n": 2, "options": ["lack", "miss", "failure", "loss"], "answer": "D",
+      "why": "«Be at a loss to + infinitivo» significa no saber cómo hacer algo, no encontrar explicación.",
+      "others": { "A": "«Lack» es la carencia de algo y necesita «of»: «a lack of evidence».", "B": "«Miss» como sustantivo es un fallo al apuntar: «a near miss».", "C": "También admite un infinitivo («their failure to explain it»), pero no después de «at a»." },
+      "grammar": "prepositions" },
+    { "n": 3, "options": ["apart", "alone", "aside", "along"], "answer": "B",
+      "why": "«Let alone» significa y mucho menos, por no hablar de. Va tras una idea negativa: no saben para qué sirve, y menos aún por qué se contagia.",
+      "others": { "A": "«Apart» sirve para exceptuar, como en «apart from». No se combina con «let».", "C": "Se dice «leave aside» o «set aside» (dejar a un lado), con otros verbos.", "D": "«Let along» no existe. Se parece a la correcta solo en la forma." },
+      "grammar": "linkers" },
+    { "n": 4, "options": ["stand", "face", "look", "add"], "answer": "A",
+      "why": "«Stand up to scrutiny» significa resistir un examen a fondo. Tras los dos puntos está la prueba que desmonta la teoría.",
+      "others": { "B": "«Face up to» es afrontar una realidad incómoda, y lo hace una persona.", "C": "«Look up to» es admirar a alguien, y lo hace una persona.", "D": "«Add up to» es sumar o equivaler a: «it adds up to a serious problem»." } },
+    { "n": 5, "options": ["road", "row", "string", "line"], "answer": "D",
+      "why": "«A line of enquiry» es una línea de investigación.",
+      "others": { "A": "Tienta por la idea de camino, pero la combinación con «enquiry» es «line» o «avenue».", "B": "Es una fila de cosas o personas colocadas una junto a otra: «a row of seats».", "C": "«A string of» es una sucesión de cosas («a string of failures») y pediría un plural." } },
+    { "n": 6, "options": ["sides", "parts", "squares", "meets"], "answer": "C",
+      "why": "«Square with» significa cuadrar con, ser compatible con. Unos atletas en tensión no cuadran con la idea del aburrimiento.",
+      "others": { "A": "«Side with» es ponerse de parte de alguien, y lo hace una persona.", "B": "«Part with» es desprenderse de algo.", "D": "«Meet with» es encontrarse con una reacción («meet with approval») o reunirse con alguien." },
+      "grammar": "prepositions" },
+    { "n": 7, "options": ["acquainted", "familiar", "remembered", "known"], "answer": "D",
+      "why": "«Have been known to + infinitivo» significa que algo ha ocurrido alguna vez, que se han visto casos.",
+      "others": { "A": "Lleva «with» y un sustantivo: «acquainted with their owners». No admite un infinitivo.", "B": "Es adjetivo y lleva «with» o «to» y un sustantivo: «familiar to their owners».", "C": "«Remembered to yawn» significaría que se acordaron de bostezar, y en pasiva se diría «remembered for»." },
+      "grammar": "passive" },
+    { "n": 8, "options": ["laid", "put", "handed", "held"], "answer": "B",
+      "why": "«Put something down to» significa atribuirlo a una causa. Los investigadores explican el contagio por la empatía.",
+      "others": { "A": "«Lay down» es establecer normas o deponer las armas.", "C": "«Hand down» es transmitir algo de una generación a otra. Tienta porque la frase anterior habla de familiares.", "D": "«Hold down» es sujetar algo o conservar un empleo: «hold down a job»." } }
+  ]
+}

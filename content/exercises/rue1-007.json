@@ -1,0 +1,41 @@
+{
+  "id": "rue1-007", "part": "rue1", "level": "examen",
+  "title": "Talking across the valley", "topic": "Lenguas y tradiciones",
+  "text": [
+    "On La Gomera, in the Canary Islands, shepherds used to {{0}} news across ravines that take hours to cross on foot. They did it by whistling. Silbo, as the system is known, is not a list of signals but Spanish itself, its vowels and consonants converted into changes of pitch, so that in {{1}} anything that can be said can also be whistled. A good whistler can be understood more than two miles away, {{2}} a shout turns into a blur after a few hundred metres.",
+    "Roads and telephones very nearly {{3}} the end of it. By the 1980s the skill had largely fallen into {{4}}, and most of those who still had it were no longer young. What turned the {{5}} was a decision, in 1999, to make it a compulsory subject in the island's schools. Most children {{6}} to it like ducks to water.",
+    "La Gomera is by no {{7}} unique. Villagers in the mountains of northern Turkey whistle in Turkish, and dozens of similar systems have been recorded elsewhere, nearly all of them in steep or thickly wooded country. Few have had the same good fortune. With young people leaving for the cities, several are now on the {{8}} of disappearing."
+  ],
+  "example": { "options": ["replace", "convert", "substitute", "exchange"], "answer": "D" },
+  "questions": [
+    { "n": 1, "options": ["thought", "belief", "idea", "principle"], "answer": "D",
+      "why": "«In principle» significa en principio, en teoría: el sistema lo permite, aunque en la práctica sea difícil.",
+      "others": { "A": "«In thought» solo aparece en «lost in thought» o «deep in thought» (absorto), que es otra cosa.", "B": "Se dice «in the belief that…» (creyendo que), con artículo y una oración detrás.", "C": "Es un sustantivo contable que pide artículo («the idea is that…») y no forma un inciso con «in»." },
+      "grammar": "prepositions" },
+    { "n": 2, "options": ["whereas", "whereby", "whereupon", "wherever"], "answer": "A",
+      "why": "«Whereas» significa mientras que y contrapone dos hechos: el alcance del silbido y el del grito.",
+      "others": { "B": "«Whereby» equivale a «by which»: «a system whereby messages are whistled». No expresa contraste.", "C": "Significa tras lo cual y cuenta qué pasó después de un hecho. Aquí no hay sucesión en el tiempo.", "D": "Significa dondequiera que e introduciría un lugar, no una comparación." },
+      "grammar": "linkers" },
+    { "n": 3, "options": ["read", "spelt", "wrote", "told"], "answer": "B",
+      "why": "«Spell the end of» significa suponer el fin de algo. «Spell» se usa así con consecuencias negativas: «spell disaster», «spell trouble».",
+      "others": { "A": "«Read» comparte con «spell» la idea de las letras, pero no significa acarrear ni anunciar una consecuencia.", "C": "Escribir el final de algo sería literal, como el de una novela, y no se usa para una causa.", "D": "Alguien «tells» una historia, pero los teléfonos no «tell the end»." } },
+    { "n": 4, "options": ["misuse", "waste", "disuse", "absence"], "answer": "C",
+      "why": "«Fall into disuse» significa caer en desuso. El prefijo «dis-» indica aquí que algo deja de usarse.",
+      "others": { "A": "«Misuse» es el mal uso o abuso de algo. La habilidad no se usaba mal, sino que casi nadie la usaba.", "B": "«Waste» es desperdicio. Se diría «go to waste» (echarse a perder), con otro verbo.", "D": "Es la ausencia de alguien o de algo y no va con «fall into»." },
+      "grammar": "word-formation" },
+    { "n": 5, "options": ["wave", "current", "flood", "tide"], "answer": "D",
+      "why": "«Turn the tide» significa cambiar las tornas, invertir una tendencia. La lengua se perdía y la escuela lo cambió.",
+      "others": { "A": "Aparece en «make waves» (causar revuelo) o «a wave of protests», pero no con «turn».", "B": "Un «current» arrastra o se remonta («swim against the current»), pero la expresión fija lleva «tide».", "C": "«Flood» es una inundación o una avalancha de algo: «a flood of complaints»." } },
+    { "n": 6, "options": ["get", "take", "turn", "catch"], "answer": "B",
+      "why": "«Take to something» significa cogerle gusto o el truco enseguida. «Like a duck to water» refuerza la idea: como pez en el agua.",
+      "others": { "A": "«Get to» es llegar a un sitio o poner nervioso a alguien («it gets to me»). No significa aficionarse.", "C": "«Turn to something» es recurrir a ello o pasar a ese asunto.", "D": "«Catch on» es captar cómo se hace algo, pero va con «on» y no con «to it like ducks»." } },
+    { "n": 7, "options": ["means", "ways", "manners", "methods"], "answer": "A",
+      "why": "«By no means» significa en absoluto, ni mucho menos. La frase siguiente da otros casos y lo confirma.",
+      "others": { "B": "Se diría «in no way unique», con «in» y en singular.", "C": "«Manners» son los modales. Existe «in a manner of speaking» (por decirlo así), que es otra expresión.", "D": "«Methods» es casi sinónimo de «means» como «medios», pero no forma esta negación." },
+      "grammar": "prepositions" },
+    { "n": 8, "options": ["frontier", "margin", "limit", "brink"], "answer": "D",
+      "why": "«On the brink of» significa al borde de algo, a punto de que ocurra, casi siempre algo malo: «on the brink of extinction».",
+      "others": { "A": "«Frontier» es una frontera o el límite de lo conocido: «the frontiers of science». No indica que algo esté a punto de ocurrir.", "B": "Es el margen de una página o de beneficio. En plural, «on the margins of society» es al margen de la sociedad.", "C": "«Limit» es el máximo permitido, no el punto inmediatamente anterior a un suceso." },
+      "grammar": "prepositions" }
+  ]
+}

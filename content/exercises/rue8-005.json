@@ -1,0 +1,124 @@
+{
+  "id": "rue8-005",
+  "part": "rue8",
+  "level": "examen",
+  "title": "All in a day's work",
+  "topic": "Trabajar con animales",
+  "intro": "You are going to read an article in which six people talk about working with animals.",
+  "lead": "Which person",
+  "sections": [
+    {
+      "id": "A",
+      "title": "Dermot, dog trainer",
+      "body": "People send me sheepdogs they've given up on. Nine times out of ten there's very little wrong with the dog. It's been shouted at by three members of a family in three different ways, and has sensibly stopped listening. So I spend the first morning with the animal and the rest of the week with the owner, who doesn't always enjoy it. My own best dog, Fly, was the slowest pupil I ever had. When she died I swore I'd never get so fond of one again, and I've kept my word, more or less, by not giving her successor a name. He's called 'the new one'. He's been here three years."
+    },
+    {
+      "id": "B",
+      "title": "Marisa, zookeeper",
+      "body": "I look after the giant tortoises, and I'd be the first to admit that I asked for the big cats. Visitors hurry past us on the way to the lions, and in my early days I took it personally. But you learn to see small things. One of the males, Gerald, will cross the whole enclosure, which takes him most of the morning, to stand next to a particular keeper, and it isn't me. He was here before my grandmother was born and he'll be here when I've gone. I find that restful, I must say. The bit I could do without is the microphone. I give a talk twice a day, and I'd sooner clean out the lot of them with a teaspoon."
+    },
+    {
+      "id": "C",
+      "title": "Theo, animal supplier",
+      "body": "If you've seen a rat run across a kitchen in a television drama, it was probably one of mine. It's a daft way to earn a living, and I love it. What audiences don't realise is how little the animals do. The rat runs from one box to another because there's cheese in it; the scream is added later. Directors don't always realise either. One wanted a crow to look guilty. I've walked out on two productions because the hours they had in mind would have exhausted the animals, and I dare say it's cost me a few jobs since. Still, it's computers that will finish me off, not directors. They're already very good at rats."
+    },
+    {
+      "id": "D",
+      "title": "Bridie, farrier",
+      "body": "My father shod horses, and so did his, and he was so set against my doing it that he sent me to train as a bookkeeper. I lasted a year. It's hard on the back, I'll give him that, and I can already tell you which of my knees will go first. An owner will talk for ten minutes about what's wrong with a horse. I nod, and then I walk it up and down the yard, because the sound on the concrete tells me more. What am I listening for? I've no idea. How do you recognise a voice on the phone? My daughter's been asking to come on my rounds. I've told her she'd be better off in an office, and I could hear him laughing as I said it."
+    },
+    {
+      "id": "E",
+      "title": "Callum, wildlife rescuer",
+      "body": "We're a hospital for wild creatures, mostly hedgehogs. Everyone wants to stroke them, and I have to be quite stern about that. A hedgehog that gets used to people is a hedgehog in danger, so we pick them up as seldom as we can and don't talk to them. The best moment of my week is when something I've fed by hand every three hours clears off into a hedge without a backward glance. I used to be an accountant. My old colleagues have decided I'm some kind of saint, which is nonsense: I've never been so bad-tempered in my life. What I need is somebody to do the two o'clock feed."
+    },
+    {
+      "id": "F",
+      "title": "Yusuf, beekeeper",
+      "body": "Bees don't know who I am, though I've never been able to persuade my nieces of that. They'd like to think there's a friendship. What there is, I suppose, is good manners on my side: I move slowly, I don't wear scent, and I leave enough honey for the winter. I came to it after I'd lost my job, and it was the only hour of the day when my mind stopped racing. You can't fret about the mortgage with several thousand insects round your head. These days I supply nine shops, and I'll be honest, some of the peace has gone out of it. I've kept one hive at the bottom of the garden that isn't for business. I just go and stand there."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "feels that success has made the work less rewarding?",
+      "answer": "F",
+      "evidence": ["These days I supply nine shops, and I'll be honest, some of the peace has gone out of it."],
+      "why": "Yusuf empezó con las abejas para calmarse. Ahora vende a nueve tiendas y reconoce que ha perdido parte de esa paz.",
+      "others": "C prevé problemas en su trabajo, pero lo sigue disfrutando («I love it»). E está agotado y de mal humor, aunque no porque le vaya bien, y sigue teniendo su mejor momento de la semana."
+    },
+    {
+      "n": 2,
+      "stem": "thinks that people are usually the cause of the problems they are asked to solve?",
+      "answer": "A",
+      "evidence": ["Nine times out of ten there's very little wrong with the dog. It's been shouted at by three members of a family in three different ways"],
+      "why": "Según Dermot, casi nunca falla el perro: son los dueños, que le gritan cada uno a su manera, y por eso dedica más tiempo a ellos.",
+      "others": "D prefiere fiarse del caballo antes que de lo que cuenta el dueño, pero no dice que el dueño haya causado el problema. C critica a los directores, pero no le llaman para resolver un problema que hayan creado ellos."
+    },
+    {
+      "n": 3,
+      "stem": "gives advice of a kind that they themselves once disregarded?",
+      "answer": "D",
+      "evidence": ["he was so set against my doing it that he sent me to train as a bookkeeper. I lasted a year.", "I've told her she'd be better off in an office, and I could hear him laughing as I said it"],
+      "why": "El padre de Bridie quería que trabajara en una oficina y ella no le hizo caso. Ahora le dice lo mismo a su hija, e imagina cómo se reiría él.",
+      "others": "A también incumple a medias algo, pero es una promesa que se hizo a sí mismo. E dejó un trabajo de oficina, pero no aconseja a nadie qué profesión elegir."
+    },
+    {
+      "n": 4,
+      "stem": "restricts contact with the animals for the animals' own good?",
+      "answer": "E",
+      "evidence": ["A hedgehog that gets used to people is a hedgehog in danger, so we pick them up as seldom as we can and don't talk to them."],
+      "why": "Callum evita que los erizos se acostumbren a las personas, porque en libertad eso los pone en peligro.",
+      "others": "A también intenta guardar las distancias con su perro, pero para no sufrir él. F se comporta con cuidado ante las abejas, pero no reduce el trato con ellas."
+    },
+    {
+      "n": 5,
+      "stem": "suspects that acting on principle has harmed their career?",
+      "answer": "C",
+      "evidence": ["I've walked out on two productions because the hours they had in mind would have exhausted the animals, and I dare say it's cost me a few jobs since"],
+      "why": "Theo abandonó dos rodajes para proteger a los animales y supone («I dare say») que por eso le han llamado menos.",
+      "others": "E también es estricto por el bien de los animales, pero no menciona que le haya perjudicado profesionalmente."
+    },
+    {
+      "n": 6,
+      "stem": "was originally disappointed with the role they were given?",
+      "answer": "B",
+      "evidence": ["I'd be the first to admit that I asked for the big cats", "in my early days I took it personally"],
+      "why": "Marisa había pedido trabajar con los grandes felinos y le tocaron las tortugas. Al principio incluso le dolía que los visitantes pasaran de largo.",
+      "others": "D tampoco empezó donde quería, pero su primer trabajo no era con animales y lo dejó. F llegó a las abejas tras perder su empleo, y desde el principio le hicieron bien."
+    },
+    {
+      "n": 7,
+      "stem": "relies on an ability which they cannot account for?",
+      "answer": "D",
+      "evidence": ["the sound on the concrete tells me more. What am I listening for? I've no idea."],
+      "why": "Bridie sabe qué le pasa al caballo por el sonido de los cascos, pero no sabría explicar qué escucha, igual que nadie explica cómo reconoce una voz. «Account for» es aquí «explicar».",
+      "others": "B ha aprendido a fijarse en detalles pequeños, pero cuenta en qué se fija. C explica con toda claridad por qué la rata corre."
+    },
+    {
+      "n": 8,
+      "stem": "rejects an idealised image that others have of them?",
+      "answer": "E",
+      "evidence": ["My old colleagues have decided I'm some kind of saint, which is nonsense"],
+      "why": "Los antiguos compañeros de Callum lo tienen por un santo y él lo niega: nunca ha estado de tan mal humor.",
+      "others": "F también corrige una idea demasiado bonita, pero es la de sus sobrinas sobre la amistad con las abejas, no una imagen idealizada de él. C dice que su oficio es absurdo («daft»), pero no responde a nadie que lo admire."
+    },
+    {
+      "n": 9,
+      "stem": "expects technological progress to put an end to their job?",
+      "answer": "C",
+      "evidence": ["Still, it's computers that will finish me off, not directors. They're already very good at rats."],
+      "why": "Theo cree que los animales generados por ordenador acabarán con su trabajo. «Finish somebody off» es «acabar con alguien».",
+      "others": "D también habla de un final, pero por el desgaste físico: sabe qué rodilla le fallará primero.",
+      "grammar": "emphasis"
+    },
+    {
+      "n": 10,
+      "stem": "finds it calming to consider how brief their own involvement is?",
+      "answer": "B",
+      "evidence": ["He was here before my grandmother was born and he'll be here when I've gone. I find that restful, I must say."],
+      "why": "La tortuga ya estaba allí antes que su abuela y seguirá cuando ella no esté. A Marisa esa idea le da tranquilidad («restful»).",
+      "others": "F también encuentra calma, pero en la concentración que exigen las abejas, no en pensar en el paso del tiempo."
+    }
+  ]
+}

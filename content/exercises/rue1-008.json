@@ -1,0 +1,39 @@
+{
+  "id": "rue1-008", "part": "rue1", "level": "exigente",
+  "title": "The price of blue", "topic": "Arte e historia",
+  "text": [
+    "Now that paint comes in tubes, it is easy to {{0}} sight of how hard colour once was to obtain. The finest blue available to medieval painters was ground from lapis lazuli, a stone mined in what is now Afghanistan, and it {{1}} prices that rivalled those of gold. Contracts sometimes {{2}} how much was to be spent on it, {{3}} the artist be tempted to slip in something cheaper.",
+    "Later colours had stranger origins. Prussian blue is said to have come about in Berlin by a {{4}} of luck, when a colour-maker who was trying to produce a red used a contaminated ingredient. Some were downright dangerous. A brilliant green that was all the {{5}} in Victorian wallpaper contained arsenic, and more than one manufacturer {{6}} off the warnings of doctors and went on selling it.",
+    "By then chemists had learnt to make an artificial ultramarine at a fraction of the cost. Purists maintain that it cannot hold a {{7}} to the real thing, whose uneven grains are said to give old paintings their particular depth. They may be right, although I notice that very few of them would willingly {{8}} their own harmless tubes for a sack of stones and a week of grinding."
+  ],
+  "example": { "options": ["miss", "drop", "lose", "fail"], "answer": "C" },
+  "questions": [
+    { "n": 1, "options": ["ordered", "commanded", "directed", "governed"], "answer": "B",
+      "why": "«Command a price» significa venderse a un precio alto. En este sentido «command» es conseguir algo por lo que uno vale, como en «command respect».",
+      "others": { "A": "«Order» es sinónimo de «command» cuando se dan órdenes, pero no se aplica a precios.", "C": "«Direct» es dirigir o dar instrucciones; un producto no «directs prices».", "D": "Tendría otro sentido: regular los precios, no alcanzarlos. Además, lo que se compara con el oro es lo que costaba el azul." } },
+    { "n": 2, "options": ["obliged", "compelled", "stipulated", "committed"], "answer": "C",
+      "why": "«Stipulate» significa estipular, fijar en un contrato, y puede llevar detrás una oración con «how much».",
+      "others": { "A": "«Oblige» necesita una persona y un infinitivo: «obliged the artist to spend».", "B": "Se construye igual que «oblige»: «compelled the artist to spend».", "D": "«Commit» lleva persona y «to»: «committed the artist to spending»." },
+      "grammar": "verb-patterns" },
+    { "n": 3, "options": ["lest", "unless", "provided", "except"], "answer": "A",
+      "why": "«Lest» significa no fuera a ser que, para evitar que. Es formal y lleva subjuntivo: de ahí «the artist be tempted» y no «was tempted».",
+      "others": { "B": "Significa a menos que. El contrato no pone una excepción, sino que previene un engaño.", "C": "Significa siempre que. Según eso, solo se fijaría el gasto si el pintor quisiera hacer trampa, lo que no tiene sentido.", "D": "«Except» introduce una excepción y, delante de una oración, necesita «that» o «when»." },
+      "grammar": "subjunctive" },
+    { "n": 4, "options": ["knock", "hit", "blow", "stroke"], "answer": "D",
+      "why": "«A stroke of luck» es un golpe de suerte. «Stroke» funciona así también en «a stroke of genius».",
+      "others": { "A": "Es un golpe en la puerta o un choque, y en sentido figurado, un revés.", "B": "Es un golpe que acierta o un éxito («the song was a hit»), pero no va con «of luck».", "C": "Es la traducción más literal de «golpe», pero en sentido figurado indica una desgracia: «a blow to his career»." } },
+    { "n": 5, "options": ["rage", "fury", "frenzy", "fever"], "answer": "A",
+      "why": "«Be all the rage» significa estar muy de moda, hacer furor.",
+      "others": { "B": "«Fury» es sinónimo de «rage» solo como ira. «Hacer furor» no se traduce con esta palabra.", "C": "«Frenzy» es un frenesí, un estado de agitación: «a frenzy of activity». No describe algo que está de moda.", "D": "Aparece en compuestos como «gold fever» y no en la expresión «all the…»." } },
+    { "n": 6, "options": ["nodded", "winked", "shrugged", "yawned"], "answer": "C",
+      "why": "«Shrug something off» significa no darle importancia, hacer caso omiso. Viene de encogerse de hombros.",
+      "others": { "A": "«Nod off» existe, pero significa quedarse dormido y no lleva objeto.", "B": "Se diría «wink at something» (hacer la vista gorda), con «at» y no con «off».", "D": "«Yawn» sugiere indiferencia, pero no forma un phrasal verb con «off»." } },
+    { "n": 7, "options": ["match", "candle", "lantern", "lamp"], "answer": "B",
+      "why": "«Cannot hold a candle to» significa no llegarle a la suela del zapato a algo, ser muy inferior.",
+      "others": { "A": "Es la que más tienta, porque «be no match for» también significa no poder competir con algo. Pero se construye con «be» y «for», no con «hold» y «to».", "C": "Pertenece al mismo campo, pero no forma ninguna expresión de este tipo.", "D": "Tampoco la admite. La imagen es la de quien ni siquiera sirve para sostener la vela." } },
+    { "n": 8, "options": ["swap", "replace", "convert", "alter"], "answer": "A",
+      "why": "«Swap X for Y» significa cambiar una cosa por otra: entregas X y recibes Y. «For» es la pista.",
+      "others": { "B": "«Replace» lleva «with» o «by»: «replace the tubes with stones».", "C": "Significa transformar una cosa en otra y lleva «into» o «to».", "D": "Es modificar algo sin dejar de tenerlo: los tubos seguirían ahí." },
+      "grammar": "prepositions" }
+  ]
+}

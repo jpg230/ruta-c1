@@ -13,7 +13,7 @@
     { "n": 3, "answers": ["from"], "why": "«Far from + -ing» significa lejos de, y contrapone la creencia popular a lo que dicen los psicólogos.", "others": "«Instead of being» expresaría sustitución, pero «far» solo admite «from»." },
     { "n": 4, "answers": ["so", "this", "it", "that"], "why": "«Do so» sustituye a una acción ya mencionada: mientras elegían el objeto. Es la forma más habitual en un texto cuidado; «this» e «it» también se admiten.", "others": "Sin esa palabra, «as they did» quedaría sin objeto." },
     { "n": 5, "answers": ["whether"], "why": "«Whether or not» significa tanto si … como si no.", "others": "«If» no puede ir seguido inmediatamente de «or not»: se dice «if they believe it or not», pero nunca «if or not»." },
-    { "n": 6, "answers": ["at"], "why": "«Good / better at + -ing» indica habilidad para hacer algo.", "others": "«In» es un calco frecuente del español («mejor en»)." },
+    { "n": 6, "answers": ["at"], "why": "«Good / better at + -ing» indica habilidad para hacer algo.", "others": "«In» es un calco frecuente del español («mejor en»).", "grammar": "prepositions" },
     { "n": 7, "answers": ["if", "though"], "why": "«As if» y «as though» introducen una comparación irreal, y por eso llevan un pasado («were»): es como si estuvieran aconsejando a un amigo.", "others": "«Like» no puede ir detrás de «as».", "grammar": "wish" },
     { "n": 8, "answers": ["let"], "why": "«Let alone» significa y mucho menos. Aparece detrás de una negación e introduce algo todavía más extremo.", "others": "«Much less» tiene un sentido parecido, pero no se combina con «alone»." }
   ]

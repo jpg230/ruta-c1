@@ -1,0 +1,167 @@
+{
+  "id": "rue4-009",
+  "part": "rue4",
+  "level": "examen",
+  "title": "Transformaciones 9",
+  "topic": "Gramática y léxico",
+  "questions": [
+    {
+      "n": 1,
+      "lead": "The manager arrived late, and he didn't even apologise.",
+      "key": "TURN",
+      "before": "Not only",
+      "after": "late, but he didn't even apologise.",
+      "sets": [
+        {
+          "first": [
+            "did the manager"
+          ],
+          "second": [
+            "turn up"
+          ]
+        }
+      ],
+      "why": "Con «not only» al principio hay inversión, y en pasado simple se hace con «did»: «did the manager turn up». «Turn up» es aparecer o presentarse en un sitio.",
+      "others": "«Not only the manager turned up» no invierte y además cambia la palabra dada. «Did the manager turned up» marca el pasado dos veces. «Turn out» es resultar, no llegar. «He» no serviría como sujeto: no se sabría de quién hablas.",
+      "grammar": "inversion"
+    },
+    {
+      "n": 2,
+      "lead": "Somebody should have tackled this problem a long time ago.",
+      "key": "DEALT",
+      "before": "It's high time this problem",
+      "after": ".",
+      "sets": [
+        {
+          "first": [
+            "was",
+            "were",
+            "got",
+            "was finally",
+            "was being"
+          ],
+          "second": [
+            "dealt with"
+          ]
+        }
+      ],
+      "why": "«It's high time» (ya va siendo hora de que) lleva el verbo en pasado aunque hables de ahora. El problema es el sujeto, así que va en pasiva, y «deal with» conserva su preposición al final.",
+      "others": "«Is dealt with» deja el verbo en presente, como en español. «Had been dealt with» y «should be dealt with» no son la forma estándar tras «it's high time». Y no te dejes «with»: sin la preposición, «deal» no significa abordar un problema.",
+      "grammar": "wish"
+    },
+    {
+      "n": 3,
+      "lead": "The truth will certainly emerge sooner or later.",
+      "key": "BOUND",
+      "before": "The truth",
+      "after": "sooner or later.",
+      "sets": [
+        {
+          "first": [
+            "is bound to"
+          ],
+          "second": [
+            "come out",
+            "come to light",
+            "emerge",
+            "get out",
+            "surface",
+            "leak out",
+            "be revealed",
+            "be discovered",
+            "be exposed",
+            "be found out",
+            "become known",
+            "become public",
+            "be uncovered"
+          ]
+        }
+      ],
+      "why": "«Be bound to + infinitivo» expresa que algo pasará con toda seguridad. «Come out», dicho de la verdad o de un secreto, es salir a la luz.",
+      "others": "«Will be bound to come out» duplica el futuro, porque «is bound to» ya mira hacia delante. «Is bound coming out» falla en la forma del verbo. «Come up» es surgir en una conversación, no descubrirse.",
+      "grammar": "modals"
+    },
+    {
+      "n": 4,
+      "lead": "I was introduced to several of her friends, but I can't remember any of their names.",
+      "key": "NONE",
+      "before": "I was introduced to several of her friends,",
+      "after": "I can remember.",
+      "sets": [
+        {
+          "first": [
+            "none of"
+          ],
+          "second": [
+            "whose names"
+          ]
+        },
+        {
+          "first": [
+            "the names of"
+          ],
+          "second": [
+            "none of whom"
+          ]
+        },
+        {
+          "first": [
+            "but none",
+            "but there are none",
+            "though none"
+          ],
+          "second": [
+            "whose names"
+          ]
+        }
+      ],
+      "why": "Lo más directo tras la coma es una oración de relativo. Los nombres son «de ellos», así que hace falta el posesivo «whose» detrás de «none of»: ninguno de cuyos nombres recuerdo. «None» ya niega, y por eso sigue «I can». Con «but» también cabe «but none whose names».",
+      "others": "«None of their names» uniría dos oraciones solo con una coma, y con «but» delante el orden sería «can I remember». «None of whom» a secas diría que no recuerdas a los amigos, no sus nombres. «None of who's names» confunde «whose» con «who is».",
+      "grammar": "relatives"
+    },
+    {
+      "n": 5,
+      "lead": "She's no longer sure that she wants to sell the house.",
+      "key": "THOUGHTS",
+      "before": "She",
+      "after": "the house.",
+      "sets": [
+        {
+          "first": [
+            "is having",
+            "has",
+            "has had"
+          ],
+          "second": [
+            "second thoughts about selling",
+            "second thoughts over selling",
+            "second thoughts on selling"
+          ]
+        }
+      ],
+      "why": "«Have second thoughts about something» es empezar a dudar de una decisión que ya habías tomado. Tras «about» el verbo va en «-ing»: «about selling».",
+      "others": "«Second thoughts to sell» no funciona: la expresión necesita una preposición. «Thought twice» habla de pensárselo bien antes y no usa la palabra dada. «Is having thoughts of selling» diría que se plantea vender, justo al revés.",
+      "grammar": "verb-patterns"
+    },
+    {
+      "n": 6,
+      "lead": "Hundreds of farmers sold their land because of the drought.",
+      "key": "RESULTED",
+      "before": "The drought",
+      "after": "their land.",
+      "sets": [
+        {
+          "first": [
+            "resulted in"
+          ],
+          "second": [
+            "hundreds of farmers selling"
+          ]
+        }
+      ],
+      "why": "«Result in» es provocar, dar lugar a. Detrás de «in» pones a quien hace la acción y el verbo en «-ing»: «hundreds of farmers selling».",
+      "others": "«Resulted from» invierte la relación: la sequía sería la consecuencia. «Resulted in hundreds of farmers sold» deja un verbo conjugado tras la preposición. «Hundreds of farmers to sell» sería propio de «caused» o «led», no de «resulted in».",
+      "grammar": "verb-patterns"
+    }
+  ]
+}

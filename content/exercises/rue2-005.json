@@ -1,0 +1,88 @@
+{
+  "id": "rue2-005",
+  "part": "rue2",
+  "level": "examen",
+  "title": "The story of the pencil",
+  "topic": "Historia de los objetos",
+  "text": [
+    "There is no lead in a pencil, and there never {{0}} been. The confusion goes back to the sixteenth century, when a deposit of remarkably pure graphite was discovered in the Lake District. For {{1}} of a better name, people called it 'black lead'. Since it was also ideal for lining the moulds in which cannonballs were made, it became extremely valuable, so {{2}} so that armed guards were posted at the mine.",
+    "No comparable deposit was known elsewhere in Europe, which left other countries dependent {{3}} English supplies. When war came in the 1790s, the French had to do {{4}} them. {{5}} it not been for this shortage, the inventor Nicolas-Jacques Conté might never have tried mixing powdered graphite with clay. Changing the proportions made the line harder or softer, {{6}} is why we can choose between an H and a B today.",
+    "Even the rubber on the end is older than you might imagine: the idea was patented in the United States as {{7}} back as 1858. The pencil has outlived the typewriter and shows {{8}} sign of giving way to the touchscreen. It never needs charging, after all."
+  ],
+  "example": "has",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "want",
+        "lack"
+      ],
+      "why": "«For want of a better name» o «for lack of a better name» significa a falta de un nombre mejor. No sabían qué era aquel mineral y lo llamaron plomo.",
+      "others": "«Need» se acerca en significado, pero no forma esta expresión."
+    },
+    {
+      "n": 2,
+      "answers": [
+        "much"
+      ],
+      "why": "«So much so that…» significa hasta tal punto que. Retoma lo anterior («extremely valuable») e introduce la consecuencia: hubo que vigilar la mina con hombres armados.",
+      "others": "«So valuable that» diría lo mismo, pero aquí el adjetivo ya ha aparecido y detrás del hueco hay otro «so».",
+      "grammar": "linkers"
+    },
+    {
+      "n": 3,
+      "answers": [
+        "on",
+        "upon"
+      ],
+      "why": "«Dependent on something» significa que depende de algo. «Upon» es la variante formal.",
+      "others": "«Of» es un calco del español. No te confundas con «independent», que sí lleva «of».",
+      "grammar": "prepositions"
+    },
+    {
+      "n": 4,
+      "answers": [
+        "without"
+      ],
+      "why": "«Do without something» significa apañarse sin algo. Con la guerra, los franceses se quedaron sin el grafito inglés.",
+      "others": "«Do with» aparece en expresiones como «I could do with a rest» (me vendría bien) y diría casi lo contrario."
+    },
+    {
+      "n": 5,
+      "answers": [
+        "had"
+      ],
+      "why": "«Had it not been for…» equivale a «if it had not been for…»: de no haber sido por esta escasez. Al suprimir «if», el auxiliar se adelanta al sujeto. La pista es el participio «been».",
+      "others": "«Were» exigiría «were it not for», sin «been». «If» daría «if it not been», que no existe.",
+      "grammar": "conditionals"
+    },
+    {
+      "n": 6,
+      "answers": [
+        "which"
+      ],
+      "why": "Aquí «which» se refiere a toda la frase anterior: cambiar las proporciones cambiaba el trazo, y por eso hoy podemos elegir. «Which is why» significa y por eso.",
+      "others": "«That» no puede introducir una relativa explicativa, la que va detrás de coma. «What» no puede referirse a algo ya dicho.",
+      "grammar": "relatives"
+    },
+    {
+      "n": 7,
+      "answers": [
+        "far"
+      ],
+      "why": "«As far back as 1858» significa ya en 1858 y subraya lo antiguo que es el dato.",
+      "others": "«As long ago as» y «as early as» expresan lo mismo, pero delante de «back» solo cabe «far».",
+      "grammar": "comparatives"
+    },
+    {
+      "n": 8,
+      "answers": [
+        "no",
+        "little"
+      ],
+      "why": "«Show no sign of + -ing» significa no dar señales de. «Little» también es correcto: apenas da señales.",
+      "others": "«Any» necesitaría un verbo en negativa («does not show any sign»). «Every» sería gramatical, pero contradice que el lápiz haya sobrevivido y la defensa que viene después.",
+      "grammar": "articles-quantifiers"
+    }
+  ]
+}

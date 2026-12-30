@@ -24,8 +24,9 @@ async function answer(page: Page, ex: Exercise, n: number, a: string) {
 }
 const questionsTab = async (page: Page) => { const b = page.getByRole('button', { name: 'Preguntas' }); if (await b.isVisible()) await b.click() }
 
+// Uno por parte; con TODOS=1, todos los que tiene la app.
 test.describe('ejercicios', () => {
-  for (const f of readdirSync('content/exercises').filter((x) => x.endsWith('-001.json'))) {
+  for (const f of readdirSync('content/exercises').filter((x) => x.endsWith('-001.json') || process.env.TODOS)) {
     const ex = read<Exercise>(`exercises/${f.slice(0, -5)}`)
     test(`${ex.id}: hacerlo bien da el máximo y muestra la corrección`, async ({ page }) => {
       await page.goto(`./#/ejercicio/${ex.id}`)
@@ -78,11 +79,14 @@ test('cerrar y reabrir a mitad conserva pantalla, respuestas y tiempo; atrás no
 
 test('la corrección sustituye al ejercicio: atrás no lo reabre', async ({ page }) => {
   await page.goto('./#/examen/reading')
-  await page.getByRole('link', { name: /Transformaciones 1/ }).click()
+  await page.getByRole('button', { name: /^Parte 4/ }).click()
+  await expect(page.locator('.trail li')).toHaveCount(12)
+  await page.getByRole('link', { name: /Transformaciones 1 / }).click()
   await start(page)
   await finishExam(page)
   await page.getByRole('button', { name: 'Volver' }).click()
-  await expect(page).toHaveURL(/#\/examen\/reading/)
+  await expect(page).toHaveURL(/#\/examen\/reading\?parte=4/)
+  await expect(page.getByRole('button', { name: /^Parte 4.*1 de 12/ })).toHaveAttribute('aria-pressed', 'true')
 })
 
 test('en el móvil, cambiar entre texto y preguntas no pierde la posición', async ({ page }, info) => {
@@ -404,7 +408,7 @@ for (const theme of ['light', 'dark']) test(`accesibilidad AA (${theme})`, async
   await check('preguntas')
   await finishExam(page)
   await check('corrección')
-  for (const r of ['', 'gramatica', 'gramatica/tema/inversion', 'gramatica/verbos', 'gramatica/verbos?orden=tipo', 'gramatica/phrasal', 'gramatica?ver=listas', 'gramatica/tema/word-formation', 'gramatica/familias', 'gramatica/confusiones', 'gramatica/conectores', 'examen/reading', 'examen/listening', 'writing/essay-001', 'speaking/speaking-001', 'repaso', 'repaso/sesion', 'progreso', 'ajustes', 'ejercicio/rue3-001']) {
+  for (const r of ['', 'gramatica', 'gramatica/tema/inversion', 'gramatica/verbos', 'gramatica/verbos?orden=tipo', 'gramatica/phrasal', 'gramatica?ver=listas', 'gramatica/tema/word-formation', 'gramatica/familias', 'gramatica/confusiones', 'gramatica/conectores', 'examen/reading?parte=8', 'examen/listening', 'writing/essay-001', 'speaking/speaking-001', 'repaso', 'repaso/sesion', 'progreso', 'ajustes', 'ejercicio/rue3-001']) {
     await page.goto(`./#/${r}`)
     await page.waitForTimeout(500)
     await check(r || 'inicio')

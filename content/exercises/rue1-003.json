@@ -1,0 +1,40 @@
+{
+  "id": "rue1-003", "part": "rue1", "level": "examen",
+  "title": "A matter of luck", "topic": "Libros y comercio",
+  "text": [
+    "When websites began to offer used paperbacks for a penny plus postage, the second-hand bookshop was {{0}} off by almost everyone in the trade. Hundreds did close. Many of those that remain, however, have {{1}} a loyal following, and some owners admit that business has seldom been better.",
+    "What they sell is, above all, surprise. A search engine will find the title you {{2}} in mind; it is no help with the one you have never heard of. The stock is a matter of luck too. It tends to arrive by the vanload, when a house is being cleared and the family want the shelves empty by the weekend, so dealers have to make an offer on the {{3}}. They do not always get it right. A shop near me once let a signed first edition {{4}} for two pounds.",
+    "{{5}} that the margins are so thin, it is no surprise that many shops {{6}} their income by serving coffee. Purists {{7}} on the espresso machine, but it pays the electricity bill. Besides, somebody who has only come in to get out of the rain will often leave with a history of beekeeping that they had no {{8}} of buying."
+  ],
+  "example": { "options": ["crossed", "written", "struck", "signed"], "answer": "B" },
+  "questions": [
+    { "n": 1, "options": ["appealed", "tempted", "invited", "attracted"], "answer": "D",
+      "why": "«Attract a loyal following» significa ganarse una clientela o un público fiel. «Following» es aquí un sustantivo: el conjunto de seguidores.",
+      "others": { "A": "«Appeal» se acerca en significado, pero necesita «to» y su complemento son las personas: «they appeal to loyal customers».", "B": "Se tienta a alguien con algo («tempt customers into the shop»); un «following» no se tienta, se consigue.", "C": "«Invite» es pedir a alguien que venga. También va con «criticism» o «comments», pero no con «a following»." } },
+    { "n": 2, "options": ["keep", "have", "take", "bring"], "answer": "B",
+      "why": "«Have something in mind» significa tener algo pensado: el buscador encuentra el título que ya tienes en la cabeza, no el que desconoces.",
+      "others": { "A": "«Keep in mind» existe, pero significa no olvidar algo, tenerlo en cuenta. El contraste es con un libro del que nunca has oído hablar, no con uno olvidado.", "C": "Se dice «take something into account» (tener algo en cuenta). Con «in mind» no se usa.", "D": "Se dice «bring something to mind» (recordar, evocar), con «to» y no con «in»." } },
+    { "n": 3, "options": ["dot", "point", "spot", "moment"], "answer": "C",
+      "why": "«On the spot» significa en el acto, allí mismo. La familia tiene prisa y el librero no puede irse a pensarlo.",
+      "others": { "A": "«On the dot» significa en punto y acompaña a una hora: «at six on the dot».", "B": "«On the point» exige «of + -ing»: «on the point of leaving» (a punto de irse).", "D": "Es el calco de «al momento». En inglés se diría «at that moment» o «on the spur of the moment» (sin pensarlo)." },
+      "grammar": "prepositions" },
+    { "n": 4, "options": ["go", "leave", "part", "depart"], "answer": "A",
+      "why": "«Let something go for + precio» significa venderlo por esa cantidad, normalmente por menos de lo que vale.",
+      "others": { "B": "«Leave» comparte con «go» la idea de irse, pero no el sentido de venderse por un precio.", "C": "«Part» sí aparece al hablar de vender, pero en «part with something» (desprenderse de algo), con otra construcción.", "D": "«Depart» es salir de viaje o partir, y no se usa para ventas." } },
+    { "n": 5, "options": ["Provided", "Assumed", "Given", "Considered"], "answer": "C",
+      "why": "«Given that» significa dado que, teniendo en cuenta que. Presenta como un hecho lo estrecho de los márgenes y de ahí saca la consecuencia.",
+      "others": { "A": "«Provided that» significa siempre que, con tal de que: pone una condición, y aquí los márgenes estrechos son un hecho.", "B": "Lo que existe es «assuming that» (suponiendo que). El participio no funciona como conector.", "D": "Tienta por «considerando que», pero el conector inglés es «considering that», con «-ing»." },
+      "grammar": "linkers" },
+    { "n": 6, "options": ["accompany", "supplement", "complete", "compensate"], "answer": "B",
+      "why": "«Supplement your income» significa completar los ingresos con algo más. «Supplement» añade una cantidad a lo que se queda corto.",
+      "others": { "A": "Se dice de cosas que van juntas, como el café que acompaña a un libro, pero no de una cantidad que se suma a otra.", "C": "Es el calco de «completar los ingresos». «Complete» es terminar algo o añadirle la pieza que falta.", "D": "Lo que se compensa son las pérdidas o los márgenes estrechos, no los ingresos, y además lleva «for»: «compensate for the thin margins»." } },
+    { "n": 7, "options": ["frown", "object", "disapprove", "complain"], "answer": "A",
+      "why": "«Frown on something» significa verlo con malos ojos. De los cuatro verbos de rechazo, es el único que se construye con «on».",
+      "others": { "B": "«Object» lleva «to»: «they object to the espresso machine».", "C": "«Disapprove» lleva «of»: «they disapprove of it».", "D": "«Complain» lleva «about» para aquello de lo que uno se queja." },
+      "grammar": "prepositions" },
+    { "n": 8, "options": ["purpose", "will", "decision", "intention"], "answer": "D",
+      "why": "«Have no intention of + -ing» significa no tener ninguna intención de hacer algo. Es la única de las cuatro que se usa así.",
+      "others": { "A": "«Purpose» es la finalidad de algo y va en otras estructuras: «for the purpose of», «on purpose».", "B": "«Will» es la voluntad: «against their will», «the will to live». No se construye con «of + -ing».", "C": "«Decision» va con «make» y con infinitivo: «the decision to buy»." },
+      "grammar": "prepositions" }
+  ]
+}

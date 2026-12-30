@@ -12,7 +12,7 @@
   ],
   "questions": [
     { "n": 1, "stem": "suggest that a criticism has been aimed at the wrong target?", "answer": "D", "evidence": ["the fault lies less with the navigators' tool than with the generations of educators who hung it up for quite another purpose"],
-      "why": "Se acusa a la proyección, pero la culpa es de quienes la colgaron en las aulas para un fin distinto. La imagen del martillo y la cuchara lo remata.", "others": "En A el padre se enfada con la editorial, pero la autora no dice que se equivoque de culpable. C defiende a los cartógrafos de la acusación de estupidez, pero no señala a otro responsable." },
+      "why": "Se acusa a la proyección, pero la culpa es de quienes la colgaron en las aulas para un fin distinto. La imagen del martillo y la cuchara lo remata.", "others": "En A el padre se enfada con la editorial, pero la autora no dice que se equivoque de culpable. C defiende a los cartógrafos de la acusación de estupidez, pero no señala a otro responsable.", "grammar": "comparatives" },
     { "n": 2, "stem": "describe how something imaginary came to exist in reality?", "answer": "B", "evidence": ["a shopkeeper, seeing the name on a map, gave it to his new store; officials, seeing the store, recorded the settlement as genuine"],
       "why": "La aldea inventada acabó existiendo: un tendero usó el nombre y las autoridades la registraron.", "others": "C habla de una isla que nunca existió, y siguió sin existir: solo se repetía el error." },
     { "n": 3, "stem": "compare the way an old error spread with something that happens today?", "answer": "C", "evidence": ["Anyone who has watched a false statistic travel round the internet will recognise the procedure."],

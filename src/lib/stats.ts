@@ -44,3 +44,9 @@ export function nextExercise(ids: string[], attempts: Attempt[]): string | undef
   const last = (id: string) => Math.max(0, ...attempts.filter((a) => a.ref === id).map((a) => a.finishedAt))
   return [...ids].sort((a, b) => last(a) - last(b))[0]
 }
+/** Lo que propone Inicio: el primer ejercicio sin hacer de la parte menos practicada, para que se alternen. */
+export function suggestion<T extends { id: string; part: string }>(list: T[], attempts: Attempt[]): T | undefined {
+  const done = new Set(attempts.map((a) => a.ref)), count: Record<string, number> = {}
+  for (const e of list) count[e.part] = (count[e.part] ?? 0) + (done.has(e.id) ? 1 : 0)
+  return list.filter((e) => !done.has(e.id)).sort((a, b) => count[a.part] - count[b.part])[0]
+}

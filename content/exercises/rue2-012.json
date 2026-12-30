@@ -1,0 +1,87 @@
+{
+  "id": "rue2-012",
+  "part": "rue2",
+  "level": "examen",
+  "title": "Thirty-one plots and a kettle",
+  "topic": "Vida en comunidad",
+  "text": [
+    "Four years ago the land behind Mercer Road station was used {{0}} nothing except dumping old fridges. Today it is divided into thirty-one vegetable plots, and demand is {{1}} that the waiting list had to be closed in the spring. The council paid for a fence, a water supply and very little {{2}}.",
+    "It was hardly a smooth start. Clearing the broken glass took five weekends, and then the arguments began. Were dogs allowed? Could members help {{3}} to a neighbour's spare courgettes, or did they have to ask first? According to Ines Falk, who keeps the accounts, it was only when somebody put a kettle in the shed {{4}} people started being civil.",
+    "On paper, the gardeners have little in common with one {{5}}. They include a bus driver, a retired judge and two sisters who grew up on a farm in Eritrea. What they do share is a love of giving advice. You need {{6}} mention slugs and three of them will offer you a cure. The vegetables, you begin to suspect, are quite {{7}} the point. Some weeks the entire harvest consists of a few radishes and a bunch of mint, yet the old chairs outside the shed are seldom, if {{8}}, empty."
+  ],
+  "example": "for",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "such"
+      ],
+      "why": "«Demand is such that…» significa que la demanda es tal que. «Such» funciona aquí solo, detrás de «be», e introduce la consecuencia.",
+      "others": "«So» necesitaría un adjetivo: «demand is so high that».",
+      "grammar": "linkers"
+    },
+    {
+      "n": 2,
+      "answers": [
+        "else",
+        "more",
+        "besides"
+      ],
+      "why": "«Very little else» significa muy poco más: aparte de la valla y el agua, el ayuntamiento apenas puso nada. «Very little more» y «very little besides» también son correctos.",
+      "others": "«Other» no puede ir detrás de «little»: necesitaría un sustantivo, como en «little other help»."
+    },
+    {
+      "n": 3,
+      "answers": [
+        "themselves"
+      ],
+      "why": "«Help yourself to something» significa servirse, coger algo sin pedirlo. Como el sujeto es «members», el reflexivo es «themselves».",
+      "others": "«Them» se referiría a otras personas. «Each other» hablaría de ayuda mutua, y la pregunta es si se puede coger algo sin permiso, como aclara «or did they have to ask first»."
+    },
+    {
+      "n": 4,
+      "answers": [
+        "that"
+      ],
+      "why": "«It was only when… that…» es una estructura enfática: no se empezó a tratar bien la gente hasta que hubo un hervidor en el cobertizo.",
+      "others": "«When» ya aparece antes y repetirlo dejaría la frase sin cerrar. Tampoco hay inversión, porque la frase empieza por «it was».",
+      "grammar": "emphasis"
+    },
+    {
+      "n": 5,
+      "answers": [
+        "another"
+      ],
+      "why": "«One another» significa los unos con los otros y equivale a «each other».",
+      "others": "«Other» iría con «each», no con «one». La expresión no cambia aunque se hable de más de dos personas."
+    },
+    {
+      "n": 6,
+      "answers": [
+        "only",
+        "but",
+        "merely"
+      ],
+      "why": "«You need only mention…» significa que basta con mencionar. «Need» actúa como modal y va seguido de un infinitivo sin «to». «Merely» y «but» significan lo mismo, pero son más formales, y «but» suena literario.",
+      "others": "«Just» iría con «to»: «you just need to mention». «Not» diría lo contrario: que no hace falta mencionarlo.",
+      "grammar": "modals"
+    },
+    {
+      "n": 7,
+      "answers": [
+        "beside"
+      ],
+      "why": "«Beside the point» significa que algo no es lo importante. La autora sospecha que las verduras son casi una excusa para verse.",
+      "others": "«Besides», con «s», significa además de. «Not the point» sería posible sin «quite», que no puede ir delante de «not». «Off the point» existe, pero se dice de un comentario que se desvía del tema.",
+      "grammar": "prepositions"
+    },
+    {
+      "n": 8,
+      "answers": [
+        "ever"
+      ],
+      "why": "«Seldom, if ever» significa rara vez, por no decir nunca. Aunque la cosecha sea mínima, las sillas casi siempre están ocupadas.",
+      "others": "«Never» repetiría la negación que ya lleva «seldom». «Not» dejaría «if not» sin nada que matizar entre las dos comas."
+    }
+  ]
+}

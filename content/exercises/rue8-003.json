@@ -1,0 +1,119 @@
+{
+  "id": "rue8-003",
+  "part": "rue8",
+  "level": "examen",
+  "title": "What I got wrong",
+  "topic": "Ciencia y errores",
+  "intro": "You are going to read an article in which five scientists describe a mistake they made.",
+  "lead": "Which scientist",
+  "sections": [
+    {
+      "id": "A",
+      "title": "Nerys, marine biologist",
+      "body": "For a year and a half I believed I had discovered that a small, drab fish off the Welsh coast could sing. We had lowered microphones into the bay and picked up a low, regular hum, always strongest around dusk. I gave talks about it. Then the man who cooked for us on the boat asked why I kept recording his fridge. He was right: the motor came on each evening when he loaded it for supper, and the hull did the rest. I'd like to say I laughed, but I went below and stayed there until Swansea. What bothers me still is that I had picked up the hum on days when we saw no fish at all, and had written in my notebook that they must be hiding. I read that page aloud to every new student who joins us."
+    },
+    {
+      "id": "B",
+      "title": "Tomasz, soil chemist",
+      "body": "The figures from one field made no sense. According to my analysis, a meadow that had never been ploughed contained more fertiliser than the potato farm next door. I decided at once that the firm which supplied our chemicals had sent us a bad batch, and wrote them a letter I still blush to think of. They replied with great courtesy and a full set of test results. It took me another month to see what had happened. I put a bar through my sevens, as people do in Poland, except when my fingers are numb, and I had labelled those bags in February, in sleet. Sample 17 had become sample 11. I took the train to Leeds and apologised over a sandwich lunch, and we've dealt with each other happily ever since. My assistant prints all the labels now. I'm not allowed to touch them."
+    },
+    {
+      "id": "C",
+      "title": "Imogen, astronomer",
+      "body": "We had rivals in Chile, and we knew, because astronomers gossip like villagers, that they were looking at the same star. So when a dip in its light suggested a planet, we had the paper out in nine days. Two people on the team had asked for another month of observations. I told them we could be right or we could be first, and I'm afraid I thought that was witty. The dip was a fault in our detector. Withdrawing a paper is a brief, formal business, two sentences, and I expected to hear no more about it. Instead, letters came from people I'd never met, several of them far grander than me, each describing some disaster of their own that had been quietly buried. I found this consoling at first and then, the more I thought about it, rather alarming."
+    },
+    {
+      "id": "D",
+      "title": "Farid, epidemiologist",
+      "body": "I had sorted one column of a table without sorting the others, which is the kind of thing a schoolchild gets told off for. As a result, four hundred patients were given someone else's age. I came across it two years after the study had appeared, on a wet Sunday. I ran everything again with my heart in my mouth, and the conclusions barely moved. Not one reader had spotted it, and a senior professor, a man I'd always admired, told me I would be mad to draw attention to it. I thought about that for a week. Then I wrote to the journal. The correction was printed at the foot of a page and, so far as I know, was read only by my wife. I've been asked whether I lost any sleep over the mistake. I lost far more over that conversation."
+    },
+    {
+      "id": "E",
+      "title": "Helen, botanist",
+      "body": "A retired bus driver wrote to say that he had found a rare orchid on a roundabout outside Kettering. I get a great many letters of this kind, and I'm ashamed to say that I replied with the leaflet: a polite printed sheet explaining which common flowers people tend to confuse with it. He wrote back with a photograph. I took it that he'd got the picture from somewhere else, and let the matter drop. The following June I was stuck in traffic on that very road, looked out of the window and counted fourteen of them. By then the council had begun to widen the road, and we had wasted a year in which we might have stopped it. I wrote him a proper letter. He never answered, and I can't say I blame him."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "suspected someone of trying to mislead them?",
+      "answer": "E",
+      "evidence": ["I took it that he'd got the picture from somewhere else, and let the matter drop."],
+      "why": "Helen dio por hecho que la foto no era del lugar que decía el conductor, es decir, que intentaba colarle una imagen ajena. «I took it that…» significa «di por sentado que…».",
+      "others": "B también desconfió de alguien, pero acusó a su proveedor de mandarle un lote defectuoso, no de engañarlo."
+    },
+    {
+      "n": 2,
+      "stem": "was troubled by the attitude of somebody they respected?",
+      "answer": "D",
+      "evidence": ["a senior professor, a man I'd always admired, told me I would be mad to draw attention to it", "I lost far more over that conversation."],
+      "why": "A Farid le quitó más el sueño la conversación con el profesor al que admiraba, que le aconsejó callarse, que el propio error.",
+      "others": "C recibió cartas de científicos más importantes que ella y acabó preocupada, pero por la cantidad de errores ocultos, no por la actitud de alguien a quien admirara."
+    },
+    {
+      "n": 3,
+      "stem": "paid no attention to a request for more thorough checks?",
+      "answer": "C",
+      "evidence": ["Two people on the team had asked for another month of observations. I told them we could be right or we could be first"],
+      "why": "Dos miembros del equipo pidieron un mes más de observaciones e Imogen prefirió publicar cuanto antes para adelantarse a sus rivales.",
+      "others": "D tampoco hizo caso a un colega, pero lo que este le aconsejaba era no decir nada, no comprobar más. En E, Helen no atendió al conductor, pero él no le pedía comprobaciones más rigurosas: le aportaba pruebas."
+    },
+    {
+      "n": 4,
+      "stem": "explained away data that undermined a theory of their own?",
+      "answer": "A",
+      "evidence": ["I had picked up the hum on days when we saw no fish at all, and had written in my notebook that they must be hiding"],
+      "why": "El zumbido se oía aunque no hubiera peces, y Nerys, en vez de dudar de su idea, supuso que estarían escondidos. «Explain away» es quitar importancia a algo buscándole una excusa.",
+      "others": "B también buscó una explicación equivocada, pero para unos datos que no entendía, no para proteger una teoría que ya tuviera. E le quitó valor a una foto, pero no porque desmintiera una teoría suya: la foto apoyaba el hallazgo de otra persona."
+    },
+    {
+      "n": 5,
+      "stem": "learned from strangers that others had concealed their errors?",
+      "answer": "C",
+      "evidence": ["letters came from people I'd never met, several of them far grander than me, each describing some disaster of their own that had been quietly buried"],
+      "why": "Al retirar su artículo, a Imogen le escribieron desconocidos para contarle fracasos propios que nunca habían salido a la luz.",
+      "others": "En D alguien propone ocultar un error, pero es el del propio Farid, y quien lo propone es un conocido. E recibe cartas de un desconocido, aunque tratan de una orquídea."
+    },
+    {
+      "n": 6,
+      "stem": "mentions physical discomfort as a factor in their mistake?",
+      "answer": "B",
+      "evidence": ["except when my fingers are numb, and I had labelled those bags in February, in sleet"],
+      "why": "Tomasz etiquetó las bolsas con los dedos entumecidos («numb») bajo el aguanieve («sleet»), no puso la raya a los sietes y el 17 pasó por un 11.",
+      "others": "A se encerró en el camarote, pero después del error y por vergüenza. En D el domingo lluvioso es cuando encontró el fallo, no cuando lo cometió."
+    },
+    {
+      "n": 7,
+      "stem": "makes sure that newcomers hear about their lapse of judgement?",
+      "answer": "A",
+      "evidence": ["I read that page aloud to every new student who joins us."],
+      "why": "Nerys lee en voz alta a cada estudiante nuevo la página del cuaderno en la que se engañó a sí misma.",
+      "others": "D también dio a conocer su error, pero en una revista y una sola vez. A B su ayudante no le deja tocar las etiquetas, pero no cuenta que se lo explique a quienes empiezan."
+    },
+    {
+      "n": 8,
+      "stem": "chose to reveal something that had escaped everybody's notice?",
+      "answer": "D",
+      "evidence": ["Not one reader had spotted it", "Then I wrote to the journal."],
+      "why": "Ningún lector había visto el fallo y las conclusiones apenas cambiaban, pero Farid escribió a la revista para corregirlo.",
+      "others": "C también rectificó en público, pero no dice que nadie se hubiera dado cuenta ni que pudiera haberlo callado. En A fue otra persona, el cocinero, quien descubrió el error."
+    },
+    {
+      "n": 9,
+      "stem": "regrets that their mistake delayed action on another matter?",
+      "answer": "E",
+      "evidence": ["we had wasted a year in which we might have stopped it"],
+      "why": "Por no creer al conductor se perdió un año en el que quizá habrían podido parar las obras. «Might have stopped» expresa una posibilidad que ya pasó.",
+      "others": "B tardó un mes más en entender lo ocurrido y D encontró el fallo dos años después, pero ninguno dice que ese tiempo impidiera hacer otra cosa.",
+      "grammar": "modals"
+    },
+    {
+      "n": 10,
+      "stem": "is embarrassed by a remark they were once pleased with?",
+      "answer": "C",
+      "evidence": ["I'm afraid I thought that was witty"],
+      "why": "A Imogen le pareció ingeniosa («witty») su frase sobre tener razón o ser los primeros. El «I'm afraid» muestra que ahora se avergüenza.",
+      "others": "B se sonroja al recordar una carta, pero la escribió enfadado y no dice que se sintiera orgulloso de ella. E se avergüenza de haber enviado un folleto, no de una frase suya."
+    }
+  ]
+}

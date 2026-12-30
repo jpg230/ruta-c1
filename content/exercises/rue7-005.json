@@ -1,0 +1,133 @@
+{
+  "id": "rue7-005",
+  "part": "rue7",
+  "level": "exigente",
+  "title": "The wrong noises",
+  "topic": "Radio y profesiones",
+  "intro": "You are going to read an article by a woman who makes sound effects for radio plays. Six paragraphs have been removed.",
+  "text": [
+    "The front door that slams in almost every play I have worked on is forty centimetres wide. It is mounted on a trolley, has five different locks, and lives between a bath full of gravel and a wheelbarrow whose axle I have spent twelve years preventing people from oiling. Visitors tend to ask when I am planning to have a clear-out.",
+    1,
+    "Casting, I call it, and I take as long over it as any director. A script may ask for nothing more than 'she puts down the cup', but whose cup is it, and has she just been told that her husband is alive? If I choose well, the listener knows the answer before the actress has opened her mouth. I own sixty-one cups.",
+    2,
+    "The version I have used ever since is made with a leather pouch of cornflour, squeezed slowly in time with the actor's breathing. Nobody has ever complained about it. What people do write in about is the genuine article: a real gun makes a disappointing little crack, and real rain, unless it has something to fall on, might be a fault in your radio.",
+    3,
+    "If that sounds fanciful, try listening to an effect that fails. There will be nothing wrong with it that you could point to. The footsteps will be clear, correct in number and on the proper surface, and you will see, quite distinctly, a woman in a studio stamping on a paving stone.",
+    4,
+    "What he was after, I eventually worked out, was for me to take something away. We had been running a faint hum of traffic beneath the entire scene; when it stopped, just after the word 'waits', two people in the control room looked up as if someone had come in. It is the best thing I have ever done, and it consisted of moving one finger.",
+    5,
+    "It gave me forty of them. They were excellent stairs, and several of the men were undoubtedly sorry. But none of them seemed to know that, in the script, he has brought a suitcase with him, and has yet to make up his mind whether to let her see it.",
+    6,
+    "We used that take. It lasts fourteen seconds, and there is a bus in the background. Afterwards my colleague, who has very good ears, wanted to know what I had been thinking about on the third step. I told him the truth, which is that I had been wondering whether I had left the iron on."
+  ],
+  "options": [
+    {
+      "id": "A",
+      "body": "Actors, on the whole, are grateful for this kind of help. One told me that he had never known how to play a certain farewell until I let him hear the gate that would close behind him. Others prefer to be left in peace, and record their lines in a booth with the door shut, so that I have to fit my noises round them later."
+    },
+    {
+      "id": "B",
+      "body": "The moral I drew from this, for some years, was that the ear likes to be lied to. I am no longer so sure. It seems to me now that people recognise the truth perfectly well, only they do so from the inside: cold, to anyone who has walked home in it, is a kind of tightness long before it is a crunch, and it is the tightness that the powder supplies."
+    },
+    {
+      "id": "C",
+      "body": "Discoveries of that sort are, I gather, about to be taken off my hands. There is now software that will supply a footstep for any shoe and any state of mind, and a young colleague was kind enough to give me a demonstration. I asked it for a man going upstairs to apologise."
+    },
+    {
+      "id": "D",
+      "body": "I have stopped defending myself, since to anybody who judges a thing by its appearance the case is hopeless. Everything in this room has earned its place by what it says when it is hit, squeezed or dropped, and by the parts it can play. The ironing board has been a garden gate and, on one memorable occasion, an elderly ship."
+    },
+    {
+      "id": "E",
+      "body": "I was that person more often than I care to remember. My first producer, Desmond Hale, used to send me home with a single line to think about, usually one in which nothing happened at all. 'He waits' was a favourite. I would come back with clocks and creaking chairs, and he would shake his head at every one of them."
+    },
+    {
+      "id": "F",
+      "body": "My colleague pointed out that one could always add that to the instructions, and so one could. By then, however, I had put on my late father's shoes, picked up a bag of books and started up the four wooden stairs in the corner, which lead nowhere. On the third I hesitated. On the fourth I moved the bag to my other hand."
+    },
+    {
+      "id": "G",
+      "body": "It would be natural to suppose that so much trouble could be spared by going out and recording the real thing. I supposed so myself, my first winter, and stood in a field at dawn with a very expensive microphone, walking up and down in fresh snow. What I brought back sounded like somebody eating crisps in the next room."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "answer": "D",
+      "evidence": [
+        "Visitors tend to ask when I am planning to have a clear-out.",
+        "I have stopped defending myself",
+        "the parts it can play",
+        "Casting, I call it"
+      ],
+      "why": "Se defiende de quienes le preguntan cuándo va a hacer limpieza. Y «the parts it can play» (los papeles que puede hacer cada objeto) prepara «Casting, I call it»: el reparto de papeles, como el de un director.",
+      "others": "G empieza con «so much trouble», pero todavía no se ha contado ningún trabajo minucioso, solo que hay trastos. A habla de actores, lo que parece llevar a «Casting», pero «this kind of help» no tendría a qué referirse."
+    },
+    {
+      "n": 2,
+      "answer": "G",
+      "grammar": "ellipsis",
+      "evidence": [
+        "I own sixty-one cups.",
+        "so much trouble could be spared",
+        "walking up and down in fresh snow",
+        "The version I have used ever since"
+      ],
+      "why": "«So much trouble» es el cuidado con que elige entre sesenta y una tazas. «The version I have used ever since» es su versión de los pasos en la nieve, hecha con maicena, después de que la grabación auténtica sonara a patatas fritas.",
+      "others": "A es la más tentadora: «this kind of help» encaja con una taza que cuenta cómo está el personaje. Pero después «The version» no sería la versión de nada, y «the genuine article» necesita que antes se haya hablado de grabar lo auténtico."
+    },
+    {
+      "n": 3,
+      "answer": "B",
+      "grammar": "ellipsis",
+      "evidence": [
+        "a leather pouch of cornflour",
+        "The moral I drew from this",
+        "it is the tightness that the powder supplies",
+        "If that sounds fanciful"
+      ],
+      "why": "«This» es que nadie se queje de la maicena y sí de los sonidos reales; de ahí la conclusión de que al oído le gusta que le mientan. «The powder» es la maicena, y «If that sounds fanciful» se refiere a esa idea tan sutil del frío como tensión.",
+      "others": "C no encaja: «Discoveries of that sort» podría referirse al truco de la maicena, pero la petición del hombre que sube la escalera quedaría sin respuesta. En E, «that person» necesita una persona concreta, que llega en el párrafo siguiente."
+    },
+    {
+      "n": 4,
+      "answer": "E",
+      "grammar": "ellipsis",
+      "evidence": [
+        "a woman in a studio stamping on a paving stone",
+        "I was that person more often than I care to remember.",
+        "'He waits' was a favourite.",
+        "What he was after, I eventually worked out"
+      ],
+      "why": "«That person» es la mujer a la que uno se imagina pisando una losa, es decir, la que hace mal el efecto. «What he was after» (lo que buscaba) se refiere al productor Desmond Hale, y «the word 'waits'» a la frase que le mandaba pensar.",
+      "others": "F también habla de unos pasos, pero «My colleague» aún no ha aparecido. Con A, «What he was after» podría parecer dicho de un actor, pero no se entendería de dónde sale «the word 'waits'»."
+    },
+    {
+      "n": 5,
+      "answer": "C",
+      "grammar": "ellipsis",
+      "evidence": [
+        "it consisted of moving one finger",
+        "Discoveries of that sort are, I gather, about to be taken off my hands.",
+        "I asked it for a man going upstairs to apologise.",
+        "It gave me forty of them."
+      ],
+      "why": "«Discoveries of that sort» son hallazgos como el de apagar el ruido del tráfico en el momento justo. «It gave me forty of them»: el programa le dio cuarenta hombres subiendo a pedir perdón.",
+      "others": "A continúa bien el asunto de lo que un efecto aporta a la escena, pero después nadie habría pedido nada, y «It» y «them» se quedarían sin referente. F responde a la falta de la maleta, que todavía no se ha mencionado."
+    },
+    {
+      "n": 6,
+      "answer": "F",
+      "grammar": "ellipsis",
+      "evidence": [
+        "he has brought a suitcase with him",
+        "one could always add that to the instructions",
+        "On the third I hesitated.",
+        "We used that take."
+      ],
+      "why": "«Add that» es añadir lo de la maleta a lo que se le pide al programa. Ella prefiere grabarlo en persona, y «that take» (esa toma) y «the third step» se refieren a su subida por la escalera.",
+      "others": "Ningún otro párrafo describe una grabación concreta con escalones. G cuenta una, pero en un campo nevado, y además fue un fracaso: no se entendería «We used that take»."
+    }
+  ],
+  "spare": "Sobra el párrafo A. Tienta en el hueco 2, porque la taza bien elegida ayuda a la escena, y en el 5, después del silencio que hace levantar la cabeza a dos personas. Pero detrás del 2 falta la nieve, sin la que no se entiende «The version I have used ever since», y detrás del 5 falta el programa que dio «forty of them»."
+}

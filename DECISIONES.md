@@ -25,6 +25,7 @@
 
 ## Aplicación
 - **Rutas con `#`:** GitHub Pages no permite redirigir rutas interiores, y así recargar nunca falla.
+- **Práctica de examen por partes:** un selector enseña una parte cada vez, con lo hecho en cada una. Inicio propone siempre la parte menos practicada.
 - **Pantalla recordada:** al abrir se recupera la última, con Inicio debajo en el historial para que «atrás» no cierre la app.
 - **Deslizar para volver** ignora los primeros 24 píxeles (son del sistema), las tablas que se desplazan, los campos y la selección de texto.
 - **El cronómetro no corta el ejercicio:** avisa al llegar a cero y sigue contando.

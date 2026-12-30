@@ -1,0 +1,192 @@
+{
+  "id": "rue4-004",
+  "part": "rue4",
+  "level": "examen",
+  "title": "Transformaciones 4",
+  "topic": "Gramática y léxico",
+  "questions": [
+    {
+      "n": 1,
+      "lead": "I'm sure Daniel didn't invent that story.",
+      "key": "MADE",
+      "before": "Daniel",
+      "after": "that story.",
+      "sets": [
+        {
+          "first": [
+            "cannot have",
+            "could not have",
+            "cannot possibly have",
+            "could not possibly have",
+            "surely cannot have",
+            "surely could not have"
+          ],
+          "second": [
+            "made up"
+          ]
+        }
+      ],
+      "why": "Para decir que estás seguro de que algo no ocurrió se usa «can't have» o «couldn't have» más participio. «Make up» es inventarse una historia o una excusa.",
+      "others": "«Mustn't have made up» se oye en inglés americano, pero en británico la deducción negativa se hace con «can't». «Shouldn't have made up» sería un reproche. «Can't have made» sin «up» deja la frase sin el sentido de inventar.",
+      "grammar": "modals"
+    },
+    {
+      "n": 2,
+      "lead": "Nothing you say will persuade him to come camping with us.",
+      "key": "TALK",
+      "before": "There's no point trying",
+      "after": "camping with us.",
+      "sets": [
+        {
+          "first": [
+            "to talk him"
+          ],
+          "second": [
+            "into coming",
+            "into going"
+          ]
+        }
+      ],
+      "why": "«Talk somebody into doing something» es convencer a alguien hablando. Detrás de «into», que es preposición, el verbo va en «-ing»: «into coming».",
+      "others": "«To talk him to come» calca la estructura de «persuade»; «talk» no la admite. Cuidado también con «talk him out of coming», que es lo contrario: disuadirlo. «Trying talking» no sirve porque cambia la palabra dada.",
+      "grammar": "verb-patterns"
+    },
+    {
+      "n": 3,
+      "lead": "Nobody told the staff about the plans to close the factory.",
+      "key": "KEPT",
+      "before": "The staff",
+      "after": "about the plans to close the factory.",
+      "sets": [
+        {
+          "first": [
+            "were kept",
+            "was kept",
+            "were all kept",
+            "were kept completely",
+            "was kept completely",
+            "were kept totally",
+            "was kept totally"
+          ],
+          "second": [
+            "in the dark"
+          ]
+        },
+        {
+          "first": [
+            "were not kept",
+            "was not kept",
+            "were never kept",
+            "was never kept"
+          ],
+          "second": [
+            "informed",
+            "in the loop"
+          ]
+        }
+      ],
+      "why": "«Keep somebody in the dark» es tener a alguien a oscuras, ocultarle algo. Quien recibe la acción es ahora el sujeto, así que hace falta la pasiva. En inglés británico «staff» admite verbo en plural o en singular. «Were not kept informed» también recoge la idea.",
+      "others": "«Kept in the dark» sin «were» convierte a los empleados en quienes ocultan el plan. Tampoco vale «kept in dark»: la expresión lleva artículo. «Kept secret» se diría de los planes, no de las personas. «Had been kept» llevaría los hechos a un momento anterior.",
+      "grammar": "passive"
+    },
+    {
+      "n": 4,
+      "lead": "Her brother doesn't play chess nearly as well as she does.",
+      "key": "MATCH",
+      "before": "Her brother",
+      "after": "at chess.",
+      "sets": [
+        {
+          "first": [
+            "is no",
+            "is not a",
+            "is not any",
+            "is hardly a"
+          ],
+          "second": [
+            "match for her"
+          ]
+        },
+        {
+          "first": [
+            "cannot",
+            "could never",
+            "can never",
+            "is unable to",
+            "is not able to",
+            "cannot hope to",
+            "cannot begin to"
+          ],
+          "second": [
+            "match her"
+          ]
+        },
+        {
+          "first": [
+            "cannot",
+            "does not"
+          ],
+          "second": [
+            "match up to her"
+          ]
+        }
+      ],
+      "why": "«Be no match for somebody» es no estar a la altura de alguien, no ser rival para él. Sustituye a toda la comparación «not nearly as well as». Con «match» como verbo también puedes decir «can't match her».",
+      "others": "Fíjate en la preposición: es «match for», no «match to» ni «match with». «Is no match for she» falla porque tras «for» va el pronombre objeto. «Is a match for her» diría que juegan al mismo nivel.",
+      "grammar": "comparatives"
+    },
+    {
+      "n": 5,
+      "lead": "The council bought the land because it intended to build affordable homes there.",
+      "key": "VIEW",
+      "before": "The council bought the land",
+      "after": "affordable homes there.",
+      "sets": [
+        {
+          "first": [
+            "with a view to"
+          ],
+          "second": [
+            "building",
+            "constructing",
+            "putting up",
+            "erecting"
+          ]
+        }
+      ],
+      "why": "«With a view to» significa «con vistas a» y expresa finalidad en un registro formal. Ese «to» es preposición, por eso lo sigue la forma en «-ing»: «building».",
+      "others": "«With a view to build» es el error más corriente. «In view of» existe, pero quiere decir «en vista de»: indica causa, no intención. «With the view of» no es la forma fija.",
+      "grammar": "linkers"
+    },
+    {
+      "n": 6,
+      "lead": "'I didn't leak the report,' said Carol.",
+      "key": "RESPONSIBLE",
+      "before": "Carol denied",
+      "after": "the report.",
+      "sets": [
+        {
+          "first": [
+            "being",
+            "having been",
+            "she was",
+            "she had been",
+            "she'd been",
+            "that she was",
+            "being the person",
+            "being the one"
+          ],
+          "second": [
+            "responsible for leaking",
+            "responsible for the leaking of",
+            "responsible for the leak of",
+            "responsible for having leaked"
+          ]
+        }
+      ],
+      "why": "«Deny» lleva un verbo en «-ing» o una oración con «that», y ya es negativo. «Responsible» rige «for», así que el segundo verbo también va en «-ing»: «being responsible for leaking».",
+      "others": "«Denied to be responsible» no es correcto: «deny» no admite infinitivo con «to» en este sentido. «Denied not being responsible» significaría que reconoce la filtración. «That she had been responsible for leaking» es correcto, pero ocupa siete palabras.",
+      "grammar": "reported-speech"
+    }
+  ]
+}

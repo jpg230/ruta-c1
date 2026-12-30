@@ -1,0 +1,129 @@
+{
+  "id": "rue7-003",
+  "part": "rue7",
+  "level": "examen",
+  "title": "The long way round",
+  "topic": "Aventura y naturaleza",
+  "intro": "You are going to read an article about a rowing trip round an island. Six paragraphs have been removed.",
+  "text": [
+    "The idea of rowing round Skerra came from my sister Catriona, as the worst ones generally do. The island is forty-one miles in circumference, with a single harbour on its eastern side, and she had read somewhere that a crew of fishermen once went round it in two days for a bet. Neither of us had rowed anything larger than a hired boat on a park lake.",
+    1,
+    "We read it, to our credit, from cover to cover. We also spent every Sunday that winter going up and down an estuary in the rain, so that by the time the ferry set us and our boat down on the quay in June, I could row for three hours without complaining, and Catriona for two.",
+    2,
+    "We had not, and pride prevented us from asking why we should. The reason became clear at about noon, when we came out from the shelter of the southern headland and met the wind that he had been too polite to mention. For every yard we gained we seemed to lose two feet, and a cormorant on a rock remained beside us for the best part of an hour.",
+    3,
+    "Carried along in this fashion, we made up most of the time we had lost, and by seven we had found the beach where we meant to camp. We ate cold beans out of the tin, congratulated each other and agreed that the worst was over.",
+    4,
+    "The sensible course was to stay put, and until almost midday we did. Then, from somewhere out in the whiteness, came the sound of an engine, and after it a voice asking whether we were the two from the harbour. He had been out to his lobster pots, it said, and wondered if we might like something to follow.",
+    5,
+    "It was a fair question, and we made a poor job of answering it. We were not raising money, nor were we breaking any record. Catriona said something about seeing the place properly, which sounded thin even to me, and he nodded in the way that one nods at other people's children.",
+    6,
+    "I tried this theory out on the harbourmaster, who was there on the quay that evening to take our rope. He heard me to the end. Then he remarked that he had lived on Skerra for sixty-one years and had been round it more times than he could count, always anticlockwise, and that it had never cost him anything but diesel."
+  ],
+  "options": [
+    {
+      "id": "A",
+      "body": "What none of this had prepared us for was an audience. Word had got about, and a dozen islanders had come down to see us off, among them the harbourmaster, a courteous man who looked for some time at the sky before asking whether we had considered going round the other way."
+    },
+    {
+      "id": "B",
+      "body": "His name was Magnus, and he led us out through the rocks at walking pace, standing with his back to us and never once looking round. On the far side he cut the engine, waited for us to come alongside and handed over a crab wrapped in newspaper. He would not hear of payment. He did wonder, though, what we were doing it for."
+    },
+    {
+      "id": "C",
+      "body": "By the following afternoon I had thought of a better reply, though by then, of course, there was nobody to give it to. From the road, an island is a series of views. From a rowing boat it is a single long edge, and you come to know it as you know a staircase in the dark, by the effort that each part of it demands."
+    },
+    {
+      "id": "D",
+      "body": "It flew off eventually, out of boredom, I imagine, and shortly after that the tide turned in our favour. We had been told to expect this, but not how abrupt it would be. One minute we were straining to stay where we were; the next, the cliffs were sliding past as if somebody had let go of a rope."
+    },
+    {
+      "id": "E",
+      "body": "That, as Catriona saw it, was hardly an obstacle. We had eight months in which to learn, and her neighbour, who had built a wooden boat for a film that was then never made, would be only too glad to see it used. He also offered, rather quietly, to lend us a book about the effects of cold water on the human body."
+    },
+    {
+      "id": "F",
+      "body": "We woke to find that the sea had gone. So, for that matter, had the beach, and so had my sister, who was speaking to me from what turned out to be an arm's length away. Fog can sit on that coast for days, and between us and the next landing place lay a reef that we had been planning to steer round by eye."
+    },
+    {
+      "id": "G",
+      "body": "This second delay was harder to bear than the first. With nothing to do but watch the kettle, we began to argue about whose fault it was that we had no radio, and might have gone on doing so all day if a shower had not driven us back into the tent, where there was only room to be on good terms."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "answer": "E",
+      "grammar": "ellipsis",
+      "evidence": [
+        "Neither of us had rowed anything larger than a hired boat on a park lake.",
+        "That, as Catriona saw it, was hardly an obstacle.",
+        "We read it, to our credit, from cover to cover."
+      ],
+      "why": "«That» es la falta de experiencia: nunca habían remado en nada mayor que una barca de alquiler. Después del hueco, «We read it… from cover to cover» (de principio a fin) necesita un libro, y solo aquí se menciona uno.",
+      "others": "A también habla de preparación, pero «none of this» necesita que ya se haya contado el entrenamiento, y dejaría sin sentido «We read it». En los demás párrafos la travesía ya ha empezado."
+    },
+    {
+      "n": 2,
+      "answer": "A",
+      "grammar": "ellipsis",
+      "evidence": [
+        "What none of this had prepared us for was an audience.",
+        "asking whether we had considered going round the other way",
+        "We had not, and pride prevented us from asking why we should."
+      ],
+      "why": "«None of this» recoge el libro y los domingos de entrenamiento. «We had not» es la respuesta elíptica a la pregunta del capitán del puerto (si habían pensado en ir en el otro sentido), y «he had been too polite to mention» también se refiere a él.",
+      "others": "Ningún otro párrafo termina con algo que se pueda contestar con «We had not». G podría tentarte porque habla de esperar, pero en el muelle todavía no se ha producido ningún retraso."
+    },
+    {
+      "n": 3,
+      "answer": "D",
+      "grammar": "ellipsis",
+      "evidence": [
+        "a cormorant on a rock remained beside us",
+        "It flew off eventually, out of boredom, I imagine",
+        "Carried along in this fashion"
+      ],
+      "why": "«It» es el cormorán que los acompañaba en la roca. La marea que de repente los empuja («the cliffs were sliding past») explica «Carried along in this fashion» (llevados de esta manera).",
+      "others": "G tienta porque acaban de perder tiempo por el viento, pero ese sería el primer retraso, no el segundo, y en una tienda de campaña nadie va «carried along». F empieza al despertar, y aún no han acampado."
+    },
+    {
+      "n": 4,
+      "answer": "F",
+      "grammar": "ellipsis",
+      "evidence": [
+        "by seven we had found the beach where we meant to camp",
+        "We woke to find that the sea had gone.",
+        "from somewhere out in the whiteness"
+      ],
+      "why": "Se han acostado en la playa y ahora se despiertan. La niebla lo tapa todo, y eso explica que lo sensato fuera no moverse («stay put») y que después se hable de «the whiteness».",
+      "others": "G también describe una espera junto a la tienda, pero da por hecho que ya se ha explicado por qué se han parado: aquí no se sabría qué es «this second delay», y «the whiteness» aparecería sin que nadie hubiera mencionado la niebla."
+    },
+    {
+      "n": 5,
+      "answer": "B",
+      "grammar": "ellipsis",
+      "evidence": [
+        "wondered if we might like something to follow",
+        "His name was Magnus, and he led us out through the rocks",
+        "He did wonder, though, what we were doing it for.",
+        "It was a fair question"
+      ],
+      "why": "«His name» pone nombre a la voz que se ofrecía a guiarlos. El párrafo se cierra con la duda de Magnus, por qué lo hacen, y el siguiente la recoge con «It was a fair question».",
+      "others": "G encaja con la mañana parados por la niebla, pero llega tarde: la barca que va a guiarlos ya ha aparecido, y ese párrafo no contiene ninguna pregunta. C habla de una respuesta mejor cuando aún no se ha dado la primera."
+    },
+    {
+      "n": 6,
+      "answer": "C",
+      "grammar": "ellipsis",
+      "evidence": [
+        "we made a poor job of answering it",
+        "By the following afternoon I had thought of a better reply",
+        "I tried this theory out on the harbourmaster"
+      ],
+      "why": "«A better reply» se opone a la mala respuesta que acaban de darle a Magnus. «This theory» es la idea de que, desde una barca, la isla se conoce por el esfuerzo que cuesta cada tramo.",
+      "others": "Ningún otro párrafo expone una teoría que se le pueda contar al capitán del puerto. D habla también de la costa vista desde el agua, pero «It flew off» necesita un ave."
+    }
+  ],
+  "spare": "Sobra el párrafo G. Tienta en el hueco 3, tras la hora perdida por el viento, y en los huecos 4 y 5, por la mañana de niebla. Pero «this second delay» exige dos retrasos ya contados, y ni «Carried along in this fashion», ni «the whiteness», ni «It was a fair question» tendrían a qué referirse detrás de él."
+}

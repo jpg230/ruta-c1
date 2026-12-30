@@ -1,0 +1,192 @@
+{
+  "id": "rue4-006",
+  "part": "rue4",
+  "level": "exigente",
+  "title": "Transformaciones 6",
+  "topic": "Gramática y léxico",
+  "questions": [
+    {
+      "n": 1,
+      "lead": "The new stadium holds nearly twice as many spectators as the old one.",
+      "key": "HALF",
+      "before": "The old stadium holds",
+      "after": "spectators as the new one.",
+      "sets": [
+        {
+          "first": [
+            "just over",
+            "only just over",
+            "slightly over",
+            "a little over",
+            "little over",
+            "a bit over",
+            "barely over",
+            "not much over",
+            "just more than",
+            "slightly more than",
+            "little more than",
+            "barely more than",
+            "hardly more than",
+            "scarcely more than",
+            "only slightly over"
+          ],
+          "second": [
+            "half as many"
+          ]
+        }
+      ],
+      "why": "Al invertir la comparación cambian el multiplicador y el matiz. Si el nuevo no llega al doble, el antiguo pasa un poco de la mitad: «just over half as many… as».",
+      "others": "La trampa es trasladar «nearly» tal cual: «nearly half as many» diría que no llega a la mitad. «Half as many» o «about half as many» pierden el matiz. «Over half as many» no indica que sea por poco. «A little more than half as many» es correcto, pero son siete palabras.",
+      "grammar": "comparatives"
+    },
+    {
+      "n": 2,
+      "lead": "I certainly didn't mean to offend your parents.",
+      "key": "THING",
+      "before": "The last",
+      "after": "offend your parents.",
+      "sets": [
+        {
+          "first": [
+            "thing I intended",
+            "thing I wanted",
+            "thing I had intended",
+            "thing I had wanted",
+            "thing I ever intended",
+            "thing I ever wanted",
+            "thing on my mind",
+            "thing I meant"
+          ],
+          "second": [
+            "was to"
+          ]
+        },
+        {
+          "first": [
+            "thing I meant to do",
+            "thing I intended to do",
+            "thing I wanted to do",
+            "thing I wished to do"
+          ],
+          "second": [
+            "was"
+          ]
+        }
+      ],
+      "why": "«The last thing I wanted / intended was to…» equivale a una negación rotunda: lo último que quería era… El énfasis de «certainly» lo da la propia estructura, por eso el verbo va en afirmativa.",
+      "others": "Con «didn't» («the last thing I didn't want») se niega dos veces. Si usas «to do», quita el «to» de después: «thing I wanted to do was to» suma siete palabras.",
+      "grammar": "emphasis"
+    },
+    {
+      "n": 3,
+      "lead": "It's improbable that anyone will object, but if they do, let me know.",
+      "key": "EVENT",
+      "before": "Let me know",
+      "after": "anyone objecting.",
+      "sets": [
+        {
+          "first": [
+            "in the unlikely",
+            "in the improbable"
+          ],
+          "second": [
+            "event of"
+          ]
+        }
+      ],
+      "why": "«In the event of» (en caso de) resume la condición en un sintagma nominal. El adjetivo «unlikely» recoge «it's improbable»: en el caso, poco probable, de que alguien se oponga.",
+      "others": "«In the event of» sin adjetivo es correcto en gramática, pero pierde que sea poco probable. «In the unlikely event that» pide un verbo conjugado («that anyone objects»), y aquí sigue «objecting». «In case of» no usa la palabra dada.",
+      "grammar": "conditionals"
+    },
+    {
+      "n": 4,
+      "lead": "They should have realised that her silence did not mean agreement.",
+      "key": "MISTAKEN",
+      "before": "Her silence",
+      "after": "agreement.",
+      "sets": [
+        {
+          "first": [
+            "should not have been",
+            "should never have been"
+          ],
+          "second": [
+            "mistaken for"
+          ]
+        }
+      ],
+      "why": "«Mistake A for B» es confundir una cosa con otra. Con «her silence» como sujeto hace falta la pasiva, y el reproche sobre algo pasado exige el modal perfecto: «should not have been mistaken for».",
+      "others": "«Was mistaken for» cuenta la confusión, pero pierde el reproche. «Should not be mistaken for» habla en general, no de lo que ya pasó. «Mistaken as» o «with» son calcos. «Ought not to have been mistaken for» vale por sentido y se queda fuera por una palabra: son siete.",
+      "grammar": "passive"
+    },
+    {
+      "n": 5,
+      "lead": "I would prefer you not to mention this to anybody.",
+      "key": "WORD",
+      "before": "I would rather you",
+      "after": "this to anybody.",
+      "sets": [
+        {
+          "first": [
+            "did not"
+          ],
+          "second": [
+            "breathe a word of",
+            "breathe a word about",
+            "say a word of",
+            "say a word about",
+            "utter a word of",
+            "utter a word about",
+            "mention a word of",
+            "mention a word about",
+            "speak a word of",
+            "speak a word about"
+          ]
+        },
+        {
+          "first": [
+            "never"
+          ],
+          "second": [
+            "breathed a word of",
+            "breathed a word about",
+            "said a word of",
+            "said a word about",
+            "uttered a word of",
+            "uttered a word about",
+            "mentioned a word of",
+            "mentioned a word about",
+            "spoke a word of",
+            "spoke a word about"
+          ]
+        }
+      ],
+      "why": "Cuando «would rather» lleva otro sujeto, el verbo va en pasado aunque hables del presente o del futuro: «I would rather you didn't». «Not breathe a word of something» es no decir ni palabra de algo.",
+      "others": "«Don't breathe a word» deja el verbo en presente, y «to not breathe» copia la estructura de «prefer». «Not breathe a word», sin auxiliar, se oye en inglés americano; en el británico del examen lo normal es el pasado. «Didn't give your word» habla de prometer.",
+      "grammar": "wish"
+    },
+    {
+      "n": 6,
+      "lead": "The pilot had full control of the aircraft throughout the flight.",
+      "key": "LOSE",
+      "before": "At no",
+      "after": "of the aircraft during the flight.",
+      "sets": [
+        {
+          "first": [
+            "time did the pilot",
+            "point did the pilot",
+            "stage did the pilot",
+            "moment did the pilot"
+          ],
+          "second": [
+            "lose control"
+          ]
+        }
+      ],
+      "why": "Hay que decir lo mismo por el lado contrario: si tuvo siempre el control, en ningún momento lo perdió. «At no time» va al principio y es negativo, así que se invierte con «did». La colocación es «lose control of».",
+      "others": "«At no time the pilot lost» falla por partida doble: no hay inversión y cambia la palabra dada. «Did the pilot not lose» introduce una segunda negación y dice lo contrario. «Lose the control» lleva un artículo de más.",
+      "grammar": "inversion"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "rue2-008",
+  "part": "rue2",
+  "level": "exigente",
+  "title": "Going up?",
+  "topic": "Vida cotidiana",
+  "text": [
+    "Few conversations are as short, or as carefully empty, as {{0}} that take place in lifts. The weather is a suitable subject, and so is the day of the week. Politics will not do, {{1}} will anything that cannot be finished by the sixth floor. The aim is not {{2}} much to exchange information as to show that we mean no harm.",
+    "Silence, strangely enough, is harder work. Two people who ignore each other on a train will think nothing {{3}} it. Put the same two in a lift, however, and each floor seems to last a full minute. With {{4}} to escape to, and only the numbers above the door to look at, we become painfully aware of our own elbows.",
+    "A former colleague of mine, a man for {{5}} no silence was ever comfortable, once went so far {{6}} to ask our chief executive whether he was happy. The answer, which took two floors to arrive, was 'Mostly', and {{7}} was that. The doors opened and they went their separate ways. My colleague was mortified, though I am not sure he needed to be. For {{8}} I know, it was the most honest exchange either of them had that week."
+  ],
+  "example": "those",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "nor",
+        "neither"
+      ],
+      "why": "«Nor» y «neither» añaden un segundo elemento negativo (tampoco) y obligan a invertir: «nor will anything…». La pista es la negación anterior, «will not do».",
+      "others": "«So» añade algo a una frase afirmativa, como en «so is the day of the week», justo antes. «And» no explicaría la inversión.",
+      "grammar": "inversion"
+    },
+    {
+      "n": 2,
+      "answers": [
+        "so"
+      ],
+      "why": "«Not so much X as Y» significa no tanto X como Y: más que informar, queremos demostrar que somos inofensivos. El «as» que une las dos partes está más adelante, delante de «to show».",
+      "others": "«Too» daría «not too much», no demasiado, y dejaría sin función a ese «as». «As much … as» compara cantidades iguales. Para este contraste, la fórmula es «not so much … as».",
+      "grammar": "comparatives"
+    },
+    {
+      "n": 3,
+      "answers": [
+        "of"
+      ],
+      "why": "«Think nothing of something» significa no darle importancia, verlo como lo más normal. En el tren, ignorarse no le parece raro a nadie.",
+      "others": "«About» convertiría la frase en no pensar nada sobre ello, que en inglés se diría de otra manera. La expresión fija lleva «of».",
+      "grammar": "prepositions"
+    },
+    {
+      "n": 4,
+      "answers": [
+        "nowhere"
+      ],
+      "why": "«With nowhere to escape to» significa sin ningún sitio al que huir. El segundo «to», el que va detrás de «escape», indica que falta un lugar.",
+      "others": "«Nothing» también es negativo, pero no se escapa «a nada», sino a algún sitio. «Anywhere» necesitaría una negación previa."
+    },
+    {
+      "n": 5,
+      "answers": [
+        "whom"
+      ],
+      "why": "Es un relativo detrás de preposición: para quien ningún silencio era cómodo. Con personas, después de «for» se usa «whom».",
+      "others": "«Who» no puede ir justo detrás de la preposición. «That» tampoco, y «which» se refiere a cosas.",
+      "grammar": "relatives"
+    },
+    {
+      "n": 6,
+      "answers": [
+        "as"
+      ],
+      "why": "«Go so far as to + infinitivo» significa llegar al extremo de. Presenta la pregunta al director como un atrevimiento.",
+      "others": "«That» introduciría una oración con sujeto y verbo conjugado, no un infinitivo. Dejar «so far to ask» sin «as» es un error frecuente."
+    },
+    {
+      "n": 7,
+      "answers": [
+        "that"
+      ],
+      "why": "«And that was that» significa y ahí quedó la cosa, y no hubo más. Lo confirma la frase siguiente: se abrieron las puertas y cada uno se fue por su lado.",
+      "others": "«It» o «this» parecen posibles porque también son pronombres, pero la expresión es fija y repite «that»."
+    },
+    {
+      "n": 8,
+      "answers": [
+        "all"
+      ],
+      "why": "«For all I know» significa a lo mejor, vete a saber: el autor hace una suposición y reconoce que no tiene ni idea.",
+      "others": "«As far as I know» (que yo sepa) expresa cierta seguridad y empieza por «as». «For what I know» es un calco del español."
+    }
+  ]
+}

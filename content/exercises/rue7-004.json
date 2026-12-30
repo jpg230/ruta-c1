@@ -1,0 +1,131 @@
+{
+  "id": "rue7-004",
+  "part": "rue7",
+  "level": "examen",
+  "title": "Ugly as a potato",
+  "topic": "Naturaleza y tradición",
+  "intro": "You are going to read an article about a woman who searches for lost varieties of apple. Six paragraphs have been removed.",
+  "text": [
+    "Judith Orme keeps a list of the dead. It hangs in her kitchen between the calendar and the bread bin, and it runs to eighty-three names, each of them an apple that was once grown in her corner of the country and has not been reliably seen for half a century. From time to time, with enormous satisfaction, she crosses one out.",
+    1,
+    "Those lines were enough to make anybody hungry. They promised a flat-sided yellow fruit, 'ugly as a potato', which would keep until Easter and tasted of aniseed. Unfortunately, they did not say who had grown it, and the firm that issued the catalogue had gone out of business in 1931.",
+    2,
+    "Most of these could be dismissed at a glance. Several people sent photographs of perfectly ordinary cooking apples, and one man posted her a quince. But there was also a letter in pencil from a retired lorry driver called Len Abbot, who recalled stealing apples from behind a chapel in Upper Corley one October when he was nine, and being disgusted by them.",
+    3,
+    "The chapel, when she got there, had become a carpet warehouse, and the orchard behind it a car park. Judith walked round it twice in the rain. She was on the point of leaving when she noticed that in the far corner, beside the wall, the edge of the tarmac had been laid in a curve.",
+    4,
+    "Judith has been misled by hope before, and no longer trusts her eyes at such moments. She took two of them home, wrapped them in newspaper and put them on a shelf in the garage, where they stayed until the second week of March. Then she unwrapped one, looked it over and telephoned Len.",
+    5,
+    "A laboratory has since confirmed that the tree matches nothing in the national collection. That is as close to proof as she is likely to get, there being no other Corley Amber to compare it with. It also means that, until last winter, the future of the entire variety depended on one rotten trunk and the good nature of a carpet salesman.",
+    6,
+    "One of these now stands in Len's garden, tied to a stake and about as tall as a walking stick. He is eighty-four, and knows perfectly well that it will be some years before there is anything on it to eat. He has nevertheless taken the precaution of telling the children next door that the apples are disgusting."
+  ],
+  "options": [
+    {
+      "id": "A",
+      "body": "Whoever was responsible had evidently not had the heart to cut the tree down, and had simply gone round it. It was hollow, it leaned heavily on the bricks, and most of the crown was dead. On the one branch that was still in leaf, however, hung four apples, yellow, flat-sided and every bit as ugly as she could have wished."
+    },
+    {
+      "id": "B",
+      "body": "Not all of her searches end so happily. Two years ago she traced a variety known as the Sexton to a farm on the coast, only to learn that the last tree had been felled the week before to make room for a trampoline. The farmer, who was mortified, gave her a slice of the trunk. She uses it as a coaster."
+    },
+    {
+      "id": "C",
+      "body": "Faced with a blank of this kind, most of us would turn to the internet. Judith turned to parish magazines. In nine of them she placed a short appeal, asking whether anyone remembered an old tree whose apples were not worth picking until the first frost, and in the course of the next month the postman brought her fifty-two replies."
+    },
+    {
+      "id": "D",
+      "body": "Planting the pips would have been no use, since apples, like children, seldom turn out exactly like the parent. The only way to preserve a variety is to cut shoots from the living tree and join them to the roots of another. Judith took thirty in January, and twenty-two of them have grown into healthy little trees."
+    },
+    {
+      "id": "E",
+      "body": "He arrived within the hour, bringing his own knife. Neither of them said much. The flesh had turned the colour of butter, and the sourness that he remembered so vividly had given way to something he compared, after some thought, to the sweets his aunt used to keep in her handbag. Judith reached for the catalogue. Aniseed, it said."
+    },
+    {
+      "id": "F",
+      "body": "She has had that pleasure eleven times in the twenty years since she gave up teaching chemistry. The name she most wanted to be rid of, however, was the Corley Amber, which had been sold by the cartload in her grandmother's day, and of which nothing seemed to survive except a few lines in an old nurseryman's catalogue."
+    },
+    {
+      "id": "G",
+      "body": "It was this last detail that sent her looking for her car keys. An apple that is meant for keeping is a miserable thing in October, hard and sour, and only comes into its own after months in the cool and the dark. A boy who had thought it delicious would have been describing something else."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "answer": "F",
+      "grammar": "ellipsis",
+      "evidence": [
+        "with enormous satisfaction, she crosses one out",
+        "She has had that pleasure eleven times",
+        "a few lines in an old nurseryman's catalogue",
+        "Those lines were enough to make anybody hungry."
+      ],
+      "why": "«That pleasure» es el de tachar un nombre de la lista. El párrafo termina con las pocas líneas del catálogo, y el siguiente empieza con «Those lines».",
+      "others": "B parece posible, porque «Not all of her searches end so happily» contrasta bien con la satisfacción de tachar un nombre, pero entonces «Those lines» se quedaría sin referente. C necesita antes un dato que falte («a blank of this kind»)."
+    },
+    {
+      "n": 2,
+      "answer": "C",
+      "grammar": "ellipsis",
+      "evidence": [
+        "they did not say who had grown it",
+        "Faced with a blank of this kind",
+        "the postman brought her fifty-two replies",
+        "Most of these could be dismissed at a glance."
+      ],
+      "why": "«A blank of this kind» (una laguna así) es no saber quién cultivaba la manzana. «Most of these» son las cincuenta y dos respuestas, que se descartan de un vistazo.",
+      "others": "Ningún otro párrafo ofrece un conjunto de cartas al que pueda referirse «Most of these». D menciona treinta esquejes, pero todavía no se ha encontrado ningún árbol del que cortarlos."
+    },
+    {
+      "n": 3,
+      "answer": "G",
+      "grammar": "emphasis",
+      "evidence": [
+        "being disgusted by them",
+        "It was this last detail that sent her looking for her car keys.",
+        "The chapel, when she got there"
+      ],
+      "why": "«This last detail» es el asco que le dieron las manzanas a Len: justo lo que cabe esperar en octubre de una variedad que hay que guardar meses. Coge las llaves del coche, y de ahí «when she got there».",
+      "others": "E también trata del recuerdo de Len, pero habla de una manzana ya madura que nadie ha encontrado aún. A empieza con un árbol que alguien no quiso cortar, y todavía no hemos llegado al lugar."
+    },
+    {
+      "n": 4,
+      "answer": "A",
+      "evidence": [
+        "the edge of the tarmac had been laid in a curve",
+        "Whoever was responsible had evidently not had the heart to cut the tree down",
+        "hung four apples",
+        "She took two of them home"
+      ],
+      "why": "«Whoever was responsible» es quien asfaltó el aparcamiento haciendo una curva para no tocar el árbol. «Two of them» son dos de las cuatro manzanas que quedaban en la rama.",
+      "others": "B también habla de un árbol y de una visita, pero en él no hay ninguna manzana que llevarse a casa, y «so happily» no pega con un aparcamiento bajo la lluvia. D da por hecho que ya se conoce el árbol vivo."
+    },
+    {
+      "n": 5,
+      "answer": "E",
+      "grammar": "ellipsis",
+      "evidence": [
+        "Then she unwrapped one, looked it over and telephoned Len.",
+        "He arrived within the hour, bringing his own knife.",
+        "A laboratory has since confirmed"
+      ],
+      "why": "«He» es Len, a quien Judith acaba de llamar, y el cuchillo es para probar la manzana. El sabor a anís coincide con el catálogo, y «has since confirmed» añade después la confirmación del laboratorio.",
+      "others": "D habla de cómo conservar la variedad, pero todavía no se ha probado la fruta ni se sabe quién coge el teléfono. En B no hay nada que un laboratorio pueda confirmar."
+    },
+    {
+      "n": 6,
+      "answer": "D",
+      "grammar": "ellipsis",
+      "evidence": [
+        "the future of the entire variety depended on one rotten trunk",
+        "Planting the pips would have been no use",
+        "twenty-two of them have grown into healthy little trees",
+        "One of these now stands in Len's garden"
+      ],
+      "why": "Si toda la variedad dependía de un tronco podrido, había que reproducirla, y el párrafo explica por qué no servían las pepitas. «One of these» es uno de los veintidós arbolitos.",
+      "others": "B tienta porque cuenta lo que ocurre cuando se llega tarde, pero «One of these» no podría ser ni un tronco cortado ni un posavasos. E no encaja: la prueba del sabor es anterior al laboratorio."
+    }
+  ],
+  "spare": "Sobra el párrafo B. En el hueco 1 contrasta bien con la satisfacción de tachar un nombre, y en el 6 con el final feliz de la búsqueda, pero en ninguno de los dos enlaza con lo que sigue: ni «Those lines» ni «One of these» tendrían a qué referirse."
+}

@@ -1,0 +1,213 @@
+{
+  "id": "rue4-008",
+  "part": "rue4",
+  "level": "exigente",
+  "title": "Transformaciones 8",
+  "topic": "Gramática y léxico",
+  "questions": [
+    {
+      "n": 1,
+      "lead": "No matter how hard I tried, I couldn't get the lid off.",
+      "key": "MIGHT",
+      "before": "",
+      "after": ", I couldn't get the lid off.",
+      "sets": [
+        {
+          "first": [
+            "Try as",
+            "Try hard as",
+            "Try though",
+            "Try as hard as"
+          ],
+          "second": [
+            "I might"
+          ]
+        },
+        {
+          "first": [
+            "Hard as",
+            "However hard",
+            "However much",
+            "As hard as",
+            "Much as"
+          ],
+          "second": [
+            "I might try"
+          ]
+        },
+        {
+          "first": [
+            "However hard",
+            "However much"
+          ],
+          "second": [
+            "I might have tried"
+          ]
+        }
+      ],
+      "why": "«Try as I might» es una expresión concesiva fija: por más que lo intentaba. El verbo se adelanta sin sujeto y «might» no indica aquí posibilidad. También valen fórmulas como «however hard I might try».",
+      "others": "«As I might try» coloca «as» al principio y pierde el sentido de concesión. «Although I might try» solo admite que quizá lo intentes. «No matter how hard I might try» es correcto, pero suma siete palabras.",
+      "grammar": "linkers"
+    },
+    {
+      "n": 2,
+      "lead": "For years, people simply pretended not to notice the smuggling.",
+      "key": "BLIND",
+      "before": "For years, a",
+      "after": "the smuggling.",
+      "sets": [
+        {
+          "first": [
+            "blind eye was",
+            "blind eye was simply"
+          ],
+          "second": [
+            "turned to"
+          ]
+        }
+      ],
+      "why": "«Turn a blind eye to something» es hacer la vista gorda. Aquí la frase empieza por «a blind eye», que pasa a ser el sujeto de una pasiva: «a blind eye was turned to».",
+      "others": "«Turned» solo no basta: el ojo no hace nada, le falta «was». «Blind eye was made» cambia el verbo de la expresión. La preposición es «to», no «at» ni «on». «Had been turned» es correcto, pero sitúa los hechos antes de otro momento pasado que aquí no aparece.",
+      "grammar": "passive"
+    },
+    {
+      "n": 3,
+      "lead": "The extension will be built provided that the council approves it.",
+      "key": "SUBJECT",
+      "before": "The extension will be built",
+      "after": "approval.",
+      "sets": [
+        {
+          "first": [
+            "subject to"
+          ],
+          "second": [
+            "the council's",
+            "council",
+            "the council giving its",
+            "the council giving their",
+            "the council giving",
+            "the council granting",
+            "the council granting its",
+            "the council granting their",
+            "getting council",
+            "getting the council's",
+            "obtaining council",
+            "obtaining the council's",
+            "receiving council",
+            "receiving the council's",
+            "gaining council",
+            "gaining the council's",
+            "it getting council",
+            "securing council",
+            "securing the council's"
+          ]
+        }
+      ],
+      "why": "«Subject to something» significa «a condición de» o «pendiente de», y es muy de textos oficiales. Como «to» es preposición, la oración con «approves» se convierte en nombre: «the council's approval».",
+      "others": "«Subject to the council approves» mantiene el verbo conjugado detrás de una preposición. «Subject of» quiere decir «tema de». «Subject to the council approval», con artículo y sin «'s», no es natural; «subject to council approval», sin artículo, sí.",
+      "grammar": "conditionals"
+    },
+    {
+      "n": 4,
+      "lead": "I'm annoyed that you didn't even ring to say you would be late.",
+      "key": "LEAST",
+      "before": "You",
+      "after": "to say you would be late.",
+      "sets": [
+        {
+          "first": [
+            "might at least have",
+            "could at least have",
+            "should at least have",
+            "might have at least",
+            "could have at least",
+            "should have at least",
+            "at least might have",
+            "at least could have",
+            "at least should have",
+            "ought at least to have"
+          ],
+          "second": [
+            "rung",
+            "phoned",
+            "called",
+            "telephoned",
+            "rung me",
+            "rung us",
+            "phoned me",
+            "phoned us",
+            "called me",
+            "called us",
+            "rung up",
+            "phoned up"
+          ]
+        },
+        {
+          "first": [
+            "ought to have at least",
+            "ought to at least have"
+          ],
+          "second": [
+            "rung",
+            "phoned",
+            "called",
+            "telephoned"
+          ]
+        }
+      ],
+      "why": "«You might / could at least have + participio» es un reproche: al menos podrías haber llamado. El modal perfecto deja claro que no lo hiciste, y «at least» recoge el «even» de la primera frase.",
+      "others": "«Might at least ring» pide algo para el futuro. «Must at least have rung» sería una deducción: seguro que llamaste. «Could at least have bothered» expresa el enfado, pero no menciona la llamada. «At the very least» alarga la respuesta a siete palabras.",
+      "grammar": "modals"
+    },
+    {
+      "n": 5,
+      "lead": "Only a miracle will save the team now.",
+      "key": "SHORT",
+      "before": "Nothing",
+      "after": "the team now.",
+      "sets": [
+        {
+          "first": [
+            "short of a miracle"
+          ],
+          "second": [
+            "will save",
+            "can save",
+            "could save"
+          ]
+        }
+      ],
+      "why": "«Nothing short of» significa «nada que no sea», «nada menos que». Al empezar por «nothing», «only» desaparece y el verbo sigue en afirmativa: nada que no sea un milagro lo salvará.",
+      "others": "«Won't save» sumaría una segunda negación y cambiaría el sentido. «Short from» no existe: la preposición es «of». «Nothing but a miracle» dice lo mismo, pero sin la palabra dada. Sin el artículo («short of miracle») la frase no es correcta."
+    },
+    {
+      "n": 6,
+      "lead": "I felt disappointment rather than anger.",
+      "key": "MUCH",
+      "before": "I was",
+      "after": "disappointed.",
+      "sets": [
+        {
+          "first": [
+            "not so much"
+          ],
+          "second": [
+            "angry as"
+          ]
+        },
+        {
+          "first": [
+            "not angry"
+          ],
+          "second": [
+            "so much as"
+          ]
+        }
+      ],
+      "why": "«Not so much A as B» significa «no tanto A como B». El orden importa: primero lo que se descarta. Con «I was» necesitas adjetivos, así que «anger» pasa a «angry».",
+      "others": "«Not so much anger as» deja un nombre junto al adjetivo «disappointed». «Not so much angry but» calca «sino»: el segundo elemento es «as». En esta expresión se usa «so», no «as much». «Much less angry than» compara dos grados de enfado y decepción, y la primera frase elige una de las dos.",
+      "grammar": "comparatives"
+    }
+  ]
+}

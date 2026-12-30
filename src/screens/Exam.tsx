@@ -1,4 +1,4 @@
-import { Link, useParams } from 'react-router-dom'
+import { Link, useParams, useSearchParams } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { BookOpenText, ChevronRight, Headphones } from 'lucide-react'
 import { db } from '../lib/db.ts'
@@ -21,16 +21,22 @@ export function ExamHome() {
 }
 
 export default function Exam() {
-  const { paper } = useParams()
+  const { paper } = useParams(), [params, setParams] = useSearchParams()
   const listening = paper === 'listening'
   const data = useLiveQuery(async () => ({ attempts: await db.attempts.where('kind').equals('exam').toArray(), drafts: new Set((await db.drafts.toArray()).map((d) => d.id)) }))
   const parts = PART_IDS.filter((p) => PARTS[p].paper === (listening ? 'listening' : 'rue') && practice.some((e) => e.part === p))
+  const current = parts.find((p) => PARTS[p].number === Number(params.get('parte'))) ?? parts[0]
+  const done = new Set(data?.attempts.map((a) => a.ref))
   return (
     <div className="main">
       <Bar title={listening ? 'Listening' : 'Reading and Use of English'} />
       <div className="stack" style={{ gap: '1.6rem' }}>
         {listening && <DownloadAudios />}
-        {parts.map((p) => (
+        <div className="seg parts" role="group" aria-label="Parte del examen">{parts.map((p) => {
+          const all = practice.filter((e) => e.part === p), n = all.filter((e) => done.has(e.id)).length
+          return <button key={p} type="button" aria-pressed={p === current} aria-label={`Parte ${PARTS[p].number}, ${PARTS[p].name}: ${n} de ${all.length} hechos`} onClick={() => setParams({ parte: String(PARTS[p].number) }, { replace: true })}><span>{PARTS[p].number}</span><small>{n}/{all.length}</small></button>
+        })}</div>
+        {[current].map((p) => (
           <section key={p} aria-labelledby={p}>
             <h2 id={p}>Parte {PARTS[p].number}. <span lang="en">{PARTS[p].name}</span></h2>
             <p className="soft small">{PARTS[p].questions} preguntas · {partMax(p)} puntos · {PARTS[p].minutes} min</p>

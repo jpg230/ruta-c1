@@ -1,0 +1,131 @@
+{
+  "id": "rue7-006",
+  "part": "rue7",
+  "level": "examen",
+  "title": "A quarter of an hour in 1660",
+  "topic": "Arqueología",
+  "intro": "You are going to read an article about a team of underwater archaeologists. Six paragraphs have been removed.",
+  "text": [
+    "The ship lies on her side in thirty-one metres of water, in a northern sea with too little salt in it for the worms that devour wooden wrecks elsewhere. Her masts have gone, but there is still rope in neat coils on her deck and, in the galley, a row of spoons. She went down in about 1660. Nobody knows what she was called.",
+    1,
+    "The reason for this is the murk. On a good day you can see for about three metres, and exploring the vessel is like getting to know a cathedral with a pocket torch. Newcomers to the team have to learn the plan of the deck by heart, and are tested on it, blindfolded, in the harbour car park.",
+    2,
+    "It is astonishing how little can be achieved in such a period, and essential that none of it should be wasted. Each dive is therefore rehearsed on dry land like a dance. Everybody knows which square they will be working in, what they will do first and at what point, however interesting things have become, they will stop doing it and leave.",
+    3,
+    "She tells the story to every new recruit, and only partly as a warning about air. The shoe, it turned out, had been torn by being handled in a hurry. It had lain unharmed for three and a half centuries, and what finally damaged it was a minute and a half of human enthusiasm.",
+    4,
+    "This policy came as a blow to the local museum, which had been looking forward to a treasure or two. Its director, Paul Renn, admits that he had already ordered the glass case. What he was offered instead was a hard disk containing eighteen thousand photographs of planks.",
+    5,
+    "Why, he asked, had the boards on the left-hand side been fixed with a different type of nail from those on the right? Nobody in the team had an answer, because nobody had noticed. All of them had seen the nails, but only ever a few at a time, and with something else to think about.",
+    6,
+    "Two members of the team are therefore spending this winter in an archive rather than on a boat, and have so far come up with four possible names. Vass is delighted, but when I pressed her to say which of them she favoured, she declined. She had learnt what comes of hurrying, she said, from a shoe."
+  ],
+  "options": [
+    {
+      "id": "A",
+      "body": "Finding that out is one of the tasks that Ingrid Vass has set herself, though not, she says, the most urgent. For six summers she has brought a team of fourteen divers to this spot, an hour by boat from the nearest land, to draw, measure and photograph a ship that not one of them has ever seen as a whole."
+    },
+    {
+      "id": "B",
+      "body": "The likeliest explanation is that she had once been in a collision, and had been repaired in some other yard than the one where she was built. If so, there may well be a record of it. Port officials tended to write down whatever had to be paid for, and work on such a scale could hardly have escaped them."
+    },
+    {
+      "id": "C",
+      "body": "Hence the rule that governs the whole project: as far as possible, nothing is to be brought up. Wood that has been under water for so long may look sound, but it is largely the water that holds it together, and if it is left to dry in the open air it will shrink, twist and crack. Saving a single beam can take years."
+    },
+    {
+      "id": "D",
+      "body": "The other great constraint is time. At this depth, a diver breathing ordinary air can stay for only about twenty minutes before having to face a long and tedious series of stops on the way back up. Allow for the descent, and for finding one's place, and that leaves a quarter of an hour in which to do any archaeology."
+    },
+    {
+      "id": "E",
+      "body": "Put together by a computer, these have proved more popular than any treasure. Visitors can now steer their way round a model of the wreck, accurate to within a few millimetres, and take in at a glance what no diver ever has. Last spring a retired carpenter spent an entire morning doing so, and came out with a question."
+    },
+    {
+      "id": "F",
+      "body": "Not everything has been left where it was found, however. A few small objects, among them a compass and a box of clay pipes, were thought to be at risk from fishing nets, and were raised in the second summer. They spent eighteen months in tanks of fresh water before anybody was allowed to pick them up."
+    },
+    {
+      "id": "G",
+      "body": "It is this last instruction that people find hardest to obey. Vass herself admits to having ignored it once, as a student, when a leather shoe emerged from the mud just as her time ran out. She stayed for what felt like a few seconds. Her supervisor, who had been watching the clock, kept her out of the water for a month."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "answer": "A",
+      "grammar": "ellipsis",
+      "evidence": [
+        "Nobody knows what she was called.",
+        "Finding that out is one of the tasks",
+        "a ship that not one of them has ever seen as a whole",
+        "The reason for this is the murk."
+      ],
+      "why": "«Finding that out» es averiguar el nombre del barco. «The reason for this» explica por qué ningún buzo lo ha visto entero: el agua está turbia («the murk»).",
+      "others": "B también trata de averiguar algo sobre el barco, pero «The likeliest explanation» necesita antes un misterio concreto, el de los clavos. D habla de «the other great constraint» cuando aún no se ha dicho cuál es la primera dificultad."
+    },
+    {
+      "n": 2,
+      "answer": "D",
+      "grammar": "articles-quantifiers",
+      "evidence": [
+        "The reason for this is the murk.",
+        "The other great constraint is time.",
+        "It is astonishing how little can be achieved in such a period"
+      ],
+      "why": "La primera limitación es la falta de visibilidad; «the other great constraint» añade la segunda, el tiempo. «Such a period» es el cuarto de hora que queda para trabajar.",
+      "others": "Ningún otro párrafo da una duración a la que pueda referirse «such a period». G menciona unos segundos y un mes, pero «this last instruction» necesita unas instrucciones que todavía no se han dado."
+    },
+    {
+      "n": 3,
+      "answer": "G",
+      "grammar": "emphasis",
+      "evidence": [
+        "however interesting things have become, they will stop doing it and leave",
+        "It is this last instruction that people find hardest to obey.",
+        "She tells the story to every new recruit"
+      ],
+      "why": "«This last instruction» es la de parar y marcharse por muy interesante que se ponga la cosa. «The story» y «The shoe» se refieren a la anécdota de Vass con el zapato.",
+      "others": "C también enuncia una regla del equipo, pero no cuenta ninguna historia, y «Hence» necesita una causa que aquí falta. F menciona objetos, aunque ningún zapato."
+    },
+    {
+      "n": 4,
+      "answer": "C",
+      "grammar": "linkers",
+      "evidence": [
+        "what finally damaged it was a minute and a half of human enthusiasm",
+        "Hence the rule that governs the whole project",
+        "This policy came as a blow to the local museum"
+      ],
+      "why": "«Hence» (de ahí) presenta la norma como consecuencia de lo que le pasó al zapato: mejor no tocar ni sacar nada. «This policy» es esa norma, y por eso el museo se queda sin tesoro.",
+      "others": "F tienta porque también habla de objetos frágiles, pero es una excepción («Not everything… however») a una norma que todavía no se ha enunciado, y sacar objetos no habría sido un golpe para el museo, sino lo contrario."
+    },
+    {
+      "n": 5,
+      "answer": "E",
+      "grammar": "ellipsis",
+      "evidence": [
+        "eighteen thousand photographs of planks",
+        "Put together by a computer, these have proved more popular than any treasure.",
+        "came out with a question",
+        "Why, he asked, had the boards"
+      ],
+      "why": "«These» son las dieciocho mil fotografías, que el ordenador une en un modelo. El párrafo acaba con la pregunta del carpintero, que se formula justo después: «Why, he asked…».",
+      "others": "F parece una buena matización después de decir que el museo se queda sin tesoro, pero entonces «he» sería el director, a cuento de nada: falta el modelo en el que se ven todos los clavos a la vez, y también quien pregunta."
+    },
+    {
+      "n": 6,
+      "answer": "B",
+      "grammar": "linkers",
+      "evidence": [
+        "Nobody in the team had an answer",
+        "The likeliest explanation is that she had once been in a collision",
+        "there may well be a record of it",
+        "Two members of the team are therefore spending this winter in an archive"
+      ],
+      "why": "«The likeliest explanation» responde a la pregunta de los clavos distintos. Si hubo una reparación, puede constar por escrito, y por eso («therefore») dos personas pasan el invierno en un archivo.",
+      "others": "F no explica los clavos ni da motivo para ir a un archivo. Tampoco C, que solo cuenta por qué no se sacan las maderas."
+    }
+  ],
+  "spare": "Sobra el párrafo F. Tienta en el hueco 4, por los objetos delicados, y sobre todo en el 5, como excepción a la norma de no sacar nada. Pero en el 4 esa norma aún no se ha explicado, y en el 5 dejaría sin presentar el modelo por ordenador y al carpintero que hace la pregunta."
+}

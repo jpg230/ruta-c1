@@ -1,0 +1,84 @@
+{
+  "id": "rue6-007",
+  "part": "rue6",
+  "level": "examen",
+  "title": "Seeing it before it goes",
+  "topic": "Viajes y medio ambiente",
+  "intro": "You are going to read four extracts in which journalists discuss travelling to places that are under threat.",
+  "sections": [
+    {
+      "id": "A",
+      "body": "There is something ghoulish about the brochures that invite us to see a glacier 'while it lasts', and something not much better about the people who accept in order to say that they were there. Yet I have kept in touch with some of those I travelled with, and I am obliged to report that the trip leaves its mark: the accountant who went for the photograph has since given up flying and sits on the committee of a conservation charity, and she is no exception. Nor is it true that the locals see none of the profit. In the fishing port where we stayed, the rooms, the guides and the boats all belonged to people born within sight of the harbour. The trouble is arithmetic. What four hundred visitors a year can do for such a place, forty thousand will undo, and I would be glad to see a firm ceiling on arrivals."
+    },
+    {
+      "id": "B",
+      "body": "I cannot find it in me to sneer at people who want to see a coral reef before it turns white. The same impulse sends us to the bedside of an elderly aunt, and it does us credit. What I question is what follows from it. The travellers I interviewed a year after their return spoke of the reef with real tenderness, and had booked another long-haul flight. The islanders, meanwhile, had little to show for the visit, since the resort, the diving school and even the water supply were owned by companies registered elsewhere. The remedy generally put forward is a quota. I have yet to see one that did not work as an auction: the price goes up, the backpacker and the schoolteacher drop out, and the reef becomes the private garden of those who fly the most. If a place cannot bear visitors, close it to all of them; if it can, leave the gate open."
+    },
+    {
+      "id": "C",
+      "body": "Tour operators have a soothing word for their customers: they are 'ambassadors', who will go home and spread the message. I have looked for these ambassadors and found people with excellent photographs, whose habits were in every respect what they had been. Nor is it hard to see what draws so many of them in the first place: the wish to own an experience that later generations will be denied. I find that hard to forgive. It would nevertheless be dishonest to ignore what their spending does. On the delta where I have worked for a decade, it has paid for a clinic and a secondary school, and kept families in villages that would otherwise have emptied. So I do not argue for staying away. I argue for a fixed number of permits, drawn by lottery if need be, and for the nerve to go on refusing people once they have run out."
+    },
+    {
+      "id": "D",
+      "body": "Moralists are hard on the tourist who hurries to an island that the sea is expected to swallow, and I am not sure why. To want to look at something precious while one still can is hardly a vice, and most of those I have travelled with were humbled by what they saw. That, admittedly, was as far as it went; I know of none who gave up so much as a weekend break as a result. My quarrel is with how the business is run. The cruise passenger eats and sleeps on board, buys a fridge magnet made on another continent and sails away, and the community is left to pay for the rubbish. Better to admit two ships a month than two a day, and to say so in law, than to go on hoping that the companies will restrain themselves."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Which journalist has a different opinion from the others about whether these trips change the way visitors behave afterwards?",
+      "answer": "A",
+      "evidence": [
+        "the trip leaves its mark: the accountant who went for the photograph has since given up flying and sits on the committee of a conservation charity, and she is no exception"
+      ],
+      "why": "A es el único que ha visto un cambio: el viaje deja huella («leaves its mark»), y la contable que dejó de volar no es un caso aislado.",
+      "others": {
+        "B": "No ve cambio: un año después hablaban del arrecife con ternura, pero ya habían reservado otro vuelo de larga distancia.",
+        "C": "No ve cambio: buscó a esos «ambassadors» y encontró a gente con buenas fotos y las costumbres de siempre.",
+        "D": "No ve cambio: la experiencia los conmovió, pero nadie renunció ni a una escapada de fin de semana."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Which journalist shares A's opinion on whether local people benefit financially from this kind of tourism?",
+      "answer": "C",
+      "evidence": [
+        "it has paid for a clinic and a secondary school, and kept families in villages that would otherwise have emptied",
+        "the rooms, the guides and the boats all belonged to people born within sight of the harbour"
+      ],
+      "why": "A cuenta que las habitaciones, los guías y los barcos eran de gente del puerto. C también cree que el dinero llega: ha pagado una clínica y un instituto, y ha evitado que se vacíen los pueblos.",
+      "others": {
+        "B": "Cree lo contrario: a los isleños les quedó poco («had little to show for the visit»), porque los negocios eran de empresas de fuera.",
+        "D": "Cree lo contrario: el pasajero de crucero apenas gasta allí, y la comunidad carga con el coste de la basura."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Which journalist takes a different view from D on limiting the number of visitors?",
+      "answer": "B",
+      "evidence": [
+        "I have yet to see one that did not work as an auction",
+        "Better to admit two ships a month than two a day, and to say so in law"
+      ],
+      "why": "D quiere limitar por ley la llegada de barcos. B rechaza los cupos («quota»): suben los precios y dejan el lugar en manos de los ricos. Para B, o se cierra a todos o se deja abierto.",
+      "others": {
+        "A": "Coincide con D: le gustaría un tope firme de llegadas.",
+        "C": "Coincide con D: pide un número fijo de permisos y valor para decir que no cuando se acaben."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Which journalist shares B's opinion of people's motives for visiting places that may disappear?",
+      "answer": "D",
+      "evidence": [
+        "To want to look at something precious while one still can is hardly a vice",
+        "The same impulse sends us to the bedside of an elderly aunt, and it does us credit."
+      ],
+      "why": "B no se burla de ese deseo: lo compara con visitar a una tía anciana y dice que nos honra («does us credit»). D tampoco lo ve mal: querer contemplar algo valioso mientras se puede no es ningún vicio.",
+      "others": {
+        "A": "Los ve con desagrado: van para poder decir que estuvieron allí. Que luego algunos cambien no mejora su opinión del motivo.",
+        "C": "Los juzga con dureza: quieren poseer una experiencia que otros no podrán tener, y le cuesta perdonarlo."
+      }
+    }
+  ]
+}

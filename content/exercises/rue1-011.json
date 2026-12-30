@@ -1,0 +1,41 @@
+{
+  "id": "rue1-011", "part": "rue1", "level": "exigente",
+  "title": "What the label tells the tongue", "topic": "Consumo y percepción",
+  "text": [
+    "Most of us have a strategy for {{0}} with a wine list. We avoid the cheapest bottle for fear of looking mean and {{1}} for the one above it, assuming that three pounds more must buy something at least {{2}} better. The evidence is not encouraging. When people taste wines without knowing what they cost, the marks they award tend to {{3}} little relation to the price; tell them it is expensive, and they enjoy it more. Nor are trained palates {{4}} to this sort of thing. In a famous French experiment, wine students were handed a white that had been dyed red, and solemnly described it in terms normally {{5}} for reds.",
+    "Such results should not, however, be taken at face {{6}}. Expectation is part of the pleasure. A wine discovered on a harbour wall in August never tastes the same in a kitchen in November, as anyone who has carried a case of it home will know to their {{7}}.",
+    "{{8}} as I admire people who can ignore the label, I would rather not be one of them. I like to be told about the grower, the awkward slope and the terrible spring of that year."
+  ],
+  "example": { "options": ["handling", "treating", "managing", "dealing"], "answer": "D" },
+  "questions": [
+    { "n": 1, "options": ["decide", "choose", "resolve", "settle"], "answer": "D",
+      "why": "«Settle for» significa conformarse con, quedarse con algo aunque no sea lo ideal. «For» es la pista.",
+      "others": { "A": "«Decide» lleva «on» cuando se elige una cosa: «decide on the second one».", "B": "«Choose» es transitivo: «choose the one above it», sin «for».", "C": "Es resolver un problema o tomar una determinación, y no se usa para elegir entre productos." },
+      "grammar": "prepositions" },
+    { "n": 2, "options": ["lightly", "thinly", "marginally", "sparsely"], "answer": "C",
+      "why": "«Marginally better» significa ligeramente mejor. «Marginally» es habitual delante de comparativos.",
+      "others": { "A": "Es el calco de «ligeramente». «Lightly» indica poca fuerza o cantidad: «lightly salted», «tap lightly». Con un comparativo se diría «slightly».", "B": "Va con participios: «thinly sliced», «thinly disguised» (mal disimulado).", "D": "Describe algo escaso y disperso: «sparsely populated»." },
+      "grammar": "comparatives" },
+    { "n": 3, "options": ["bear", "wear", "carry", "lend"], "answer": "A",
+      "why": "«Bear little relation to» significa tener poco que ver con. También se dice «bear a resemblance to».",
+      "others": { "B": "Es sinónimo de «bear» solo en el sentido de llevar algo visible, como una insignia.", "C": "Comparte con «bear» la idea de llevar un peso, y va con «weight» o «risk», pero no con «relation».", "D": "Se dice «lend support to» o «lend weight to». No va con «relation»." } },
+    { "n": 4, "options": ["exempt", "immune", "safe", "free"], "answer": "B",
+      "why": "«Immune to» significa inmune a, que no se deja afectar por algo. El ejemplo de los estudiantes demuestra que no lo son.",
+      "others": { "A": "Lleva «from» y se refiere a quedar libre de una obligación: «exempt from tax».", "C": "Para lo que no puede hacerte daño se dice «safe from».", "D": "Con el sentido de libre de algo lleva «from» u «of»: «free from prejudice». «Free to» va con infinitivo («free to leave») o significa gratis para alguien." },
+      "grammar": "prepositions" },
+    { "n": 5, "options": ["confined", "restricted", "limited", "reserved"], "answer": "D",
+      "why": "«Reserved for» significa reservado a o para. Los estudiantes usaron con un blanco palabras propias de los tintos.",
+      "others": { "A": "El sentido es parecido, pero rige «to»: «terms confined to reds».", "B": "También rige «to»: «restricted to reds».", "C": "Igual que las anteriores: «limited to reds»." },
+      "grammar": "prepositions" },
+    { "n": 6, "options": ["value", "worth", "merit", "credit"], "answer": "A",
+      "why": "«Take something at face value» significa aceptarlo sin cuestionarlo, tal como parece. «Face value» es el valor nominal de una moneda o de un billete.",
+      "others": { "B": "Es casi sinónimo de «value», pero no forma compuesto con «face».", "C": "Se dice «judge something on its merits» (por sus méritos), con otra estructura.", "D": "Se usa en «take credit for» (atribuirse el mérito), pero no con «face»." } },
+    { "n": 7, "options": ["price", "expense", "cost", "charge"], "answer": "C",
+      "why": "«Know something to your cost» significa saberlo por una mala experiencia propia. Quien se ha llevado una caja a casa ya ha sufrido la decepción.",
+      "others": { "A": "Tienta porque todo el texto habla de precios, pero se diría «pay a high price for something».", "B": "Va con «at»: «at their expense» (a su costa).", "D": "Es lo que se cobra por un servicio («free of charge») y no forma esta expresión." } },
+    { "n": 8, "options": ["Far", "Much", "Such", "Long"], "answer": "B",
+      "why": "«Much as + oración» es concesivo: por mucho que admire a esa gente, prefiere no ser así.",
+      "others": { "A": "«As far as» necesita los dos «as» y delimita («as far as I know»), sin expresar concesión.", "C": "«Such as» introduce ejemplos y va seguido de sustantivos.", "D": "«As long as» también necesita los dos «as» y significa siempre que: pone una condición, no una concesión." },
+      "grammar": "linkers" }
+  ]
+}

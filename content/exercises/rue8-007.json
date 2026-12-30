@@ -1,0 +1,120 @@
+{
+  "id": "rue8-007",
+  "part": "rue8",
+  "level": "examen",
+  "title": "Under one roof",
+  "topic": "Compartir casa",
+  "intro": "You are going to read an article in which five people talk about sharing a house with strangers.",
+  "lead": "Which person",
+  "sections": [
+    {
+      "id": "A",
+      "title": "Gwen",
+      "body": "When my husband died, my son wanted me to sell up and move into a flat near him. Instead I put a card in the chemist's window, and within a fortnight I had a trainee nurse in the back bedroom and a Bulgarian cellist under the roof. I'd been told to draw up rules, so I did, and I don't believe any of us has looked at them since. What I had dreaded was the noise. I now find that I can't drop off until I've heard both of them come in, exactly as it was when the children were teenagers. My son still thinks they're taking advantage of me. He has never asked who carries the coal in, or whose cheese it is that keeps disappearing. It isn't mine."
+    },
+    {
+      "id": "B",
+      "title": "Idris",
+      "body": "There were six of us, picked by a website that had asked about our sleeping habits and our views on washing-up. According to the computer we were ideally suited. In practice we were so alike that nothing was ever decided. All of us were considerate, all of us hated a fuss, and for most of one winter six people sat about in their coats because nobody liked to be the one to ring the landlord. Then Dana took the attic room. On her second evening she called us all into the kitchen and told us that it was a disgrace, and that so was the boiler, and that so, frankly, were we. We were appalled. We were also, within a month, warm and clean. I was brought up to think of bluntness as bad manners. I'm coming round to it."
+    },
+    {
+      "id": "C",
+      "title": "Marguerite",
+      "body": "After the divorce I could afford half a house, so I advertised for someone who needed the other half. Jo had two boys; I had a girl of seven who'd always wanted brothers, and who went off the idea in about a week. People take it for granted that Jo and I are great friends. We aren't, particularly. We're more like officers on a ship: she does mornings, I do evenings, and if one of us is ill, nobody has to send for a grandmother. When I hear other women complain that their husbands don't know where the school shoes are kept, I say nothing. It would sound like showing off. I do wonder what will become of us all if she or I should meet somebody. I suspect that she wonders too, but we've each been waiting for the other to bring it up."
+    },
+    {
+      "id": "D",
+      "title": "Petr",
+      "body": "I've lived in this house for fourteen months, and there's a man on the first floor I have never met. I'm a chef, so I get home at two in the morning and he leaves at six. I know him through his things. He's careful with money but buys very good coffee; he's given up smoking, and then given up giving up; for a time last spring he was ill, or sad. I left some soup in the fridge with his room number on it, and got the bowl back, washed, with a lemon in it. We've carried on in that fashion ever since. My girlfriend finds this absurd, and says I ought to stay up one morning and shake the man's hand. I dare say I will. But I've shared with people who wanted to talk, and I've never been on better terms with anybody than I am with him."
+    },
+    {
+      "id": "E",
+      "title": "Shona",
+      "body": "There are eleven of us, and we own the house together, or rather we own the debt together. I joined because of what I believe about property, and I still believe it, though nobody warned me that changing the world would involve forty minutes on the subject of bin bags. I've come close to leaving twice. What stopped me the second time was breaking my ankle. I had always been the one who ran things, and I was hopeless at being looked after; I apologised to everyone who brought me a cup of tea, until a retired plumber called Vic told me it was getting on his nerves. I needed to hear it. My parents come every Christmas and ask when I'm going to get a place of my own. I tell them I've got an eleventh of one. They roll their eyes, but I've noticed that they stay longer each year."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "has formed an impression of someone from indirect evidence?",
+      "answer": "D",
+      "evidence": ["I know him through his things. He's careful with money but buys very good coffee"],
+      "why": "Petr nunca ha visto a su vecino, pero deduce cómo es y cómo está por el café, el tabaco y lo que deja por la casa.",
+      "others": "En C la gente se hace una idea equivocada de Marguerite y Jo, pero ella no juzga a nadie por indicios. En B la impresión la formó una web con un cuestionario."
+    },
+    {
+      "n": 2,
+      "stem": "says that having too much in common created difficulties?",
+      "answer": "B",
+      "evidence": ["In practice we were so alike that nothing was ever decided."],
+      "why": "La web los eligió por ser compatibles, pero se parecían tanto que nadie tomaba decisiones y pasaron frío casi todo un invierno.",
+      "others": "E también cuenta que en su casa cuesta decidir, pero por lo largas que son las reuniones, no porque se parezcan."
+    },
+    {
+      "n": 3,
+      "stem": "has not raised a matter that could put an end to the arrangement?",
+      "answer": "C",
+      "evidence": ["I do wonder what will become of us all if she or I should meet somebody.", "we've each been waiting for the other to bring it up"],
+      "why": "Si una de las dos encuentra pareja, la convivencia podría acabarse. Las dos lo piensan y ninguna lo menciona. «Bring something up» es sacar un tema.",
+      "others": "En B tampoco se atrevían a hablar, pero de una caldera estropeada, y Dana acabó diciéndolo. E ha pensado en marcharse, pero no dice que lo haya ocultado.",
+      "grammar": "conditionals"
+    },
+    {
+      "n": 4,
+      "stem": "is reassured by something that they had expected to dislike?",
+      "answer": "A",
+      "evidence": ["What I had dreaded was the noise. I now find that I can't drop off until I've heard both of them come in"],
+      "why": "Gwen temía el ruido y ahora no se duerme («drop off») hasta que oye llegar a los dos inquilinos.",
+      "others": "B también acabó valorando algo que le molestaba, la franqueza, pero no lo esperaba de antemano ni le tranquiliza: simplemente ha dejado de verlo tan mal.",
+      "grammar": "emphasis"
+    },
+    {
+      "n": 5,
+      "stem": "found it hard to accept other people's help?",
+      "answer": "E",
+      "evidence": ["I was hopeless at being looked after; I apologised to everyone who brought me a cup of tea"],
+      "why": "Shona estaba acostumbrada a organizarlo todo y, con el tobillo roto, pedía perdón cada vez que alguien la atendía.",
+      "others": "En D también hay un gesto de ayuda, la sopa, pero quien la da es Petr y el vecino la acepta. En C la ayuda mutua funciona sin problemas."
+    },
+    {
+      "n": 6,
+      "stem": "keeps quiet for fear of seeming to boast?",
+      "answer": "C",
+      "evidence": ["I say nothing. It would sound like showing off."],
+      "why": "Cuando otras mujeres se quejan de sus maridos, Marguerite calla, porque contar lo bien que se organiza con Jo sonaría a presumir («show off»).",
+      "others": "B y sus compañeros callaban por no molestar, no por modestia."
+    },
+    {
+      "n": 7,
+      "stem": "remains faithful to an ideal despite some tedious practicalities?",
+      "answer": "E",
+      "evidence": ["I joined because of what I believe about property, and I still believe it, though nobody warned me that changing the world would involve forty minutes on the subject of bin bags"],
+      "why": "Shona sigue creyendo en la propiedad compartida aunque las reuniones sobre bolsas de basura le resulten interminables.",
+      "others": "A también menciona reglas y tareas, y C un reparto muy organizado, pero ninguna comparte casa por un ideal."
+    },
+    {
+      "n": 8,
+      "stem": "has changed their mind about a trait they used to disapprove of?",
+      "answer": "B",
+      "evidence": ["I was brought up to think of bluntness as bad manners. I'm coming round to it."],
+      "why": "A Idris le enseñaron que hablar sin rodeos («bluntness») era de mala educación, y la llegada de Dana le está haciendo cambiar de idea. «Come round to something» es acabar aceptándolo.",
+      "others": "E también agradece que alguien le hablara claro, pero no dice que antes le pareciera mal esa forma de ser."
+    },
+    {
+      "n": 9,
+      "stem": "believes that a relative's concern for them is unfounded?",
+      "answer": "A",
+      "evidence": ["My son still thinks they're taking advantage of me. He has never asked who carries the coal in, or whose cheese it is that keeps disappearing. It isn't mine."],
+      "why": "El hijo cree que los inquilinos se aprovechan de ella, pero son ellos quienes suben el carbón, y es ella quien se come su queso.",
+      "others": "A E sus padres le preguntan cuándo tendrá casa propia, pero no temen que nadie abuse de ella. En D quien opina es la novia, y le parece absurda la situación, no preocupante."
+    },
+    {
+      "n": 10,
+      "stem": "senses that family members are gradually warming to their choice?",
+      "answer": "E",
+      "evidence": ["They roll their eyes, but I've noticed that they stay longer each year."],
+      "why": "Los padres de Shona ponen los ojos en blanco, pero cada Navidad se quedan más días: en el fondo les va gustando la casa.",
+      "others": "En A el hijo no ha cambiado de opinión («still thinks»). En C la hija hizo el camino contrario: quería hermanos y se le pasaron las ganas enseguida."
+    }
+  ]
+}

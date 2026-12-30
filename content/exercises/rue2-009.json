@@ -1,0 +1,86 @@
+{
+  "id": "rue2-009",
+  "part": "rue2",
+  "level": "examen",
+  "title": "Bees above the office",
+  "topic": "Medio ambiente",
+  "text": [
+    "From the street there is {{0}} to suggest that thousands of bees live on top of the insurance offices in Carver Street. Climb a short ladder from the seventh floor, however, and you come face {{1}} face with two wooden hives. They were not the company's idea. {{2}} was Maureen Adeyemi from the post room who persuaded the directors to install them.",
+    "Cities can suit bees surprisingly well, as there is something {{3}} flower for most of the year. {{4}} farmland, where a single crop may stretch as far as the eye can see, a street of back gardens offers a varied diet. It also means that {{5}} two batches of Maureen's honey taste quite the same.",
+    "Rooftop hives have their critics, too. Honeybees are hardly endangered, they point {{6}}, and in built-up areas they may be taking food from wild bees. Maureen accepts the argument. Rather {{7}} put in a third hive, as the directors would like, she has filled the rest of the roof with lavender and an old tin bath for the insects to drink from. Two hives are plenty, she says, {{8}} if there is never enough honey to go round."
+  ],
+  "example": "nothing",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "to"
+      ],
+      "why": "«Come face to face with» significa encontrarse cara a cara con algo o alguien.",
+      "others": "«By» aparece en «side by side» y «with» viene después del segundo «face», pero entre los dos solo cabe «to».",
+      "grammar": "prepositions"
+    },
+    {
+      "n": 2,
+      "answers": [
+        "it"
+      ],
+      "why": "«It was X who…» es una estructura enfática: fue Maureen quien convenció a los directores. Responde a la frase anterior, que niega que la idea fuera de la empresa.",
+      "others": "«She» no puede ir aquí, porque el sujeto ya se nombra a continuación. «There was» presentaría a alguien nuevo, sin el contraste con la empresa.",
+      "grammar": "emphasis"
+    },
+    {
+      "n": 3,
+      "answers": [
+        "in"
+      ],
+      "why": "«In flower» significa en flor, y se dice de las plantas en su época de floración.",
+      "others": "«On» o «at» no forman la expresión. «To flower» sería el verbo: «there is something to flower» no tiene sentido.",
+      "grammar": "prepositions"
+    },
+    {
+      "n": 4,
+      "answers": [
+        "unlike"
+      ],
+      "why": "«Unlike» significa a diferencia de. Contrapone el campo, con un solo cultivo, y los jardines, con una dieta variada.",
+      "others": "«Like» afirmaría que se parecen. «Whereas» necesitaría un verbo detrás, y «farmland» no lo lleva.",
+      "grammar": "linkers"
+    },
+    {
+      "n": 5,
+      "answers": [
+        "no"
+      ],
+      "why": "«No two … are the same» significa que no hay dos iguales. Aquí, no hay dos tandas de miel que sepan exactamente igual.",
+      "others": "«Not» no puede acompañar directamente a «two batches» con este sentido. «Any» necesitaría una negación previa.",
+      "grammar": "articles-quantifiers"
+    },
+    {
+      "n": 6,
+      "answers": [
+        "out"
+      ],
+      "why": "«Point out» significa señalar, hacer ver. Va intercalado entre comas para atribuir el argumento a los críticos.",
+      "others": "«Point to» y «point at» necesitarían un objeto detrás, y aquí viene una coma."
+    },
+    {
+      "n": 7,
+      "answers": [
+        "than"
+      ],
+      "why": "«Rather than» significa en lugar de. Contrapone la tercera colmena, que quieren los directores, con lo que ella ha hecho.",
+      "others": "«Instead» iría con «of» y gerundio: «instead of putting in». Fíjate en que aquí sigue un infinitivo sin «to».",
+      "grammar": "linkers"
+    },
+    {
+      "n": 8,
+      "answers": [
+        "even"
+      ],
+      "why": "«Even if» significa aunque, incluso si. Dos colmenas bastan, por más que la miel nunca alcance para todos.",
+      "others": "«As if» expresaría una comparación y «only if» una condición imprescindible. Ninguna de las dos encaja con «are plenty».",
+      "grammar": "linkers"
+    }
+  ]
+}

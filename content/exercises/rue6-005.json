@@ -1,0 +1,86 @@
+{
+  "id": "rue6-005",
+  "part": "rue6",
+  "level": "examen",
+  "title": "The life of an architect",
+  "topic": "Libros y arquitectura",
+  "intro": "You are going to read four reviews of Owen Pascall's biography of the architect Marian Threlfall.",
+  "sections": [
+    {
+      "id": "A",
+      "body": "Marian Threlfall designed eleven libraries and quarrelled with the clients of at least nine, and one of the pleasures of Owen Pascall's biography is that he does not automatically take her side. When she was wrong, as she was about the flat roof at Corran, he says so. He has also had the happy idea of giving each building a chapter of its own, which spares us the usual trudge from cradle to grave. It is a pity that the buildings themselves remain so hard to picture. Pascall lists materials and dimensions with the zeal of a surveyor, yet seldom tells us what it would be like to walk through the door. Space might have been found by cutting the two failed marriages, about which Threlfall herself refused to speak. They explain nothing in the work, and I felt I was opening someone else's post."
+    },
+    {
+      "id": "B",
+      "body": "Readers who know nothing of Threlfall's career should keep a pencil handy. Because Pascall proceeds building by building, she is divorced on page 90, a student on page 120 and newly engaged on page 200, and I was forever turning back to check where I was. This is all the more frustrating because there is a fine portrait buried here. The account of her marriages, drawn from letters that the family has only recently released, is tactful and moving, and it sheds real light on the small, sheltered courtyards that appear in her designs after 1960. On the designs as such, Pascall is less helpful; he falls back on the vocabulary of the trade just when the general reader most needs a guiding hand. Nor does he seem able to believe any harm of his heroine. The many colleagues who found her impossible are dismissed as envious or slow."
+    },
+    {
+      "id": "C",
+      "body": "I have never set foot in the library at Corran, but after reading Pascall I feel I could find my way round it in the dark. He writes about light, echoes and the weight of a door in language that anyone can follow. The decision to arrange the book around her buildings, and to let her birthdays fall where they may, pays off handsomely, since each chapter can pursue a single idea from first sketch to leaking gutter. Those gutters matter: Pascall admires his subject without ever becoming her advocate, and the tenants who cursed her name are given their say. Some will question whether we need quite so much about her domestic troubles. I would refer them to the chapter on the house she built for her second husband and left before the paint was dry. Nobody who has read it could look at those divided rooms in the same way again."
+    },
+    {
+      "id": "D",
+      "body": "Architects are awkward subjects for a biographer. Pascall's solution is to let the buildings dictate the order of events, so that a school of 1958 leads us back to the schoolgirl of 1931, and one wonders why it is not done more often. It helps that he has the rare gift of making a floor plan as gripping as a love letter. There are love letters too, and quite right: Threlfall's homes, and the men she shared them with, were the laboratory in which she tried out everything she later built for others. My one serious doubt concerns the tone. The estate at Harl Street was detested by the people who had to live there and was demolished within twenty years, and Pascall treats this as a misfortune that befell its designer. A friend might be forgiven for seeing it that way. A biographer should know better."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Which reviewer expresses a different view from the others on the attention given to Threlfall's private life?",
+      "answer": "A",
+      "evidence": [
+        "Space might have been found by cutting the two failed marriages",
+        "They explain nothing in the work, and I felt I was opening someone else's post."
+      ],
+      "why": "A es el único al que le sobra: habría suprimido los dos matrimonios, que no explican nada de la obra y le hicieron sentirse como si abriera cartas ajenas.",
+      "others": {
+        "B": "Le parece un acierto: esas páginas tienen tacto, emocionan y arrojan luz sobre los patios que diseñó después.",
+        "C": "Lo defiende frente a quienes duden de que haga falta tanto: tras leer el capítulo de la casa del segundo marido, sus habitaciones se ven de otra manera.",
+        "D": "Lo aprueba («quite right»): en sus casas y con sus parejas ensayó lo que luego construiría para otros."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Which reviewer shares D's opinion of how well Pascall describes the buildings?",
+      "answer": "C",
+      "evidence": [
+        "He writes about light, echoes and the weight of a door in language that anyone can follow",
+        "he has the rare gift of making a floor plan as gripping as a love letter"
+      ],
+      "why": "D elogia su don para hacer apasionante un plano. C también queda encantado: sin haber pisado la biblioteca, cree que sabría recorrerla a oscuras, y el lenguaje lo entiende cualquiera.",
+      "others": {
+        "A": "Le decepciona: Pascall enumera materiales y medidas, pero cuesta imaginarse los edificios («so hard to picture»).",
+        "B": "Le decepciona: recurre a la jerga del oficio justo cuando el lector corriente necesita ayuda."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Which reviewer shares B's opinion of Pascall's attitude towards Threlfall?",
+      "answer": "D",
+      "evidence": [
+        "Pascall treats this as a misfortune that befell its designer",
+        "A biographer should know better.",
+        "Nor does he seem able to believe any harm of his heroine."
+      ],
+      "why": "B ve a Pascall incapaz de pensar mal de su heroína. D le hace el mismo reproche: presenta el fracaso de Harl Street como una desgracia que le ocurrió a ella, una mirada disculpable en un amigo pero no en un biógrafo.",
+      "others": {
+        "A": "Lo considera imparcial: no se pone siempre de parte de ella, y cuando se equivocó lo dice.",
+        "C": "Lo considera imparcial: la admira sin convertirse en su abogado («advocate») y deja hablar a los inquilinos descontentos."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Which reviewer has a different opinion from C about the way the book is organised?",
+      "answer": "B",
+      "evidence": [
+        "I was forever turning back to check where I was",
+        "The decision to arrange the book around her buildings, and to let her birthdays fall where they may, pays off handsomely"
+      ],
+      "why": "A C le parece que ordenar el libro por edificios da muy buen resultado («pays off handsomely»). B se perdió: ella aparece divorciada, luego estudiante y luego recién prometida, y tenía que volver atrás continuamente.",
+      "others": {
+        "A": "Coincide con C: lo llama una idea feliz, que evita el recorrido habitual de la cuna a la tumba.",
+        "D": "Coincide con C: le extraña que no se haga más a menudo."
+      }
+    }
+  ]
+}

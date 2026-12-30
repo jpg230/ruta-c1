@@ -3,7 +3,7 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { BookOpenText, ChevronRight, Compass, Headphones, Mic, PencilLine, Play, RotateCw, Settings, SpellCheck } from 'lucide-react'
 import { db } from '../lib/db.ts'
 import { exerciseInfo, index, practice, topicInfo } from '../lib/content.ts'
-import { nextExercise, weakest } from '../lib/stats.ts'
+import { nextExercise, suggestion, weakest } from '../lib/stats.ts'
 import { PARTS } from '../lib/scoring.ts'
 import type { PartId } from '../content/schema.ts'
 import { Bar, clock, pct } from '../ui/base.tsx'
@@ -22,8 +22,7 @@ export default function Home() {
   const weak = weakest(attempts, index.grammar.map((g) => g.id))
   const next = (part: PartId) => `/ejercicio/${nextExercise(practice.filter((e) => e.part === part).map((e) => e.id), attempts)}`
   const draft = drafts.find((d) => exerciseInfo.has(d.id) || topicInfo.has(d.id))
-  const done = new Set(attempts.map((a) => a.ref))
-  const fresh = practice.find((e) => e.part.startsWith('rue') && !done.has(e.id))
+  const fresh = suggestion(practice.filter((e) => e.part.startsWith('rue')), attempts)
   const resume = draft
     ? { to: draft.kind === 'grammar' ? `/gramatica/tema/${draft.id}/ejercicios` : `/ejercicio/${draft.id}`, top: 'Seguir donde lo dejé', title: (exerciseInfo.get(draft.id) ?? topicInfo.get(draft.id))!.title,
         sub: `${draft.kind === 'grammar' ? 'Gramática' : `${PARTS[exerciseInfo.get(draft.id)!.part].name}`} · ${Object.values(draft.answers).filter(Boolean).length} respuestas · ${clock(draft.seconds)}` }

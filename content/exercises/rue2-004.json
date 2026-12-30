@@ -1,0 +1,85 @@
+{
+  "id": "rue2-004",
+  "part": "rue2",
+  "level": "examen",
+  "title": "A slow way to cross an ocean",
+  "topic": "Viajes",
+  "text": [
+    "A few cargo ships have a cabin or two to spare, and over the years they have attracted travellers in {{0}} hurry whatsoever. I once spent nineteen days on one. Ships like these have no pool, no bar and no entertainment {{1}} than a shelf of swollen paperbacks. There is no internet to speak {{2}} either.",
+    "What they do offer is time, and it takes some getting {{3}} to. Even the departure date is only approximate, since the cargo comes first and passengers are very much {{4}} the mercy of the weather and the port authorities. Mine was due to sail on a Tuesday. It eventually left on the Friday, {{5}} which time the only other passenger, a retired dentist, had already told me the plots of six detective novels.",
+    "On our third day I discovered the bridge, where visitors were welcome {{6}} long as they kept quiet. I would stand there for hours, looking at nothing {{7}} particular. Friends had warned me that the days would drag. If {{8}}, they were too short, and when land finally appeared I caught myself hoping that the port would be full."
+  ],
+  "example": "no",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "other"
+      ],
+      "why": "«No … other than» significa ningún … aparte de. La única distracción a bordo es un estante de libros hinchados por la humedad.",
+      "others": "«Rather than» contrapone dos alternativas (en lugar de) y no encaja detrás de «no entertainment». «Except» no se combina con «than»."
+    },
+    {
+      "n": 2,
+      "answers": [
+        "of"
+      ],
+      "why": "«No … to speak of» quiere decir que prácticamente no hay, que lo que hay no merece ni mencionarse.",
+      "others": "«About» parece natural porque se dice «speak about something», pero la expresión fija solo admite «of»."
+    },
+    {
+      "n": 3,
+      "answers": [
+        "used"
+      ],
+      "why": "«It takes some getting used to» es una expresión hecha: cuesta acostumbrarse. Viene de «get used to something», y la pista está en «getting» y en el «to» final.",
+      "others": "«Accustomed» suele ir con «become» o «grow» y no forma parte de esta expresión. Tampoco es el «used to» de los hábitos pasados.",
+      "grammar": "verb-patterns"
+    },
+    {
+      "n": 4,
+      "answers": [
+        "at"
+      ],
+      "why": "«At the mercy of» significa a merced de: los pasajeros dependen de lo que decidan el tiempo y el puerto.",
+      "others": "«In» o «to» son calcos del español. La expresión inglesa lleva siempre «at».",
+      "grammar": "prepositions"
+    },
+    {
+      "n": 5,
+      "answers": [
+        "by"
+      ],
+      "why": "«By which time» significa y para entonces. Une la fecha de salida, el viernes, con algo que ya había ocurrido antes. El pasado perfecto «had already told» lo confirma.",
+      "others": "«At which time» indicaría el momento exacto y no casa con «had already told». «During» exigiría un periodo.",
+      "grammar": "relatives"
+    },
+    {
+      "n": 6,
+      "answers": [
+        "as",
+        "so"
+      ],
+      "why": "«As long as» y «so long as» introducen una condición: podías entrar siempre que no hicieras ruido.",
+      "others": "No expresa duración, aunque «long» lo sugiera: para eso la frase tendría que decir cuánto tiempo.",
+      "grammar": "conditionals"
+    },
+    {
+      "n": 7,
+      "answers": [
+        "in"
+      ],
+      "why": "«Nothing in particular» significa nada en concreto.",
+      "others": "«Special» iría sin preposición («nothing special»), pero «particular» necesita «in» en esta expresión.",
+      "grammar": "prepositions"
+    },
+    {
+      "n": 8,
+      "answers": [
+        "anything"
+      ],
+      "why": "«If anything» sirve para decir que, en todo caso, ocurre lo contrario de lo que se esperaba: le avisaron de que los días se harían largos y se le hicieron cortos.",
+      "others": "«If so» confirmaría el aviso de los amigos, y lo que viene detrás lo desmiente. «If not» tampoco enlaza con «too short»."
+    }
+  ]
+}

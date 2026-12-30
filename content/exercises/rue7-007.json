@@ -1,0 +1,132 @@
+{
+  "id": "rue7-007",
+  "part": "rue7",
+  "level": "examen",
+  "title": "One stone at a time",
+  "topic": "Oficios y aprendizaje",
+  "intro": "You are going to read an article about learning to build a dry stone wall. Six paragraphs have been removed.",
+  "text": [
+    "At the end of my garden there is a wall which, for most of its hundred and fifty years, has kept my neighbour's sheep away from my vegetables. Last January, in the night, eleven metres of it lay down. The first estimate I received for repairing it was so high that I assumed there had been a mistake. The second was higher.",
+    1,
+    "He did not seem encouraged by what he saw. He then led us to a perfectly good length of wall and told us to take it to pieces. It had been put up, he explained, by the previous weekend's group. Ours would be taken down by the next.",
+    2,
+    "It is this filling, which I would have thrown away, that Ivor cares about most. Skimp on it, and the wall will settle, bulge and in the end collapse, though it may take a century to do so. Nearly every fallen wall he is called out to, he told us, began with somebody who wanted to go home early.",
+    3,
+    "On the last of these occasions he squatted down beside me and explained where I was going wrong. I was looking at the gap, he said, and then hunting through the heap for a stone that would fit it. That was all very well with a jigsaw puzzle, where somebody has guaranteed that the piece exists.",
+    4,
+    "By the middle of the afternoon I was doing this almost without thinking, and the chatter along the line had died away. There was only the knock of stone on stone. The woman next to me, who runs the accounts department of a hospital, announced that she had not thought about money for two hours, and that she felt wonderful.",
+    5,
+    "For all his scorn, I noticed that he could not leave our work alone. Long after he had declared the day over, he was still moving along the finished section, pressing it here and there with the flat of his hand, as you might a horse. When he came to my metre he stopped, and did not move on.",
+    6,
+    "Nobody, I was told later, gets more praise than that, and it kept me going all summer. It needed to. My own wall took me until October, and has a slight but definite wave in it, which my neighbour is kind enough to call traditional. The sheep, at any rate, have so far been taken in."
+  ],
+  "options": [
+    {
+      "id": "A",
+      "body": "A waller, by contrast, picks up whatever is nearest and finds a home for it. The custom is that once you have lifted a stone you do not put it back on the heap, and I can report that this changes everything. You stop dreaming of the perfect one. You turn the awkward one round, and round again, until it agrees to be useful."
+    },
+    {
+      "id": "B",
+      "body": "This was received in silence, as I think he had intended, but I can imagine no better introduction to the subject. A dry stone wall looks solid. It is really two thin walls leaning towards each other, with a mass of small, unattractive stones packed in between, and you only grasp this once you have had your head inside one."
+    },
+    {
+      "id": "C",
+      "body": "The second day was given over to the top. A wall is finished with a row of heavy stones set on edge, whose weight locks everything beneath them in place, and raising these to chest height is a job for two. I was paired with the hospital accountant, who proved to be a good deal stronger than I am."
+    },
+    {
+      "id": "D",
+      "body": "I waited for him to start pulling it apart. Instead, he took a thin splinter of stone out of his pocket, slid it into a crack that I had not noticed, and tapped it home with his knuckle. 'That'll do,' he said, to the wall rather than to me, and went off to find his hat. I have passed university examinations with less emotion."
+    },
+    {
+      "id": "E",
+      "body": "I thought of my own eleven metres, and of some Victorian with his mind on his dinner. It was a consoling picture, as until then I had been blaming myself. Less consoling was the discovery, once we started to build, of how readily I took the same short cuts. By eleven o'clock Ivor had made me take out one metre of wall three times."
+    },
+    {
+      "id": "F",
+      "body": "Ivor is used to hearing such remarks, and has little patience with them. People come up here looking for peace of mind, he grumbled over his tea, when all he has to offer them is a wall. He learnt the trade at fifteen, from an uncle who paid him by the yard, and he cannot recall that either of them ever found it soothing."
+    },
+    {
+      "id": "G",
+      "body": "Which is how I came to be standing in a field one wet Saturday in April with eight other people, all of whom, it emerged, had been given similar figures. Our instructor, a small man by the name of Ivor Teale, shook hands with each of us in turn, twisting the hand over as he did so in order to inspect the palm."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "answer": "G",
+      "grammar": "relatives",
+      "evidence": [
+        "The second was higher.",
+        "Which is how I came to be standing in a field",
+        "had been given similar figures",
+        "He did not seem encouraged by what he saw."
+      ],
+      "why": "«Which is how…» presenta el curso como consecuencia de los presupuestos, y «similar figures» son esas cantidades tan altas. «He» es Ivor, que acaba de mirarles las palmas de las manos: eso es «what he saw».",
+      "others": "E también habla de sus once metros de muro, pero menciona a Ivor como si ya lo conociéramos y nadie ha hablado aún de atajos. Ningún otro párrafo presenta al instructor."
+    },
+    {
+      "n": 2,
+      "answer": "B",
+      "grammar": "ellipsis",
+      "evidence": [
+        "Ours would be taken down by the next.",
+        "This was received in silence",
+        "a mass of small, unattractive stones packed in between",
+        "It is this filling"
+      ],
+      "why": "«This» es el anuncio de que el grupo siguiente desmontará su trabajo. «This filling» (este relleno) son las piedras pequeñas que van entre las dos caras del muro.",
+      "others": "C también explica cómo se construye un muro, pero trata de las piedras grandes de arriba, que no son ningún relleno, y salta al segundo día cuando el primero acaba de empezar."
+    },
+    {
+      "n": 3,
+      "answer": "E",
+      "grammar": "ellipsis",
+      "evidence": [
+        "began with somebody who wanted to go home early",
+        "some Victorian with his mind on his dinner",
+        "Ivor had made me take out one metre of wall three times",
+        "On the last of these occasions"
+      ],
+      "why": "Al oír que casi todos los derrumbes empiezan con alguien que quería irse pronto, el autor se imagina al que levantó su muro pensando en la cena. «The last of these occasions» es la tercera vez que tuvo que deshacer su metro.",
+      "others": "D también muestra a Ivor revisando el trabajo, pero allí ocurre una sola vez, y aún no se ha construido nada. A empieza con «by contrast», y todavía no hay otra forma de trabajar con la que comparar."
+    },
+    {
+      "n": 4,
+      "answer": "A",
+      "grammar": "linkers",
+      "evidence": [
+        "hunting through the heap for a stone that would fit it",
+        "A waller, by contrast, picks up whatever is nearest",
+        "I was doing this almost without thinking"
+      ],
+      "why": "«By contrast» opone el método del profesional al del autor, que buscaba la piedra para cada hueco como en un puzle. «Doing this» es dar vueltas a la piedra que has cogido hasta que encaje.",
+      "others": "C describe otra tarea, pero un trabajo entre dos no se hace «almost without thinking» un rato después, y «The second day» no casa con «By the middle of the afternoon». Además, la contable no aparece hasta el párrafo siguiente."
+    },
+    {
+      "n": 5,
+      "answer": "F",
+      "grammar": "ellipsis",
+      "evidence": [
+        "she had not thought about money for two hours, and that she felt wonderful",
+        "Ivor is used to hearing such remarks",
+        "For all his scorn"
+      ],
+      "why": "«Such remarks» son comentarios como el de la contable, encantada de haberse olvidado del dinero. «For all his scorn» (a pesar de su desdén) resume lo poco que le gustan a Ivor.",
+      "others": "C tienta porque nombra a «the hospital accountant», recién presentada. Pero no hay en él ningún desdén, y «his» no tendría a quién referirse."
+    },
+    {
+      "n": 6,
+      "answer": "D",
+      "grammar": "ellipsis",
+      "evidence": [
+        "When he came to my metre he stopped, and did not move on.",
+        "I waited for him to start pulling it apart.",
+        "'That'll do,' he said",
+        "Nobody, I was told later, gets more praise than that"
+      ],
+      "why": "«It» es el metro de muro delante del que Ivor se ha parado, y el autor teme que vuelva a deshacérselo. «More praise than that» se refiere al escueto «That'll do» (así vale).",
+      "others": "C parece continuar con el día siguiente, pero nos dejaría sin saber qué hizo Ivor delante de ese metro, y no contiene ningún elogio al que pueda referirse «that»."
+    }
+  ],
+  "spare": "Sobra el párrafo C. Tienta en el hueco 5, porque la contable acaba de aparecer, y en el 6, porque la jornada termina y parece que toca hablar de la siguiente. Pero en el 5 no hay desdén que justifique «For all his scorn», y en el 6 falta el elogio al que se refiere «more praise than that»."
+}

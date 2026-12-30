@@ -1,0 +1,115 @@
+{
+  "id": "rue8-004",
+  "part": "rue8",
+  "level": "examen",
+  "title": "Other people's journeys",
+  "topic": "Libros de viajes",
+  "intro": "You are going to read reviews of four travel books.",
+  "lead": "Which reviewer",
+  "sections": [
+    {
+      "id": "A",
+      "title": "The Slow Ferry, by Martin Aske",
+      "body": "Aske spent a winter on the cargo boats that serve the smaller Baltic islands, and for the first fifty pages I feared the worst: he is seasick, he has brought the wrong shoes, and he is determined that we should find both hilarious. Persevere. Once he forgets about himself and starts listening, the book becomes something quite different. The crews talk to him as people do on long night watches, about debts, divorces and the price of diesel, and he has the good sense to keep out of their way. There is a chapter on a lighthouse keeper's daughter that I read twice for pleasure. He might have told us more about how the trade works, since I finished the book still unsure what most of the boats were carrying, and a map would have been a kindness. Aske's earlier work was compared in some quarters with that of the very greatest travel writers, which did him no favours. This one deserves to be judged by itself."
+    },
+    {
+      "id": "B",
+      "title": "Forty Days of Dust, by Leila Corran",
+      "body": "Corran crossed the steppe on foot with a guide, two camels and, it seems, an unlimited supply of adjectives. No sunset is allowed to pass without comment; I counted seven in one chapter. It's a pity, because underneath all the upholstery there is a remarkable story, and she has the courage to tell it against herself. She quarrelled with her guide, ignored his warnings about a well and very nearly killed them both. Most travel writers would have found a way of making this his fault, or the well's. Corran doesn't, and the pages in which the two of them walk for three days without exchanging a word are as good as anything I've read this year. They are also, significantly, the plainest. With an editor prepared to be ruthless, this could have been a small classic. As it stands, I'd suggest borrowing it from a library, and skipping whatever comes after the words 'as the light faded'."
+    },
+    {
+      "id": "C",
+      "title": "The Road Back to Vallera, by Piers Lathom",
+      "body": "In 1951 the author's grandmother left a hill village in southern Italy with a cardboard suitcase and an address in Bedford. Lathom sets out to make the journey in reverse, carrying the same suitcase, and I confess that my heart sank, since there can hardly be a writer left who hasn't gone in search of a grandparent. I needn't have worried. Nobody in Vallera remembers the family, and the house he photographs turns out to have belonged to someone else. A lesser writer would have gone home, or made something up. Lathom becomes interested in the people who are actually there, many of whom arrived quite recently themselves, from much further away than Bedford. He draws the comparison between them and his grandmother once, lightly, and leaves us to do the rest. My own parents came to this country with rather less than a suitcase, and I can't pretend to have read the last chapter calmly."
+    },
+    {
+      "id": "D",
+      "title": "Nowhere in Particular, by Joss Tennant",
+      "body": "The idea is simple: stick a pin in a map of England, go there, stay a week, and repeat until you have a book. Tennant, a comedian by profession, lands in ring-road hotels, a village with a parking problem and, twice, the same business park near Swindon. I expected to laugh, and I did, usually on the bus, which is embarrassing. What I hadn't expected was to learn so much. He digs up the story of a strike at a biscuit factory that local people themselves had forgotten, and tells it with real anger. Not every destination repays the effort, and by the sixth week you can feel him willing the pin to land on the coast. But I've lived for thirty years in just the kind of town he visits, and have seen it sneered at by more clever writers than I can count. He never once joins in. All my neighbours have been lent my copy, and I should quite like it back."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "indicates that their family background affected their response to the book?",
+      "answer": "C",
+      "evidence": ["My own parents came to this country with rather less than a suitcase, and I can't pretend to have read the last chapter calmly."],
+      "why": "Los padres de quien reseña también emigraron con muy poco, y por eso el último capítulo le emocionó.",
+      "others": "D también se siente aludido, pero por la ciudad en la que vive, no por su familia."
+    },
+    {
+      "n": 2,
+      "stem": "suggests that the writing is most effective when it is least elaborate?",
+      "answer": "B",
+      "evidence": ["the pages in which the two of them walk for three days without exchanging a word are as good as anything I've read this year. They are also, significantly, the plainest."],
+      "why": "Las mejores páginas son también las más sencillas («the plainest»), y con «significantly» deja claro que no es casualidad: a Corran le sobran adjetivos.",
+      "others": "A dice que el libro mejora cuando el autor se olvida de sí mismo y escucha, pero eso no tiene que ver con un estilo recargado. C elogia la ligereza de una comparación concreta, sin decir que otras partes estén sobrecargadas.",
+      "grammar": "comparatives"
+    },
+    {
+      "n": 3,
+      "stem": "detects a loss of enthusiasm for the project on the author's part?",
+      "answer": "D",
+      "evidence": ["by the sixth week you can feel him willing the pin to land on the coast"],
+      "why": "En la sexta semana se nota que Tennant está deseando que el alfiler caiga en la costa: empieza a cansarse. «Will something to happen» es desear con todas tus fuerzas que ocurra.",
+      "others": "En A sucede lo contrario: el autor empieza mal y se va interesando. En C el plan inicial fracasa, pero Lathom encuentra otro motivo para seguir."
+    },
+    {
+      "n": 4,
+      "stem": "would have appreciated more factual information?",
+      "answer": "A",
+      "evidence": ["He might have told us more about how the trade works, since I finished the book still unsure what most of the boats were carrying, and a map would have been a kindness."],
+      "why": "Echa de menos una explicación de cómo funciona el transporte y un mapa. «He might have told us» es un reproche: «podría habernos contado».",
+      "others": "D dice justo lo contrario, que aprendió más de lo que esperaba. A B le sobra texto, no le falta.",
+      "grammar": "modals"
+    },
+    {
+      "n": 5,
+      "stem": "is grateful that the author does not look down on certain places?",
+      "answer": "D",
+      "evidence": ["have seen it sneered at by more clever writers than I can count. He never once joins in."],
+      "why": "Muchos escritores se han burlado de ciudades como la suya («sneer at» es hablar de algo con desprecio), y Tennant no lo hace ni una vez.",
+      "others": "C elogia el interés del autor por los vecinos del pueblo, pero no dice que otros escritores desprecien lugares así."
+    },
+    {
+      "n": 6,
+      "stem": "was afraid that the subject would prove to be an overused one?",
+      "answer": "C",
+      "evidence": ["I confess that my heart sank, since there can hardly be a writer left who hasn't gone in search of a grandparent"],
+      "why": "Se le cayó el alma a los pies («my heart sank») porque ya casi no queda escritor que no haya ido en busca de un abuelo.",
+      "others": "A también temió lo peor al principio, pero por el humor forzado del autor. D tenía expectativas limitadas, y no se queja de que la idea esté gastada."
+    },
+    {
+      "n": 7,
+      "stem": "admires the author's willingness to take responsibility for a mistake?",
+      "answer": "B",
+      "evidence": ["she has the courage to tell it against herself", "Most travel writers would have found a way of making this his fault, or the well's. Corran doesn't"],
+      "why": "Corran no hizo caso al guía y casi mueren los dos, y lo cuenta sin echarle la culpa a nadie más. «Tell a story against yourself» es contar algo en lo que quedas mal.",
+      "others": "En A el autor también cuenta sus torpezas (el mareo, los zapatos), pero para hacer gracia, y a quien reseña no le gusta. En C se alaba que no se inventara nada, que es otra clase de honradez."
+    },
+    {
+      "n": 8,
+      "stem": "advises people not to be discouraged by the way the book opens?",
+      "answer": "A",
+      "evidence": ["for the first fifty pages I feared the worst", "Persevere. Once he forgets about himself and starts listening, the book becomes something quite different."],
+      "why": "Las primeras cincuenta páginas son flojas, pero recomienda seguir («Persevere») porque después el libro cambia por completo.",
+      "others": "C también empezó con desgana, pero por el tema, y no aconseja nada al lector. B sí da un consejo, aunque es el de saltarse trozos."
+    },
+    {
+      "n": 9,
+      "stem": "believes that past praise has been unhelpful to the author?",
+      "answer": "A",
+      "evidence": ["Aske's earlier work was compared in some quarters with that of the very greatest travel writers, which did him no favours."],
+      "why": "Compararlo con los más grandes no le hizo ningún favor («did him no favours»), porque creó expectativas excesivas.",
+      "others": "B y C comparan a su autor con otros escritores de viajes, pero para elogiarlo, y no mencionan lo que se dijo de él antes."
+    },
+    {
+      "n": 10,
+      "stem": "commends the author for not labouring a point?",
+      "answer": "C",
+      "evidence": ["He draws the comparison between them and his grandmother once, lightly, and leaves us to do the rest."],
+      "why": "Lathom compara a los recién llegados con su abuela una sola vez y deja que el lector saque sus conclusiones. «Labour a point» es insistir demasiado en algo.",
+      "others": "A alaba que el autor se quite de en medio para dejar hablar a la tripulación, no que evite insistir en una idea. En B el problema es precisamente que la autora repite lo mismo, las puestas de sol."
+    }
+  ]
+}

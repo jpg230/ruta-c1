@@ -1,0 +1,38 @@
+{
+  "id": "rue1-010", "part": "rue1", "level": "examen",
+  "title": "No electricity after ten", "topic": "Viajes y vida personal",
+  "text": [
+    "I had answered the advertisement on a {{0}}: caretaker wanted for lighthouse cottage, June to September, no electricity after ten. The boatman who took me across to Skerrow told me about my last three predecessors, none of whom had stayed beyond July, which did little to {{1}} my fears. The light itself had been automated years before, so my duties {{2}} down to cutting the grass, sweeping sand off the steps and being polite to day trippers.",
+    "It took me a good fortnight to find my {{3}}. I talked to the kettle. For {{4}} of anything better to do, I read the only novel in the cottage twice, although its last chapter was missing. Then, some time in July, I noticed that I had stopped looking at my watch. I could {{5}} the resident seals apart by their scars, and when a storm cut the island off for five days, I took it in my {{6}}. The sight of the supply boat on the sixth morning was, if {{7}}, a slight disappointment.",
+    "In September I could not {{8}} myself to pack. The boatman looked at the tide, looked at me, and in the end did it for me. He has since sent me the missing chapter."
+  ],
+  "example": { "options": ["wish", "mood", "whim", "fancy"], "answer": "C" },
+  "questions": [
+    { "n": 1, "options": ["allay", "relax", "reassure", "loosen"], "answer": "A",
+      "why": "«Allay somebody's fears» significa disipar los temores de alguien. Con «did little to» se dice que el relato del barquero no tranquilizó nada.",
+      "others": { "B": "«Relax» se aplica a personas, músculos o normas, pero no a «fears».", "C": "La idea es la misma, pero su objeto es la persona: «it did little to reassure me».", "D": "Es aflojar algo que está apretado, como un nudo o «your grip»." } },
+    { "n": 2, "options": ["melted", "boiled", "cooled", "burned"], "answer": "B",
+      "why": "«Boil down to» significa reducirse a, quedarse en: sin faro que atender, el trabajo eran tres tareas sencillas.",
+      "others": { "A": "«Melt down» es fundir algo, como el metal.", "C": "«Cool down» es enfriarse o calmarse.", "D": "«Burn down» se dice de un edificio que arde por completo." } },
+    { "n": 3, "options": ["ground", "steps", "floor", "feet"], "answer": "D",
+      "why": "«Find your feet» significa adaptarse a una situación nueva y coger confianza.",
+      "others": { "A": "«Ground» aparece en «gain ground» o «stand your ground» (mantenerse firme), no con «find».", "B": "«Steps» son los pasos o los escalones. Se dice «retrace your steps» (volver sobre tus pasos).", "C": "«Floor» es el suelo de una habitación y no forma esta expresión." } },
+    { "n": 4, "options": ["need", "wish", "want", "desire"], "answer": "C",
+      "why": "«For want of anything better to do» significa a falta de algo mejor que hacer. «Want» es aquí un sustantivo que quiere decir falta, carencia.",
+      "others": { "A": "Se parece a «want», pero indica que algo hace falta. Se diría «in need of», con otro sentido.", "B": "Solo es sinónimo de «want» como verbo, con la idea de desear, y no de carecer.", "D": "Le pasa lo mismo que a «wish»: expresa deseo, no falta." },
+      "grammar": "prepositions" },
+    { "n": 5, "options": ["recognise", "tell", "distinguish", "notice"], "answer": "B",
+      "why": "«Tell apart» significa distinguir, saber cuál es cuál. De los cuatro verbos, es el único que se combina con «apart».",
+      "others": { "A": "Se diría sin «apart»: «recognise the seals by their scars».", "C": "Ya contiene la idea de «apart», así que no lo admite: «distinguish one seal from another».", "D": "Es fijarse en algo, no saber diferenciarlo, y tampoco lleva «apart»." } },
+    { "n": 6, "options": ["step", "pace", "track", "stride"], "answer": "D",
+      "why": "«Take something in your stride» significa tomárselo con calma, sin que te altere. Muestra cuánto ha cambiado el narrador.",
+      "others": { "A": "«In step» significa al compás de otros. No va con «take something».", "B": "Se diría «at my own pace» (a mi ritmo), con «at».", "C": "Se usa en «keep track of» o «stop in your tracks» (pararse en seco), no con «take»." } },
+    { "n": 7, "options": ["anything", "something", "everything", "nothing"], "answer": "A",
+      "why": "«If anything» significa si acaso, más bien. Corrige lo que cabía esperar: en vez de alivio, sintió cierta decepción.",
+      "others": { "B": "«If something» necesitaría un verbo: «if something happens».", "C": "«If everything» también quedaría incompleto sin un verbo.", "D": "La expresión es «if nothing else» (al menos, aunque solo sea eso), con «else»." } },
+    { "n": 8, "options": ["make", "carry", "bring", "lead"], "answer": "C",
+      "why": "«Cannot bring yourself to + infinitivo» significa no ser capaz de hacer algo porque te cuesta emocionalmente.",
+      "others": { "A": "«Make» tiene un sentido cercano, pero va con infinitivo sin «to»: «I could not make myself pack».", "B": "«Carry yourself» se refiere al porte, a la forma de moverse.", "D": "«Lead» puede llevar «to + infinitivo» con otra persona o con un hecho («this led me to think»), pero no con «myself»." },
+      "grammar": "verb-patterns" }
+  ]
+}

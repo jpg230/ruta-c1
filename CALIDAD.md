@@ -36,6 +36,22 @@ Cada ejercicio se resolvió en una pasada independiente, con subagentes que no v
 
 Los revisores son modelos de lenguaje: detectan claves erróneas y ambigüedades, pero no sustituyen el juicio de un profesor sobre el nivel.
 
+## Reading y Use of English, segunda entrega
+
+64 ejercicios nuevos (456 preguntas): 10 de cada una de las partes 1 a 4 y 6 de cada una de las partes 5 a 8. Un agente escribió cada parte y otro distinto la resolvió sin ver la clave.
+
+| | Resultado |
+|---|---|
+| Revisados | 64 ejercicios, 456 preguntas |
+| Coinciden con la clave | 456 |
+| Corregidos | unas 35 preguntas o frases: opciones falsas que un nativo podría aceptar, huecos con más de una respuesta, datos imprecisos y explicaciones mal formuladas; además, unas 25 preguntas de la parte 4 ganaron respuestas válidas y 3 perdieron alguna que cambiaba el sentido |
+| Descartados | ninguno |
+| Nivel | 52 de examen y 28 exigentes, contando los 16 de la primera entrega |
+
+- **Preguntas modificadas después de resolverlas:** se releyeron, pero no pasaron por un segundo revisor a ciegas (7 opciones falsas de la parte 1, 2 huecos de la parte 2 y 1 enunciado de la parte 8).
+- **Límite de la prueba:** que un modelo acierte todo demuestra que la clave es sólida, no que la dificultad sea exactamente la del examen.
+- **Pauta que conviene vigilar:** muchos textos terminan con un remate irónico. Se quitó en dos; en los simulacros hay que variar los finales.
+
 ## Comprobación mecánica
 
 `npm run content` verifica en cada compilación número de preguntas, extensión, límite de palabras de la parte 4, reparto de letras, identificadores únicos, textos repetidos, que las citas existan y que la propia clave obtenga la puntuación máxima.

@@ -1,0 +1,86 @@
+{
+  "id": "rue2-011",
+  "part": "rue2",
+  "level": "exigente",
+  "title": "One more for the shelf",
+  "topic": "Aficiones",
+  "text": [
+    "My uncle owns four hundred and twelve egg cups, and he would be the {{0}} to admit that he does not like eggs. {{1}} started as a joke birthday present in 1983 has since taken over two bedrooms and a landing, and there is {{2}} telling where it will end.",
+    "Owning a great many things does not {{3}} itself make anyone a collector. There has to be a rule, {{4}} arbitrary it may seem to outsiders: blue glass, say, or stamps with ships on them. The rule turns shopping into a hunt. It also explains why the last piece can be such a disappointment. Only when a set is almost complete {{5}} some collectors realise that they would prefer it not to be.",
+    "According to one theory, collecting is all about control; according to another, we want to leave something of ourselves behind. My uncle will have {{6}} of it. What he enjoys is the search, he says, and whether he actually comes home with an egg cup is {{7}} here nor there. I found this hard to believe until, at a market in Devon, I came across a teapot in the shape of a cabbage. I now own eleven. {{8}} that I am counting."
+  ],
+  "example": "first",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "what"
+      ],
+      "why": "«What started as a joke» es lo que empezó como una broma. Toda la oración es el sujeto de «has taken over».",
+      "others": "«It» dejaría dos verbos conjugados sin unir. «That» y «which» necesitarían un antecedente.",
+      "grammar": "relatives"
+    },
+    {
+      "n": 2,
+      "answers": [
+        "no"
+      ],
+      "why": "«There is no telling + pregunta indirecta» significa que no hay forma de saber algo: a saber cómo acabará la cosa.",
+      "others": "«Not» no funciona, porque aquí «telling» se comporta como un sustantivo. «Any» necesitaría un verbo en negativa."
+    },
+    {
+      "n": 3,
+      "answers": [
+        "in",
+        "by",
+        "of"
+      ],
+      "why": "«In itself», «by itself» y «of itself» significan aquí por sí solo: tener muchas cosas no basta para ser coleccionista.",
+      "others": "«For itself» querría decir para sí mismo y «to itself», a sí mismo. Ninguna de las dos se refiere a que algo baste o no.",
+      "grammar": "prepositions"
+    },
+    {
+      "n": 4,
+      "answers": [
+        "however"
+      ],
+      "why": "«However + adjetivo + sujeto + verbo» significa por muy … que: por arbitraria que parezca la regla desde fuera.",
+      "others": "«Although» no puede ir seguido de «arbitrary it may seem», y «as» o «though» irían detrás del adjetivo: «arbitrary though it may seem». «Whatever» acompaña a sustantivos.",
+      "grammar": "linkers"
+    },
+    {
+      "n": 5,
+      "answers": [
+        "do",
+        "will"
+      ],
+      "why": "«Only when…» al principio obliga a invertir, pero en la oración principal, no en la de «when»: «do some collectors realise». «Will», para hablar de lo que suele pasar, también es correcto.",
+      "others": "«Then» o «that» no aportan el auxiliar que exige la inversión. «Did» chocaría con «is almost complete», en presente. «Can» y «may» también se invierten, pero cambian el sentido: dirían que solo entonces son capaces de darse cuenta, o que se les permite.",
+      "grammar": "inversion"
+    },
+    {
+      "n": 6,
+      "answers": [
+        "none"
+      ],
+      "why": "«Will have none of it» significa que no quiere ni oír hablar de ello. El tío rechaza las teorías y da su propia explicación.",
+      "others": "«Nothing» se parece, pero la expresión fija lleva «none». «Some» o «all» dirían que acepta las teorías, y lo que sigue muestra que no."
+    },
+    {
+      "n": 7,
+      "answers": [
+        "neither"
+      ],
+      "why": "«Neither here nor there» significa que algo no viene al caso, que da lo mismo. Lo que le gusta es buscar, no encontrar.",
+      "others": "«Not» y «either» no se combinan con «nor» en esta expresión."
+    },
+    {
+      "n": 8,
+      "answers": [
+        "not"
+      ],
+      "why": "«Not that…» significa no es que. Niega con ironía lo que se podría pensar: dice que no lleva la cuenta justo después de darnos el número exacto.",
+      "others": "«Now that» (ahora que) dejaría la frase colgada, sin oración principal, y «given that» también."
+    }
+  ]
+}

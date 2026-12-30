@@ -1,0 +1,175 @@
+{
+  "id": "rue4-011",
+  "part": "rue4",
+  "level": "exigente",
+  "title": "Transformaciones 11",
+  "topic": "Gramática y léxico",
+  "questions": [
+    {
+      "n": 1,
+      "lead": "Nobody can predict his reaction to the news.",
+      "key": "TELLING",
+      "before": "There's",
+      "after": "react to the news.",
+      "sets": [
+        {
+          "first": [
+            "no telling"
+          ],
+          "second": [
+            "how he will",
+            "how he might",
+            "how he may",
+            "how he could",
+            "the way he will",
+            "how he would"
+          ]
+        }
+      ],
+      "why": "«There's no telling» seguido de una interrogativa indirecta significa que es imposible saberlo. El nombre «reaction» se convierte en una oración con su sujeto: «how he will react», con el orden normal.",
+      "others": "«How will he» hace una inversión de pregunta directa que aquí sobra. «No telling his» deja «react» sin sujeto. «Not telling» no forma la expresión. «No way of telling how he will» es correcto y muy usado, pero son siete palabras."
+    },
+    {
+      "n": 2,
+      "lead": "There would be an outcry if this news became public.",
+      "key": "OUT",
+      "before": "Were",
+      "after": ", there would be an outcry.",
+      "sets": [
+        {
+          "first": [
+            "this news to",
+            "the news to"
+          ],
+          "second": [
+            "get out",
+            "come out",
+            "leak out",
+            "ever get out",
+            "ever come out"
+          ]
+        },
+        {
+          "first": [
+            "this news ever to",
+            "the news ever to"
+          ],
+          "second": [
+            "get out",
+            "come out",
+            "leak out"
+          ]
+        }
+      ],
+      "why": "En las hipótesis puedes quitar «if» y empezar por «were»: «were + sujeto + to + infinitivo». «Get out» o «come out», dicho de una noticia, es filtrarse o hacerse pública.",
+      "others": "«Were this news got out» deja fuera el «to» obligatorio. «Were to this news get out» rompe el orden: el sujeto va justo detrás de «were». «Find out» es averiguar y su sujeto es una persona. «Break out» se dice de guerras, incendios o epidemias.",
+      "grammar": "conditionals"
+    },
+    {
+      "n": 3,
+      "lead": "Everyone assumed that she would accept the post.",
+      "key": "GRANTED",
+      "before": "It",
+      "after": "she would accept the post.",
+      "sets": [
+        {
+          "first": [
+            "was taken",
+            "was generally taken",
+            "was widely taken",
+            "was universally taken"
+          ],
+          "second": [
+            "for granted that",
+            "for granted"
+          ]
+        }
+      ],
+      "why": "«Take it for granted that…» es dar algo por hecho. Aquí el sujeto es un «it» que anticipa toda la oración siguiente, de modo que el verbo va en pasiva: «it was taken for granted that».",
+      "others": "«It took for granted» usa la activa y deja a «it» como quien supone. «Was granted that» tiene otro sentido: conceder un permiso o admitir algo. «Given for granted» calca «dar por hecho»: el verbo inglés es «take». «Was taken for granted by everyone that» recoge a «everyone», pero suma siete palabras.",
+      "grammar": "passive"
+    },
+    {
+      "n": 4,
+      "lead": "He is better described as a businessman than as an artist.",
+      "key": "MORE",
+      "before": "He is",
+      "after": "an artist.",
+      "sets": [
+        {
+          "first": [
+            "more of a",
+            "more a",
+            "more like a"
+          ],
+          "second": [
+            "businessman than",
+            "businessman than he is"
+          ]
+        },
+        {
+          "first": [
+            "a businessman"
+          ],
+          "second": [
+            "more than"
+          ]
+        }
+      ],
+      "why": "«More of a + nombre + than» compara en qué medida alguien es una cosa u otra: tiene más de empresario que de artista. Así se construye la comparación con nombres contables en singular.",
+      "others": "«More businessman than» se queda sin artículo y no casa con «an artist». «A more businessman than» trata el nombre como si fuera un adjetivo. «More of a businessman as» mezcla dos comparaciones. «Much more of a» exagera una diferencia que la primera frase no mide.",
+      "grammar": "comparatives"
+    },
+    {
+      "n": 5,
+      "lead": "I really wish I had seen her face when she opened the letter.",
+      "key": "GIVEN",
+      "before": "I would",
+      "after": "her face when she opened the letter.",
+      "sets": [
+        {
+          "first": [
+            "have given anything",
+            "have given almost anything",
+            "have given a lot",
+            "have given the world",
+            "have given a fortune",
+            "have given everything",
+            "have given much",
+            "have given the earth"
+          ],
+          "second": [
+            "to see",
+            "to have seen"
+          ]
+        }
+      ],
+      "why": "«I would have given anything to…» es una forma hiperbólica de decir cuánto lamentas no haber hecho algo: habría dado lo que fuera por verlo. «Would have» marca que no pudo ser.",
+      "others": "«Have given anything for seeing» calca «por ver»: el inglés usa el infinitivo. «Give anything to see» habla de un deseo actual y cambia la palabra dada. «Have given nothing» dice lo contrario. «Have given a lot to have seen» es correcto, pero tiene siete palabras.",
+      "grammar": "wish"
+    },
+    {
+      "n": 6,
+      "lead": "The service at the hotel was far from satisfactory.",
+      "key": "DESIRED",
+      "before": "The service at the hotel",
+      "after": ".",
+      "sets": [
+        {
+          "first": [
+            "left a lot",
+            "left much",
+            "left plenty",
+            "left lots"
+          ],
+          "second": [
+            "to be desired"
+          ]
+        }
+      ],
+      "why": "«Leave a lot to be desired» es dejar mucho que desear. El español usa «desear» en activa, pero el inglés exige el infinitivo pasivo: «to be desired».",
+      "others": "«Left a lot to desire» es el calco que más se escapa, y además no contiene la palabra dada. «Left something to be desired» es más suave que «far from satisfactory». «Left little to be desired» sería un elogio. «Left a great deal to be desired» vale por sentido, pero suma siete palabras.",
+      "grammar": "passive"
+    }
+  ]
+}

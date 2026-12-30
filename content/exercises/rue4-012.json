@@ -1,0 +1,164 @@
+{
+  "id": "rue4-012",
+  "part": "rue4",
+  "level": "examen",
+  "title": "Transformaciones 12",
+  "topic": "Gramática y léxico",
+  "questions": [
+    {
+      "n": 1,
+      "lead": "I'm sure he needed a lot of courage to admit his mistake.",
+      "key": "TAKEN",
+      "before": "It",
+      "after": "courage for him to admit his mistake.",
+      "sets": [
+        {
+          "first": [
+            "must have taken",
+            "must surely have taken"
+          ],
+          "second": [
+            "a lot of",
+            "lots of",
+            "plenty of",
+            "great",
+            "considerable",
+            "enormous",
+            "much",
+            "immense",
+            "tremendous"
+          ]
+        }
+      ],
+      "why": "«I'm sure» sobre algo pasado se convierte en «must have + participio». «It takes courage to…» es la forma de decir que algo exige valor, con «it» como sujeto.",
+      "others": "«Must take» situaría la deducción en el presente. «Should have taken» habla de lo que habría sido lógico, no de una certeza. Con «him» en medio («must have taken him a lot of») pasas de seis palabras y repites el «for him» que ya está.",
+      "grammar": "modals"
+    },
+    {
+      "n": 2,
+      "lead": "Julia was offended because we hadn't invited her.",
+      "key": "OFFENCE",
+      "before": "Julia",
+      "after": "invited.",
+      "sets": [
+        {
+          "first": [
+            "took offence"
+          ],
+          "second": [
+            "at not being",
+            "at not having been",
+            "over not being",
+            "because she was not",
+            "because she wasn't",
+            "as she was not",
+            "when she was not",
+            "that she was not",
+            "since she was not"
+          ]
+        }
+      ],
+      "why": "«Take offence at something» es ofenderse por algo. Tras «at» va una forma en «-ing» y, como a ella no la invitaron, en pasiva y en negativo: «at not being invited».",
+      "others": "«At not inviting» diría que fue ella quien no invitó a alguien. «By not being» arrastra la preposición de «offended»; el nombre lleva «at». «For not being» calca «por no haber sido». «Because she had not been» es correcto, pero la respuesta tendría siete palabras.",
+      "grammar": "passive"
+    },
+    {
+      "n": 3,
+      "lead": "The violence of the storm was such that whole trees were uprooted.",
+      "key": "VIOLENT",
+      "before": "So",
+      "after": "whole trees were uprooted.",
+      "sets": [
+        {
+          "first": [
+            "violent was"
+          ],
+          "second": [
+            "the storm that"
+          ]
+        },
+        {
+          "first": [
+            "violent a storm"
+          ],
+          "second": [
+            "was it that"
+          ]
+        }
+      ],
+      "why": "Cuando «so + adjetivo» abre la frase, el verbo va delante del sujeto: «so violent was the storm that». El nombre «violence» pasa a ser el adjetivo «violent».",
+      "others": "«So violent the storm was that» no hace la inversión. «So violent was the storm as» confunde esta estructura con una comparación. «That» se omite a veces al hablar, pero en una frase tan formal como esta lo esperable es ponerlo.",
+      "grammar": "inversion"
+    },
+    {
+      "n": 4,
+      "lead": "This is the first time that anyone has broken into our house.",
+      "key": "BROKEN",
+      "before": "Our house",
+      "after": "before.",
+      "sets": [
+        {
+          "first": [
+            "has never been",
+            "has not been",
+            "has not ever been",
+            "has never got"
+          ],
+          "second": [
+            "broken into"
+          ]
+        }
+      ],
+      "why": "Si es la primera vez que ocurre, no había ocurrido nunca antes: «has never been… before», en present perfect. «Break into» es entrar a robar, y en pasiva conserva «into».",
+      "others": "«Has never been broken» sin «into» diría que la casa no se ha roto. «Had never been broken into» necesitaría un pasado, y la primera frase dice «this is». «Never was broken into» pierde la conexión con el presente.",
+      "grammar": "tenses"
+    },
+    {
+      "n": 5,
+      "lead": "So far nobody has been able to explain the sudden loss of power.",
+      "key": "EXPLANATION",
+      "before": "So far nobody has come",
+      "after": "the sudden loss of power.",
+      "sets": [
+        {
+          "first": [
+            "up with"
+          ],
+          "second": [
+            "an explanation for",
+            "any explanation for",
+            "the explanation for",
+            "an explanation of",
+            "any explanation of"
+          ]
+        }
+      ],
+      "why": "«Come up with» es dar con una idea, una respuesta o una solución. El verbo «explain» se convierte en el nombre «explanation», que pide «for», y a veces «of», delante de lo que se explica.",
+      "others": "«Come up an explanation» se deja el «with». «Explanation to» y «explanation about» no son las preposiciones habituales. «Up with no explanation» niega dos veces, porque «nobody» ya es negativo. Un adjetivo como «convincing» añadiría una idea que no estaba.",
+      "grammar": "word-formation"
+    },
+    {
+      "n": 6,
+      "lead": "I regret letting the bad reviews discourage me.",
+      "key": "PUT",
+      "before": "I wish I",
+      "after": "by the bad reviews.",
+      "sets": [
+        {
+          "first": [
+            "had not been",
+            "had never been",
+            "had not got",
+            "had not felt"
+          ],
+          "second": [
+            "put off"
+          ]
+        }
+      ],
+      "why": "Lamentas algo del pasado, así que tras «wish» va el past perfect. «By the bad reviews» indica quién te desanimó y pide la pasiva. «Put somebody off» es quitarle las ganas.",
+      "others": "«Wasn't put off» se referiría al presente. «Hadn't put off» en activa significa que no lo hubieras aplazado: el mismo phrasal verb con otro sentido. «Had not let myself be put off» es correcto, pero son siete palabras.",
+      "grammar": "wish"
+    }
+  ]
+}

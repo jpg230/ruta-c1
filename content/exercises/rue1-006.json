@@ -1,0 +1,40 @@
+{
+  "id": "rue1-006", "part": "rue1", "level": "exigente",
+  "title": "In praise of glue", "topic": "Consumo y artesanía",
+  "text": [
+    "Anyone who has tried to give away a mahogany wardrobe will know how far old brown furniture has {{0}} out of favour. Pieces that our great-grandparents saved for years to buy now {{1}} less at auction than a flat-pack bookcase costs in the shop. On the {{2}} of it, restoring them ought to be the obvious choice, since nothing has to be felled, shipped or wrapped in plastic. The {{3}} point is money. It can take thirty hours to strip, mend and polish a chest of drawers, and people who settle a plumber's bill without a murmur tend to {{4}} at paying a restorer by the hour.",
+    "Nor is every restorer a {{5}} to the trade. Too much enthusiasm with the sandpaper can {{6}} a chair of the very marks that made it worth keeping. I would not pretend, either, that everything old deserves a second life, and I {{7}} the line at woodworm.",
+    "Even so, my own money goes on glue. {{8}} its scratches and a leg that has never been quite straight, my grandmother's kitchen table has survived four house moves and three small children. The bookcase I bought to stand beside it did not survive the first."
+  ],
+  "example": { "options": ["dropped", "turned", "fallen", "run"], "answer": "C" },
+  "questions": [
+    { "n": 1, "options": ["fetch", "charge", "value", "price"], "answer": "A",
+      "why": "«Fetch» se dice de un objeto que alcanza cierto precio al venderse: «it fetched £200 at auction».",
+      "others": { "B": "Quien cobra es una persona o una empresa: «the shop charges £200». Un mueble no «charges».", "C": "El mueble no valora nada: se diría «it is valued at £200».", "D": "«Price» es poner precio y también exige la pasiva: «it is priced at £200»." } },
+    { "n": 2, "options": ["look", "sight", "face", "view"], "answer": "C",
+      "why": "«On the face of it» significa a primera vista, en apariencia. Anuncia que la realidad resulta menos sencilla, como se ve en la frase siguiente.",
+      "others": { "A": "La expresión es «by the look of it» (por lo que parece), con «by».", "B": "Se dice «at first sight», con otra preposición y sin «of it».", "D": "«In view of» significa en vista de y necesita un complemento: «in view of the cost»." },
+      "grammar": "prepositions" },
+    { "n": 3, "options": ["selling", "sticking", "turning", "boiling"], "answer": "B",
+      "why": "«A sticking point» es el escollo, el punto en el que algo se atasca. Restaurar parecía lo lógico, pero el dinero lo impide.",
+      "others": { "A": "«Selling point» es el argumento de venta, la ventaja que atrae al comprador. Tienta porque se habla de subastas y tiendas, pero aquí el dinero es el inconveniente.", "C": "«Turning point» es un momento decisivo que cambia el rumbo. Aquí el dinero no cambia nada, sino que frena.", "D": "«Boiling point» es el punto de ebullición o el momento en que estalla la ira." } },
+    { "n": 4, "options": ["resent", "refrain", "object", "baulk"], "answer": "D",
+      "why": "«Baulk at» significa resistirse a algo, echarse atrás ante ello. Es el único que rige «at» (en inglés americano se escribe «balk»).",
+      "others": { "A": "«Resent» encaja por el sentido (llevar mal algo), pero es transitivo y no lleva preposición: «resent paying».", "B": "«Refrain» lleva «from» y significa abstenerse: «refrain from paying».", "C": "«Object» encaja por el sentido, pero lleva «to»: «object to paying»." },
+      "grammar": "prepositions" },
+    { "n": 5, "options": ["merit", "virtue", "credit", "pride"], "answer": "C",
+      "why": "«Be a credit to» significa ser un orgullo para, dejar en buen lugar a. Con «nor» se dice que algunos restauradores no honran su oficio.",
+      "others": { "A": "«Merit» es el mérito que tiene algo. No se es «a merit to» nadie.", "B": "«Virtue» es una cualidad o ventaja: «the virtue of old furniture is…». No se construye con «be … to».", "D": "Es la traducción literal de «ser un orgullo para». En inglés se diría «the pride of the trade», con «the» y «of»." } },
+    { "n": 6, "options": ["rob", "steal", "remove", "erase"], "answer": "A",
+      "why": "«Rob something of something» significa privarlo de algo. El objeto directo es el mueble, y lo que pierde va detrás de «of».",
+      "others": { "B": "Con «steal» el objeto es lo robado: «steal the marks from the chair».", "C": "Funciona igual que «steal»: «remove the marks from the chair».", "D": "También toma como objeto lo que desaparece: «erase the marks»." },
+      "grammar": "prepositions" },
+    { "n": 7, "options": ["trace", "draw", "cross", "put"], "answer": "B",
+      "why": "«Draw the line at» significa poner el límite en algo: no está dispuesto a restaurar un mueble con carcoma.",
+      "others": { "A": "Es el calco de «trazar la línea». «Trace» es calcar un dibujo o seguir el rastro de algo.", "C": "«Cross the line» significa pasarse de la raya, casi lo contrario.", "D": "Tienta por «poner el límite», pero «put» no se combina así con «the line»." } },
+    { "n": 8, "options": ["Nonetheless", "Regardless", "Notwithstanding", "Albeit"], "answer": "C",
+      "why": "«Notwithstanding» significa a pesar de y funciona como preposición, así que puede ir delante de «its scratches».",
+      "others": { "A": "Expresa la misma idea, pero es un adverbio: une dos oraciones y no puede llevar detrás un sustantivo.", "B": "Necesitaría «of»: «regardless of its scratches».", "D": "Es una conjunción que añade un matiz a lo anterior: «a sturdy table, albeit a scratched one». No introduce así un sustantivo al principio." },
+      "grammar": "linkers" }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "id": "rue7-008",
+  "part": "rue7",
+  "level": "exigente",
+  "title": "Ten to four",
+  "topic": "Comunidad e historia local",
+  "intro": "You are going to read an article about a town clock. Six paragraphs have been removed.",
+  "text": [
+    "For thirty-one years it was ten to four in Stainbeck. The clock on the Market Hall had stopped in 1988, and such was the town's reputation for doing nothing in haste that people elsewhere made a joke of it. The inhabitants had an explanation of their own, which was that the council was still waiting for an estimate.",
+    1,
+    "It says something about the place that this was never quite admitted. Whenever the matter came up, it was referred to another committee, and in the meantime an entire generation learnt to tell the time from the chemist's window. Children were told to be home by four, 'and not that four'.",
+    2,
+    "Hazel had been the town clerk for exactly nine days. She was new to the area, and nobody had thought to warn her that there were subjects one did not raise. By the end of the week she had hired a van, and by the end of the month the crates were on display in the library, beside a box for suggestions as to what to do with them.",
+    3,
+    "It would be easy to make fun of this, and the regional press did so. Hazel, to her credit, did not. She noticed that the people who spoke most warmly of the stopped clock were seldom the oldest, who could remember it going. They were in their early thirties, and had grown up, fallen in love and been kept waiting underneath it.",
+    4,
+    "The answers filled two pages, and were stranger than she had anticipated. A postman was going to miss being able to promise things for ten to four. A widow would miss the hour itself, for reasons that she preferred not to go into. Then a man at the back said that what he had been missing, since 1988, was the bell, and the room went quiet.",
+    5,
+    "It was this ignorance, oddly enough, that settled things. The two sides, who had agreed on nothing since the crates arrived, found that neither of them could bear the thought of it. A motion was put together on the spot: the mechanism would go back, and the hours would be struck.",
+    6,
+    "They did. It was fitted, dents and all, against the advice of two engineers, and at noon on the first Saturday in October some four hundred people stood in the square to hear a noise that the visitor beside me took for a dropped saucepan. Several of them were in tears. The clock, I should add, loses four minutes a week. No one has suggested doing anything about it."
+  ],
+  "options": [
+    {
+      "id": "A",
+      "body": "She had expected, at most, an argument about money. What she got was a campaign to leave everything as it was. A clock that was right twice a day, its supporters maintained, had done the town no harm, and had even given it a certain distinction; there were mugs with those hands on them, and a café by the name of Ten to Four."
+    },
+    {
+      "id": "B",
+      "body": "One difficulty remained, and it was the clockmaker's daughter who drew attention to it. Her father had been a thorough man, and among the worn parts that he had replaced was the hammer. The bell would now ring as clear as glass. The old hammer was still in the last crate, she said, if by any chance they wanted it."
+    },
+    {
+      "id": "C",
+      "body": "The truth was more embarrassing. An estimate had been obtained within the month, accepted and paid, and the mechanism had been lowered through a trapdoor and driven away to be repaired. It was simply that nobody could afterwards remember who had taken it. The paperwork had been put for safety in a basement, and the basement had flooded."
+    },
+    {
+      "id": "D",
+      "body": "In all the talk of hands and dials, it had not occurred to anyone else that the clock used to strike. Those over fifty began, hesitantly, to describe it: a flat, dented sort of note, which reached as far as the allotments and arrived, according to one of them, like a cough before bad news. The younger people present looked at each other blankly."
+    },
+    {
+      "id": "E",
+      "body": "Money, as it turned out, was the least of her worries. The clockmaker's daughter would not accept a penny for three decades of storage, and asked only to be there when the hands moved again. An appeal soon raised twice the cost of putting the mechanism back, much of it from people who had been against the whole idea."
+    },
+    {
+      "id": "F",
+      "body": "There the matter might have rested but for a funeral. Clearing out the workshop of a clockmaker sixty miles away, his daughter came across half a ton of iron and brass in labelled crates, and a notebook in which, under 'Stainbeck', he had written: 'Ready. Telephoned twice. No reply.' She tried a third time, and was put through to Hazel Dunne."
+    },
+    {
+      "id": "G",
+      "body": "What she was offering them, she realised, was less a gift than a kind of theft. No engineer's report would have brought this to light, and it altered her whole approach. At the next public meeting she said nothing about the history of the mechanism, and asked instead what people would be sorry to lose."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "answer": "C",
+      "evidence": [
+        "the council was still waiting for an estimate",
+        "The truth was more embarrassing.",
+        "nobody could afterwards remember who had taken it",
+        "this was never quite admitted"
+      ],
+      "why": "«The truth» se opone a la explicación de los vecinos (que aún se esperaba el presupuesto). «This was never quite admitted» se refiere a algo vergonzoso: habían perdido el mecanismo y no sabían quién lo tenía.",
+      "others": "F tienta, porque «There the matter might have rested» parece cerrar bien la situación, pero una llamada de teléfono no es algo que el pueblo se negara a admitir, y Hazel quedaría presentada un párrafo antes de tiempo."
+    },
+    {
+      "n": 2,
+      "answer": "F",
+      "grammar": "conditionals",
+      "evidence": [
+        "it was referred to another committee",
+        "There the matter might have rested but for a funeral.",
+        "was put through to Hazel Dunne",
+        "Hazel had been the town clerk for exactly nine days."
+      ],
+      "why": "«There the matter might have rested but for…» (ahí habría quedado la cosa de no ser por…) sigue a los años de aplazamientos. La llamada llega a Hazel Dunne, a quien se presenta en el párrafo siguiente, y «the crates» son las cajas del relojero.",
+      "others": "Ningún otro párrafo presenta a Hazel ni las cajas. A y E empiezan hablando de «she» y «her» sin que haya aparecido todavía ninguna mujer."
+    },
+    {
+      "n": 3,
+      "answer": "A",
+      "grammar": "ellipsis",
+      "evidence": [
+        "a box for suggestions as to what to do with them",
+        "What she got was a campaign to leave everything as it was.",
+        "It would be easy to make fun of this"
+      ],
+      "why": "Hazel pide sugerencias esperando una discusión sobre dinero, y se encuentra con una campaña para no tocar nada. «This», lo que se presta a la burla, es esa defensa de un reloj parado.",
+      "others": "E tienta porque también habla de dinero y de Hazel, pero no hay nada de lo que reírse en una colecta generosa, y da por conocida la oposición («people who had been against the whole idea») antes de contarla."
+    },
+    {
+      "n": 4,
+      "answer": "G",
+      "grammar": "ellipsis",
+      "evidence": [
+        "had grown up, fallen in love and been kept waiting underneath it",
+        "What she was offering them, she realised, was less a gift than a kind of theft.",
+        "asked instead what people would be sorry to lose",
+        "The answers filled two pages"
+      ],
+      "why": "«Them» son los treintañeros encariñados con el reloj parado: devolverles la hora era quitarles algo. «The answers» responden a lo que Hazel pregunta en la reunión, qué sentirían perder.",
+      "others": "A también empieza por lo que Hazel esperaba, pero la campaña ya se ha comentado («make fun of this») y no hay en ella ninguna pregunta a la que contestar. E tampoco contiene ninguna."
+    },
+    {
+      "n": 5,
+      "answer": "D",
+      "grammar": "ellipsis",
+      "evidence": [
+        "what he had been missing, since 1988, was the bell",
+        "it had not occurred to anyone else that the clock used to strike",
+        "The younger people present looked at each other blankly.",
+        "It was this ignorance, oddly enough, that settled things."
+      ],
+      "why": "«Anyone else» excluye al hombre del fondo, el único que se había acordado de la campana. «This ignorance» es la de los jóvenes, que se miran sin saber de qué se les habla.",
+      "others": "B también trata de la campana, pero presenta la última dificultad cuando aún no se ha decidido nada, y en él nadie muestra ignorancia. E adelanta la colecta a una reunión que todavía no ha terminado."
+    },
+    {
+      "n": 6,
+      "answer": "B",
+      "grammar": "ellipsis",
+      "evidence": [
+        "the hours would be struck",
+        "One difficulty remained",
+        "if by any chance they wanted it",
+        "They did. It was fitted, dents and all"
+      ],
+      "why": "Tomada la decisión, queda un problema: con el martillo nuevo, la campana ya no sonaría como la recordaban. «They did» contesta a «if by any chance they wanted it», e «It» es el martillo viejo, con sus abolladuras («dents and all»).",
+      "others": "E parece el desenlace natural, con el dinero ya reunido, pero «They did» no tendría verbo al que responder, y no se entendería qué pieza abollada se monta en contra de los ingenieros."
+    }
+  ],
+  "spare": "Sobra el párrafo E. Tienta en el hueco 3, donde se espera una discusión sobre qué hacer con las cajas, y en el 6, una vez aprobada la propuesta. Pero en el 3 menciona a unos opositores que aún no han aparecido y no da motivo de burla, y en el 6 deja sin explicación «They did» y «dents and all»."
+}

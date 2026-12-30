@@ -1,0 +1,187 @@
+{
+  "id": "rue4-003",
+  "part": "rue4",
+  "level": "examen",
+  "title": "Transformaciones 3",
+  "topic": "Gramática y léxico",
+  "questions": [
+    {
+      "n": 1,
+      "lead": "The deal collapsed because the two companies could not agree on a price.",
+      "key": "THROUGH",
+      "before": "If the two companies had been able to agree on a price, the deal",
+      "after": ".",
+      "sets": [
+        {
+          "first": [
+            "would not have",
+            "would never have"
+          ],
+          "second": [
+            "fallen through"
+          ]
+        },
+        {
+          "first": [
+            "would have"
+          ],
+          "second": [
+            "gone through"
+          ]
+        }
+      ],
+      "why": "Hablas de algo que ya no tiene remedio, así que toca el tercer condicional: «would not have» más participio. «Fall through» es fracasar o quedarse en nada, dicho de un trato o un plan. También puedes darle la vuelta con «would have gone through» (habría salido adelante).",
+      "others": "«Would not fall through» describe un caso presente o futuro, y el trato ya se rompió. «Might not have fallen through» añade una duda que la primera frase no tiene. No mezcles las dos soluciones: «would not have gone through» dice justo lo contrario.",
+      "grammar": "conditionals"
+    },
+    {
+      "n": 2,
+      "lead": "A local firm is going to demolish our garage next week.",
+      "key": "PULLED",
+      "before": "We",
+      "after": "by a local firm next week.",
+      "sets": [
+        {
+          "first": [
+            "are having",
+            "are getting",
+            "will have",
+            "will get"
+          ],
+          "second": [
+            "our garage pulled down",
+            "the garage pulled down"
+          ]
+        }
+      ],
+      "why": "Como el trabajo lo hace otro por encargo vuestro, se usa la causativa: «have + objeto + participio». «Pull down» es derribar, igual que «demolish». El presente continuo expresa un plan ya cerrado.",
+      "others": "«Are pulling down our garage» significaría que la derribáis vosotros, y no encaja con «by a local firm». «Are going to have our garage pulled down» es correcto, pero se va a ocho palabras; «will be having» también se pasa.",
+      "grammar": "passive"
+    },
+    {
+      "n": 3,
+      "lead": "People think that the chairman resigned because of ill health.",
+      "key": "DOWN",
+      "before": "The chairman",
+      "after": "because of ill health.",
+      "sets": [
+        {
+          "first": [
+            "is thought",
+            "is believed",
+            "is assumed",
+            "is presumed",
+            "is supposed",
+            "is considered",
+            "is reckoned"
+          ],
+          "second": [
+            "to have stepped down",
+            "to have stood down"
+          ]
+        }
+      ],
+      "why": "La opinión es de ahora («is thought») y la dimisión es anterior, por eso el infinitivo va en perfecto: «to have stepped down». «Step down», o «stand down», es dejar un cargo.",
+      "others": "«Is thought to step down» no sitúa la dimisión en el pasado, y «was thought» pasaría la opinión al pasado, cuando la gente lo piensa ahora. «Is said» o «is reported» recogen lo que la gente dice, no lo que cree. Con «widely thought» la frase es buena, pero suma siete palabras.",
+      "grammar": "passive"
+    },
+    {
+      "n": 4,
+      "lead": "I regret not paying more attention to my teachers.",
+      "key": "NOTICE",
+      "before": "I wish",
+      "after": "my teachers.",
+      "sets": [
+        {
+          "first": [
+            "I had taken",
+            "I'd taken"
+          ],
+          "second": [
+            "more notice of",
+            "greater notice of"
+          ]
+        }
+      ],
+      "why": "«Wish» con past perfect expresa que lamentas algo del pasado. La colocación es «take notice of somebody»: hacer caso a alguien. «Pay attention» cambia de verbo y también de preposición.",
+      "others": "«I took more notice of» se referiría al presente. «Pay notice» no existe, y «notice» pide «of», no «to». Sin «more» se pierde la comparación. Si añades «that» («that I had taken more notice of») te salen siete palabras.",
+      "grammar": "wish"
+    },
+    {
+      "n": 5,
+      "lead": "You must never let children use the pool without an adult.",
+      "key": "CIRCUMSTANCES",
+      "before": "Under",
+      "after": "to use the pool without an adult.",
+      "sets": [
+        {
+          "first": [
+            "no circumstances"
+          ],
+          "second": [
+            "should children be allowed",
+            "must children be allowed",
+            "can children be allowed",
+            "may children be allowed",
+            "will children be allowed",
+            "should children be permitted",
+            "must children be permitted",
+            "can children be permitted",
+            "may children be permitted",
+            "will children be permitted",
+            "are children allowed",
+            "are children permitted",
+            "should you allow children",
+            "must you allow children",
+            "can you allow children",
+            "should you permit children",
+            "must you permit children",
+            "allow children",
+            "permit children",
+            "should anyone allow children",
+            "must anyone allow children",
+            "can you permit children",
+            "may you allow children"
+          ]
+        }
+      ],
+      "why": "«Under no circumstances» (bajo ningún concepto) ya es negativo y, al abrir la frase, obliga a invertir: «should children be allowed». Además, «let» no se usa en esta pasiva, así que hay que pasar a «be allowed to».",
+      "others": "«Under no circumstances children should be allowed» falla por la falta de inversión. Con «shouldn't» habría doble negación. «Should children be let to use» no es posible: «let» no lleva «to». «Are children to be allowed» es correcto, pero alarga la respuesta a siete palabras.",
+      "grammar": "inversion"
+    },
+    {
+      "n": 6,
+      "lead": "I couldn't tell you how many times I've asked him to turn his music down.",
+      "key": "COUNT",
+      "before": "I've",
+      "after": "times I've asked him to turn his music down.",
+      "sets": [
+        {
+          "first": [
+            "lost count",
+            "lost all count"
+          ],
+          "second": [
+            "of how many",
+            "of the number of",
+            "of the",
+            "of all the",
+            "of the many"
+          ]
+        },
+        {
+          "first": [
+            "not kept",
+            "never kept"
+          ],
+          "second": [
+            "count of how many",
+            "count of the"
+          ]
+        }
+      ],
+      "why": "«Lose count of something» es perder la cuenta. Tras la preposición «of» puede ir una interrogativa indirecta, «how many times», o un nombre, «the number of times».",
+      "others": "En «lost the count of» sobra el artículo: la expresión fija no lo lleva. Tampoco dejes fuera «of»: «lost count how many times» solo se oye en habla descuidada. Con «lose track» dirías lo mismo, pero te faltaría la palabra dada."
+    }
+  ]
+}

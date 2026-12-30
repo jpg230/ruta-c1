@@ -112,6 +112,8 @@ a.entry:hover, button.entry:hover { background: var(--sunken); }
 .seg button[aria-pressed='true'], .seg button[aria-selected='true'] { background: var(--brand); color: var(--brand-ink); }
 .seg button:focus-visible { outline-offset: -4px; }
 .seg svg { width: 1.1rem; height: 1.1rem; }
+.seg.parts { display: flex; } .seg.parts button { flex: 1; min-width: 0; min-height: 52px; padding: 0 .15rem; flex-direction: column; justify-content: center; gap: 0; line-height: 1.25; }
+.seg.parts small { font-size: .72rem; font-weight: 500; }
 .field { width: 100%; min-height: 46px; padding: .55rem .75rem; border-radius: 9px; border: 1px solid var(--edge); background: var(--surface); }
 textarea.field { resize: vertical; line-height: 1.6; }
 label.lbl { display: grid; gap: .3rem; font-weight: 600; font-size: .92rem; }

@@ -1,0 +1,85 @@
+{
+  "id": "rue6-008",
+  "part": "rue6",
+  "level": "exigente",
+  "title": "The four-day week",
+  "topic": "Trabajo y economía",
+  "intro": "You are going to read four extracts in which economists discuss the four-day working week.",
+  "sections": [
+    {
+      "id": "A",
+      "body": "The most striking thing about the trials of a four-day week is how little the accountants noticed. Invoices went out, orders were met, and the meetings that were cancelled turned out to have no mourners. What was noticed, by anyone who cared to ask the staff, was the price: lunch at the keyboard, no time for the chat in the corridor that makes an office bearable, and a Friday spent recovering from the other four days. The thing could be better designed, and it should be designed for everyone. The claim that hospitals and buses could never take part does not survive a look at how they already operate, covering seven days with people who work five. But they will not do it unprompted, and nor will most firms. Shorter hours have seldom become general until a parliament insisted."
+    },
+    {
+      "id": "B",
+      "body": "An insurance office can do in four days what it used to do in five, for the simple reason that it was never really doing it in five. I have seen the figures from a dozen such firms and have no quarrel with them, nor with the reports of employees who sleep better and shout less at their children. My difficulty begins at the door of the care home. You cannot wash and feed a resident twenty per cent faster, and there is nobody to hire for the hours that would be lost. Some conclude that the whole matter is best left to negotiation, company by company. I draw the opposite lesson. Where the shorter week is feasible, it should be an entitlement, as paid holidays are, or it will go only to those whose employers are generous or whose skills are scarce."
+    },
+    {
+      "id": "C",
+      "body": "Much has been written about what people do with the extra day, and the answer, rather touchingly, is nothing remarkable: they see their parents, mend things, go to the dentist. They are visibly the better for it, and their desks do not seem to suffer, for the week's tasks get done with a briskness that five days never required. If I am less than evangelical, it is because I grew up above a shop. There are occupations in which being present is the service, and no amount of ingenuity will allow a shopkeeper or a night nurse to be present in less time. This is also what makes me nervous when politicians offer to write the four-day week into law. A statute needs a definition, and one that suited a software company would be nonsense three doors down. Those who can do it are finding their own way to it and need no minister to hold their hand."
+    },
+    {
+      "id": "D",
+      "body": "Firms that volunteer for experiments are not typical, and people who know they are being watched work harder. Allow for both, and the celebrated finding that nothing is lost begins to look fragile; in the companies I have followed beyond the second year, the backlog creeps up and temporary staff are quietly brought in to deal with it. I say so with some regret, because the gains to health are genuine and I would not wish to explain them away. Perhaps they are worth paying for. That is a judgement each employer can make with its own books open, and I would be sorry to see it made by legislators, who will not receive the bill. What I cannot accept is the excuse that certain trades are unsuited by nature. A factory, a ward and a supermarket all run on rotas, and a rota can be redrawn. It comes down to money, as it always did."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Which economist takes a different view from B on whether as much work is done in four days as in five?",
+      "answer": "D",
+      "evidence": [
+        "the celebrated finding that nothing is lost begins to look fragile",
+        "the backlog creeps up and temporary staff are quietly brought in to deal with it",
+        "An insurance office can do in four days what it used to do in five"
+      ],
+      "why": "B acepta las cifras: una aseguradora hace en cuatro días lo que hacía en cinco. D desconfía de ese resultado: pasado el segundo año, el trabajo atrasado («backlog») va creciendo y hay que contratar a temporales.",
+      "others": {
+        "A": "Coincide con B: los contables apenas notaron nada y los pedidos se cumplieron. El precio del que habla lo paga la plantilla, no la producción.",
+        "C": "Coincide con B: las tareas de la semana se terminan, con más brío que antes."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Which economist shares B's opinion on whether a shorter week could be introduced in every kind of work?",
+      "answer": "C",
+      "evidence": [
+        "There are occupations in which being present is the service",
+        "You cannot wash and feed a resident twenty per cent faster"
+      ],
+      "why": "B pone el límite en la residencia de mayores: allí no se puede trabajar más deprisa ni hay a quién contratar. C piensa lo mismo de otros oficios: si el servicio consiste en estar, ni el tendero ni la enfermera de noche pueden estar menos tiempo.",
+      "others": {
+        "A": "Lo cree posible en todas partes: hospitales y autobuses ya cubren siete días con gente que trabaja cinco.",
+        "D": "Lo cree posible en todas partes: una fábrica o una planta de hospital funcionan por turnos («rotas»), y los turnos se pueden rehacer. Su duda es el coste."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Which economist has a different view from the others on how a four-day week affects employees' wellbeing?",
+      "answer": "A",
+      "evidence": [
+        "lunch at the keyboard, no time for the chat in the corridor that makes an office bearable, and a Friday spent recovering from the other four days"
+      ],
+      "why": "A es el único que ve un coste para la plantilla: comen ante el teclado, desaparece la charla de pasillo y el viernes se va en reponerse.",
+      "others": {
+        "B": "Lo ve positivo: da por buenos los informes de empleados que duermen mejor y gritan menos a sus hijos.",
+        "C": "Lo ve positivo: se les nota mejor («visibly the better for it»).",
+        "D": "Lo ve positivo: aunque es crítico con la productividad, considera reales las mejoras de salud."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Which economist shares D's view on the part that governments should play in introducing a shorter week?",
+      "answer": "C",
+      "evidence": [
+        "Those who can do it are finding their own way to it and need no minister to hold their hand.",
+        "I would be sorry to see it made by legislators, who will not receive the bill"
+      ],
+      "why": "D quiere que decida cada empresa, con sus cuentas delante, y no el legislador. C también recela de una ley: ninguna definición serviría para todos, y quienes pueden hacerlo ya lo hacen sin ayuda de un ministro.",
+      "others": {
+        "A": "Defiende lo contrario: las jornadas más cortas rara vez se generalizan hasta que un parlamento las impone.",
+        "B": "Defiende lo contrario: donde sea viable, debe ser un derecho («an entitlement»), como las vacaciones pagadas. Cita la idea de negociar empresa por empresa, pero para rechazarla."
+      }
+    }
+  ]
+}

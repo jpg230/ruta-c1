@@ -1,0 +1,84 @@
+{
+  "id": "rue6-003",
+  "part": "rue6",
+  "level": "examen",
+  "title": "Closing city centres to cars",
+  "topic": "Ciudad y transporte",
+  "intro": "You are going to read four extracts in which urban planners discuss closing city centres to cars.",
+  "sections": [
+    {
+      "id": "A",
+      "body": "Shopkeepers are usually the loudest opponents of a car-free centre and, within a couple of years, its quietest converts. People who arrive on foot may carry less away with them, but they return more often, and the tills reflect it. My reservations concern the streets just outside the boundary. Drivers do not evaporate; they look for another route, and the families who live along it, seldom the wealthiest in the city, inherit the noise and the fumes. This is one reason why nobody should wake up to find bollards at the end of the road. Those affected deserve a proper say while the scheme is still on the drawing board. What need not hold matters up is the state of the buses. Operators put on extra services when the passengers are there, and the passengers appear when the car is no longer an option."
+    },
+    {
+      "id": "B",
+      "body": "Every city that contemplates such a scheme is warned that the traffic will simply move next door. I have spent fifteen years counting vehicles in the neighbourhoods concerned, and after the first untidy weeks the numbers settle at roughly what they were. Nor does the predicted ruin of local commerce materialise: empty premises on pedestrianised streets tend to find tenants quickly, which is hardly the mark of a dying centre. Since these fears fade once people have lived with the change, I would advise mayors to introduce it first and ask for opinions a year later. A survey carried out beforehand merely measures how alarmed everybody is. I am equally impatient with those who would delay until there is a tram on every corner. No council has ever found the money for a network that might be needed one day. Demand has to come first."
+    },
+    {
+      "id": "C",
+      "body": "The objection one hears most often, that closing the centre turns the surrounding districts into a car park, can safely be put to rest: where measurements have been taken, they show no lasting increase. I wish I could be as relaxed about the small trader. Cafés do well, certainly, but the ironmonger and the furniture shop lose the customer who needs a boot to put things in, and they rarely survive to see the benefits they were promised. Their owners should be among those whom the council listens to before it commits itself, instead of among those it commiserates with afterwards. And a council that is serious will start elsewhere, with the dull business of running buses late into the evening and at a price people can afford. Until an alternative exists, closing a road amounts to telling people to stay at home."
+    },
+    {
+      "id": "D",
+      "body": "Much of the enthusiasm for car-free centres comes from people who live in them. Ask instead on the ring road, where, in the two cities I know best, queues lengthened in the first month and have not shortened since. I mention this as a supporter of the idea, and one who has seen takings rise in almost every kind of shop inside the zone, butchers and bookshops included. But the sequence matters. A commuter from an outlying village cannot be expected to admire the new benches if the last bus home leaves at ten past six; the service must be running, and trusted, by the day the barriers go up. Residents, for their part, should have been heard long before that. I have watched a perfectly sensible plan abandoned because they first learned of it from the newspapers, and nobody there will dare to propose another for a decade."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Which planner has a different view from the others on how shops are affected when cars are excluded?",
+      "answer": "C",
+      "evidence": [
+        "the ironmonger and the furniture shop lose the customer who needs a boot to put things in, and they rarely survive to see the benefits they were promised"
+      ],
+      "why": "C es la única que ve un perjuicio: reconoce que a las cafeterías les va bien, pero las tiendas que venden cosas voluminosas pierden al cliente con maletero («boot») y casi nunca sobreviven.",
+      "others": {
+        "A": "Lo ve positivo: los comerciantes acaban convencidos, porque los peatones vuelven más a menudo y se nota en la caja («the tills reflect it»).",
+        "B": "Lo ve positivo: la ruina que se anunciaba no llega y los locales vacíos se alquilan enseguida.",
+        "D": "Lo ve positivo: ha visto subir la recaudación («takings») en casi todo tipo de tiendas."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Which planner shares D's opinion about what happens to traffic outside the car-free area?",
+      "answer": "A",
+      "evidence": [
+        "Drivers do not evaporate; they look for another route",
+        "queues lengthened in the first month and have not shortened since"
+      ],
+      "why": "D cuenta que en la circunvalación las colas crecieron y ahí siguen. A opina lo mismo: los conductores no se esfuman, buscan otra ruta y cargan de ruido y humo a los vecinos de alrededor.",
+      "others": {
+        "B": "Menciona el temor a que el tráfico se traslade, pero lo desmiente con sus recuentos: pasadas unas semanas, las cifras vuelven a ser las de antes.",
+        "C": "Da esa objeción por zanjada («can safely be put to rest»): las mediciones no muestran un aumento duradero."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Which planner takes a different view from C on when the public's opinion should be sought?",
+      "answer": "B",
+      "evidence": [
+        "I would advise mayors to introduce it first and ask for opinions a year later",
+        "whom the council listens to before it commits itself"
+      ],
+      "why": "C quiere que el ayuntamiento escuche a los afectados antes de comprometerse. B recomienda lo contrario: aplicar la medida y preguntar un año después, porque una encuesta previa solo mide el miedo.",
+      "others": {
+        "A": "Coincide con C: los afectados deben opinar mientras el plan está aún sobre la mesa de dibujo («still on the drawing board»).",
+        "D": "Coincide con C: hay que haber escuchado a los vecinos mucho antes de poner las barreras, y cita un plan que fracasó porque se enteraron por la prensa."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Which planner shares B's view on whether public transport needs to be improved in advance?",
+      "answer": "A",
+      "evidence": [
+        "What need not hold matters up is the state of the buses.",
+        "Demand has to come first."
+      ],
+      "why": "B se impacienta con quienes quieren esperar a tener tranvías: primero tiene que haber demanda. A razona igual: el estado de los autobuses no debe retrasar nada («hold matters up»), porque el servicio mejora cuando aparecen los pasajeros.",
+      "others": {
+        "C": "Opina lo contrario: un ayuntamiento serio empieza por los autobuses, y sin alternativa cerrar una calle es decirle a la gente que se quede en casa.",
+        "D": "Opina lo contrario: el servicio tiene que estar funcionando el día en que se colocan las barreras."
+      }
+    }
+  ]
+}

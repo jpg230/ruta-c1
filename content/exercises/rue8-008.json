@@ -1,0 +1,116 @@
+{
+  "id": "rue8-008",
+  "part": "rue8",
+  "level": "exigente",
+  "title": "In other words",
+  "topic": "Traducción literaria",
+  "intro": "You are going to read an article in which four literary translators talk about their work.",
+  "lead": "Which translator",
+  "sections": [
+    {
+      "id": "A",
+      "title": "Constance",
+      "body": "Hungarian has one word for both 'he' and 'she', and in the novel I was working on last year the author had made use of it: you read ninety pages before discovering that the neighbour is a woman. English gives the game away in the first line. I tried surnames, I tried leaving out pronouns altogether, until the thing read like a telegram, and in the end I moved the neighbour's first appearance behind a closed door, where she could be a cough and a smell of onions. That isn't what the author wrote. I showed it to her, and she said she wished she'd thought of it. I know colleagues who would call it vandalism, and with another book I might well side with them. People love to ask whether I'm faithful. To what, though? I could have kept every word and thrown away the surprise, and no reviewer would have known enough to object."
+    },
+    {
+      "id": "B",
+      "title": "Gareth",
+      "body": "There's a campaign to have translators' names printed on front covers, and I've signed it, mainly because my friends were standing over me with a pen. The truth is that I rather like it in the shadows. I used to tune pianos, and nobody goes home from a concert humming the tuner. When a review calls the prose elegant and leaves me out, I count that as two compliments. What I do mind is the timetable. A Norwegian thriller has to be out in English before the television series, so I'm sent the chapters as the author finishes them, and I once had to bring back to life a man who had died in chapter six, because by chapter twenty she'd found a use for him. I grumbled, naturally. Yet not knowing the ending did something for those sentences: they're as nervous as the reader is. I've since asked to be kept in the dark on purpose, and been told not to be difficult."
+    },
+    {
+      "id": "C",
+      "title": "Noor",
+      "body": "In an Arabic novel the narrator and the characters may be using what are almost two languages, the one people write and the one they actually speak, and any reader in Cairo hears the step down from one to the other. English has no such staircase. I've seen it done with Cockney, and I would rather lay bricks. So I let that go, and say as much in a short preface, which editors always want to cut on the grounds that it sounds like an apology. It is one. What they would like instead is a glossary. They're fond of words in italics, preferably for food. I once translated a perfectly ordinary lentil soup as lentil soup, and was asked whether it couldn't keep its original name, for flavour. Nobody in the book finds their lunch exotic. I grew up between the two languages, and I suppose I've spent my working life trying to stop each of them from staring at the other."
+    },
+    {
+      "id": "D",
+      "title": "Fergus",
+      "body": "I've just finished a Portuguese classic which already existed in English, in a version made in the 1950s by a Miss Edith Pallister, whom I set out to replace and have ended up half in love with. She makes mistakes that a student would blush at. She also has an ear I'd give ten years of my life for, and there were sentences of hers that I went round and round for days before accepting that I couldn't better them. I didn't borrow any. The contract forbids it, and so does pride. What troubles me is how sure of myself I was at the start. I took her for a creature of her time, all lace and good manners, and it was only when I reread my own first book, which came out in the nineties, that I heard how loudly the nineties were talking in it. Somebody will replace me in due course. I hope they're kind, though I'd settle for thorough."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "discovered an advantage in working under unfavourable conditions?",
+      "answer": "B",
+      "evidence": ["Yet not knowing the ending did something for those sentences: they're as nervous as the reader is."],
+      "why": "Le molestaba recibir la novela por capítulos, pero al no saber el final sus frases ganaron tensión. Le convenció tanto que pidió seguir trabajando así.",
+      "others": "A también sacó algo bueno de una dificultad, pero era una limitación del inglés, no de sus condiciones de trabajo."
+    },
+    {
+      "n": 2,
+      "stem": "recognises in their own work a characteristic they had criticised in someone else's?",
+      "answer": "D",
+      "evidence": ["I took her for a creature of her time, all lace and good manners, and it was only when I reread my own first book, which came out in the nineties, that I heard how loudly the nineties were talking in it."],
+      "why": "Fergus veía a su antecesora como hija de su época, y al releer su primer libro descubrió que en él se notaba igual la suya.",
+      "others": "C también habla de un defecto en el trabajo de otros, el uso del «Cockney», pero no lo reconoce en el suyo: lo evita.",
+      "grammar": "emphasis"
+    },
+    {
+      "n": 3,
+      "stem": "objects to pressure to emphasise the foreignness of a text?",
+      "answer": "C",
+      "evidence": ["was asked whether it couldn't keep its original name, for flavour. Nobody in the book finds their lunch exotic."],
+      "why": "Los editores querían palabras en cursiva y nombres originales para dar color, pero para los personajes esa sopa es de lo más normal, y Noor la tradujo como tal.",
+      "others": "A y D también hablan de decisiones que otros discutirían, pero ninguno cuenta que le pidieran un texto más exótico. B se queja de presiones, aunque son de plazos."
+    },
+    {
+      "n": 4,
+      "stem": "had a departure from the original endorsed by the person best placed to judge it?",
+      "answer": "A",
+      "evidence": ["That isn't what the author wrote. I showed it to her, and she said she wished she'd thought of it."],
+      "why": "Constance cambió una escena y la propia autora le dijo que ojalá se le hubiera ocurrido a ella: difícil imaginar un visto bueno mejor.",
+      "others": "En B hay cambios en la trama, pero los hizo la autora y él tuvo que adaptarse. C renuncia a un efecto del original, pero no cuenta que el autor lo aprobara.",
+      "grammar": "wish"
+    },
+    {
+      "n": 5,
+      "stem": "gave support to a cause without much conviction?",
+      "answer": "B",
+      "evidence": ["I've signed it, mainly because my friends were standing over me with a pen. The truth is that I rather like it in the shadows."],
+      "why": "Firmó la campaña porque sus amigos se lo pusieron delante, pero en realidad prefiere pasar inadvertido.",
+      "others": "D no copia ninguna frase, y una de las razones es que el contrato se lo prohíbe, pero eso no es apoyar una causa."
+    },
+    {
+      "n": 6,
+      "stem": "insists on being open with readers about a limitation?",
+      "answer": "C",
+      "evidence": ["So I let that go, and say as much in a short preface, which editors always want to cut on the grounds that it sounds like an apology. It is one."],
+      "why": "Como el inglés no puede reflejar la distancia entre lengua escrita y hablada, Noor lo avisa en un prólogo, aunque los editores prefieran quitarlo. «Say as much» es «decirlo así».",
+      "others": "A le enseñó el cambio a la autora, no a los lectores, y admite que ningún crítico habría notado la otra pérdida. D reconoce que no pudo mejorar algunas frases, pero no dice que lo explique en el libro."
+    },
+    {
+      "n": 7,
+      "stem": "implies that an inferior solution would have escaped criticism?",
+      "answer": "A",
+      "evidence": ["I could have kept every word and thrown away the surprise, and no reviewer would have known enough to object."],
+      "why": "Una versión literal habría estropeado la sorpresa, y ningún crítico se habría enterado, porque no conocen el original.",
+      "others": "B también comenta lo que los críticos pasan por alto, pero habla de que no lo mencionan a él, no de una solución peor.",
+      "grammar": "conditionals"
+    },
+    {
+      "n": 8,
+      "stem": "developed respect for a person they had intended to supersede?",
+      "answer": "D",
+      "evidence": ["whom I set out to replace and have ended up half in love with"],
+      "why": "Quería sustituir la versión de Edith Pallister y ha acabado medio enamorado de ella, sobre todo de su oído para las frases. «Supersede» es reemplazar algo anterior.",
+      "others": "En A hay admiración mutua entre traductora y autora, pero Constance no pretendía ocupar su lugar."
+    },
+    {
+      "n": 9,
+      "stem": "interprets a lack of recognition as a sign of success?",
+      "answer": "B",
+      "evidence": ["When a review calls the prose elegant and leaves me out, I count that as two compliments."],
+      "why": "Si la crítica elogia la prosa y no lo menciona, Gareth lo toma como un doble elogio: el texto es bueno y no se nota que está traducido.",
+      "others": "A también habla de lo que los críticos no ven, pero lo cuenta como una carencia suya, no como un mérito de la traducción. D acepta que lo sustituirán, que es otra cosa."
+    },
+    {
+      "n": 10,
+      "stem": "concedes that disapproval of their approach might be justified in other circumstances?",
+      "answer": "A",
+      "evidence": ["I know colleagues who would call it vandalism, and with another book I might well side with them."],
+      "why": "Algunos colegas lo llamarían vandalismo, y Constance admite que con otro libro quizá les daría la razón («side with them»).",
+      "others": "C admite que su prólogo es una disculpa, pero defiende su postura sin excepciones y se la discuten los editores. D espera que quien lo sustituya sea amable, sin hablar de casos en los que la crítica tendría razón."
+    }
+  ]
+}

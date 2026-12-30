@@ -1,0 +1,85 @@
+{
+  "id": "rue6-006",
+  "part": "rue6",
+  "level": "examen",
+  "title": "A later start to the school day",
+  "topic": "Educación",
+  "intro": "You are going to read four extracts in which people who work in education discuss starting the secondary school day later.",
+  "sections": [
+    {
+      "id": "A",
+      "body": "Nobody who has taught fourteen-year-olds at half past eight will need persuading that something is wrong. The adolescent body clock runs late, and when the first lesson is moved back, pupils do what one would hope: they go to bed at the usual time and get up later. The improvement in their marks is modest, but it is there. What enthusiasts tend to skate over is the chaos in the kitchen. Parents with a shift to start cannot hover until ten, and for those with a younger child at primary school the morning becomes two separate expeditions. None of this is insoluble, but it will not be solved by one school acting alone while the bus company, the sports clubs and the school down the road carry on as before. If the change is worth making, ministers should make it, and make it for everyone."
+    },
+    {
+      "id": "B",
+      "body": "Reformers like to present the late start as a gift of sixty minutes' rest. Give a teenager an extra hour in the morning, however, and he will generally spend it the night before, in front of a screen. It is therefore no surprise that the schools I visited, several years into the experiment, could show me more cheerful pupils but no better grades. The costs, on the other hand, were easy to find. I met a mother who had given up her job in a bakery because there was nobody else to see her son onto the bus. At the very least, the matter should not be left to the enthusiasm of individual head teachers, who are badly placed to weigh such consequences and tend to hear only from the parents who agree with them. It touches on public health and on employment, and it belongs on the desk of a national government."
+    },
+    {
+      "id": "C",
+      "body": "The case for starting at ten is usually made badly. We are told that pupils will sleep longer, when most of those I have questioned happily admit that they just go to bed later. The real argument is about timing. A mind that is asked to do algebra at ten does it better than the same mind at half past eight, and the exam scores of the schools that have made the move bear this out. The upheaval at home should not be made light of. It is worst in the suburbs, where both parents may have a train to catch by seven, and I have known it to end with a child of eleven locking up an empty house. A farming village will manage rather better, and for that reason I would be wary of any rule handed down from the capital. Heads know their families, and the choice should be theirs."
+    },
+    {
+      "id": "D",
+      "body": "When our school moved its first bell to ten o'clock, we were braced for protests from parents. They lasted a fortnight. Grandparents were recruited, neighbours took turns, the breakfast club doubled in size, and by half-term I could not have found a household that wished to go back. The pupils, for their part, kept diaries for us, which show them putting out the light no later than before and gaining some forty minutes a night. I would not claim that this turned anybody into a genius, but the proportion leaving us without a pass in mathematics has fallen by a third, which I doubt is a coincidence. People now ask me whether the ministry ought to impose the same timetable on the whole country. I hope it will do nothing of the kind. The scheme worked because those who had to live with it had chosen it."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Which writer has a different view from C on the effect of a later start on pupils' academic results?",
+      "answer": "B",
+      "evidence": [
+        "could show me more cheerful pupils but no better grades",
+        "the exam scores of the schools that have made the move bear this out"
+      ],
+      "why": "C afirma que las notas confirman la mejora («bear this out»). B no la encontró: en los centros que visitó, tras varios años, los alumnos estaban más contentos pero no sacaban mejores notas.",
+      "others": {
+        "A": "Coincide con C: la mejora es modesta, pero existe («it is there»).",
+        "D": "Coincide con C: los suspensos en matemáticas han bajado un tercio, y lo atribuye al cambio."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Which writer shares A's opinion on whether a later start leads teenagers to sleep more?",
+      "answer": "D",
+      "evidence": [
+        "putting out the light no later than before and gaining some forty minutes a night",
+        "they go to bed at the usual time and get up later"
+      ],
+      "why": "A sostiene que se acuestan a la hora de siempre y se levantan más tarde. Los diarios de los alumnos de D muestran lo mismo: apagan la luz a la misma hora y ganan unos cuarenta minutos.",
+      "others": {
+        "B": "Opina lo contrario: la hora que ganan por la mañana la gastan la noche anterior delante de una pantalla.",
+        "C": "Opina lo contrario: la mayoría reconoce que se acuesta más tarde. Defiende el cambio por otra razón, la hora a la que se estudia."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Which writer expresses a different opinion from the others on the consequences of a later start for families?",
+      "answer": "D",
+      "evidence": [
+        "They lasted a fortnight.",
+        "by half-term I could not have found a household that wished to go back"
+      ],
+      "why": "D es el único que les quita importancia: las protestas duraron quince días («a fortnight»), las familias se organizaron y a mitad de trimestre nadie quería volver atrás.",
+      "others": {
+        "A": "Ve problemas serios: habla de caos en la cocina y de mañanas con dos viajes distintos.",
+        "B": "Ve problemas serios: una madre tuvo que dejar su trabajo.",
+        "C": "Ve problemas serios, sobre todo en los barrios residenciales, y pide no tomárselos a la ligera («made light of»). Que un pueblo agrícola lo lleve mejor no cambia esa valoración."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Which writer shares B's view on who should decide whether schools start later?",
+      "answer": "A",
+      "evidence": [
+        "ministers should make it, and make it for everyone",
+        "it belongs on the desk of a national government"
+      ],
+      "why": "B quiere que lo decida el gobierno nacional y no cada director. A coincide: un centro no puede resolverlo solo, así que deben hacerlo los ministros y para todos.",
+      "others": {
+        "C": "Prefiere que decidan los directores, que conocen a sus familias, y desconfía de las normas que llegan de la capital.",
+        "D": "Prefiere que decida cada centro: espera que el ministerio no imponga nada, porque funcionó al ser una elección propia."
+      }
+    }
+  ]
+}

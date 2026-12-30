@@ -1,0 +1,85 @@
+{
+  "id": "rue2-010",
+  "part": "rue2",
+  "level": "examen",
+  "title": "The person in the corner",
+  "topic": "Trabajo y arte",
+  "text": [
+    "Nobody goes to a museum to look at the attendants, {{0}} is perhaps why we notice so much. I spent two winters in a small gallery of marine paintings, sitting on a hard chair for hours {{1}} end. Officially, I was there to see to {{2}} that nobody touched anything. Unofficially, I was a clock, a lost-property office and, {{3}} all, a source of directions to the toilets.",
+    "The real surprise was the pictures. The one opposite my chair, a grey harbour with some barrels, struck me at first as rather dull. But there is only {{4}} much time you can spend looking at your own shoes, and in my fifth week I noticed a dog asleep behind the barrels. It had been there all {{5}}, of course, waiting since 1871 for somebody to pay attention.",
+    "Most visitors, {{6}} contrast, gave the harbour about ten seconds. Some took a photograph of it {{7}} so much as glancing at the canvas itself. I used to resent this, until a small boy stood there for five minutes and then asked me whether the dog was sleeping or dead. I had to admit that I had often wondered the {{8}} myself."
+  ],
+  "example": "which",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "on"
+      ],
+      "why": "«For hours on end» significa durante horas y horas, sin parar.",
+      "others": "«At» y «in» aparecen en «at the end» e «in the end», que llevan artículo y significan otra cosa.",
+      "grammar": "prepositions"
+    },
+    {
+      "n": 2,
+      "answers": [
+        "it"
+      ],
+      "why": "«See to it that…» significa asegurarse de que. «To» es una preposición y necesita un objeto, y ese «it» anticipa la oración con «that».",
+      "others": "Sin «it», la preposición iría seguida de «that», algo que el inglés no permite aquí. «Make sure that» sí funciona sin «it»."
+    },
+    {
+      "n": 3,
+      "answers": [
+        "above"
+      ],
+      "why": "«Above all» significa sobre todo. Remata la lista con lo más importante, y con humor: lo que más le preguntaban era dónde estaban los servicios.",
+      "others": "«After all» (al fin y al cabo) introduce una razón, no el elemento principal de una lista. «Most» necesitaría «of»: «most of all».",
+      "grammar": "linkers"
+    },
+    {
+      "n": 4,
+      "answers": [
+        "so"
+      ],
+      "why": "«There is only so much … you can…» significa que todo tiene un límite: no puedes pasarte la vida mirándote los zapatos, así que acabas mirando el cuadro.",
+      "others": "«Too much» ya indicaría exceso y no se combina con «only». «As much» necesitaría un segundo «as» para cerrar la comparación."
+    },
+    {
+      "n": 5,
+      "answers": [
+        "along"
+      ],
+      "why": "«All along» significa desde el principio, todo el tiempo. El perro llevaba ahí desde que se pintó el cuadro, aunque nadie se fijara.",
+      "others": "«All month» o «all day» se quedan cortos: la frase sigue con «since 1871»."
+    },
+    {
+      "n": 6,
+      "answers": [
+        "by",
+        "in"
+      ],
+      "why": "«By contrast» e «in contrast» significan en cambio, por el contrario. Oponen las horas de quien vigila a los diez segundos del público.",
+      "others": "«On» solo sirve en «on the contrary», que además no expresa contraste entre dos casos, sino que desmiente algo.",
+      "grammar": "linkers"
+    },
+    {
+      "n": 7,
+      "answers": [
+        "without"
+      ],
+      "why": "«Without so much as + -ing» significa sin ni siquiera: hacían la foto y no miraban el lienzo ni un momento.",
+      "others": "«Not» exigiría otra estructura («they did not so much as glance»). La pista de que hace falta una preposición es el gerundio «glancing».",
+      "grammar": "verb-patterns"
+    },
+    {
+      "n": 8,
+      "answers": [
+        "same"
+      ],
+      "why": "«Wonder the same» significa preguntarse lo mismo. «The same» funciona aquí como pronombre y sustituye a la pregunta del niño.",
+      "others": "«So» y «that» no pueden ir detrás de «the».",
+      "grammar": "ellipsis"
+    }
+  ]
+}

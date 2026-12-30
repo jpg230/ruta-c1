@@ -1,0 +1,109 @@
+{
+  "id": "rue8-006",
+  "part": "rue8",
+  "level": "exigente",
+  "title": "Four kinds of quiet",
+  "topic": "El silencio",
+  "intro": "You are going to read four short essays about silence.",
+  "lead": "Which writer",
+  "sections": [
+    {
+      "id": "A",
+      "body": "At the end of every day's filming, the sound recordist asks for a minute of nothing. Forty people stop where they are, one of them with a sandwich halfway to his mouth, while she records the room. It has to be done, because no two rooms are silent in the same way, and if the editor were to drop a stretch of pure blank into a scene, you would feel at once that something had died. I've worked on films for twenty years, and I have come to look forward to that minute more than to anything we shoot. Nobody has to think about anything. Nobody is being improved. I once made the mistake of describing it to a friend who teaches meditation, and she offered me a discount. What I couldn't get across to her is that it works only because we are all waiting for it to finish, and because the electricians will then be free to start dropping things again."
+    },
+    {
+      "id": "B",
+      "body": "My grandparents did not speak to each other from the spring of 1962 until the autumn of 1965, and they did not miss a meal together in all that time. Messages went through my mother, who was nine. 'Tell your father the gate wants mending.' He would be sitting across the table. In the family it is told as a comic story, and I told it that way myself until I had a nine-year-old of my own and found, halfway through, that I couldn't go on. So when I read, as one does every week now, that what we all need is more quiet, I'd like to ask what kind. That sort has to be kept in, like a fire, and somebody has to fetch the coal. I never learned what the quarrel had been about. My mother, when I finally asked her, said she had always supposed that it was something she had done."
+    },
+    {
+      "id": "C",
+      "body": "The hotel charges extra for rooms at the back. The airline sells headphones that abolish the baby in row twelve. A firm in my city will, for about the price of a small car, line your study with felt and rubber until you can hear yourself blink. Quiet used to be what you had when you could afford nothing else; it is turning into what you have when you can afford everything. I write this with some discomfort, in a shed put up for the purpose, at the end of a garden of a size that few people have. My neighbour drives a night bus, and sleeps, or doesn't, through my lawnmower. It is usual at this point to recommend that we all make a little less noise, as if it fell on everyone alike, like weather. Look up where the new flights will pass over, and then look up the rents. I've stopped mowing before noon. I mention it chiefly to show how little it amounts to."
+    },
+    {
+      "id": "D",
+      "body": "I had booked a week at a monastery in order to finish a book, under the impression that all that stood between me and the last chapter was other people. The monks talk for an hour after supper; the rest is gravel, doors and wind. By Tuesday I could hear my own opinions, and they weren't up to much. By Thursday I'd have paid for a quarrel. The brother who looked after guests, a former estate agent, was entirely unsurprised. Visitors assume that the quiet is what the monks have come for, he said, whereas most of them find it the hardest part, and put up with it for the sake of something else. That remark has stayed with me longer than anything I wrote there, which was four pages, since deleted. I finished the chapter in the end at my sister's, at the kitchen table, during the school holidays, with a trumpet being learned overhead. I don't build any theory on this. It may simply have been ready."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "is unwilling to generalise from a personal experience?",
+      "answer": "D",
+      "evidence": ["I don't build any theory on this. It may simply have been ready."],
+      "why": "Terminó el capítulo en medio del ruido, y lo fácil sería concluir que el silencio no ayuda a escribir. Pero se niega a sacar esa conclusión: quizá el capítulo ya estaba maduro.",
+      "others": "B parte también de una experiencia propia, pero la usa precisamente para cuestionar una idea general, la de que todos necesitamos más silencio."
+    },
+    {
+      "n": 2,
+      "stem": "plays down the significance of a concession they have made?",
+      "answer": "C",
+      "evidence": ["I've stopped mowing before noon. I mention it chiefly to show how little it amounts to."],
+      "why": "Ha dejado de cortar el césped por la mañana para que el vecino duerma, pero reconoce que es poca cosa. «How little it amounts to» significa «lo poco que supone».",
+      "others": "D quita valor a lo que escribió en el monasterio, cuatro páginas que acabó borrando, pero no es algo que haya cedido por nadie."
+    },
+    {
+      "n": 3,
+      "stem": "suggests that the burden of a silence fell on someone who had not chosen it?",
+      "answer": "B",
+      "evidence": ["Messages went through my mother, who was nine.", "That sort has to be kept in, like a fire, and somebody has to fetch the coal."],
+      "why": "Los abuelos decidieron no hablarse, pero quien llevaba los recados era una niña de nueve años. Es ella quien va a por el carbón en la comparación con el fuego.",
+      "others": "C habla de una carga mal repartida, pero es la del ruido. En D a los monjes les cuesta el silencio, aunque ellos sí lo eligieron."
+    },
+    {
+      "n": 4,
+      "stem": "enjoys an interval in which nothing is expected of the participants?",
+      "answer": "A",
+      "evidence": ["Nobody has to think about anything. Nobody is being improved."],
+      "why": "Lo que le gusta de ese minuto es que nadie tiene que pensar en nada ni hacerse mejor persona. Por eso no le interesa que lo comparen con la meditación.",
+      "others": "D también pasa un tiempo en silencio, pero lo hizo con un objetivo, acabar el libro, y no lo disfrutó."
+    },
+    {
+      "n": 5,
+      "stem": "learned that they had misunderstood the appeal of a way of life?",
+      "answer": "D",
+      "evidence": ["Visitors assume that the quiet is what the monks have come for, he said, whereas most of them find it the hardest part"],
+      "why": "El monje le explicó que el silencio no es lo que atrae a los monjes, sino lo que más les cuesta. Es el error habitual de los visitantes, y la frase se le quedó grabada.",
+      "others": "En A también hay un malentendido, pero es la amiga quien no entiende al autor del texto."
+    },
+    {
+      "n": 6,
+      "stem": "came to see an anecdote differently because of a change in their own life?",
+      "answer": "B",
+      "evidence": ["I told it that way myself until I had a nine-year-old of my own and found, halfway through, that I couldn't go on"],
+      "why": "Contaba la historia como algo gracioso hasta que tuvo un hijo o una hija de la edad que tenía entonces su madre, y ya no pudo terminarla.",
+      "others": "En A y en D cambia la opinión sobre el silencio con el tiempo o tras una estancia, pero ninguno habla de una anécdota que antes contara de otra manera."
+    },
+    {
+      "n": 7,
+      "stem": "admits to enjoying a privilege that they find questionable?",
+      "answer": "C",
+      "evidence": ["I write this with some discomfort, in a shed put up for the purpose, at the end of a garden of a size that few people have."],
+      "why": "Critica que el silencio se haya convertido en un lujo, y lo hace desde una caseta levantada solo para eso, en un jardín que pocos tienen. De ahí la incomodidad («discomfort»).",
+      "others": "A disfruta de un silencio poco común, pero lo comparte con cuarenta personas y no le causa ningún reparo. D pudo pagarse una semana de retiro, pero no se lo reprocha."
+    },
+    {
+      "n": 8,
+      "stem": "implies that a silence is agreeable only because it is temporary?",
+      "answer": "A",
+      "evidence": ["it works only because we are all waiting for it to finish"],
+      "why": "Ese minuto funciona porque todos esperan a que acabe y porque luego los electricistas volverán a hacer ruido.",
+      "others": "D se cansó pronto del silencio del monasterio, pero no dice que le resultara agradable por ser breve: no le gustó. En B el silencio también terminó, después de tres años, pero nada tuvo de agradable."
+    },
+    {
+      "n": 9,
+      "stem": "argues that a standard piece of advice ignores how unevenly a problem is spread?",
+      "answer": "C",
+      "evidence": ["It is usual at this point to recommend that we all make a little less noise, as if it fell on everyone alike, like weather."],
+      "why": "El consejo de siempre da por hecho que el ruido afecta a todos por igual, cuando cae sobre quien paga alquileres más bajos. «As if it fell» presenta esa idea como falsa.",
+      "others": "B también pone en duda una recomendación muy repetida, la de buscar más silencio, pero porque hay silencios dañinos, no porque el problema esté mal repartido."
+    },
+    {
+      "n": 10,
+      "stem": "reveals that someone had long felt guilty without saying so?",
+      "answer": "B",
+      "evidence": ["My mother, when I finally asked her, said she had always supposed that it was something she had done."],
+      "why": "La madre creyó siempre que la pelea había sido culpa suya y no lo contó hasta que se lo preguntaron.",
+      "others": "C confiesa su propia incomodidad, pero la expresa abiertamente en el texto y no habla de lo que sentía otra persona."
+    }
+  ]
+}
