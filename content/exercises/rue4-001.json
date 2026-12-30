@@ -145,6 +145,16 @@
             "does not grow",
             "doesn't grow"
           ]
+        },
+        {
+          "first": [
+            "provided the weather",
+            "provided that the weather"
+          ],
+          "second": [
+            "gets no",
+            "becomes no"
+          ]
         }
       ],
       "why": "«Unless» equivale a «if not», así que con «provided» (siempre que) la oración pasa a negativa: «provided the weather does not get worse». Con «that» y sin contraer saldrían siete palabras.",

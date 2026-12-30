@@ -26,7 +26,7 @@
       "why": "El aleteo se consigue agitando unos guantes.", "others": "«Feathers» y «an umbrella» son lo que uno podría imaginar, y ella lo descarta con «No»." },
     { "n": 5, "before": "Rebecca considers", "after": "to be the most important quality in an assistant.", "answers": ["patience"], "evidence": ["if you asked me what I look for above all when I take somebody on, I'd say patience"],
       "why": "«Above all» marca lo principal: la paciencia.", "others": "«A good ear» y estar en forma («fit») también hacen falta, pero no son lo que busca por encima de todo." },
-    { "n": 6, "before": "The sound of a woman eating", "after": "was the hardest to create for the film The Ninth Winter.", "answers": ["an orange", "orange", "oranges"], "evidence": ["What nearly defeated me was a scene where a woman eats an orange"],
+    { "n": 6, "before": "The sound of a woman eating an", "after": "was the hardest to create for the film The Ninth Winter.", "answers": ["orange", "an orange"], "evidence": ["What nearly defeated me was a scene where a woman eats an orange"],
       "why": "Lo que casi pudo con ella fue una mujer comiéndose una naranja en silencio.", "others": "«Swords» y «battles» es por lo que todos preguntan, pero dice que las espadas fueron fáciles." },
     { "n": 7, "before": "Rebecca uses the word", "after": "to describe what is missing from recorded footsteps.", "answers": ["hesitation"], "evidence": ["What it lacks is what I'd call hesitation."],
       "why": "A una pisada grabada le falta la vacilación de quien camina hacia una mala noticia.", "others": "«Traffic» es el tipo de sonido para el que sí usa esas bibliotecas." },
