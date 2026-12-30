@@ -1,0 +1,522 @@
+{
+  "id": "passive",
+  "order": 4,
+  "title": "Pasiva y causativas",
+  "summary": "Todas las formas de la pasiva, la pasiva de opinión («is said to have been») y las causativas con «have» y «get».",
+  "keywords": [
+    "passive",
+    "by",
+    "is said to",
+    "is believed to",
+    "it is thought that",
+    "have something done",
+    "get something done",
+    "causative",
+    "being",
+    "been",
+    "pasiva",
+    "causativa"
+  ],
+  "sections": [
+    {
+      "title": "Formas",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "La pasiva se forma con **be + participio**. El tiempo lo marca «be»; el participio no cambia nunca."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Tiempo",
+            "Activa",
+            "Pasiva"
+          ],
+          "rows": [
+            [
+              "Presente simple",
+              "They clean the rooms.",
+              "The rooms **are cleaned**."
+            ],
+            [
+              "Presente continuo",
+              "They are cleaning the rooms.",
+              "The rooms **are being cleaned**."
+            ],
+            [
+              "Pasado simple",
+              "They cleaned the rooms.",
+              "The rooms **were cleaned**."
+            ],
+            [
+              "Pasado continuo",
+              "They were cleaning the rooms.",
+              "The rooms **were being cleaned**."
+            ],
+            [
+              "Present perfect",
+              "They have cleaned the rooms.",
+              "The rooms **have been cleaned**."
+            ],
+            [
+              "Past perfect",
+              "They had cleaned the rooms.",
+              "The rooms **had been cleaned**."
+            ],
+            [
+              "Futuro",
+              "They will clean the rooms.",
+              "The rooms **will be cleaned**."
+            ],
+            [
+              "Futuro perfecto",
+              "They will have cleaned the rooms.",
+              "The rooms **will have been cleaned**."
+            ],
+            [
+              "Modal",
+              "They must clean the rooms.",
+              "The rooms **must be cleaned**."
+            ],
+            [
+              "Modal perfecto",
+              "They should have cleaned the rooms.",
+              "The rooms **should have been cleaned**."
+            ],
+            [
+              "Infinitivo",
+              "They need to clean the rooms.",
+              "The rooms need **to be cleaned**."
+            ],
+            [
+              "Gerundio",
+              "I hate people interrupting me.",
+              "I hate **being interrupted**."
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "No se usa pasiva con verbos intransitivos (*happen, arrive, disappear*) ni con estados como *have, belong, lack* o *resemble*. No se dice *It was happened*."
+        }
+      ]
+    },
+    {
+      "title": "Cuándo usarla",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Cuando no se sabe quién hace la acción, o no importa: *My bike **has been stolen***.",
+            "Cuando interesa destacar a quien la recibe: *Two people **were injured** in the crash*.",
+            "En textos formales, científicos o periodísticos: *The samples **were heated** to 80 °C*.",
+            "Para suavizar una crítica o evitar señalar a alguien: *Mistakes **were made***."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "El agente solo se menciona si aporta algo. **By** introduce a quien hace la acción y **with** el instrumento: *He was hit **by** a cyclist*; *The door was opened **with** a knife*."
+        }
+      ]
+    },
+    {
+      "title": "Verbos con dos objetos",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Con *give, offer, send, show, tell, pay, promise, award*, el sujeto de la pasiva suele ser la **persona**. Es una de las diferencias más claras con el español."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "**I was given** a second chance.",
+              "es": "Me dieron una segunda oportunidad."
+            },
+            {
+              "en": "**She was offered** the job on the spot.",
+              "es": "Le ofrecieron el trabajo en el acto."
+            },
+            {
+              "en": "**We were told** to wait outside.",
+              "es": "Nos dijeron que esperásemos fuera."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Con *explain, suggest* y *describe* no se puede: se dice *The rules **were explained to us***, no *We were explained the rules*."
+        }
+      ]
+    },
+    {
+      "title": "Pasiva de opinión",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Con verbos como *say, think, believe, know, report, expect, claim, consider, understand*, hay dos estructuras para decir «se dice que»."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Estructura",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "It + be + participio + that…",
+              "**It is said that** he lives abroad."
+            ],
+            [
+              "Sujeto + be + participio + to + infinitivo",
+              "He **is said to live** abroad."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "En la segunda, el infinitivo cambia según el momento:"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Relación",
+            "Infinitivo",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "Mismo momento",
+              "to do",
+              "She is believed **to live** in Rome."
+            ],
+            [
+              "En curso",
+              "to be doing",
+              "She is believed **to be living** in Rome."
+            ],
+            [
+              "Anterior",
+              "to have done",
+              "She is believed **to have lived** in Rome."
+            ],
+            [
+              "Anterior y pasiva",
+              "to have been done",
+              "The castle is said **to have been built** in a year."
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "**Be supposed to** tiene dos sentidos: «se dice que» (*It's supposed to be a great film*) y «se supone que debes» (*You're supposed to be in bed*)."
+        }
+      ]
+    },
+    {
+      "title": "Causativas: «have» y «get»",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Se usan cuando **otra persona** hace algo por encargo tuyo. El español no lo distingue: «me he cortado el pelo» puede ser en la peluquería o en casa; en inglés, *I've cut my hair* significa que lo hiciste tú."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Estructura",
+            "Uso",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "have + algo + participio",
+              "Encargar un servicio",
+              "We **had the roof repaired**."
+            ],
+            [
+              "get + algo + participio",
+              "Igual, más informal",
+              "I must **get my eyes tested**."
+            ],
+            [
+              "have + persona + infinitivo",
+              "Hacer que alguien haga algo",
+              "I'll **have my assistant call** you."
+            ],
+            [
+              "get + persona + to + infinitivo",
+              "Convencer o conseguir que alguien haga algo",
+              "She **got him to apologise**."
+            ],
+            [
+              "have + algo + participio",
+              "Sufrir algo desagradable",
+              "He **had his wallet stolen**."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Need** admite dos construcciones con sentido pasivo: *The car needs **washing*** y *The car needs **to be washed***. Lo mismo ocurre con *want* y *require*."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "bad": "It was happened very quickly.",
+      "good": "It happened very quickly.",
+      "why": "«Happen» no tiene objeto y no puede ir en pasiva."
+    },
+    {
+      "bad": "I cut my hair at that new salon.",
+      "good": "I had my hair cut at that new salon.",
+      "why": "Si te lo hace otra persona, hace falta la causativa."
+    },
+    {
+      "bad": "To me they gave a prize.",
+      "good": "I was given a prize.",
+      "why": "En inglés la persona pasa a ser el sujeto de la pasiva, no va delante como «a mí»."
+    },
+    {
+      "bad": "He is said that he was a spy.",
+      "good": "He is said to have been a spy.",
+      "why": "Se mezclan las dos estructuras. O «It is said that he was…» o «He is said to have been…»."
+    },
+    {
+      "bad": "The bridge is building at the moment.",
+      "good": "The bridge is being built at the moment.",
+      "why": "La pasiva continua necesita «being» y el participio."
+    }
+  ],
+  "exam": [
+    "**Parte 4.** Las transformaciones más habituales son *People say… → is said to have…*, *They are repairing it → is being repaired* y *Somebody cut it for me → had it cut*. Fíjate siempre en si la acción es anterior para poner *to have + participio*.",
+    "**Parte 2.** Se pide a menudo la pieza que falta: *being*, *been*, *by*, *to* o *have*.",
+    "**Writing.** En informes y propuestas, *It is generally believed that…* y *It is recommended that…* dan el tono impersonal que se espera."
+  ],
+  "exercises": [
+    {
+      "n": 1,
+      "type": "choice",
+      "prompt": "The old theatre ___ at the moment, so the entrance is round the back.",
+      "options": [
+        "is renovating",
+        "is being renovated",
+        "has renovated",
+        "is renovated"
+      ],
+      "answer": "B",
+      "why": "Una obra en curso pide la pasiva continua: «is being + participio».",
+      "others": {
+        "A": "Es activa: el teatro no renueva nada.",
+        "C": "También es activa.",
+        "D": "El presente simple expresa un hábito, no algo que ocurre ahora."
+      }
+    },
+    {
+      "n": 2,
+      "type": "choice",
+      "prompt": "The suspect is thought ___ the country last week.",
+      "options": [
+        "to leave",
+        "that he left",
+        "to have left",
+        "having left"
+      ],
+      "answer": "C",
+      "why": "La salida es anterior («last week»), así que el infinitivo es perfecto: «to have left».",
+      "others": {
+        "A": "Se referiría al presente o al futuro.",
+        "B": "«That» solo es posible con «It is thought that…».",
+        "D": "Tras «is thought» va infinitivo, no gerundio."
+      }
+    },
+    {
+      "n": 3,
+      "type": "choice",
+      "prompt": "I must ___ before the holidays; it's making a strange noise.",
+      "options": [
+        "have serviced the car",
+        "have the car serviced",
+        "get the car to service",
+        "have the car to be serviced"
+      ],
+      "answer": "B",
+      "why": "Causativa: «have + algo + participio». El participio va detrás del objeto.",
+      "others": {
+        "A": "«Must have serviced» sería una deducción sobre el pasado: debo de haberlo revisado.",
+        "C": "«Get … to + infinitivo» se usa con personas, y tendría sentido activo.",
+        "D": "Sobra «to be»."
+      }
+    },
+    {
+      "n": 4,
+      "type": "choice",
+      "prompt": "She hates ___ what to do.",
+      "options": [
+        "telling",
+        "to tell",
+        "being told",
+        "be told"
+      ],
+      "answer": "C",
+      "why": "Es ella quien recibe la orden, y tras «hate» va gerundio: «being told».",
+      "others": {
+        "A": "Significaría que odia decirles a otros lo que tienen que hacer.",
+        "B": "También es activa.",
+        "D": "Tras «hates» no puede ir el infinitivo sin «to»."
+      }
+    },
+    {
+      "n": 5,
+      "type": "gap",
+      "prompt": "He should have ___ told about the change of plan.",
+      "answers": [
+        "been"
+      ],
+      "why": "Modal perfecto en pasiva: «should have been told».",
+      "others": "«Being» no puede ir detrás de «have»."
+    },
+    {
+      "n": 6,
+      "type": "gap",
+      "prompt": "The manuscript is believed to ___ been written by a monk in the tenth century.",
+      "answers": [
+        "have"
+      ],
+      "why": "El participio «been» y la fecha pasada exigen el infinitivo perfecto: «to have been written».",
+      "others": "«To be been» no existe."
+    },
+    {
+      "n": 7,
+      "type": "gap",
+      "prompt": "Your essay needs ___ (check) before you hand it in.",
+      "answers": [
+        "checking",
+        "to be checked"
+      ],
+      "why": "«Need + -ing» tiene sentido pasivo y equivale a «need to be checked».",
+      "others": "«Needs to check» diría que el ensayo revisa algo.",
+      "hint": "Usa la forma correcta de «check»."
+    },
+    {
+      "n": 8,
+      "type": "gap",
+      "prompt": "I finally got my brother ___ (help) me with the move.",
+      "answers": [
+        "to help",
+        "helping"
+      ],
+      "why": "«Get + persona + to + infinitivo» significa conseguir que alguien haga algo.",
+      "others": "«Helping» también es posible, si se piensa en la acción en marcha. Sin «to» sería la estructura de «have»: «I had my brother help me».",
+      "hint": "Usa la forma correcta de «help»."
+    },
+    {
+      "n": 9,
+      "type": "rewrite",
+      "lead": "People believe that the company is losing money.",
+      "before": "The company is",
+      "after": "money.",
+      "answers": [
+        "believed to be losing",
+        "thought to be losing"
+      ],
+      "why": "La acción está en curso, así que el infinitivo es continuo: «to be losing».",
+      "others": "«Believed to lose» perdería la idea de que está ocurriendo ahora."
+    },
+    {
+      "n": 10,
+      "type": "rewrite",
+      "lead": "They offered my sister a scholarship.",
+      "before": "My sister",
+      "after": "a scholarship.",
+      "answers": [
+        "was offered"
+      ],
+      "why": "Con «offer», la persona puede ser el sujeto de la pasiva.",
+      "others": "«Was offered to» no hace falta: detrás va directamente lo que se ofrece."
+    },
+    {
+      "n": 11,
+      "type": "rewrite",
+      "lead": "Someone stole Pedro's passport while he was asleep on the train.",
+      "key": "HAD",
+      "before": "Pedro",
+      "after": "while he was asleep on the train.",
+      "answers": [
+        "had his passport stolen"
+      ],
+      "why": "«Have + algo + participio» se usa también para algo desagradable que te ocurre.",
+      "others": "«Had stolen his passport» significaría que Pedro lo había robado."
+    },
+    {
+      "n": 12,
+      "type": "rewrite",
+      "lead": "They will have finished the new road by June.",
+      "before": "The new road",
+      "after": "by June.",
+      "answers": [
+        "will have been finished",
+        "will have been completed"
+      ],
+      "why": "Futuro perfecto en pasiva: «will have been + participio».",
+      "others": "«Will be finished» no recoge que en junio ya estará terminada, aunque se parezca."
+    },
+    {
+      "n": 13,
+      "type": "rewrite",
+      "lead": "It is said that the house was built in just three weeks.",
+      "key": "HAVE",
+      "before": "The house is said",
+      "after": "in just three weeks.",
+      "answers": [
+        "to have been built",
+        "to have been constructed"
+      ],
+      "why": "La construcción es anterior y pasiva: «to have been built».",
+      "others": "«To be built» se referiría al presente o al futuro."
+    },
+    {
+      "n": 14,
+      "type": "fix",
+      "prompt": "The accident was happened just outside the school.",
+      "answers": [
+        "The accident happened just outside the school",
+        "The accident occurred just outside the school",
+        "The accident took place just outside the school"
+      ],
+      "why": "«Happen» es intransitivo y no admite pasiva."
+    },
+    {
+      "n": 15,
+      "type": "fix",
+      "prompt": "We were explained the rules before the game.",
+      "answers": [
+        "The rules were explained to us before the game",
+        "The rules were explained before the game",
+        "They explained the rules to us before the game",
+        "We had the rules explained to us before the game",
+        "Someone explained the rules to us before the game"
+      ],
+      "why": "«Explain» no admite la persona como sujeto de la pasiva: se explica algo **a** alguien («explain something to somebody»)."
+    },
+    {
+      "n": 16,
+      "type": "choice",
+      "prompt": "I'll have the technician ___ at your computer this afternoon.",
+      "options": [
+        "to look",
+        "looked",
+        "look",
+        "looks"
+      ],
+      "answer": "C",
+      "why": "«Have + persona + infinitivo sin to»: haré que el técnico le eche un vistazo.",
+      "others": {
+        "A": "«To» se usa con «get»: «I'll get the technician to look at it».",
+        "B": "El participio se usa cuando detrás de «have» va la cosa: «have your computer looked at».",
+        "D": "El verbo no se conjuga en esta estructura."
+      }
+    }
+  ]
+}

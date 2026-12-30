@@ -1,0 +1,197 @@
+{
+  "id": "rue4-002",
+  "part": "rue4",
+  "level": "exigente",
+  "title": "Transformaciones 2",
+  "topic": "Gramática y léxico",
+  "questions": [
+    {
+      "n": 1,
+      "lead": "The phone rang the moment she sat down.",
+      "key": "SOONER",
+      "before": "No",
+      "after": "the phone rang.",
+      "sets": [
+        {
+          "first": [
+            "sooner had she"
+          ],
+          "second": [
+            "sat down than"
+          ]
+        },
+        {
+          "first": [
+            "sooner did she"
+          ],
+          "second": [
+            "sit down than"
+          ]
+        }
+      ],
+      "why": "«No sooner had + sujeto + participio + than…»: apenas. Al empezar por una expresión negativa hay inversión, y el segundo elemento es «than», no «when».",
+      "others": "«When» va con «hardly» o «scarcely» («Hardly had she sat down when…»), no con «no sooner».",
+      "grammar": "inversion"
+    },
+    {
+      "n": 2,
+      "lead": "I would have failed the course if you hadn't helped me.",
+      "key": "FOR",
+      "before": "Had it",
+      "after": ", I would have failed the course.",
+      "sets": [
+        {
+          "first": [
+            "not been for"
+          ],
+          "second": [
+            "your help",
+            "you helping me",
+            "your helping me",
+            "your assistance",
+            "your support",
+            "the help you gave",
+            "you"
+          ]
+        }
+      ],
+      "why": "«Had it not been for + sustantivo» es la versión con inversión de «If it had not been for»: de no haber sido por tu ayuda.",
+      "others": "En la inversión, «not» no se contrae con «had»: «Hadn't it been for» es incorrecto.",
+      "grammar": "conditionals"
+    },
+    {
+      "n": 3,
+      "lead": "His explanation made no sense to me at all.",
+      "key": "HEAD",
+      "before": "I couldn't make",
+      "after": "his explanation.",
+      "sets": [
+        {
+          "first": [
+            "head or tail",
+            "head nor tail"
+          ],
+          "second": [
+            "of"
+          ]
+        }
+      ],
+      "why": "«Not make head or tail of something» es una expresión fija: no encontrarle ni pies ni cabeza.",
+      "others": "Fíjate en que la preposición es «of», igual que en «make sense of»."
+    },
+    {
+      "n": 4,
+      "lead": "You should have consulted me before making the decision.",
+      "key": "WITHOUT",
+      "before": "The decision ought not",
+      "after": "me.",
+      "sets": [
+        {
+          "first": [
+            "to have been made",
+            "to have been taken",
+            "to have been reached"
+          ],
+          "second": [
+            "without consulting",
+            "without asking",
+            "without informing"
+          ]
+        }
+      ],
+      "why": "Combina un modal perfecto en pasiva («ought not to have been made») con «without + -ing». «Ought» siempre lleva «to».",
+      "others": "«Ought not to be made» se referiría al presente o al futuro, y la decisión ya se tomó.",
+      "grammar": "passive"
+    },
+    {
+      "n": 5,
+      "lead": "As I get older, I find it harder to remember names.",
+      "key": "MORE",
+      "before": "The older I get,",
+      "after": "to remember names.",
+      "sets": [
+        {
+          "first": [
+            "the more difficult",
+            "the more challenging"
+          ],
+          "second": [
+            "it is",
+            "it's",
+            "it becomes",
+            "it gets",
+            "I find it"
+          ]
+        },
+        {
+          "first": [
+            "the more"
+          ],
+          "second": [
+            "I struggle"
+          ]
+        },
+        {
+          "first": [
+            "the more I find it"
+          ],
+          "second": [
+            "difficult",
+            "hard"
+          ]
+        }
+      ],
+      "why": "Comparativa doble: «the + comparativo…, the + comparativo…». Con «more» hay que cambiar «hard» por «difficult», porque «hard» forma el comparativo con «-er».",
+      "others": "«The more hard» no existe. El segundo tramo mantiene el orden normal de sujeto y verbo, sin inversión."
+    },
+    {
+      "n": 6,
+      "lead": "The new law probably won't have any effect on small businesses.",
+      "key": "LIKELY",
+      "before": "Small businesses",
+      "after": "by the new law.",
+      "sets": [
+        {
+          "first": [
+            "are not likely",
+            "aren't likely",
+            "are hardly likely",
+            "are not very likely",
+            "aren't very likely"
+          ],
+          "second": [
+            "to be affected"
+          ]
+        },
+        {
+          "first": [
+            "will not likely",
+            "won't likely"
+          ],
+          "second": [
+            "be affected"
+          ]
+        },
+        {
+          "first": [
+            "are likely not"
+          ],
+          "second": [
+            "to be affected"
+          ]
+        },
+        {
+          "first": [
+            "are likely to be"
+          ],
+          "second": [
+            "unaffected"
+          ]
+        }
+      ],
+      "why": "«Be likely to + infinitivo» expresa probabilidad. «By the new law» obliga a usar la pasiva, y «have an effect on» pasa a «affect».",
+      "others": "Cuidado con «effect» (sustantivo) y «affect» (verbo). «Are unlikely» no vale porque cambia la palabra dada.",
+      "grammar": "passive"
+    }
+  ]
+}

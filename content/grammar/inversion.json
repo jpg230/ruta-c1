@@ -1,0 +1,497 @@
+{
+  "id": "inversion",
+  "order": 2,
+  "title": "Inversión",
+  "summary": "Expresiones negativas y restrictivas al principio de la frase: «Never have I…», «Not only…», «No sooner…».",
+  "keywords": [
+    "never",
+    "rarely",
+    "seldom",
+    "hardly",
+    "scarcely",
+    "no sooner",
+    "not only",
+    "not until",
+    "only then",
+    "only when",
+    "under no circumstances",
+    "on no account",
+    "little",
+    "so",
+    "such",
+    "inversión",
+    "énfasis"
+  ],
+  "sections": [
+    {
+      "title": "Qué es y para qué sirve",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Cuando una expresión **negativa o restrictiva** se coloca al principio de la frase, el sujeto y el auxiliar intercambian su orden, como en una pregunta. El significado no cambia: se gana **énfasis** y un tono formal o literario."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Orden normal",
+            "Con inversión"
+          ],
+          "rows": [
+            [
+              "I have never seen such a mess.",
+              "**Never have I seen** such a mess."
+            ],
+            [
+              "She rarely complains.",
+              "**Rarely does she complain**."
+            ],
+            [
+              "He not only lied, but he also blamed me.",
+              "**Not only did he lie**, but he also blamed me."
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Si el verbo no tiene auxiliar, aparece **do / does / did** y el verbo principal vuelve al infinitivo: *Rarely does she complain*, no *Rarely does she complains*."
+        }
+      ]
+    },
+    {
+      "title": "Expresiones que la provocan",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Grupo",
+            "Expresiones",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "Frecuencia negativa",
+              "never, never before, rarely, seldom, hardly ever",
+              "**Seldom do we get** such good news."
+            ],
+            [
+              "Una acción tras otra",
+              "hardly / scarcely … when, no sooner … than, barely … when",
+              "**No sooner had I sat down than** the bell rang."
+            ],
+            [
+              "Prohibición",
+              "under no circumstances, on no account, at no time, in no way",
+              "**Under no circumstances should you open** this door."
+            ],
+            [
+              "Con «only»",
+              "only then, only later, only when, only after, only by, only if",
+              "**Only then did I understand** the joke."
+            ],
+            [
+              "Con «not»",
+              "not only, not until, not once, not a (word, soul)",
+              "**Not once did he thank** me."
+            ],
+            [
+              "Desconocimiento",
+              "little",
+              "**Little did she know** what was waiting for her."
+            ],
+            [
+              "Adición negativa",
+              "nor, neither",
+              "I don't smoke, **nor do I drink**."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Dónde va la inversión",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Con **only when**, **only after**, **only if** y **not until** hay dos oraciones. La inversión va en la **principal**, no en la que sigue a la expresión."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Only when **I got home** did I realise I'd lost my keys.",
+              "es": "«I got home» mantiene el orden normal; la inversión está en «did I realise»."
+            },
+            {
+              "en": "Not until **the lights went out** did anybody notice the storm.",
+              "es": "Hasta que no se fue la luz, nadie reparó en la tormenta."
+            },
+            {
+              "en": "Only by **working together** will we solve this.",
+              "es": "Solo trabajando juntos lo resolveremos."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Con **not only** la inversión va en la primera parte, y la segunda suele llevar «but … also» con el orden normal: *Not only **is it** cheap, but **it's** also delicious.*"
+        }
+      ]
+    },
+    {
+      "title": "«Hardly», «scarcely» y «no sooner»",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Significan «apenas». Suelen llevar **past perfect** en la primera acción y **past simple** en la segunda. Cambia la palabra que une las dos partes:"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Empieza por",
+            "Sigue con",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "Hardly / Scarcely / Barely",
+              "**when**",
+              "Hardly had we left **when** it started to snow."
+            ],
+            [
+              "No sooner",
+              "**than**",
+              "No sooner had we left **than** it started to snow."
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "El truco para «than»: *sooner* es un comparativo, y los comparativos llevan «than»."
+        }
+      ]
+    },
+    {
+      "title": "Otras inversiones",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Hay inversión también con **so + adjetivo** y **such + be**, para destacar la intensidad, y detrás de **so / neither / nor** en respuestas cortas."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "**So loud was the music** that we couldn't hear ourselves think.",
+              "es": "Tan alta estaba la música que…"
+            },
+            {
+              "en": "**Such was his anger** that nobody dared to speak.",
+              "es": "Era tal su enfado que…"
+            },
+            {
+              "en": "'I've never been there.' '**Neither have I**.'",
+              "es": "—Nunca he estado allí. —Yo tampoco."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Con expresiones de **lugar** y verbos de movimiento o posición se invierte el verbo completo, sin «do»: *At the top of the hill **stood an old chapel***. Es propio de textos narrativos. Si el sujeto es un pronombre, no se invierte: *Here **it comes***."
+        },
+        {
+          "type": "p",
+          "text": "Las condicionales con inversión (*Had I known, Should you need, Were it to*) se explican en el tema de condicionales."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "bad": "Never I have seen anything like it.",
+      "good": "Never have I seen anything like it.",
+      "why": "En español «nunca he visto» no cambia el orden; en inglés, si «never» va al principio, el auxiliar pasa delante del sujeto."
+    },
+    {
+      "bad": "Only when did he arrive, we started eating.",
+      "good": "Only when he arrived did we start eating.",
+      "why": "La inversión va en la oración principal, no detrás de «only when»."
+    },
+    {
+      "bad": "No sooner had I arrived when the phone rang.",
+      "good": "No sooner had I arrived than the phone rang.",
+      "why": "«No sooner» va con «than». «When» acompaña a «hardly» y «scarcely»."
+    },
+    {
+      "bad": "Not only he speaks Russian, but also Greek.",
+      "good": "Not only does he speak Russian, but he also speaks Greek.",
+      "why": "Hace falta «does», y la segunda parte debe tener su propio verbo."
+    },
+    {
+      "bad": "Under no circumstances you must not tell him.",
+      "good": "Under no circumstances must you tell him.",
+      "why": "La expresión ya es negativa: no se añade otro «not»."
+    }
+  ],
+  "exam": [
+    "**Parte 4.** Aparece a menudo con *no sooner*, *not until*, *under no circumstances*, *only when* y *little*. Suele combinar dos cosas: la inversión y el tiempo verbal correcto.",
+    "**Parte 2.** El hueco puede ser la expresión (*Not*, *Only*, *Hardly*, *Little*) o el auxiliar (*did*, *had*, *have*). Si ves un auxiliar delante del sujeto y no hay signo de interrogación, busca una expresión negativa.",
+    "**Writing.** Una sola inversión bien puesta en un ensayo o una reseña demuestra dominio: *Not only does the film…*. Más de una resulta artificial, y en un correo a un amigo suena fuera de lugar."
+  ],
+  "exercises": [
+    {
+      "n": 1,
+      "type": "choice",
+      "prompt": "Rarely ___ such an original first novel.",
+      "options": [
+        "I have read",
+        "have I read",
+        "I read",
+        "do I have read"
+      ],
+      "answer": "B",
+      "why": "«Rarely» al principio obliga a poner el auxiliar «have» delante del sujeto.",
+      "others": {
+        "A": "Falta la inversión.",
+        "C": "Falta el auxiliar delante del sujeto.",
+        "D": "El present perfect ya tiene auxiliar («have») y no necesita «do»."
+      }
+    },
+    {
+      "n": 2,
+      "type": "choice",
+      "prompt": "Hardly had the match begun ___ it started to pour with rain.",
+      "options": [
+        "than",
+        "that",
+        "when",
+        "then"
+      ],
+      "answer": "C",
+      "why": "«Hardly … when». La segunda acción se introduce con «when».",
+      "others": {
+        "A": "«Than» va con «no sooner».",
+        "B": "«That» es un calco del español «apenas … que».",
+        "D": "«Then» no une las dos partes de esta estructura."
+      }
+    },
+    {
+      "n": 3,
+      "type": "choice",
+      "prompt": "Only after she had read the letter twice ___ what it meant.",
+      "options": [
+        "she understood",
+        "did she understand",
+        "had she understand",
+        "she did understand"
+      ],
+      "answer": "B",
+      "why": "La inversión va en la oración principal, y como es pasado simple necesita «did».",
+      "others": {
+        "A": "Falta la inversión que exige «only after».",
+        "C": "Tras «had» iría el participio, y además el past perfect no corresponde a la segunda acción.",
+        "D": "Tiene «did», pero no se ha invertido el orden."
+      }
+    },
+    {
+      "n": 4,
+      "type": "choice",
+      "prompt": "Not only ___ late, but he also forgot the tickets.",
+      "options": [
+        "he was",
+        "he did arrive",
+        "was he",
+        "he arrived"
+      ],
+      "answer": "C",
+      "why": "Con «be» no hace falta «did»: basta con invertir «was» y «he».",
+      "others": {
+        "A": "Falta la inversión.",
+        "B": "«Did» debería ir delante del sujeto: «did he arrive late».",
+        "D": "Falta el auxiliar delante del sujeto."
+      }
+    },
+    {
+      "n": 5,
+      "type": "gap",
+      "prompt": "Under no circumstances ___ children be left alone in the pool area.",
+      "answers": [
+        "should",
+        "must",
+        "can",
+        "may",
+        "will",
+        "shall"
+      ],
+      "why": "Falta un modal delante del sujeto «children», seguido del infinitivo «be left».",
+      "others": "«Are» no encaja, porque detrás hay «be»."
+    },
+    {
+      "n": 6,
+      "type": "gap",
+      "hint": "Una palabra: «Poco se imaginaban…»",
+      "prompt": "___ did they realise that the whole conversation was being recorded.",
+      "answers": [
+        "Little"
+      ],
+      "why": "«Little did they realise / know» es una expresión fija: poco sospechaban que.",
+      "others": "«Never did they realise» sería posible en otro contexto, pero lo habitual para indicar que ignoraban algo que estaba pasando es «little»."
+    },
+    {
+      "n": 7,
+      "type": "gap",
+      "prompt": "No ___ had we unpacked than the hotel asked us to change rooms.",
+      "answers": [
+        "sooner"
+      ],
+      "why": "«No sooner … than»: la palabra «than» es la pista.",
+      "others": "«Hardly» iría sin «no» y con «when»."
+    },
+    {
+      "n": 8,
+      "type": "gap",
+      "prompt": "He didn't apologise, ___ did he offer to pay for the damage.",
+      "answers": [
+        "nor",
+        "neither"
+      ],
+      "why": "«Nor» añade una segunda negación y obliga a invertir: «nor did he offer».",
+      "others": "«And» no provoca inversión."
+    },
+    {
+      "n": 9,
+      "type": "gap",
+      "prompt": "Not ___ the following morning did we discover that the window had been broken.",
+      "answers": [
+        "until",
+        "till"
+      ],
+      "why": "«Not until + momento» al principio lleva inversión en la oración principal: «did we discover».",
+      "others": "«Before» no forma esta estructura con «not» e inversión."
+    },
+    {
+      "n": 10,
+      "type": "rewrite",
+      "lead": "I have never been so embarrassed.",
+      "before": "Never",
+      "after": "so embarrassed.",
+      "answers": [
+        "have I been",
+        "have I ever been",
+        "have I felt",
+        "have I ever felt"
+      ],
+      "why": "«Never» pasa al principio y se invierten «have» e «I».",
+      "others": "«Never I have been» conserva el orden del español."
+    },
+    {
+      "n": 11,
+      "type": "rewrite",
+      "lead": "As soon as he took off his coat, the baby began to cry.",
+      "key": "SOONER",
+      "before": "No",
+      "after": "the baby began to cry.",
+      "answers": [
+        "sooner had he taken off his coat than",
+        "sooner had he taken his coat off than",
+        "sooner did he take off his coat than",
+        "sooner did he take his coat off than",
+        "sooner had he removed his coat than"
+      ],
+      "why": "La primera acción pasa a past perfect con inversión («had he taken off») y la segunda se une con «than».",
+      "others": "Lo más habitual es «had he taken»; «did he take» también se acepta."
+    },
+    {
+      "n": 12,
+      "type": "rewrite",
+      "lead": "You must not touch this button for any reason.",
+      "key": "ACCOUNT",
+      "before": "On",
+      "after": "touch this button.",
+      "answers": [
+        "no account must you",
+        "no account should you",
+        "no account may you",
+        "no account are you to",
+        "no account can you",
+        "no account shall you"
+      ],
+      "why": "«On no account» significa bajo ningún concepto. Al ser negativa, el modal va en afirmativo y delante del sujeto.",
+      "others": "«On no account you must not» acumula dos negaciones y no invierte."
+    },
+    {
+      "n": 13,
+      "type": "rewrite",
+      "lead": "I only realised how tired I was when I lay down.",
+      "key": "DID",
+      "before": "Only when I lay down",
+      "after": "how tired I was.",
+      "answers": [
+        "did I realise",
+        "did I realize",
+        "did I understand",
+        "did I notice"
+      ],
+      "why": "Tras «only when + oración», la inversión va en la principal: «did I realise».",
+      "others": "«Did I realised» es incorrecto: tras «did» va el infinitivo."
+    },
+    {
+      "n": 14,
+      "type": "fix",
+      "prompt": "Seldom she visits her parents these days.",
+      "answers": [
+        "Seldom does she visit her parents these days",
+        "She seldom visits her parents these days"
+      ],
+      "why": "Con «seldom» al principio hace falta «does» delante del sujeto y el verbo en infinitivo.",
+      "others": "También se corrige dejando «seldom» en su sitio habitual, sin énfasis."
+    },
+    {
+      "n": 15,
+      "type": "fix",
+      "prompt": "Not until did I read the contract I understood the problem.",
+      "answers": [
+        "Not until I read the contract did I understand the problem",
+        "Not until I had read the contract did I understand the problem",
+        "I didn't understand the problem until I read the contract",
+        "It was not until I read the contract that I understood the problem"
+      ],
+      "why": "La inversión estaba en la oración equivocada: «not until + orden normal, did + sujeto + infinitivo»."
+    },
+    {
+      "n": 16,
+      "type": "choice",
+      "prompt": "___ the demand for tickets that the theatre had to add three extra performances.",
+      "options": [
+        "So was",
+        "Such was",
+        "Such a",
+        "So great"
+      ],
+      "answer": "B",
+      "why": "«Such was + sustantivo + that»: fue tal la demanda que. «Such» se combina con «be» sin adjetivo.",
+      "others": {
+        "A": "«So was the demand» significaría «la demanda también».",
+        "C": "Falta el verbo, y «demand» en este uso no lleva «a».",
+        "D": "Falta el verbo: tendría que ser «So great was the demand that…»."
+      }
+    },
+    {
+      "n": 17,
+      "type": "gap",
+      "prompt": "Only by listening to local people ___ the council hope to regain their trust.",
+      "answers": [
+        "can",
+        "will",
+        "could",
+        "does",
+        "do",
+        "might",
+        "did",
+        "may",
+        "would"
+      ],
+      "why": "«Only by + -ing» exige un auxiliar delante del sujeto. «Can» es lo más natural: solo escuchando a los vecinos puede esperar recuperar su confianza.",
+      "others": "Sin auxiliar («the council hopes») faltaría la inversión."
+    }
+  ]
+}

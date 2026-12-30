@@ -1,0 +1,555 @@
+{
+  "id": "conditionals",
+  "order": 1,
+  "title": "Condicionales",
+  "summary": "Cero, primera, segunda, tercera y mixtas; alternativas a «if» e inversión.",
+  "keywords": [
+    "if",
+    "unless",
+    "provided that",
+    "as long as",
+    "but for",
+    "supposing",
+    "otherwise",
+    "in case",
+    "had I known",
+    "were it to",
+    "should you",
+    "condicional mixta",
+    "condicionales"
+  ],
+  "sections": [
+    {
+      "title": "Panorama general",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Una condicional une una **condición** y un **resultado**. Elegir una u otra depende de dos cosas: el tiempo al que te refieres y lo real o irreal que ves la condición. El pasado que aparece en la segunda y la tercera no indica tiempo, sino **distancia respecto a la realidad**."
+        },
+        {
+          "type": "table",
+          "caption": "Las cinco condicionales",
+          "head": [
+            "Tipo",
+            "Condición",
+            "Resultado",
+            "Cuándo se usa"
+          ],
+          "rows": [
+            [
+              "Cero",
+              "if + presente",
+              "presente",
+              "Verdades generales y hábitos"
+            ],
+            [
+              "Primera",
+              "if + presente",
+              "will / can / may + infinitivo",
+              "Futuro posible"
+            ],
+            [
+              "Segunda",
+              "if + pasado simple",
+              "would / could / might + infinitivo",
+              "Presente irreal o futuro poco probable"
+            ],
+            [
+              "Tercera",
+              "if + had + participio",
+              "would / could / might have + participio",
+              "Pasado que ya no se puede cambiar"
+            ],
+            [
+              "Mixta",
+              "una de la segunda y otra de la tercera",
+              "según el tiempo de cada parte",
+              "Condición y resultado en tiempos distintos"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "If you **heat** ice, it **melts**.",
+              "es": "Cero: siempre ocurre."
+            },
+            {
+              "en": "If the train **is** late, we**'ll miss** the connection.",
+              "es": "Primera: puede pasar."
+            },
+            {
+              "en": "If I **had** more time, I**'d learn** to cook properly.",
+              "es": "Segunda: no tengo tiempo."
+            },
+            {
+              "en": "If she **had set** an alarm, she **wouldn't have overslept**.",
+              "es": "Tercera: no lo puso y se durmió."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Con la segunda condicional, «were» sirve para todas las personas en registro cuidado: *If I were you*, *If he were here*. «Was» es normal al hablar, salvo en la expresión fija *If I were you*."
+        }
+      ]
+    },
+    {
+      "title": "Condicionales mixtas",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Se mezclan cuando la condición y el resultado no pertenecen al mismo momento. Pregúntate por separado: ¿cuándo ocurre la condición? ¿Y el resultado?"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Combinación",
+            "Estructura",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "Pasado → presente",
+              "if + had + participio, would + infinitivo",
+              "If I **had taken** that job, I**'d be** in Berlin now."
+            ],
+            [
+              "Presente → pasado",
+              "if + pasado simple, would have + participio",
+              "If he **weren't** so stubborn, he **would have apologised**."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "La segunda combinación se usa cuando la condición es un rasgo **permanente**: sigue siendo testarudo hoy, y por eso no se disculpó ayer. Las palabras *now*, *today* o *still* suelen delatar una mixta."
+        }
+      ]
+    },
+    {
+      "title": "Alternativas a «if»",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Expresión",
+            "Significado",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "unless",
+              "a menos que (= if not)",
+              "I won't go **unless** you come with me."
+            ],
+            [
+              "provided / providing (that)",
+              "siempre que, con tal de que",
+              "You can borrow it **provided that** you bring it back."
+            ],
+            [
+              "as long as / so long as",
+              "siempre que",
+              "Stay **as long as** you like, **so long as** you're quiet."
+            ],
+            [
+              "on condition that",
+              "con la condición de que (formal)",
+              "He agreed **on condition that** his name was not used."
+            ],
+            [
+              "supposing / suppose",
+              "suponiendo que, ¿y si…?",
+              "**Supposing** they say no, what will you do?"
+            ],
+            [
+              "even if",
+              "aunque, incluso si",
+              "I'd do it **even if** nobody paid me."
+            ],
+            [
+              "in case",
+              "por si acaso",
+              "Take a coat **in case** it gets cold."
+            ],
+            [
+              "otherwise / or else",
+              "si no, de lo contrario",
+              "Write it down; **otherwise** you'll forget."
+            ],
+            [
+              "but for + sustantivo",
+              "de no ser por, de no haber sido por",
+              "**But for** the rain, it would have been perfect."
+            ],
+            [
+              "if it weren't for / if it hadn't been for",
+              "si no fuera por / si no hubiera sido por",
+              "**If it hadn't been for** you, I'd have given up."
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "«In case» no es lo mismo que «if». *I'll take an umbrella in case it rains* = lo cojo ahora, por si llueve. *I'll take an umbrella if it rains* = solo lo cogeré si llueve."
+        },
+        {
+          "type": "p",
+          "text": "Tras todas estas expresiones se usa el **presente** para hablar del futuro, nunca «will»: *as long as it stays dry*, no *as long as it will stay dry*."
+        }
+      ]
+    },
+    {
+      "title": "Condicionales con inversión",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "En registro formal se puede quitar «if» y adelantar el auxiliar. Solo es posible con tres: **had**, **were** y **should**."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Con if",
+            "Con inversión",
+            "Valor"
+          ],
+          "rows": [
+            [
+              "If I had known…",
+              "**Had I known**…",
+              "Tercera"
+            ],
+            [
+              "If it were to fail…",
+              "**Were it to fail**…",
+              "Segunda, hipótesis más remota"
+            ],
+            [
+              "If you should need help…",
+              "**Should you need** help…",
+              "Primera, por si acaso; muy frecuente en cartas"
+            ],
+            [
+              "If it had not been for her…",
+              "**Had it not been for** her…",
+              "Tercera"
+            ],
+            [
+              "If it were not for him…",
+              "**Were it not for** him…",
+              "Segunda"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "**Had we booked** earlier, we would have paid half the price.",
+              "es": "Si hubiéramos reservado antes, habríamos pagado la mitad."
+            },
+            {
+              "en": "**Should you have** any questions, please do not hesitate to contact me.",
+              "es": "Si tiene alguna pregunta, no dude en escribirme."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "text": "En la forma negativa, «not» va detrás del sujeto y no se contrae: *Had I not seen it*, nunca *Hadn't I seen it*."
+        }
+      ]
+    },
+    {
+      "title": "«Will» y «would» detrás de «if»",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "La regla de no usar «will» o «would» detrás de «if» tiene excepciones: cuando expresan **voluntad**, **insistencia** o **cortesía**, no futuro."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "If you**'ll wait** here, I'll fetch the manager.",
+              "es": "Si es tan amable de esperar aquí…"
+            },
+            {
+              "en": "If you **will** stay up so late, of course you're tired.",
+              "es": "Si te empeñas en acostarte tan tarde…"
+            },
+            {
+              "en": "I'd be grateful if you **would** reply by Friday.",
+              "es": "Le agradecería que contestara antes del viernes."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "bad": "If I would have time, I would help you.",
+      "good": "If I had time, I would help you.",
+      "why": "En español también se oye «si tendría»; en inglés, «would» no va en la parte de «if»."
+    },
+    {
+      "bad": "If you will see Ana, tell her to call me.",
+      "good": "If you see Ana, tell her to call me.",
+      "why": "Se habla del futuro, pero detrás de «if» se usa el presente."
+    },
+    {
+      "bad": "Unless you don't hurry, we'll be late.",
+      "good": "Unless you hurry, we'll be late.",
+      "why": "«Unless» ya es negativo: significa «if not»."
+    },
+    {
+      "bad": "If I had known it, I had come.",
+      "good": "If I had known, I would have come.",
+      "why": "El español admite «si lo hubiera sabido, hubiera venido»; el inglés exige «would have» en el resultado. Además, «know» no lleva «it» en este caso."
+    },
+    {
+      "bad": "Take some money if you need it later.",
+      "good": "Take some money in case you need it later.",
+      "why": "Para «por si» se usa «in case». Con «if» solo lo cogerías si ya lo necesitaras."
+    }
+  ],
+  "exam": [
+    "**Parte 4 (transformaciones).** Es uno de los temas más frecuentes. Practica los cambios *if not → unless*, *only if → provided / as long as*, *because of you → but for / if it hadn't been for*, y la inversión con *had*, *were* y *should*.",
+    "**Parte 2 (open cloze).** Se suele dejar en blanco la palabra que abre la condición: *Should*, *Had*, *Were*, *unless*, *otherwise*, *provided*. Si la frase empieza por un hueco y el verbo no lleva la «-s» de tercera persona, piensa en *Should*.",
+    "**Writing.** *Should you require any further information* y *Were this proposal to be accepted* dan un registro formal adecuado para cartas, propuestas e informes."
+  ],
+  "exercises": [
+    {
+      "n": 1,
+      "type": "choice",
+      "prompt": "If I ___ you were coming, I would have cooked something special.",
+      "options": [
+        "would have known",
+        "would know",
+        "had known",
+        "have known"
+      ],
+      "answer": "C",
+      "why": "El resultado («would have cooked») es del pasado y la condición también: tercera condicional, con «had + participio».",
+      "others": {
+        "A": "«Would have» solo aparece en la parte del resultado, no detrás de «if».",
+        "B": "«Would» no va detrás de «if» en este sentido.",
+        "D": "El present perfect no expresa irrealidad."
+      }
+    },
+    {
+      "n": 2,
+      "type": "choice",
+      "prompt": "If he ___ so shy, he would have spoken to her at the party.",
+      "options": [
+        "isn't",
+        "weren't",
+        "wouldn't be",
+        "hasn't been"
+      ],
+      "answer": "B",
+      "why": "Condicional mixta: es tímido siempre (presente irreal: «weren't») y por eso no habló con ella en la fiesta (pasado).",
+      "others": {
+        "A": "El presente no expresa una situación irreal.",
+        "C": "«Would» no va detrás de «if» aquí.",
+        "D": "El present perfect no expresa irrealidad."
+      }
+    },
+    {
+      "n": 3,
+      "type": "choice",
+      "prompt": "You can use my laptop ___ you don't install anything on it.",
+      "options": [
+        "unless",
+        "in case",
+        "as long as",
+        "otherwise"
+      ],
+      "answer": "C",
+      "why": "«As long as» significa siempre que, con tal de que: pone una condición para dar permiso.",
+      "others": {
+        "A": "«Unless» ya es negativo, y con «don't» significaría lo contrario.",
+        "B": "«In case» significa por si acaso; no pone una condición.",
+        "D": "«Otherwise» une dos frases («si no, …») y no introduce una condición."
+      }
+    },
+    {
+      "n": 4,
+      "type": "choice",
+      "prompt": "I'll leave you a key ___ I'm not back when you arrive.",
+      "options": [
+        "in case",
+        "unless",
+        "otherwise",
+        "provided"
+      ],
+      "answer": "A",
+      "why": "«In case» expresa precaución: dejo la llave ahora, por si luego no estoy.",
+      "others": {
+        "B": "«Unless I'm not back» significaría a menos que no haya vuelto, que no tiene lógica.",
+        "C": "«Otherwise» (de lo contrario) no puede unir así las dos oraciones.",
+        "D": "«Provided» pone una condición favorable: con tal de que no haya vuelto, lo que no encaja."
+      }
+    },
+    {
+      "n": 5,
+      "type": "gap",
+      "prompt": "___ you require any further information, please contact our office.",
+      "answers": [
+        "Should"
+      ],
+      "why": "Condicional con inversión, típica de cartas formales: «Should you require» = «If you should require».",
+      "others": "«If» también cabría en la frase, pero intenta usar la versión formal con inversión: es la que busca el examen cuando hay un hueco al principio.",
+      "hint": "Una palabra. Usa la inversión formal, no «if» ni «when»."
+    },
+    {
+      "n": 6,
+      "type": "gap",
+      "prompt": "___ it not been for the lifeguard, the boy would have drowned.",
+      "answers": [
+        "Had"
+      ],
+      "why": "«Had it not been for» = «If it had not been for». El participio «been» indica que falta «had».",
+      "others": "«Were» daría «Were it not for», sin «been» y referido al presente."
+    },
+    {
+      "n": 7,
+      "type": "gap",
+      "prompt": "___ the company to close, hundreds of families would be affected.",
+      "answers": [
+        "Were"
+      ],
+      "why": "«Were + sujeto + to + infinitivo» es la versión con inversión de «If the company were to close»: una hipótesis que se ve remota.",
+      "others": "«Should» iría seguido del infinitivo sin «to»: «Should the company close»."
+    },
+    {
+      "n": 8,
+      "type": "gap",
+      "prompt": "Put the milk back in the fridge; ___ it will go off.",
+      "answers": [
+        "otherwise",
+        "or else",
+        "or"
+      ],
+      "why": "«Otherwise» significa si no, de lo contrario, y se apoya en la frase anterior.",
+      "others": "«Unless» uniría las dos partes en una sola oración, sin punto y coma."
+    },
+    {
+      "n": 9,
+      "type": "gap",
+      "prompt": "If I had studied medicine, I ___ (be) a doctor now.",
+      "answers": [
+        "would be",
+        "might be",
+        "could be"
+      ],
+      "why": "Condicional mixta: la condición es pasada, pero «now» sitúa el resultado en el presente.",
+      "others": "«Would have been» se referiría al pasado y chocaría con «now».",
+      "hint": "Usa la forma correcta de «be»."
+    },
+    {
+      "n": 10,
+      "type": "rewrite",
+      "lead": "We only got the contract because of Marta.",
+      "key": "BUT",
+      "before": "",
+      "after": "Marta, we would not have got the contract.",
+      "answers": [
+        "But for",
+        "But for the help of"
+      ],
+      "why": "«But for + nombre» significa de no haber sido por.",
+      "others": "No confundas «but for» con «except for», que significa salvo."
+    },
+    {
+      "n": 11,
+      "type": "rewrite",
+      "lead": "I didn't know about the strike, so I went to the station.",
+      "key": "HAD",
+      "before": "",
+      "after": "about the strike, I would not have gone to the station.",
+      "answers": [
+        "Had I known",
+        "If I had known",
+        "Had I heard",
+        "If I had heard",
+        "Had I been told",
+        "If I had been told"
+      ],
+      "why": "Tercera condicional. Con inversión, «Had I known»; también es correcta la forma con «if».",
+      "others": "«Had I knew» es incorrecto: tras «had» va el participio, «known»."
+    },
+    {
+      "n": 12,
+      "type": "rewrite",
+      "lead": "You can't enter the building if you don't have a pass.",
+      "key": "UNLESS",
+      "before": "You can't enter the building",
+      "after": "a pass.",
+      "answers": [
+        "unless you have",
+        "unless you have got",
+        "unless you've got"
+      ],
+      "why": "«Unless» equivale a «if not», así que el verbo pasa a afirmativo.",
+      "others": "«Unless you don't have» diría lo contrario."
+    },
+    {
+      "n": 13,
+      "type": "rewrite",
+      "lead": "He lent me the car, but he told me I had to fill the tank.",
+      "key": "CONDITION",
+      "before": "He lent me the car",
+      "after": "I filled the tank.",
+      "answers": [
+        "on condition that",
+        "on the condition that",
+        "on condition"
+      ],
+      "why": "«On condition that» introduce una exigencia: con la condición de que.",
+      "others": "La preposición es «on», no «with», aunque en español digamos «con la condición»."
+    },
+    {
+      "n": 14,
+      "type": "fix",
+      "prompt": "If they would have left earlier, they wouldn't have missed the flight.",
+      "answers": [
+        "If they had left earlier, they wouldn't have missed the flight",
+        "Had they left earlier, they wouldn't have missed the flight"
+      ],
+      "why": "Detrás de «if» va «had left». «Would have» solo aparece en la parte del resultado.",
+      "others": "En inglés americano coloquial se oye «If they would have left», pero en el examen se considera un error."
+    },
+    {
+      "n": 15,
+      "type": "fix",
+      "prompt": "Unless you don't water that plant, it will die.",
+      "answers": [
+        "Unless you water that plant, it will die",
+        "If you don't water that plant, it will die"
+      ],
+      "why": "«Unless» ya contiene la negación, y ponerla dos veces invierte el sentido."
+    },
+    {
+      "n": 16,
+      "type": "choice",
+      "prompt": "___ they offered you the post, would you accept it?",
+      "options": [
+        "Unless",
+        "Supposing",
+        "Otherwise",
+        "But for"
+      ],
+      "answer": "B",
+      "why": "«Supposing» plantea una hipótesis: suponiendo que te ofrecieran el puesto. Con pasado, tiene el valor de una segunda condicional.",
+      "others": {
+        "A": "«Unless» (a menos que) no tiene sentido con la pregunta.",
+        "C": "«Otherwise» no introduce una condición; remite a una frase anterior.",
+        "D": "«But for» va seguido de un sustantivo, no de una oración."
+      }
+    }
+  ]
+}

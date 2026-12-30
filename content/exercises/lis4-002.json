@@ -1,0 +1,180 @@
+{
+  "id": "lis4-002",
+  "part": "lis4",
+  "level": "exigente",
+  "title": "Journeys that went wrong",
+  "topic": "Viajes",
+  "intro": "You will hear five short extracts in which people are talking about a journey that did not go as planned.",
+  "audio": "lis4-002",
+  "speakers": {
+    "1": {
+      "name": "Speaker 1",
+      "voice": "bm_daniel"
+    },
+    "2": {
+      "name": "Speaker 2",
+      "voice": "bf_isabella"
+    },
+    "3": {
+      "name": "Speaker 3",
+      "voice": "bm_fable"
+    },
+    "4": {
+      "name": "Speaker 4",
+      "voice": "bf_emma"
+    },
+    "5": {
+      "name": "Speaker 5",
+      "voice": "bm_george"
+    }
+  },
+  "script": [
+    {
+      "s": "1",
+      "say": "The ferry was at ten past six. It said so on the ticket, I'd checked it, I'd checked it twice, I'd even read it out to my sister. What I hadn't noticed was the little A M after it. So we strolled down to the harbour at half past five in the afternoon, with ice creams, and the place was deserted. My first thought was that they'd gone on strike again. But no, it had sailed twelve hours earlier, and there wasn't another boat till Thursday. My sister had a wedding to go to. She's been terribly nice about it, and that's what makes it so hard. I keep thinking about her face. I'd honestly feel better if she'd shouted.",
+      "t": "The ferry was at ten past six. It said so on the ticket, I'd checked it, I'd checked it twice, I'd even read it out to my sister. What I hadn't noticed was the little a.m. after it. So we strolled down to the harbour at half past five in the afternoon, with ice creams, and the place was deserted. My first thought was that they'd gone on strike again. But no, it had sailed twelve hours earlier, and there wasn't another boat till Thursday. My sister had a wedding to go to. She's been terribly nice about it, and that's what makes it so hard. I keep thinking about her face. I'd honestly feel better if she'd shouted."
+    },
+    {
+      "s": "2",
+      "t": "We'd drawn up this beautiful plan. Seven countries in nine days, all colour-coded. On paper it worked, every single train connected. We just hadn't put in anywhere to, er, sleep. Or eat. By day four we weren't speaking, and we got off at some little junction because we couldn't face getting on the next one. I can see us now, sitting on our rucksacks, with me still defending the timetable. I was so pompous! I'd printed copies for everybody. I've still got one on the fridge, and I can't look at it with a straight face."
+    },
+    {
+      "s": "3",
+      "t": "The man at the hostel drew us a map. He said we'd save three hours if we went over the top rather than round by the road. He did it himself all the time. Well, maybe he did, on a goat. The path gave out by noon, and we spent the night behind a rock. People always say, 'I bet you laugh about it now.' I don't, actually. We had a twelve-year-old with us. And that man stood there the next morning, drying cups, and said, 'Oh, nobody goes that way after August.' Eleven years ago, that was, and I could still… no, I'd better stop."
+    },
+    {
+      "s": "4",
+      "t": "I'd saved for two years to see those temples, and I saw them for about a quarter of an hour, out of the window of a taxi, on the way to a clinic. It was something I'd eaten, or it might have been the heat, they never did decide. Eight days I was in there. But the woman in the next bed taught me to play cards, with no language in common whatsoever, and her family brought me soup, as if I were one of theirs. I went to her daughter's graduation last spring. So when people say, what a shame about the temples, I never quite know what to tell them."
+    },
+    {
+      "s": "5",
+      "t": "We were three days from the top when the stove packed up. The weather was perfect, everyone was fit, and we'd been getting on famously. But you can't melt snow without a stove, so that was that. We voted, and we turned round. It was the sensible thing to do, and I voted for it myself. Only, I found out afterwards that there was a hut, with fuel in it, half a day further on. We'd have made it easily. I'm too old for it now. I do look at the photographs, and I think, half a day."
+    }
+  ],
+  "tasks": [
+    {
+      "title": "For questions 1 – 5, choose what caused each speaker's journey to go wrong.",
+      "options": [
+        "misreading some information",
+        "a travelling companion's behaviour",
+        "being taken ill",
+        "severe weather",
+        "following bad advice",
+        "a strike by transport workers",
+        "trying to do too much",
+        "a piece of equipment that failed"
+      ]
+    },
+    {
+      "title": "For questions 6 – 10, choose how each speaker feels about the journey now.",
+      "options": [
+        "still angry with somebody",
+        "proud of having coped so well",
+        "amused by their own behaviour",
+        "sorry not to have carried on",
+        "relieved that things were not worse",
+        "determined to make the journey again",
+        "grateful for an unexpected friendship",
+        "guilty about the effect on someone else"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "answer": "A",
+      "evidence": [
+        "What I hadn't noticed was the little a.m. after it."
+      ],
+      "why": "Leyó la hora del billete, pero no se fijó en que era de la mañana.",
+      "others": "Lo de la huelga (F) fue lo primero que pensó al ver el puerto vacío, pero no era eso."
+    },
+    {
+      "n": 2,
+      "answer": "G",
+      "evidence": [
+        "Seven countries in nine days, all colour-coded.",
+        "We just hadn't put in anywhere to, er, sleep. Or eat."
+      ],
+      "why": "El plan era excesivo: siete países en nueve días, sin tiempo para dormir ni comer.",
+      "others": "Dejaron de hablarse (B), pero fue una consecuencia del agotamiento. Los trenes enlazaban bien, así que no hubo huelga (F)."
+    },
+    {
+      "n": 3,
+      "answer": "E",
+      "evidence": [
+        "He said we'd save three hours if we went over the top rather than round by the road."
+      ],
+      "why": "Siguieron el atajo que les recomendó el hombre del albergue, y el camino desaparecía.",
+      "others": "No interpretaron mal el mapa (A): era el propio consejo lo que estaba mal."
+    },
+    {
+      "n": 4,
+      "answer": "C",
+      "evidence": [
+        "on the way to a clinic",
+        "Eight days I was in there."
+      ],
+      "why": "Enfermó y pasó ocho días en una clínica.",
+      "others": "Menciona el calor, pero solo como posible causa de la enfermedad, no como un temporal (D)."
+    },
+    {
+      "n": 5,
+      "answer": "H",
+      "evidence": [
+        "We were three days from the top when the stove packed up."
+      ],
+      "why": "Se estropeó el hornillo («packed up» = dejó de funcionar), y sin él no podían derretir nieve para beber.",
+      "others": "Descarta expresamente el tiempo (D), la salud (C) y los problemas con los compañeros (B)."
+    },
+    {
+      "n": 6,
+      "answer": "H",
+      "evidence": [
+        "My sister had a wedding to go to.",
+        "I keep thinking about her face. I'd honestly feel better if she'd shouted."
+      ],
+      "why": "Su error hizo que su hermana se perdiera una boda, y le pesa todavía más porque ella no se lo reprocha.",
+      "others": "Nadie está enfadado (A): la hermana ha sido muy amable."
+    },
+    {
+      "n": 7,
+      "answer": "C",
+      "evidence": [
+        "I was so pompous!",
+        "I can't look at it with a straight face"
+      ],
+      "why": "Se ríe de lo pedante que fue: no puede mirar el horario sin que le dé la risa.",
+      "others": "Conserva la copia en la nevera como broma, no porque quiera repetir el viaje (F)."
+    },
+    {
+      "n": 8,
+      "answer": "A",
+      "evidence": [
+        "People always say, 'I bet you laugh about it now.' I don't, actually.",
+        "Eleven years ago, that was, and I could still… no, I'd better stop."
+      ],
+      "why": "Once años después sigue furioso con el hombre del albergue, hasta el punto de cortar la frase.",
+      "others": "No le hace gracia (C) ni dice que podría haber sido peor (E)."
+    },
+    {
+      "n": 9,
+      "answer": "G",
+      "evidence": [
+        "her family brought me soup, as if I were one of theirs. I went to her daughter's graduation last spring."
+      ],
+      "why": "Conoció a la mujer de la cama de al lado y siguen siendo amigas: por eso no lamenta lo de los templos.",
+      "others": "No dice que quiera volver a verlos (F); viajó de nuevo, pero para ir a la graduación."
+    },
+    {
+      "n": 10,
+      "answer": "D",
+      "evidence": [
+        "We'd have made it easily. I'm too old for it now.",
+        "I do look at the photographs, and I think, half a day."
+      ],
+      "why": "Se enteró de que había un refugio con combustible a medio día, y todavía le da vueltas a que podrían haber llegado.",
+      "others": "Reconoce que darse la vuelta era lo sensato, pero no lo cuenta con orgullo (B). Ya no puede intentarlo otra vez (F)."
+    }
+  ]
+}

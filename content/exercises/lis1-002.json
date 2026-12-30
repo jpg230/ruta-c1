@@ -1,0 +1,82 @@
+{
+  "id": "lis1-002", "part": "lis1", "level": "exigente",
+  "title": "Tres conversaciones 2", "topic": "Cultura, ciencia y ciudad",
+  "extracts": [
+    {
+      "audio": "lis1-002-1", "context": "You hear two friends discussing a play they have just seen.",
+      "speakers": { "W": { "name": "Woman", "voice": "bf_isabella" }, "M": { "name": "Man", "voice": "bm_george" } },
+      "script": [
+        { "s": "W", "t": "I'm still not sure what I think about setting it in a call centre." },
+        { "s": "M", "t": "Really? I thought it was inspired. I mean, everyone's on the phone, nobody's listening to anybody. It did half the work before they'd opened their mouths." },
+        { "s": "W", "t": "Oh, the idea's clever, I'm not disputing that. It's more that, by the interval, I'd got it. You know? And there were still ninety minutes to go, and they just kept, sort of, nudging you. I'd have trusted the audience a bit more." },
+        { "s": "M", "t": "Mm. I'll give you that the second half could have lost twenty minutes." },
+        { "s": "W", "t": "And what did you make of the leading man?" },
+        { "s": "M", "t": "Well. You know what the papers said. I went along ready to be swept off my feet, so perhaps that was the trouble. He's got the voice, no question. But there's that point where she walks out on him, and he's supposed to fall apart, and I was just sitting there admiring his technique." },
+        { "s": "W", "t": "You see, I found that quite truthful. Some people do go cold." },
+        { "s": "M", "t": "Maybe. I just shouldn't be noticing, should I?" }
+      ],
+      "questions": [
+        { "n": 1, "stem": "What is the woman's view of the setting chosen for the play?",
+          "options": ["It was unsuited to the story being told.", "Its point was made too insistently.", "It drew attention away from the actors."],
+          "answer": "B", "evidence": ["by the interval, I'd got it. You know? And there were still ninety minutes to go, and they just kept, sort of, nudging you. I'd have trusted the audience a bit more."],
+          "why": "La idea le parece ingeniosa, pero la entendió antes del descanso y la obra siguió insistiendo («nudging you»). Habría confiado más en el público.",
+          "others": { "A": "Admite que la idea es buena: «the idea's clever, I'm not disputing that».", "C": "No menciona que el escenario tapara a los actores." } },
+        { "n": 2, "stem": "What did the man think of the leading actor?",
+          "options": ["The actor lacked the voice that the part required.", "The actor had been treated unfairly by the critics.", "The actor failed to make an emotional impact."],
+          "answer": "C", "evidence": ["he's supposed to fall apart, and I was just sitting there admiring his technique", "I just shouldn't be noticing, should I?"],
+          "why": "En el momento más dramático, en vez de emocionarse, estaba fijándose en la técnica del actor. Es decir, no le llegó.",
+          "others": { "A": "Dice que voz no le falta: «He's got the voice, no question».", "B": "La prensa lo había puesto por las nubes; por eso iba dispuesto a entusiasmarse." } }
+      ]
+    },
+    {
+      "audio": "lis1-002-2", "context": "You hear a scientist talking to a colleague about a newspaper article on her research.",
+      "speakers": { "M": { "name": "Colleague", "voice": "bm_fable" }, "W": { "name": "Scientist", "voice": "bf_emma" } },
+      "script": [
+        { "s": "M", "t": "I saw your name in the paper. 'Scientists prove that naps make you a genius.' Congratulations!" },
+        { "s": "W", "t": "Oh, don't. I've had my head of department on the phone." },
+        { "s": "M", "t": "Was he cross?" },
+        { "s": "W", "t": "No, delighted, that's the awful part. I gave that journalist forty minutes. And, to be fair to her, the article itself is perfectly sound, it's got the sample size in and everything, she even rang me back to check a figure. It's whoever stuck that headline on top." },
+        { "s": "M", "t": "But that's always been the way. And look, people are talking about it. My mother-in-law asked me about memory consolidation. Over lunch! I can't remember that ever happening before." },
+        { "s": "W", "t": "I suppose so. It's just that the next time we do find something solid, it'll get exactly the same treatment, and nobody will be able to tell the difference." },
+        { "s": "M", "t": "So write something yourself. Six hundred words, plain English. The university's got that website, and they're crying out for things. At least then there's a version out there you can point to." },
+        { "s": "W", "t": "Hm. When, though? In my sleep?" }
+      ],
+      "questions": [
+        { "n": 3, "stem": "What does the woman say about the journalist?",
+          "options": ["She took care to be accurate.", "She exaggerated the importance of the findings.", "She did not allow enough time for the interview."],
+          "answer": "A", "evidence": ["to be fair to her, the article itself is perfectly sound, it's got the sample size in and everything, she even rang me back to check a figure"],
+          "why": "Reconoce que el artículo es correcto y que la periodista hasta la llamó para comprobar una cifra.",
+          "others": { "B": "La exageración está en el titular, y se la atribuye a otra persona: «whoever stuck that headline on top».", "C": "Le dedicó cuarenta minutos y no se queja de la duración." } },
+        { "n": 4, "stem": "The man suggests that the woman should",
+          "options": ["make the most of her department's enthusiasm.", "be more cautious when dealing with the press.", "give the public her own account of the research."],
+          "answer": "C", "evidence": ["So write something yourself. Six hundred words, plain English.", "At least then there's a version out there you can point to."],
+          "why": "Le propone escribir un texto divulgativo para la web de la universidad, para que haya una versión suya.",
+          "others": { "A": "El entusiasmo del jefe lo menciona ella, y como algo lamentable.", "B": "Él quita importancia al titular («that's always been the way») y ve bien que se hable del tema." } }
+      ]
+    },
+    {
+      "audio": "lis1-002-3", "context": "You hear part of an interview with a man who has redesigned a town centre.",
+      "speakers": { "W": { "name": "Interviewer", "voice": "bf_lily" }, "M": { "name": "Town planner", "voice": "bm_lewis" } },
+      "script": [
+        { "s": "W", "t": "Now, you've just taken every traffic light and road sign out of a town centre. I have to say, as a cyclist, my heart's in my mouth just thinking about it." },
+        { "s": "M", "t": "And that's rather the idea, actually! Not that I want you terrified. But when a junction feels a bit uncertain, people slow down, they look up, they catch each other's eye. A green light tells you that you needn't bother. Accidents there are down by a third." },
+        { "s": "W", "t": "Which you'd expect in the first few months, surely, while it's all new?" },
+        { "s": "M", "t": "That's a perfectly reasonable point, and it's exactly why I wouldn't claim victory yet. Ask me in three years. There was a town up north where the figures crept back up." },
+        { "s": "W", "t": "And what about people who can't catch a driver's eye? I'm thinking of blind residents." },
+        { "s": "M", "t": "Yes. They came to the early meetings, they told us quite plainly, and, er, I think we nodded and wrote it down, and it didn't find its way into the drawings. The raised crossing points went in four months late. That's not something I'm proud of. I'd do it the other way round now, start with them and work outwards." }
+      ],
+      "questions": [
+        { "n": 5, "stem": "How does the man respond to the interviewer's doubt about the accident figures?",
+          "options": ["He admits that it may turn out to be justified.", "He claims that it is based on a misunderstanding.", "He uses the experience of another town to dismiss it."],
+          "answer": "A", "evidence": ["That's a perfectly reasonable point, and it's exactly why I wouldn't claim victory yet."],
+          "why": "Le parece una objeción razonable y prefiere no cantar victoria hasta dentro de tres años.",
+          "others": { "B": "No la corrige; le da la razón.", "C": "Menciona otra ciudad, pero allí los accidentes volvieron a subir, lo que refuerza la duda en lugar de rebatirla." } },
+        { "n": 6, "stem": "What does the man regret about the way blind residents were treated?",
+          "options": ["They were not consulted at the start of the project.", "Their advice was not acted on when it should have been.", "They were given a false impression of what was planned."],
+          "answer": "B", "evidence": ["they told us quite plainly, and, er, I think we nodded and wrote it down, and it didn't find its way into the drawings"],
+          "why": "Los escucharon y tomaron nota, pero sus peticiones no se incorporaron a los planos y los pasos elevados llegaron con cuatro meses de retraso.",
+          "others": { "A": "Sí acudieron a las primeras reuniones («They came to the early meetings»).", "C": "No dice que se les engañara; el fallo fue no llevar al proyecto lo que pidieron." } }
+      ]
+    }
+  ]
+}

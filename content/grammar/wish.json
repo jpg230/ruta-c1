@@ -1,0 +1,500 @@
+{
+  "id": "wish",
+  "order": 3,
+  "title": "«Wish», «if only» y pasado irreal",
+  "summary": "Deseos, lamentos y preferencias: «wish», «if only», «would rather», «it's time», «as if».",
+  "keywords": [
+    "wish",
+    "if only",
+    "would rather",
+    "would sooner",
+    "it's time",
+    "it's high time",
+    "as if",
+    "as though",
+    "hope",
+    "deseos",
+    "pasado irreal",
+    "ojalá"
+  ],
+  "sections": [
+    {
+      "title": "La idea común: el pasado irreal",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Todas las estructuras de este tema comparten una idea: el verbo **retrocede un tiempo** para indicar que algo no es real. Es lo que en español hacemos con el subjuntivo: *ojalá **tuviera***, *como si **supiera***."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Te refieres al…",
+            "Verbo que se usa",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "presente",
+              "pasado simple",
+              "I wish I **knew** the answer. (no la sé)"
+            ],
+            [
+              "pasado",
+              "past perfect",
+              "I wish I **had known** the answer. (no la supe)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "«Wish» e «if only»",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Estructura",
+            "Significado",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "wish + pasado simple",
+              "Lamentas una situación presente",
+              "I wish we **lived** nearer the sea."
+            ],
+            [
+              "wish + could",
+              "Lamentas no poder hacer algo",
+              "I wish I **could** sing."
+            ],
+            [
+              "wish + past perfect",
+              "Te arrepientes o lamentas algo pasado",
+              "I wish I **hadn't said** that."
+            ],
+            [
+              "wish + sujeto + would",
+              "Te molesta una conducta o quieres un cambio",
+              "I wish you **would stop** humming."
+            ],
+            [
+              "wish + infinitivo",
+              "Querer, en registro formal",
+              "I **wish to make** a complaint."
+            ],
+            [
+              "wish + persona + sustantivo",
+              "Desear algo a alguien",
+              "We **wish you** a safe journey."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**If only** sigue los mismos tiempos, con más intensidad: *If only I **had listened** to her!* (¡Ojalá la hubiera escuchado!)."
+        },
+        {
+          "type": "note",
+          "text": "«Would» solo sirve para la conducta de **otra persona o cosa**, y para acciones, no estados. No se dice *I wish I would* (usa *could*) ni *I wish he would be taller* (usa *were*)."
+        },
+        {
+          "type": "p",
+          "text": "**Wish y hope.** Si algo es posible, se usa **hope** con presente o futuro: *I hope you **get** the job*. Con «wish» das por hecho que no es así o que es muy improbable."
+        }
+      ]
+    },
+    {
+      "title": "«Would rather» y «would sooner»",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Expresan preferencia. La forma cambia según haya **un sujeto o dos**. «Would sooner» funciona igual y es algo menos frecuente."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Sujetos",
+            "Presente o futuro",
+            "Pasado"
+          ],
+          "rows": [
+            [
+              "El mismo",
+              "would rather + infinitivo sin «to»: I**'d rather stay** in.",
+              "would rather have + participio: I**'d rather have stayed** in."
+            ],
+            [
+              "Distintos",
+              "would rather + sujeto + pasado simple: I**'d rather you stayed** in.",
+              "would rather + sujeto + past perfect: I**'d rather you had stayed** in."
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I'd rather **walk than wait** for the bus.",
+              "es": "«Than» también va seguido de infinitivo sin «to»."
+            },
+            {
+              "en": "She'd rather you **didn't mention** it.",
+              "es": "Preferiría que no lo mencionaras."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "text": "«Would prefer» se construye de otra manera: *I'd prefer **to stay** in* y *I'd prefer you **to stay** / it if you **stayed***."
+        }
+      ]
+    },
+    {
+      "title": "«It's time»",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Estructura",
+            "Matiz",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "it's time + to + infinitivo",
+              "Es el momento previsto",
+              "It's time **to go**."
+            ],
+            [
+              "it's time for somebody + to",
+              "Es el momento de que alguien haga algo",
+              "It's time **for you to go**."
+            ],
+            [
+              "it's time + sujeto + pasado",
+              "Ya es algo tarde",
+              "It's time you **went**."
+            ],
+            [
+              "it's high / about time + sujeto + pasado",
+              "Ya va siendo hora, con crítica",
+              "It's high time you **grew up**."
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "El pasado se refiere al presente. No se usa en negativo: en lugar de *It's time you didn't smoke*, se dice *It's time you stopped smoking*."
+        }
+      ]
+    },
+    {
+      "title": "«As if» y «as though»",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Significan «como si». El tiempo verbal indica si lo ves probable o irreal."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "It looks as if it**'s going** to rain.",
+              "es": "Parece que va a llover. Es probable: presente o futuro."
+            },
+            {
+              "en": "He behaves as if he **owned** the place.",
+              "es": "Como si fuera el dueño. No lo es: pasado irreal."
+            },
+            {
+              "en": "She looked as though she **had seen** a ghost.",
+              "es": "Como si hubiera visto un fantasma. Anterior: past perfect."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "En registro cuidado se usa «were» para todas las personas: *He talks as if he **were** an expert*."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "bad": "I wish I would have more free time.",
+      "good": "I wish I had more free time.",
+      "why": "Con el mismo sujeto y un estado presente se usa el pasado simple, no «would»."
+    },
+    {
+      "bad": "I wish you have a good trip.",
+      "good": "I hope you have a good trip.",
+      "why": "«Desear que» para algo posible es «hope». También vale «I wish you a good trip», con un sustantivo."
+    },
+    {
+      "bad": "I'd rather that you don't smoke here.",
+      "good": "I'd rather you didn't smoke here.",
+      "why": "Con dos sujetos, el verbo va en pasado, y normalmente sin «that»."
+    },
+    {
+      "bad": "It's time that you go to bed.",
+      "good": "It's time you went to bed.",
+      "why": "En español es subjuntivo presente («que te vayas»); en inglés, pasado simple."
+    },
+    {
+      "bad": "I'd rather to stay at home.",
+      "good": "I'd rather stay at home.",
+      "why": "«Would rather» lleva el infinitivo sin «to»; es «would prefer» el que lo exige."
+    }
+  ],
+  "exam": [
+    "**Parte 4.** *Regret* o *be sorry* se transforman en *wish + past perfect*; *would prefer you not to* en *would rather you didn't*; *should have done already* en *it's high time*.",
+    "**Parte 2.** Huecos típicos: *if* o *though* detrás de *as*, *only* detrás de *if*, *rather* detrás de *would*, y *time* detrás de *high*.",
+    "**Listening.** Se usa para medir actitudes: *I wish I'd known* expresa arrepentimiento, y *It's about time they did something*, crítica o impaciencia."
+  ],
+  "exercises": [
+    {
+      "n": 1,
+      "type": "choice",
+      "prompt": "I wish I ___ so much last night; I feel dreadful today.",
+      "options": [
+        "didn't eat",
+        "hadn't eaten",
+        "wouldn't eat",
+        "haven't eaten"
+      ],
+      "answer": "B",
+      "why": "Es un lamento sobre anoche, algo pasado: «wish + past perfect».",
+      "others": {
+        "A": "«Didn't eat» se referiría a un hábito presente.",
+        "C": "«Would» no se usa con el mismo sujeto ni para el pasado.",
+        "D": "El present perfect no expresa irrealidad."
+      }
+    },
+    {
+      "n": 2,
+      "type": "choice",
+      "prompt": "I'd rather you ___ anyone about this for the moment.",
+      "options": [
+        "not to tell",
+        "haven't told",
+        "didn't tell",
+        "won't tell"
+      ],
+      "answer": "C",
+      "why": "Hay dos sujetos («I» y «you»), así que el verbo va en pasado aunque se hable del futuro.",
+      "others": {
+        "A": "El infinitivo con «to» va con «prefer»: «I'd prefer you not to tell anyone».",
+        "B": "El present perfect no se usa detrás de «would rather».",
+        "D": "«Will» nunca sigue a «would rather»."
+      }
+    },
+    {
+      "n": 3,
+      "type": "choice",
+      "prompt": "It's high time the government ___ something about housing.",
+      "options": [
+        "to do",
+        "will do",
+        "has done",
+        "did"
+      ],
+      "answer": "D",
+      "why": "«It's high time + sujeto + pasado simple»: ya va siendo hora de que haga algo.",
+      "others": {
+        "A": "El infinitivo necesitaría «for»: «It's time for the government to do something».",
+        "B": "No se usa futuro en esta estructura.",
+        "C": "El present perfect no expresa pasado irreal."
+      }
+    },
+    {
+      "n": 4,
+      "type": "choice",
+      "prompt": "I wish the neighbours ___ their dog bark every night. It's driving me mad.",
+      "options": [
+        "wouldn't let",
+        "don't let",
+        "hadn't let",
+        "won't let"
+      ],
+      "answer": "A",
+      "why": "«Wish + otra persona + would» expresa molestia por una conducta que se repite y que quieres que cambie.",
+      "others": {
+        "B": "Tras «wish» no se usa presente.",
+        "C": "Se referiría a algo pasado y terminado, pero sigue ocurriendo («It's driving me mad»).",
+        "D": "Tras «wish» se usa «would», no «will»."
+      }
+    },
+    {
+      "n": 5,
+      "type": "choice",
+      "prompt": "He spends money as if he ___ a millionaire.",
+      "options": [
+        "is being",
+        "were",
+        "has been",
+        "would be"
+      ],
+      "answer": "B",
+      "why": "No es millonario: «as if» con pasado irreal. «Were» vale para todas las personas.",
+      "others": {
+        "A": "El presente indicaría que podría serlo, y la forma continua no tiene sentido aquí.",
+        "C": "El present perfect no expresa irrealidad.",
+        "D": "«Would» no se usa detrás de «as if» en este sentido."
+      }
+    },
+    {
+      "n": 6,
+      "type": "gap",
+      "prompt": "If ___ I had listened to your advice!",
+      "answers": [
+        "only"
+      ],
+      "why": "«If only» equivale a ¡ojalá! y sigue los mismos tiempos que «wish».",
+      "others": "Sin «only» sería una condicional incompleta."
+    },
+    {
+      "n": 7,
+      "type": "gap",
+      "prompt": "I wish I ___ (can) come with you, but I'm working that weekend.",
+      "answers": [
+        "could",
+        "were able to"
+      ],
+      "why": "Lamenta no poder hacer algo ahora o en el futuro: «wish + could».",
+      "others": "«Would» no se usa con el mismo sujeto que «wish».",
+      "hint": "Usa la forma correcta de «can»."
+    },
+    {
+      "n": 8,
+      "type": "gap",
+      "prompt": "She looked as ___ she hadn't slept for days.",
+      "answers": [
+        "though",
+        "if"
+      ],
+      "why": "«As though» y «as if» significan como si.",
+      "others": "«Like» también se oye al hablar, pero no puede ir detrás de «as»."
+    },
+    {
+      "n": 9,
+      "type": "gap",
+      "prompt": "I'd ___ have stayed at home than gone to that party.",
+      "answers": [
+        "rather",
+        "sooner"
+      ],
+      "why": "«Would rather have + participio» expresa una preferencia sobre el pasado con el mismo sujeto. La pista es «than».",
+      "others": "«Prefer» exigiría «to»: «I'd prefer to have stayed»."
+    },
+    {
+      "n": 10,
+      "type": "rewrite",
+      "lead": "I regret lending him the money.",
+      "key": "WISH",
+      "before": "I",
+      "after": "him the money.",
+      "answers": [
+        "wish I had not lent",
+        "wish I hadn't lent",
+        "wish that I had not lent",
+        "wish that I hadn't lent",
+        "wish I had never lent",
+        "wish that I had never lent"
+      ],
+      "why": "«Regret + -ing» habla de algo pasado, así que se convierte en «wish + past perfect», y en negativo, porque sí se lo prestó.",
+      "others": "Un error común es dejar la frase en afirmativo y decir lo contrario."
+    },
+    {
+      "n": 11,
+      "type": "rewrite",
+      "lead": "I would prefer you not to use my computer.",
+      "key": "RATHER",
+      "before": "I would",
+      "after": "my computer.",
+      "answers": [
+        "rather you did not use",
+        "rather you didn't use",
+        "rather that you did not use",
+        "rather that you didn't use"
+      ],
+      "why": "Con dos sujetos, «would rather» lleva el verbo en pasado: «didn't use».",
+      "others": "«Rather you not use» es propio del inglés americano muy formal y no se recomienda en el examen."
+    },
+    {
+      "n": 12,
+      "type": "rewrite",
+      "lead": "You really should start looking for a job.",
+      "key": "HIGH",
+      "before": "It's",
+      "after": "looking for a job.",
+      "answers": [
+        "high time you started",
+        "high time that you started",
+        "high time you began",
+        "high time you were",
+        "high time for you to start",
+        "high time that you began"
+      ],
+      "why": "«It's high time you started» expresa que ya va siendo hora, con cierto reproche.",
+      "others": "«High time you start» mantiene el presente, que es el error típico."
+    },
+    {
+      "n": 13,
+      "type": "rewrite",
+      "lead": "It's a pity that we don't have a garden.",
+      "key": "ONLY",
+      "before": "If",
+      "after": "a garden!",
+      "answers": [
+        "only we had",
+        "only we had got",
+        "only we'd got"
+      ],
+      "why": "Es una situación presente: «if only + pasado simple».",
+      "others": "«If only we would have» es incorrecto: «would» no se usa con el mismo sujeto ni con estados."
+    },
+    {
+      "n": 14,
+      "type": "fix",
+      "prompt": "I wish I would speak English better.",
+      "answers": [
+        "I wish I spoke English better",
+        "I wish I could speak English better",
+        "I wish that I could speak English better",
+        "I wish that I spoke English better"
+      ],
+      "why": "Con el mismo sujeto no se usa «would»: se dice «spoke» o, para hablar de capacidad, «could speak»."
+    },
+    {
+      "n": 15,
+      "type": "fix",
+      "prompt": "It's time we leave; the last bus goes at midnight.",
+      "answers": [
+        "It's time we left; the last bus goes at midnight",
+        "It's time to leave; the last bus goes at midnight",
+        "It's time for us to leave; the last bus goes at midnight",
+        "It's time we were leaving; the last bus goes at midnight"
+      ],
+      "why": "Tras «it's time + sujeto» va el pasado: «we left». Sin sujeto, «to leave». En inglés americano se oye «It's time we leave», pero en el examen se espera el pasado."
+    },
+    {
+      "n": 16,
+      "type": "choice",
+      "prompt": "I ___ you pass your driving test tomorrow!",
+      "options": [
+        "wish",
+        "hope",
+        "would rather",
+        "if only"
+      ],
+      "answer": "B",
+      "why": "Aprobar es posible, así que se usa «hope» con presente.",
+      "others": {
+        "A": "«Wish» indicaría que lo ves irreal, y llevaría pasado. Sí se dice «I wish you luck», con un sustantivo.",
+        "C": "«Would rather» expresa preferencia, no esperanza, y exigiría pasado.",
+        "D": "«If only» no lleva sujeto delante."
+      }
+    }
+  ]
+}

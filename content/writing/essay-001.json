@@ -1,0 +1,47 @@
+{
+  "id": "essay-001", "part": 1, "type": "essay",
+  "title": "Getting people to use their cars less",
+  "task": [
+    "Your class has attended a panel discussion on what local authorities could do to persuade people to use their cars less. You have made the notes below."
+  ],
+  "notes": {
+    "title": "Ways for local authorities to reduce car use",
+    "points": ["public transport", "restrictions on drivers", "town planning"],
+    "opinions": [
+      "'People would leave the car at home if buses actually turned up.'",
+      "'Charging drivers to enter the centre just punishes the less well-off.'",
+      "'If shops and schools were nearby, nobody would need to drive.'"
+    ]
+  },
+  "instruction": "Write an essay discussing two of the ideas in your notes. You should explain which idea would be more effective in reducing car use, giving reasons in support of your answer. You may, if you wish, make use of the opinions expressed in the discussion, but you should use your own words as far as possible. Write your answer in 220–260 words in an appropriate style.",
+  "plan": [
+    { "title": "Introducción (unas 40 palabras)", "text": "Presenta el problema con tus palabras y anuncia qué dos medidas vas a tratar. No copies el enunciado: *persuade people to use their cars less* puede pasar a *reduce our dependence on the car*." },
+    { "title": "Primera medida (unas 75 palabras)", "text": "Di en qué consiste, por qué funcionaría y qué límite tiene. Una idea bien desarrollada vale más que tres enumeradas." },
+    { "title": "Segunda medida (unas 75 palabras)", "text": "Mismo esquema, y compárala ya con la primera. Usa un conector de contraste." },
+    { "title": "Conclusión (unas 45 palabras)", "text": "Di con claridad cuál es más eficaz y por qué. Es lo que pide el enunciado: si no eliges, pierdes puntos en *Content*." }
+  ],
+  "phrases": [
+    { "use": "Presentar el tema", "items": ["There is growing concern about…", "Few would dispute that…", "This essay will consider two possible ways of…"] },
+    { "use": "Desarrollar una idea", "items": ["The most obvious advantage of… is that…", "This would enable people to…", "What makes this measure attractive is…"] },
+    { "use": "Matizar y contrastar", "items": ["Having said that, …", "While this may be true of…, it is less so of…", "Effective as it may be, …"] },
+    { "use": "Decidir y concluir", "items": ["On balance, I would argue that…", "Of the two, … strikes me as the more effective, since…", "Only when … will …"] }
+  ],
+  "model": {
+    "text": [
+      "Few would dispute that our towns would be healthier and more pleasant places if there were fewer cars in them. The question is how drivers can be persuaded to change their habits. This essay will consider two possible approaches: improving public transport and imposing restrictions on drivers.",
+      "The most obvious way to tempt people out of their cars is to offer them something better. At present, many commuters drive not because they enjoy it but because buses are infrequent, slow or simply fail to appear. Were services to become reliable, a considerable number of these people would surely make the switch. Admittedly, this requires heavy investment, and there will always be some who prefer the comfort of their own vehicle.",
+      "Restrictions, such as charging motorists to enter the city centre, tend to produce faster results. Not only do they reduce traffic almost overnight, but they also raise money. However, they are open to the criticism that they are unfair. While a wealthy driver will barely notice the charge, a cleaner who starts work at five in the morning, when no buses are running, may have no choice but to pay it.",
+      "On balance, I would argue that better public transport is the more effective of the two measures. Restrictions may discourage people from driving, but they do nothing to help them reach their destination. Only when there is a genuine alternative will the majority give up their cars willingly, and a change that people have chosen is far more likely to last."
+    ],
+    "comments": [
+      { "quote": "Few would dispute that", "note": "Abre con una idea general y un tono impersonal, sin copiar el enunciado ni recurrir al manido «Nowadays»." },
+      { "quote": "This essay will consider two possible approaches", "note": "Anuncia las dos medidas elegidas. El corrector sabe desde el principio que se cumple la tarea (*Content*)." },
+      { "quote": "Were services to become reliable", "note": "Condicional con inversión. Estructura de C1, usada donde encaja, no como adorno (*Language*)." },
+      { "quote": "Admittedly, this requires heavy investment", "note": "Concede una objeción antes de seguir. Un ensayo que solo ve ventajas parece menos meditado (*Communicative Achievement*)." },
+      { "quote": "Not only do they reduce traffic almost overnight, but they also raise money.", "note": "Inversión con «not only». Una sola en todo el texto es suficiente." },
+      { "quote": "a cleaner who starts work at five in the morning", "note": "Un ejemplo concreto recoge la opinión de las notas (*the less well-off*) con palabras propias." },
+      { "quote": "better public transport is the more effective of the two measures", "note": "Responde de forma directa a la pregunta. Al comparar dos elementos se usa el comparativo con «the»." },
+      { "quote": "Only when there is a genuine alternative will the majority give up their cars willingly", "note": "Cierra con un argumento que resuelve la comparación, en lugar de repetir lo ya dicho (*Organisation*)." }
+    ]
+  }
+}

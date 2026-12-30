@@ -1,0 +1,20 @@
+{
+  "id": "rue3-002", "part": "rue3", "level": "exigente",
+  "title": "Standing in line", "topic": "Comportamiento",
+  "text": [
+    "Few everyday experiences are as {{0}} disliked as waiting in a queue. Yet studies have shown that the main cause of our {{1}} is not the time that we actually spend standing there. People consistently {{2}} the length of a wait, by more than a third according to one survey, especially when they have nothing to occupy them. This explains the mirrors beside hotel lifts. Installed in response to complaints about delays, they made no difference to the speed of the lifts, but the complaints stopped almost {{3}}.",
+    "What we find truly {{4}} is unfairness. Someone who jumps the queue provokes a degree of {{5}} out of all proportion to the few seconds lost. That is why many banks have replaced several parallel lines with a single winding one. The wait is no shorter, but customers are {{6}} to see that everybody is being served in strict order.",
+    "Uncertainty is another enemy. A passenger who knows that a flight will leave in half an hour is far calmer than one who has been given no {{7}} at all of the departure time. The lesson for businesses is {{8}} enough: if you cannot make the queue shorter, make it feel shorter."
+  ],
+  "example": { "stem": "UNIVERSE", "answer": "universally" },
+  "questions": [
+    { "n": 1, "stem": "SATISFY", "answers": ["dissatisfaction"], "why": "Tras «our» hace falta un sustantivo, y el contexto (algo que disgusta a todos) lo pide negativo: «dissatisfaction», con doble «s».", "others": "«Satisfaction» contradice la frase anterior. «Unsatisfaction» no existe." },
+    { "n": 2, "stem": "ESTIMATE", "answers": ["overestimate"], "why": "Falta un verbo en presente y plural. «By more than a third» y el argumento general (la espera se hace larga) indican que calculan de más: «overestimate».", "others": "«Underestimate» significaría que les parece más corta, lo contrario de lo que explica el párrafo. «Estimate» no admite «by more than a third»." },
+    { "n": 3, "stem": "INSTANT", "answers": ["instantly", "instantaneously"], "why": "Hace falta un adverbio que modifique a «stopped»: «instantly» o «instantaneously», al instante.", "others": "«Instant» es adjetivo o sustantivo y no puede modificar al verbo." },
+    { "n": 4, "stem": "TOLERATE", "answers": ["intolerable"], "why": "«Find something + adjetivo»: lo que de verdad nos resulta insoportable. El contraste con lo anterior pide el sentido negativo, con el prefijo «in-».", "others": "«Tolerable» diría lo contrario, e «intolerant» describe a la persona que no tolera, no a la situación." },
+    { "n": 5, "stem": "INDIGNANT", "answers": ["indignation"], "why": "«A degree of + sustantivo»: «indignation», indignación.", "others": "«Indignity» es otro sustantivo de la familia, pero significa humillación, no enfado." },
+    { "n": 6, "stem": "SURE", "answers": ["reassured"], "why": "«Be reassured to see that…» significa quedarse tranquilo al ver que. Combina prefijo, raíz y participio: «re- + assure + -d».", "others": "«Assured» significa seguro de sí mismo o garantizado, y no se construye con «to see»; «ensured» no se aplica a personas." },
+    { "n": 7, "stem": "INDICATE", "answers": ["indication"], "why": "«Give no indication of something» significa no dar ninguna pista o señal de algo.", "others": "«Indicator» es un aparato o un dato que mide algo, no la información que se da." },
+    { "n": 8, "stem": "STRAIGHT", "answers": ["straightforward"], "why": "Palabra compuesta: «straightforward», sencillo, claro. En la parte 3 también aparecen compuestos.", "others": "«Straight» a secas describe una línea o a una persona franca; una lección no es «straight enough»." }
+  ]
+}

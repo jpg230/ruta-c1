@@ -1,0 +1,187 @@
+{
+  "id": "rue4-001",
+  "part": "rue4",
+  "level": "examen",
+  "title": "Transformaciones 1",
+  "topic": "Gramática y léxico",
+  "questions": [
+    {
+      "n": 1,
+      "lead": "I only understood how serious the situation was when I spoke to the doctor.",
+      "key": "UNTIL",
+      "before": "It",
+      "after": "to the doctor that I understood how serious the situation was.",
+      "sets": [
+        {
+          "first": [
+            "was not until",
+            "wasn't until",
+            "was not until after",
+            "wasn't until after"
+          ],
+          "second": [
+            "I spoke",
+            "I had spoken",
+            "I'd spoken",
+            "I talked",
+            "I had talked",
+            "I'd talked"
+          ]
+        }
+      ],
+      "why": "«It was not until … that …» es una oración escindida que da énfasis al momento: no fue hasta que hablé. La segunda parte va con orden normal, sin inversión.",
+      "others": "Un error típico es poner la inversión en la segunda oración («that did I understand»); la inversión solo aparece si la frase empieza por «Not until».",
+      "grammar": "inversion"
+    },
+    {
+      "n": 2,
+      "lead": "People say that the painting was stolen during the war.",
+      "key": "HAVE",
+      "before": "The painting",
+      "after": "stolen during the war.",
+      "sets": [
+        {
+          "first": [
+            "is said to"
+          ],
+          "second": [
+            "have been"
+          ]
+        }
+      ],
+      "why": "Pasiva de opinión: «is said to» más infinitivo. Como el robo es anterior al momento en que se dice, el infinitivo es perfecto, y además pasivo: «have been stolen».",
+      "others": "«Is said to be stolen» no refleja que ocurrió en el pasado, y además no usa la palabra dada.",
+      "grammar": "passive"
+    },
+    {
+      "n": 3,
+      "lead": "Tom regrets turning down the offer of a job in Berlin.",
+      "key": "WISHES",
+      "before": "Tom",
+      "after": "the offer of a job in Berlin.",
+      "sets": [
+        {
+          "first": [
+            "wishes he had not",
+            "wishes he hadn't",
+            "wishes that he had not",
+            "wishes that he hadn't"
+          ],
+          "second": [
+            "turned down",
+            "refused",
+            "rejected",
+            "declined"
+          ]
+        },
+        {
+          "first": [
+            "wishes he had",
+            "wishes that he had",
+            "wishes he'd"
+          ],
+          "second": [
+            "accepted",
+            "taken",
+            "taken up"
+          ]
+        }
+      ],
+      "why": "Para lamentar algo del pasado, «wish» lleva past perfect. Rechazó la oferta, así que lo que desea es no haberla rechazado: «wishes he had not turned down». También vale «wishes he had accepted».",
+      "others": "«Wishes he didn't turn down» se referiría al presente, y «would have» no se usa detrás de «wish».",
+      "grammar": "wish"
+    },
+    {
+      "n": 4,
+      "lead": "The company is unlikely to make a profit this year.",
+      "key": "LITTLE",
+      "before": "There is",
+      "after": "a profit this year.",
+      "sets": [
+        {
+          "first": [
+            "little chance of",
+            "little likelihood of",
+            "little prospect of",
+            "little possibility of",
+            "little hope of"
+          ],
+          "second": [
+            "the company making",
+            "the company's making"
+          ]
+        },
+        {
+          "first": [
+            "little chance",
+            "little likelihood"
+          ],
+          "second": [
+            "the company will make"
+          ]
+        }
+      ],
+      "why": "«There is little chance / likelihood of somebody doing something» equivale a «unlikely». «Little» sin artículo tiene sentido negativo: poca.",
+      "others": "«A little chance» cambiaría el sentido (alguna posibilidad). Tras «of» hace falta gerundio, no infinitivo."
+    },
+    {
+      "n": 5,
+      "lead": "The concert will be held outdoors unless the weather gets worse.",
+      "key": "PROVIDED",
+      "before": "The concert will be held outdoors",
+      "after": "worse.",
+      "sets": [
+        {
+          "first": [
+            "provided the weather",
+            "provided that the weather",
+            "provided it"
+          ],
+          "second": [
+            "does not get",
+            "doesn't get",
+            "does not become",
+            "doesn't become",
+            "does not grow",
+            "doesn't grow"
+          ]
+        }
+      ],
+      "why": "«Unless» equivale a «if not», así que con «provided» (siempre que) la oración pasa a negativa: «provided the weather does not get worse». Con «that» y sin contraer saldrían siete palabras.",
+      "others": "Tras «provided» se usa presente aunque se hable del futuro: «provided the weather will not get» es incorrecto.",
+      "grammar": "conditionals"
+    },
+    {
+      "n": 6,
+      "lead": "Nobody had expected Laura to win the competition.",
+      "key": "SURPRISE",
+      "before": "It",
+      "after": "everyone when Laura won the competition.",
+      "sets": [
+        {
+          "first": [
+            "came as",
+            "was"
+          ],
+          "second": [
+            "a surprise to",
+            "a great surprise to",
+            "a big surprise to",
+            "a complete surprise to",
+            "a total surprise to",
+            "a real surprise to",
+            "a surprise for",
+            "a great surprise for",
+            "a big surprise for",
+            "a complete surprise for",
+            "a total surprise for",
+            "a real surprise for",
+            "quite a surprise to"
+          ]
+        }
+      ],
+      "why": "«Come as a surprise to somebody» significa sorprender a alguien. También vale «was a surprise to everyone».",
+      "others": "«Took everyone by surprise» tiene el mismo sentido, pero no encaja con «everyone» detrás del hueco."
+    }
+  ]
+}

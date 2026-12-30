@@ -1,0 +1,80 @@
+{
+  "id": "lis1-001", "part": "lis1", "level": "examen",
+  "title": "Tres conversaciones 1", "topic": "Trabajo y ocio",
+  "extracts": [
+    {
+      "audio": "lis1-001-1", "context": "You hear two colleagues talking about a workshop on giving presentations.",
+      "speakers": { "W": { "name": "Woman", "voice": "bf_emma" }, "M": { "name": "Man", "voice": "bm_george" } },
+      "script": [
+        { "s": "W", "t": "So, what did you make of yesterday?" },
+        { "s": "M", "t": "Well, I went in expecting to be bored rigid, to be honest, because I've been on so many of those things. And she did spend, what, twenty minutes on breathing? But then, when she played back the recordings of us, I mean, it was excruciating, but I'd no idea I kept saying 'basically'." },
+        { "s": "W", "t": "Basically, you do, yeah." },
+        { "s": "M", "t": "Thanks. No, that was the thing that made it worthwhile for me. You can read all the tips you like, but, er, seeing yourself the way the audience does, there's no arguing with that." },
+        { "s": "W", "t": "Hm. I'd have liked more of that, actually, and less of the group discussion. What got me was that there were twenty-two of us. I'd been told a dozen at most. By the time everyone had had a turn, we'd run out of time for the part on handling questions, which is the bit I actually signed up for." },
+        { "s": "M", "t": "You should say something. They did hand out that form." },
+        { "s": "W", "t": "Oh, I will. I'm not after a refund or anything. I just think, if they're going to run it again, for the sales team, say, they ought to split it over two sessions." }
+      ],
+      "questions": [
+        { "n": 1, "stem": "What did the man find most useful about the workshop?",
+          "options": ["becoming aware of a habit", "learning some practical techniques", "exchanging ideas with other people"],
+          "answer": "A", "evidence": ["when she played back the recordings of us, I mean, it was excruciating, but I'd no idea I kept saying 'basically'.", "that was the thing that made it worthwhile for me"],
+          "why": "Lo que hizo que mereciera la pena fue verse grabado y darse cuenta de que repetía «basically».",
+          "others": { "B": "Menciona los ejercicios de respiración con ironía («what, twenty minutes on breathing?») y dice que los consejos los puede leer uno solo.", "C": "La discusión en grupo la comenta la mujer, y además para decir que sobraba." } },
+        { "n": 2, "stem": "What is the woman's main complaint?",
+          "options": ["The trainer concentrated on trivial matters.", "The fee was too high for what was offered.", "Too many people had been allowed to attend."],
+          "answer": "C", "evidence": ["What got me was that there were twenty-two of us. I'd been told a dozen at most."],
+          "why": "«What got me» introduce lo que más le molestó: eran veintidós en lugar de una docena, y por eso no quedó tiempo para la parte que le interesaba.",
+          "others": { "A": "Es el hombre quien comenta lo de la respiración. Ella se queja de que faltó tiempo, no de los temas elegidos.", "B": "Dice expresamente que no quiere que le devuelvan el dinero («I'm not after a refund»)." } }
+      ]
+    },
+    {
+      "audio": "lis1-001-2", "context": "You hear two friends discussing a television documentary about foxes that live in cities.",
+      "speakers": { "M": { "name": "Man", "voice": "bm_lewis" }, "W": { "name": "Woman", "voice": "bf_isabella" } },
+      "script": [
+        { "s": "M", "t": "Did you watch that thing on urban foxes last night?" },
+        { "s": "W", "t": "I did, yeah. I thought it was beautifully filmed, all those shots of the rooftops at dawn. But did you notice, every time a fox appeared, there was this sad piano? I kept thinking, just let me look at the animal! I can decide for myself how I feel about it." },
+        { "s": "M", "t": "I didn't mind that so much. What I couldn't work out was who it was for. One minute they're explaining what a mammal is, and the next it's all, um, population density and territory overlap. My daughter gave up after ten minutes, and she adores foxes." },
+        { "s": "W", "t": "Mm, it was a bit all over the place. Still, that woman who feeds them, the one with the wheelbarrow…" },
+        { "s": "M", "t": "Oh, she was wonderful." },
+        { "s": "W", "t": "Wasn't she? And they could so easily have made her look like a crank, and they didn't. They just let her talk." },
+        { "s": "M", "t": "Yeah, fair play to them. Actually, it's made me think again about our bins. I've been going on for years about foxes being a nuisance, and from what they were saying it's, well, it's us, isn't it? We leave the stuff out, and then we're outraged when somebody eats it." }
+      ],
+      "questions": [
+        { "n": 3, "stem": "What does the woman criticise about the documentary?",
+          "options": ["its unfair treatment of a contributor", "its attempts to influence viewers' emotions", "the poor quality of the camera work"],
+          "answer": "B", "evidence": ["every time a fox appeared, there was this sad piano? I kept thinking, just let me look at the animal! I can decide for myself how I feel about it."],
+          "why": "Le molesta la música triste que suena cada vez que sale un zorro, porque le dice cómo tiene que sentirse.",
+          "others": { "A": "Al contrario: alaba que dejaran hablar a la señora de la carretilla sin ridiculizarla.", "C": "Le pareció «beautifully filmed»." } },
+        { "n": 4, "stem": "The man says that the programme has made him",
+          "options": ["accept some responsibility for a problem.", "want to find out more about how foxes live.", "think more carefully about what his daughter watches."],
+          "answer": "A", "evidence": ["it's us, isn't it? We leave the stuff out, and then we're outraged when somebody eats it."],
+          "why": "Llevaba años quejándose de los zorros y ahora reconoce que la culpa es de quienes dejan la basura fuera, él incluido.",
+          "others": { "B": "Los datos científicos le parecieron mal enfocados para el público; no dice que quiera saber más.", "C": "Su hija dejó de verlo porque se aburrió, no porque fuera inadecuado para ella." } }
+      ]
+    },
+    {
+      "audio": "lis1-001-3", "context": "You hear part of a radio interview with a woman who has opened a repair shop.",
+      "speakers": { "M": { "name": "Interviewer", "voice": "bm_daniel" }, "W": { "name": "Shop owner", "voice": "bf_alice" } },
+      "script": [
+        { "s": "M", "t": "So you gave up a job in insurance to mend toasters. Did people think you'd lost your mind?" },
+        { "s": "W", "t": "Most of them were too polite to say so. My mother wasn't! But, you know, it wasn't this great leap that people imagine. I'd been doing it at weekends for years, I had a waiting list as long as your arm, and I worked out that I could cover the rent on that alone. If the numbers hadn't added up, I'd still be in insurance, and quite content, I think." },
+        { "s": "M", "t": "And is it about the environment for you, keeping things out of landfill?" },
+        { "s": "W", "t": "Well, that's what it says in the window, and I'd never deny that it matters. But what I actually see is somebody's face when you hand back a radio that belonged to their dad. They'd written it off. You don't get that in insurance. Or, well, hardly ever. That's what gets me in at eight in the morning." },
+        { "s": "M", "t": "And could you see it growing? A shop in every town?" },
+        { "s": "W", "t": "People keep asking me that! I've had offers, too. But I'd end up with a desk and a spreadsheet, wouldn't I? And I've had one of those." }
+      ],
+      "questions": [
+        { "n": 5, "stem": "How does the woman explain her decision to change career?",
+          "options": ["She had become dissatisfied with her previous job.", "She wanted to prove that other people were wrong.", "She had established that it was financially realistic."],
+          "answer": "C", "evidence": ["I worked out that I could cover the rent on that alone. If the numbers hadn't added up, I'd still be in insurance"],
+          "why": "Había hecho cuentas y sabía que le daba para el alquiler. Si los números no hubieran salido, seguiría en los seguros.",
+          "others": { "A": "Dice que seguiría allí «quite content», así que no estaba descontenta.", "B": "Cuenta la reacción de su madre como anécdota, no como motivo." } },
+        { "n": 6, "stem": "What does she enjoy most about her work?",
+          "options": ["being free to make her own decisions", "seeing what it means to her customers", "helping to reduce the amount of waste"],
+          "answer": "B", "evidence": ["what I actually see is somebody's face when you hand back a radio that belonged to their dad", "That's what gets me in at eight in the morning."],
+          "why": "Lo que la anima a abrir a las ocho es la cara del cliente cuando recupera algo que daba por perdido.",
+          "others": { "A": "No habla de independencia; rechaza crecer porque acabaría con un trabajo de oficina.", "C": "Reconoce que el medio ambiente importa y que lo pone en el escaparate, pero «but what I actually see…» deja claro que no es lo que más la motiva." } }
+      ]
+    }
+  ]
+}

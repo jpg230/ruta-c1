@@ -1,0 +1,20 @@
+{
+  "id": "rue2-001", "part": "rue2", "level": "examen",
+  "title": "Talking to yourself", "topic": "Psicología",
+  "text": [
+    "Most of us talk to ourselves from time {{0}} time, although few people would willingly own {{1}} to it. The habit has long been regarded {{2}} a sign of eccentricity, or worse. Psychologists, however, take a rather different view. Far {{3}} being a cause for concern, they say, speaking our thoughts aloud can help us to bring them under control.",
+    "In one experiment, volunteers were asked to pick out a particular object from a set of pictures, and half of them were told to repeat its name aloud as they did {{4}}. This group turned out to be noticeably faster than the other. Tennis players who tell themselves to watch the ball also tend to perform better, {{5}} or not they actually believe that it will make any difference.",
+    "It even seems to matter how we address ourselves. People who use their own name, rather than the word 'I', turn out to be better {{6}} staying calm under pressure. It is as {{7}} they were giving advice to a friend: a little distance makes it easier to be objective. So the next time you catch yourself muttering in the supermarket, there is no need to feel embarrassed, {{8}} alone to worry about your sanity."
+  ],
+  "example": "to",
+  "questions": [
+    { "n": 1, "answers": ["up"], "why": "«Own up to something» significa reconocer algo que da un poco de vergüenza. La pista es «own» usado como verbo, seguido de «to».", "others": "«Admit to it» tendría el mismo sentido, pero aquí el verbo ya está dado y falta la partícula." },
+    { "n": 2, "answers": ["as"], "why": "«Regard something as something» significa considerar algo como algo, y en pasiva se mantiene «as».", "others": "«Consider» puede ir sin «as», pero «regard» lo exige siempre. «Like» no introduce lo que algo es, sino aquello a lo que se parece." },
+    { "n": 3, "answers": ["from"], "why": "«Far from + -ing» significa lejos de, y contrapone la creencia popular a lo que dicen los psicólogos.", "others": "«Instead of being» expresaría sustitución, pero «far» solo admite «from»." },
+    { "n": 4, "answers": ["so", "this", "it"], "why": "«Do so» sustituye a una acción ya mencionada: mientras elegían el objeto. Es la forma más habitual en un texto cuidado; «this» e «it» también se admiten.", "others": "Sin esa palabra, «as they did» quedaría sin objeto." },
+    { "n": 5, "answers": ["whether"], "why": "«Whether or not» significa tanto si … como si no.", "others": "«If» no puede ir seguido inmediatamente de «or not»: se dice «if they believe it or not», pero nunca «if or not»." },
+    { "n": 6, "answers": ["at"], "why": "«Good / better at + -ing» indica habilidad para hacer algo.", "others": "«In» es un calco frecuente del español («mejor en»)." },
+    { "n": 7, "answers": ["if", "though"], "why": "«As if» y «as though» introducen una comparación irreal, y por eso llevan un pasado («were»): es como si estuvieran aconsejando a un amigo.", "others": "«Like» no puede ir detrás de «as».", "grammar": "wish" },
+    { "n": 8, "answers": ["let"], "why": "«Let alone» significa y mucho menos. Aparece detrás de una negación e introduce algo todavía más extremo.", "others": "«Much less» tiene un sentido parecido, pero no se combina con «alone»." }
+  ]
+}

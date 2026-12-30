@@ -1,0 +1,42 @@
+{
+  "id": "lis4-001", "part": "lis4", "level": "examen",
+  "title": "Late starters", "topic": "Aprender de adultos",
+  "intro": "You will hear five short extracts in which people are talking about learning to do something new.",
+  "audio": "lis4-001",
+  "speakers": { "1": { "name": "Speaker 1", "voice": "bf_emma" }, "2": { "name": "Speaker 2", "voice": "bm_george" }, "3": { "name": "Speaker 3", "voice": "bf_alice" }, "4": { "name": "Speaker 4", "voice": "bm_lewis" }, "5": { "name": "Speaker 5", "voice": "af_heart" } },
+  "script": [
+    { "s": "1", "t": "My little boy was frightened of the water, and there I was, on the side, in my clothes, telling him there was nothing to be scared of. He's not daft. He'd noticed. So I put my name down. I'd pictured myself struggling along for months with a float, but by the third lesson I was doing lengths! Not elegant ones, and my arms ached, but I'd been warned about that. The teacher, who had a reputation for shouting, just stood there and then went off to find something else for me to do. I'm not sure it's convinced my son, mind you. He says it only proves that it's easy." },
+    { "s": "2", "t": "We'd had three quotes for a new kitchen, and I actually laughed out loud at the last one. I thought, how hard can it be to make a cupboard? So I did an evening course in carpentry instead, which my wife thought was madness, what with my back. Well, it's quite hard. My first door looked like a slice of toast. But I manage a call centre, and I'd come in on the day after a class and find I was, I don't know, calmer. I'd stopped doing three things at once. My team noticed before I did. And the kitchen? Ask me next year." },
+    { "s": "3", "t": "My grandfather left me his trumpet. The last time I saw him, he made me swear I wouldn't let it sit in a cupboard, and I said of course, as you do. It sat in a cupboard for nine years. So when I finally joined a band for beginners, I was dreading it. I thought they'd all be teenagers, rolling their eyes. And some of them were teenagers. But when I got through my first solo, if you can call it that, they stamped on the floor. One of them still sends me things to listen to. I hadn't expected that at all." },
+    { "s": "4", "t": "I sold my business last year, and everyone said, lovely, you can put your feet up. By about the Wednesday, I was alphabetising the spice rack. My wife found the leaflet for the chess club, and, reading between the lines, I don't think I had much choice. The man who runs it is a stickler for the rules, touch a piece and you have to move it, but I'd expected that. I'd always thought of myself as a gentle sort of person. I let my grandchildren win at cards. But last month I lost to a retired dentist, and I was awake until three, going over it. I've ordered four books. I'm going to get him." },
+    { "s": "5", "t": "I'd been turned down for promotion twice, and both times it came down to the same thing. We do a lot of business in Brazil, and I hadn't a word of Portuguese. So I signed up. It wasn't cheap, but I'd budgeted for that. Now, I'm used to being the one who knows things. People come to my desk with questions. And in that class I was hopeless, truly hopeless. I once told everybody I was a bathroom. And do you know, I loved it. Nobody expected anything of me! I've got quite good now, and in a way I'm sorry." }
+  ],
+  "tasks": [
+    { "title": "For questions 1 – 5, choose the reason each speaker gives for starting to learn something new.",
+      "options": ["to set somebody an example", "to regain strength after an illness", "to honour a commitment", "to make new friends", "to respond to a challenge from a friend", "to avoid a major expense", "to improve career prospects", "to occupy spare time"] },
+    { "title": "For questions 6 – 10, choose what surprised each speaker about the experience.",
+      "options": ["how physically demanding it was", "how supportive the other learners were", "how much it eventually cost", "how rapidly they made progress", "how enjoyable it was not to be an expert", "how it affected them at work", "how strict the teacher was", "how much they wanted to win"] }
+  ],
+  "questions": [
+    { "n": 1, "answer": "A", "evidence": ["telling him there was nothing to be scared of. He's not daft. He'd noticed. So I put my name down."],
+      "why": "Se apuntó a natación porque su hijo tenía miedo y veía que ella tampoco se metía en el agua: quería dar ejemplo.", "others": "No hay ningún reto (E): el niño no la desafió, sino que ella se dio cuenta de la contradicción." },
+    { "n": 2, "answer": "F", "evidence": ["We'd had three quotes for a new kitchen, and I actually laughed out loud at the last one."],
+      "why": "Los presupuestos de la cocina eran tan altos que decidió aprender carpintería y hacerla él.", "others": "Mejorar en el trabajo (G) fue una consecuencia inesperada, no el motivo." },
+    { "n": 3, "answer": "C", "evidence": ["he made me swear I wouldn't let it sit in a cupboard, and I said of course"],
+      "why": "Le había prometido a su abuelo que no dejaría la trompeta guardada.", "others": "Hacer amigos (D) ocurrió después; ella iba con miedo a los demás alumnos." },
+    { "n": 4, "answer": "H", "evidence": ["I sold my business last year, and everyone said, lovely, you can put your feet up. By about the Wednesday, I was alphabetising the spice rack."],
+      "why": "Al jubilarse no sabía qué hacer, hasta el punto de ordenar las especias por orden alfabético.", "others": "Su mujer le dio el folleto, pero para que se entretuviera, no como desafío (E) ni para hacer amigos (D)." },
+    { "n": 5, "answer": "G", "evidence": ["I'd been turned down for promotion twice, and both times it came down to the same thing."],
+      "why": "Le habían negado dos ascensos por no saber portugués.", "others": "No aprendió por placer ni para ocupar el tiempo (H), aunque acabara disfrutándolo." },
+    { "n": 6, "answer": "D", "evidence": ["I'd pictured myself struggling along for months with a float, but by the third lesson I was doing lengths!"],
+      "why": "Esperaba pasar meses con un flotador y en la tercera clase ya hacía largos.", "others": "La profesora tenía fama de gritar (G) y le dolían los brazos (A), pero ninguna de las dos cosas la sorprendió: ya la habían avisado." },
+    { "n": 7, "answer": "F", "evidence": ["I'd come in on the day after a class and find I was, I don't know, calmer.", "My team noticed before I did."],
+      "why": "Al día siguiente de clase llegaba a la oficina más tranquilo, y su equipo lo notó antes que él.", "others": "Menciona la espalda, pero es a su mujer a quien le preocupaba; no dice que le resultara físicamente duro (A)." },
+    { "n": 8, "answer": "B", "evidence": ["they stamped on the floor. One of them still sends me things to listen to. I hadn't expected that at all."],
+      "why": "Temía que los adolescentes se burlaran, y en cambio la aplaudieron pateando el suelo.", "others": "No habla de avanzar deprisa (D): «if you can call it that» quita mérito a su solo." },
+    { "n": 9, "answer": "H", "evidence": ["I'd always thought of myself as a gentle sort of person.", "I'm going to get him."],
+      "why": "Se tenía por una persona tranquila y descubre que no soporta perder: está decidido a ganar al dentista.", "others": "El encargado del club es muy estricto con las reglas (G), pero eso ya se lo esperaba." },
+    { "n": 10, "answer": "E", "evidence": ["And in that class I was hopeless, truly hopeless.", "And do you know, I loved it. Nobody expected anything of me!"],
+      "why": "Está acostumbrada a ser la que sabe, y le encantó ser un desastre sin que nadie esperara nada de ella.", "others": "Aunque acabó aprendiendo bien, no destaca la rapidez (D). El precio (C) lo tenía previsto." }
+  ]
+}

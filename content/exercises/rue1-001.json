@@ -1,0 +1,36 @@
+{
+  "id": "rue1-001", "part": "rue1", "level": "examen",
+  "title": "The night train returns", "topic": "Viajes y transporte",
+  "text": [
+    "Not so long ago, the European sleeper train looked {{0}} to disappear altogether. Its decline was widely {{1}} to the rise of low-cost airlines, and one national operator after another withdrew its ageing carriages. Over the past few years, however, the revival of overnight rail travel has been {{2}} momentum, with new routes opening up across the continent.",
+    "Part of the explanation lies in the growing number of people who refuse to fly on environmental {{3}}. But comfort matters too, and the cabins on the newest services, with their private showers and decent mattresses, are a far {{4}} from the cramped six-berth compartments that older travellers remember with a shudder.",
+    "Not everything is running smoothly. Operators are finding it hard to keep {{5}} with demand, and since new carriages take years to build, some companies are having to {{6}} do with refurbished ones. Sceptics also question whether the figures {{7}} up, given that a bed can be sold only once a night, whereas a seat may be occupied by several passengers in succession. Above all, the absence of a single booking system for international journeys continues to {{8}} a serious challenge to anyone hoping to cross more than one border."
+  ],
+  "example": { "options": ["set", "put", "laid", "stood"], "answer": "A" },
+  "questions": [
+    { "n": 1, "options": ["blamed", "accused", "attributed", "charged"], "answer": "C",
+      "why": "«Attribute something to something» significa atribuir algo a una causa. Es el único de los cuatro verbos que se construye con «to» delante de la causa.",
+      "others": { "A": "«Blame» se construye al revés: «its decline was blamed on low-cost airlines».", "B": "«Accuse» necesita una persona y «of»: «accuse somebody of something».", "D": "«Charge» lleva «with» («charged with theft») y se refiere a delitos o a precios." } },
+    { "n": 2, "options": ["gathering", "collecting", "raising", "catching"], "answer": "A",
+      "why": "«Gather momentum» es una collocation fija: ganar impulso, cobrar fuerza. También se dice «gain momentum».",
+      "others": { "B": "«Collect» se usa con objetos o datos que se recogen, no con «momentum».", "C": "«Raise» va con «awareness», «money» o «doubts», pero no con «momentum».", "D": "«Catch» no se combina con «momentum»; existe «catch on» (ponerse de moda), que es otra estructura." } },
+    { "n": 3, "options": ["causes", "motives", "terms", "grounds"], "answer": "D",
+      "why": "«On … grounds» significa «por motivos …»: «on environmental grounds», «on medical grounds». La preposición «on» es la pista.",
+      "others": { "A": "«Cause» no forma esta expresión con «on»; se diría «for environmental causes» con el sentido de defender una causa.", "B": "«Motives» son las intenciones personales de alguien y no se usa con «on».", "C": "«Terms» exige «in»: «in environmental terms» (desde el punto de vista medioambiental)." } },
+    { "n": 4, "options": ["way", "cry", "call", "shout"], "answer": "B",
+      "why": "«A far cry from» es una expresión fija: muy distinto de, a años luz de.",
+      "others": { "A": "Se diría «a long way from», no «a far way from».", "C": "«Call» forma otras expresiones, como «a close call» (por los pelos), pero no esta.", "D": "«Shout» es un sinónimo literal de «cry», pero la expresión fija no lo admite." } },
+    { "n": 5, "options": ["pace", "speed", "rhythm", "rate"], "answer": "A",
+      "why": "«Keep pace with» significa seguir el ritmo de algo, avanzar a la misma velocidad.",
+      "others": { "B": "«Speed» no se usa en esta expresión; «keep up speed» sería mantener la velocidad, sin «with».", "C": "Es la traducción literal de «ritmo», pero «rhythm» se refiere a la música o a un patrón regular.", "D": "«Rate» necesita otra estructura: «at the same rate as demand»." } },
+    { "n": 6, "options": ["get", "go", "have", "make"], "answer": "D",
+      "why": "«Make do with» significa apañarse con algo que no es lo ideal, a falta de otra cosa mejor.",
+      "others": { "A": "«Get by with» sí existe, con un sentido parecido, pero «get do with» no.", "B": "«Go» no se combina con «do»; «go with» sería elegir algo o combinar con ello.", "C": "«Have to do with» significa tener relación con, y aquí no encajaría ni el orden ni el sentido." } },
+    { "n": 7, "options": ["count", "add", "total", "sum"], "answer": "B",
+      "why": "«Add up» quiere decir literalmente que las cuentas salen y, por extensión, que algo tiene lógica. Encaja con la explicación de por qué una cama rinde menos que un asiento.",
+      "others": { "A": "«Count up» es contar una cantidad y necesita que alguien cuente; las cifras no «count up».", "C": "«Total» es un verbo sin partícula: «the figures total two million».", "D": "«Sum up» significa resumir: alguien resume algo, pero las cifras no «sum up»." } },
+    { "n": 8, "options": ["lay", "hold", "pose", "cast"], "answer": "C",
+      "why": "«Pose» es el verbo que se combina con «challenge», «problem», «threat» y «risk»: suponer, plantear.",
+      "others": { "A": "«Lay» forma «lay the foundations» o «lay the blame», pero no va con «challenge».", "B": "«Hold» no presenta un reto a alguien; se diría «hold a challenge» solo en el sentido de organizarlo, y sin «to».", "D": "«Cast» se combina con «doubt» o «a shadow», no con «challenge»." } }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "rue1-002", "part": "rue1", "level": "exigente",
+  "title": "Charting the deep", "topic": "Ciencia y océanos",
+  "text": [
+    "It is often claimed that we know more about the surface of Mars than about the bottom of our own oceans. Although the comparison has been {{0}} so often that it now {{1}} on cliché, it still {{2}} water: satellites can photograph a planet in a matter of months, but the radar they rely on cannot see through several kilometres of sea. The ocean floor has to be charted by ships, which send down pulses of sound and time the echo. It is a {{3}} slow business, and since research vessels are expensive to run, such surveys do not {{4}} cheap.",
+    "An international project nevertheless aims to map the entire sea bed within the next few years. There is far more at {{5}} here than scientific curiosity. Detailed charts would make it possible to predict the path of a tsunami with greater precision, and would {{6}} light on the currents that regulate our climate.",
+    "Not everyone is cheering, however. Some biologists fear that the project will play into the {{7}} of mining companies that have long been interested in the metals found at great depths. Once these hidden landscapes have been laid {{8}}, they argue, it is only a matter of time before somebody decides to exploit them."
+  ],
+  "example": { "options": ["done", "given", "put", "made"], "answer": "D" },
+  "questions": [
+    { "n": 1, "options": ["leans", "verges", "nears", "edges"], "answer": "B",
+      "why": "«Verge on» significa rayar en, estar a punto de convertirse en algo: la comparación se ha repetido tanto que casi es un tópico.",
+      "others": { "A": "«Lean on» existe, pero significa apoyarse en algo o en alguien.", "C": "«Near» es transitivo y no lleva «on»: «it nears completion».", "D": "«Edge» indica movimiento lento y va con «towards» o «closer to», no con «on»." } },
+    { "n": 2, "options": ["keeps", "carries", "bears", "holds"], "answer": "D",
+      "why": "«Hold water» se dice de un argumento que se sostiene, que resiste el análisis. «Still» y la explicación tras los dos puntos confirman ese sentido.",
+      "others": { "A": "«Keep» no forma esta expresión, aunque también se traduzca por «mantener».", "B": "«Carry weight» (tener peso) sí se dice de un argumento, pero no «carry water».", "C": "«Bear» aparece en «bear scrutiny» (resistir un examen), no con «water»." } },
+    { "n": 3, "options": ["painfully", "bitterly", "gravely", "sorely"], "answer": "A",
+      "why": "«Painfully slow» es la collocation habitual: desesperantemente lento. También se dice «painfully shy» o «painfully obvious».",
+      "others": { "B": "«Bitterly» va con «cold», «disappointed» o «opposed».", "C": "«Gravely» va con «ill», «concerned» o «mistaken».", "D": "«Sorely» va con participios como «missed», «tempted» o «needed»." } },
+    { "n": 4, "options": ["fall", "arrive", "come", "cost"], "answer": "C",
+      "why": "«Not come cheap» significa que algo no sale barato. «Cheap» funciona aquí como complemento de «come».",
+      "others": { "A": "«Fall» va con «ill», «asleep» o «short», pero no con «cheap».", "B": "«Arrive» se parece a «come» en otros contextos, pero no forma expresiones con «cheap».", "D": "«Cost» necesita una cantidad: «cost a lot». «Cost cheap» es un calco del español «costar barato»." } },
+    { "n": 5, "options": ["stake", "length", "hand", "large"], "answer": "A",
+      "why": "«At stake» significa en juego: hay mucho más en juego que la mera curiosidad científica.",
+      "others": { "B": "«At length» significa largamente o por fin.", "C": "«At hand» significa cerca, disponible, y no encaja con la comparación «far more … than».", "D": "«At large» significa en libertad o en general: «the public at large»." } },
+    { "n": 6, "options": ["put", "shed", "spread", "give"], "answer": "B",
+      "why": "«Shed light on» es una expresión fija: arrojar luz sobre algo. También se admite «throw» o «cast light on».",
+      "others": { "A": "«Put» no se usa con «light» en este sentido.", "C": "«Spread» va con «news», «rumours» o «disease»; la luz se «sheds» sobre un asunto.", "D": "«Give light» sería dar luz física, sin «on»." } },
+    { "n": 7, "options": ["arms", "pockets", "hands", "laps"], "answer": "C",
+      "why": "«Play into somebody's hands» significa hacerle el juego a alguien, darle ventaja sin querer.",
+      "others": { "A": "«Arms» no forma expresión con «play into».", "B": "Sugiere la idea de dinero, muy verosímil hablando de empresas mineras, pero la expresión con «play into» solo admite «hands».", "D": "«Fall into somebody's lap» (caerle algo del cielo) es otra expresión, con otro verbo." } },
+    { "n": 8, "options": ["flat", "clear", "wide", "bare"], "answer": "D",
+      "why": "«Lay bare» significa dejar al descubierto algo que estaba oculto, y enlaza con «hidden landscapes».",
+      "others": { "A": "«Lay flat» sería colocar algo en posición horizontal.", "B": "«Clear» va con «make»: «make something clear».", "C": "«Wide» va con «open»: «wide open». No se combina con «lay»." } }
+  ]
+}

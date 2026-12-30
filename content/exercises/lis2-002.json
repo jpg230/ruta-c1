@@ -1,0 +1,37 @@
+{
+  "id": "lis2-002", "part": "lis2", "level": "exigente",
+  "title": "Bringing back the water vole", "topic": "Conservación de la naturaleza",
+  "intro": "You will hear a biologist called Martin Kerr talking about a project to return a small animal, the water vole, to a valley in England.",
+  "heading": "THE WATER VOLE PROJECT",
+  "audio": "lis2-002",
+  "speakers": { "K": { "name": "Martin Kerr", "voice": "bm_george" } },
+  "script": [
+    { "s": "K", "t": "Hello. My name's Martin Kerr, and I've spent the past six years trying to persuade water voles to live in a valley in the west of England. If you've never seen one, it's a small brown rodent that swims, and most people who ring us to report a sighting have in fact seen a rat." },
+    { "s": "K", "gap": 0.8, "t": "So why did they vanish? The culprit that usually gets the blame is the mink, which escaped from fur farms, and it certainly did a great deal of harm. Pollution played its part as well. But in our valley the records show that the voles had gone by the late forties, before any mink had got that far, and we're now fairly certain that the decisive factor was drainage. Once the wet meadows had gone, there was simply nowhere left to dig." },
+    { "s": "K", "gap": 0.8, "t": "When we proposed bringing them back, I was braced for opposition from the farmers. I needn't have worried. They were, if anything, amused. The objections came from the anglers, who'd got it into their heads that voles eat fish. They don't, they're vegetarian, but it took a whole winter of evening meetings to convince people." },
+    { "s": "K", "gap": 0.8, "t": "We bred the animals ourselves. Now, the obvious thing would be to release them in spring, when there's plenty to eat. We tried that, and lost almost all of them. What works is late summer. The breeding season's nearly over, so they've stopped fighting about territory, and they settle." },
+    { "s": "K", "gap": 0.8, "t": "They don't go straight into the wild, either. They spend about five days on the river bank in a special pen, and we put an apple in there each day. Then, instead of opening a door, we just block up one end. We used to use mud, but it set like concrete, so now it's, er, straw, and they chew their way out when they feel ready." },
+    { "s": "K", "gap": 0.8, "t": "Keeping track of them is a challenge. You can fit tiny radio collars, and we did to begin with, but the collars cost a fortune, and the voles were very good at taking them off. These days we rely on droppings. It's not a job that people queue up for, but you can estimate numbers remarkably accurately." },
+    { "s": "K", "gap": 0.8, "t": "What's surprised us is what the voles do for everything else. We'd hoped for, oh, a few more dragonflies. What nobody predicted was the foxgloves. All that digging turns the soil over, and seeds that had been buried for decades have started coming up." },
+    { "s": "K", "gap": 0.8, "t": "Of course, it isn't all good news. People ask if it's the winter floods that keep me awake, and no, voles can cope with a flood. It's the dry springs we've been having. When the water level drops, the entrances to the burrows are left exposed, and then anything can walk in." },
+    { "s": "K", "gap": 0.8, "t": "We've now got around nine hundred animals, and three neighbouring valleys have asked for our help. If you'd like to get involved, we've plenty of people willing to count and carry, bless them. What we're desperately short of is somebody to draw maps. So if you have any experience of that, or know someone who does, please do come and find me afterwards." }
+  ],
+  "questions": [
+    { "n": 1, "before": "Martin's team believes that the main cause of the voles' disappearance from the valley was", "after": ".", "answers": ["drainage", "the drainage", "drainage of the land", "land drainage", "draining the land"], "evidence": ["we're now fairly certain that the decisive factor was drainage"],
+      "why": "«The decisive factor» equivale a la causa principal: el drenaje, que acabó con los prados húmedos.", "others": "«Mink» es el culpable habitual, pero llegó después. «Pollution» solo «played its part»." },
+    { "n": 2, "before": "The people who were most opposed to the project were the local", "after": ".", "answers": ["anglers"], "evidence": ["The objections came from the anglers"],
+      "why": "Se opusieron los pescadores de caña, convencidos de que los topillos comen peces.", "others": "Martin esperaba la oposición de «farmers», pero a ellos les hizo gracia. «Fishermen» significa casi lo mismo, pero hay que escribir la palabra que se oye." },
+    { "n": 3, "before": "The team has found that", "after": "is the best time to release the animals.", "answers": ["late summer", "the late summer"], "evidence": ["What works is late summer."],
+      "why": "A finales de verano ya casi no pelean por el territorio y se quedan.", "others": "«Spring» parecía lo lógico, pero así perdieron casi todos. «Summer» a secas no recoge el dato completo." },
+    { "n": 4, "before": "Before they can leave the pen, the voles have to get through a barrier made of", "after": ".", "answers": ["straw"], "evidence": ["We used to use mud, but it set like concrete, so now it's, er, straw"],
+      "why": "Tapan un extremo con paja y los animales salen royéndola.", "others": "«Mud» es lo que usaban antes, pero se endurecía. «Apple» es lo que les dan de comer." },
+    { "n": 5, "before": "By looking for", "after": ", the team can now work out the size of the population.", "answers": ["droppings", "vole droppings", "the droppings", "their droppings"], "evidence": ["These days we rely on droppings."],
+      "why": "«These days» marca el método actual: contar excrementos.", "others": "«Radio collars» es el método que abandonaron por caro y porque los animales se los quitaban." },
+    { "n": 6, "before": "An unexpected result of the project has been the reappearance of", "after": ".", "answers": ["foxgloves", "the foxgloves", "some foxgloves", "fox gloves"], "evidence": ["What nobody predicted was the foxgloves."],
+      "why": "«What nobody predicted» equivale a «unexpected»: al remover la tierra han vuelto a salir dedaleras («foxgloves»).", "others": "«Dragonflies» era lo que sí esperaban." },
+    { "n": 7, "before": "In terms of the weather, it is", "after": "that worry Martin most.", "answers": ["dry springs", "the dry springs"], "evidence": ["It's the dry springs we've been having."],
+      "why": "Las primaveras secas dejan al descubierto las entradas de las madrigueras.", "others": "«Winter floods» es lo que la gente supone, pero los topillos aguantan bien las inundaciones." },
+    { "n": 8, "before": "The project is particularly in need of volunteers who can", "after": ".", "answers": ["draw maps", "draw a map", "draw some maps"], "evidence": ["What we're desperately short of is somebody to draw maps."],
+      "why": "«Desperately short of» equivale a «particularly in need of»: les falta gente que dibuje mapas.", "others": "Para contar y transportar («count and carry») ya tienen gente de sobra." }
+  ]
+}

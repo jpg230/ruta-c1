@@ -1,0 +1,741 @@
+[
+ {
+  "id": "be",
+  "base": "be",
+  "past": [
+   "was",
+   "were"
+  ],
+  "participle": [
+   "been"
+  ],
+  "ipa": [
+   "biː",
+   "wɒz, wɜː",
+   "biːn"
+  ],
+  "es": "ser, estar",
+  "pattern": "Sin patrón",
+  "example": "She has **been** ill all week.",
+  "note": "«Was» con I, he, she, it; «were» con el resto."
+ },
+ {
+  "id": "bear",
+  "base": "bear",
+  "past": [
+   "bore"
+  ],
+  "participle": [
+   "borne"
+  ],
+  "ipa": [
+   "beə",
+   "bɔː",
+   "bɔːn"
+  ],
+  "es": "soportar; llevar",
+  "pattern": "Participio en -en / -n",
+  "example": "He **bore** the pain without complaint.",
+  "note": "«Born» se reserva para nacer: *I was born in 1990*."
+ },
+ {
+  "id": "begin",
+  "base": "begin",
+  "past": [
+   "began"
+  ],
+  "participle": [
+   "begun"
+  ],
+  "ipa": [
+   "bɪˈɡɪn",
+   "bɪˈɡæn",
+   "bɪˈɡʌn"
+  ],
+  "es": "empezar",
+  "pattern": "i – a – u (sing, sang, sung)",
+  "example": "The film had already **begun** when we arrived."
+ },
+ {
+  "id": "bind",
+  "base": "bind",
+  "past": [
+   "bound"
+  ],
+  "participle": [
+   "bound"
+  ],
+  "ipa": [
+   "baɪnd",
+   "baʊnd",
+   "baʊnd"
+  ],
+  "es": "atar; vincular",
+  "pattern": "Pasado y participio iguales",
+  "example": "The two companies are **bound** by a contract.",
+  "note": "De aquí viene *be bound to*: ser seguro que."
+ },
+ {
+  "id": "blow",
+  "base": "blow",
+  "past": [
+   "blew"
+  ],
+  "participle": [
+   "blown"
+  ],
+  "ipa": [
+   "bləʊ",
+   "bluː",
+   "bləʊn"
+  ],
+  "es": "soplar",
+  "pattern": "-ew, -own (grow, grew, grown)",
+  "example": "The wind **blew** the fence down."
+ },
+ {
+  "id": "break",
+  "base": "break",
+  "past": [
+   "broke"
+  ],
+  "participle": [
+   "broken"
+  ],
+  "ipa": [
+   "breɪk",
+   "brəʊk",
+   "ˈbrəʊkən"
+  ],
+  "es": "romper",
+  "pattern": "Participio en -en / -n",
+  "example": "Somebody has **broken** the photocopier."
+ },
+ {
+  "id": "bring",
+  "base": "bring",
+  "past": [
+   "brought"
+  ],
+  "participle": [
+   "brought"
+  ],
+  "ipa": [
+   "brɪŋ",
+   "brɔːt",
+   "brɔːt"
+  ],
+  "es": "traer",
+  "pattern": "-ought / -aught",
+  "example": "She **brought** a friend to dinner.",
+  "note": "No lo confundas con *bought* (de *buy*)."
+ },
+ {
+  "id": "buy",
+  "base": "buy",
+  "past": [
+   "bought"
+  ],
+  "participle": [
+   "bought"
+  ],
+  "ipa": [
+   "baɪ",
+   "bɔːt",
+   "bɔːt"
+  ],
+  "es": "comprar",
+  "pattern": "-ought / -aught",
+  "example": "I **bought** it second-hand."
+ },
+ {
+  "id": "catch",
+  "base": "catch",
+  "past": [
+   "caught"
+  ],
+  "participle": [
+   "caught"
+  ],
+  "ipa": [
+   "kætʃ",
+   "kɔːt",
+   "kɔːt"
+  ],
+  "es": "coger, atrapar",
+  "pattern": "-ought / -aught",
+  "example": "We nearly **caught** the wrong train."
+ },
+ {
+  "id": "choose",
+  "base": "choose",
+  "past": [
+   "chose"
+  ],
+  "participle": [
+   "chosen"
+  ],
+  "ipa": [
+   "tʃuːz",
+   "tʃəʊz",
+   "ˈtʃəʊzən"
+  ],
+  "es": "elegir",
+  "pattern": "Participio en -en / -n",
+  "example": "They **chose** the cheaper option.",
+  "note": "Cuidado con la grafía: *choose* (presente) y *chose* (pasado)."
+ },
+ {
+  "id": "come",
+  "base": "come",
+  "past": [
+   "came"
+  ],
+  "participle": [
+   "come"
+  ],
+  "ipa": [
+   "kʌm",
+   "keɪm",
+   "kʌm"
+  ],
+  "es": "venir",
+  "pattern": "Participio igual al infinitivo",
+  "example": "The results have just **come** through."
+ },
+ {
+  "id": "cost",
+  "base": "cost",
+  "past": [
+   "cost"
+  ],
+  "participle": [
+   "cost"
+  ],
+  "ipa": [
+   "kɒst",
+   "kɒst",
+   "kɒst"
+  ],
+  "es": "costar",
+  "pattern": "Las tres iguales",
+  "example": "The repairs **cost** a fortune.",
+  "note": "Es regular cuando significa calcular el coste: *They costed the project*."
+ },
+ {
+  "id": "cut",
+  "base": "cut",
+  "past": [
+   "cut"
+  ],
+  "participle": [
+   "cut"
+  ],
+  "ipa": [
+   "kʌt",
+   "kʌt",
+   "kʌt"
+  ],
+  "es": "cortar",
+  "pattern": "Las tres iguales",
+  "example": "The budget has been **cut** again."
+ },
+ {
+  "id": "deal",
+  "base": "deal",
+  "past": [
+   "dealt"
+  ],
+  "participle": [
+   "dealt"
+  ],
+  "ipa": [
+   "diːl",
+   "delt",
+   "delt"
+  ],
+  "es": "tratar, ocuparse",
+  "pattern": "Pasado y participio iguales",
+  "example": "She **dealt** with the complaint herself.",
+  "note": "La vocal cambia de /iː/ a /e/."
+ },
+ {
+  "id": "do",
+  "base": "do",
+  "past": [
+   "did"
+  ],
+  "participle": [
+   "done"
+  ],
+  "ipa": [
+   "duː",
+   "dɪd",
+   "dʌn"
+  ],
+  "es": "hacer",
+  "pattern": "Sin patrón",
+  "example": "What have you **done** to your hand?"
+ },
+ {
+  "id": "draw",
+  "base": "draw",
+  "past": [
+   "drew"
+  ],
+  "participle": [
+   "drawn"
+  ],
+  "ipa": [
+   "drɔː",
+   "druː",
+   "drɔːn"
+  ],
+  "es": "dibujar; tirar",
+  "pattern": "-ew, -own (grow, grew, grown)",
+  "example": "The debate **drew** a large audience."
+ },
+ {
+  "id": "drink",
+  "base": "drink",
+  "past": [
+   "drank"
+  ],
+  "participle": [
+   "drunk"
+  ],
+  "ipa": [
+   "drɪŋk",
+   "dræŋk",
+   "drʌŋk"
+  ],
+  "es": "beber",
+  "pattern": "i – a – u (sing, sang, sung)",
+  "example": "Who has **drunk** all the coffee?"
+ },
+ {
+  "id": "fall",
+  "base": "fall",
+  "past": [
+   "fell"
+  ],
+  "participle": [
+   "fallen"
+  ],
+  "ipa": [
+   "fɔːl",
+   "fel",
+   "ˈfɔːlən"
+  ],
+  "es": "caer",
+  "pattern": "Participio en -en / -n",
+  "example": "Prices have **fallen** sharply.",
+  "note": "No lo confundas con *feel, felt, felt*."
+ },
+ {
+  "id": "feel",
+  "base": "feel",
+  "past": [
+   "felt"
+  ],
+  "participle": [
+   "felt"
+  ],
+  "ipa": [
+   "fiːl",
+   "felt",
+   "felt"
+  ],
+  "es": "sentir",
+  "pattern": "Pasado y participio iguales",
+  "example": "I **felt** out of place at the party."
+ },
+ {
+  "id": "find",
+  "base": "find",
+  "past": [
+   "found"
+  ],
+  "participle": [
+   "found"
+  ],
+  "ipa": [
+   "faɪnd",
+   "faʊnd",
+   "faʊnd"
+  ],
+  "es": "encontrar",
+  "pattern": "Pasado y participio iguales",
+  "example": "We **found** the instructions confusing.",
+  "note": "*Found* es también un verbo regular: fundar (*founded*)."
+ },
+ {
+  "id": "fly",
+  "base": "fly",
+  "past": [
+   "flew"
+  ],
+  "participle": [
+   "flown"
+  ],
+  "ipa": [
+   "flaɪ",
+   "fluː",
+   "fləʊn"
+  ],
+  "es": "volar",
+  "pattern": "-ew, -own (grow, grew, grown)",
+  "example": "I had never **flown** before.",
+  "note": "No lo confundas con *flow* (fluir), que es regular."
+ },
+ {
+  "id": "forbid",
+  "base": "forbid",
+  "past": [
+   "forbade"
+  ],
+  "participle": [
+   "forbidden"
+  ],
+  "ipa": [
+   "fəˈbɪd",
+   "fəˈbæd",
+   "fəˈbɪdən"
+  ],
+  "es": "prohibir",
+  "pattern": "Participio en -en / -n",
+  "example": "My parents **forbade** me to go.",
+  "note": "El pasado también se pronuncia /fəˈbeɪd/."
+ },
+ {
+  "id": "get",
+  "base": "get",
+  "past": [
+   "got"
+  ],
+  "participle": [
+   "got"
+  ],
+  "ipa": [
+   "ɡet",
+   "ɡɒt",
+   "ɡɒt"
+  ],
+  "es": "conseguir; volverse",
+  "pattern": "Pasado y participio iguales",
+  "example": "It has **got** much colder.",
+  "note": "En inglés americano, el participio es *gotten* cuando significa conseguir o volverse."
+ },
+ {
+  "id": "grow",
+  "base": "grow",
+  "past": [
+   "grew"
+  ],
+  "participle": [
+   "grown"
+  ],
+  "ipa": [
+   "ɡrəʊ",
+   "ɡruː",
+   "ɡrəʊn"
+  ],
+  "es": "crecer; cultivar",
+  "pattern": "-ew, -own (grow, grew, grown)",
+  "example": "The company has **grown** quickly."
+ },
+ {
+  "id": "hold",
+  "base": "hold",
+  "past": [
+   "held"
+  ],
+  "participle": [
+   "held"
+  ],
+  "ipa": [
+   "həʊld",
+   "held",
+   "held"
+  ],
+  "es": "sostener; celebrar",
+  "pattern": "Pasado y participio iguales",
+  "example": "The meeting was **held** online."
+ },
+ {
+  "id": "lay",
+  "base": "lay",
+  "past": [
+   "laid"
+  ],
+  "participle": [
+   "laid"
+  ],
+  "ipa": [
+   "leɪ",
+   "leɪd",
+   "leɪd"
+  ],
+  "es": "poner, colocar",
+  "pattern": "Pasado y participio iguales",
+  "example": "She **laid** the map on the table.",
+  "note": "Siempre lleva objeto. Se confunde con *lie, lay, lain*."
+ },
+ {
+  "id": "lead",
+  "base": "lead",
+  "past": [
+   "led"
+  ],
+  "participle": [
+   "led"
+  ],
+  "ipa": [
+   "liːd",
+   "led",
+   "led"
+  ],
+  "es": "dirigir, llevar a",
+  "pattern": "Pasado y participio iguales",
+  "example": "The discovery **led** to a new treatment.",
+  "note": "El pasado es *led*, no *lead*, aunque suene igual que el metal *lead* (plomo)."
+ },
+ {
+  "id": "lie",
+  "base": "lie",
+  "past": [
+   "lay"
+  ],
+  "participle": [
+   "lain"
+  ],
+  "ipa": [
+   "laɪ",
+   "leɪ",
+   "leɪn"
+  ],
+  "es": "estar tumbado; hallarse",
+  "pattern": "Sin patrón",
+  "example": "The village **lay** at the foot of the hill.",
+  "note": "Con el sentido de mentir es regular: *lie, lied, lied*."
+ },
+ {
+  "id": "ride",
+  "base": "ride",
+  "past": [
+   "rode"
+  ],
+  "participle": [
+   "ridden"
+  ],
+  "ipa": [
+   "raɪd",
+   "rəʊd",
+   "ˈrɪdən"
+  ],
+  "es": "montar (a caballo, en bici)",
+  "pattern": "Participio en -en / -n",
+  "example": "I have never **ridden** a motorbike."
+ },
+ {
+  "id": "rise",
+  "base": "rise",
+  "past": [
+   "rose"
+  ],
+  "participle": [
+   "risen"
+  ],
+  "ipa": [
+   "raɪz",
+   "rəʊz",
+   "ˈrɪzən"
+  ],
+  "es": "subir, elevarse",
+  "pattern": "Participio en -en / -n",
+  "example": "Unemployment has **risen** again.",
+  "note": "No lleva objeto. Con objeto se usa *raise*, que es regular."
+ },
+ {
+  "id": "run",
+  "base": "run",
+  "past": [
+   "ran"
+  ],
+  "participle": [
+   "run"
+  ],
+  "ipa": [
+   "rʌn",
+   "ræn",
+   "rʌn"
+  ],
+  "es": "correr; dirigir",
+  "pattern": "Participio igual al infinitivo",
+  "example": "She has **run** the business for years."
+ },
+ {
+  "id": "seek",
+  "base": "seek",
+  "past": [
+   "sought"
+  ],
+  "participle": [
+   "sought"
+  ],
+  "ipa": [
+   "siːk",
+   "sɔːt",
+   "sɔːt"
+  ],
+  "es": "buscar, pedir",
+  "pattern": "-ought / -aught",
+  "example": "They **sought** advice from a lawyer.",
+  "note": "Es más formal que *look for*."
+ },
+ {
+  "id": "shake",
+  "base": "shake",
+  "past": [
+   "shook"
+  ],
+  "participle": [
+   "shaken"
+  ],
+  "ipa": [
+   "ʃeɪk",
+   "ʃʊk",
+   "ˈʃeɪkən"
+  ],
+  "es": "agitar; estrechar",
+  "pattern": "Participio en -en / -n",
+  "example": "They **shook** hands and left."
+ },
+ {
+  "id": "sing",
+  "base": "sing",
+  "past": [
+   "sang"
+  ],
+  "participle": [
+   "sung"
+  ],
+  "ipa": [
+   "sɪŋ",
+   "sæŋ",
+   "sʌŋ"
+  ],
+  "es": "cantar",
+  "pattern": "i – a – u (sing, sang, sung)",
+  "example": "He **sang** in a choir as a boy."
+ },
+ {
+  "id": "spread",
+  "base": "spread",
+  "past": [
+   "spread"
+  ],
+  "participle": [
+   "spread"
+  ],
+  "ipa": [
+   "spred",
+   "spred",
+   "spred"
+  ],
+  "es": "extender, propagar",
+  "pattern": "Las tres iguales",
+  "example": "The news **spread** within minutes."
+ },
+ {
+  "id": "swim",
+  "base": "swim",
+  "past": [
+   "swam"
+  ],
+  "participle": [
+   "swum"
+  ],
+  "ipa": [
+   "swɪm",
+   "swæm",
+   "swʌm"
+  ],
+  "es": "nadar",
+  "pattern": "i – a – u (sing, sang, sung)",
+  "example": "Have you ever **swum** in a lake?"
+ },
+ {
+  "id": "take",
+  "base": "take",
+  "past": [
+   "took"
+  ],
+  "participle": [
+   "taken"
+  ],
+  "ipa": [
+   "teɪk",
+   "tʊk",
+   "ˈteɪkən"
+  ],
+  "es": "tomar, llevar",
+  "pattern": "Participio en -en / -n",
+  "example": "It has **taken** longer than expected."
+ },
+ {
+  "id": "teach",
+  "base": "teach",
+  "past": [
+   "taught"
+  ],
+  "participle": [
+   "taught"
+  ],
+  "ipa": [
+   "tiːtʃ",
+   "tɔːt",
+   "tɔːt"
+  ],
+  "es": "enseñar",
+  "pattern": "-ought / -aught",
+  "example": "She **taught** herself to play the guitar."
+ },
+ {
+  "id": "think",
+  "base": "think",
+  "past": [
+   "thought"
+  ],
+  "participle": [
+   "thought"
+  ],
+  "ipa": [
+   "θɪŋk",
+   "θɔːt",
+   "θɔːt"
+  ],
+  "es": "pensar",
+  "pattern": "-ought / -aught",
+  "example": "I **thought** the talk went well.",
+  "note": "Cuidado con *though* y *through*, que no son verbos."
+ },
+ {
+  "id": "write",
+  "base": "write",
+  "past": [
+   "wrote"
+  ],
+  "participle": [
+   "written"
+  ],
+  "ipa": [
+   "raɪt",
+   "rəʊt",
+   "ˈrɪtən"
+  ],
+  "es": "escribir",
+  "pattern": "Participio en -en / -n",
+  "example": "He has **written** three novels."
+ }
+]

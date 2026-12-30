@@ -1,0 +1,20 @@
+{
+  "id": "rue3-001", "part": "rue3", "level": "examen",
+  "title": "The case for handwriting", "topic": "Educación",
+  "text": [
+    "In an age of touchscreens, handwriting may seem an {{0}} old-fashioned skill. Several countries have even stopped insisting on joined-up writing in schools, in the face of strong {{1}} from many parents. Research now suggests that such decisions may have been {{2}}.",
+    "When we write by hand we are forced to be {{3}}, since we cannot possibly get every word down. Students who type during lectures tend to take everything down more or less word for word, with very little {{4}} of what is being said. Those who use pen and paper have to summarise as they go along, and this extra mental effort leads to a {{5}} improvement in their ability to remember the material later.",
+    "There is an emotional side to the question too. A handwritten letter has a {{6}} that no email can match. Its very {{7}}, such as the crossings-out and the uneven lines, reveal something about the person who produced it. None of this means that keyboards should be abandoned, but it would be {{8}} if we allowed such a valuable skill to die out."
+  ],
+  "example": { "stem": "INCREASE", "answer": "increasingly" },
+  "questions": [
+    { "n": 1, "stem": "APPROVE", "answers": ["disapproval"], "why": "Tras el adjetivo «strong» hace falta un sustantivo. «In the face of» significa a pesar de, frente a, y anuncia una reacción contraria: «disapproval».", "others": "«Approval» es también un sustantivo, pero contradice el sentido de oposición de «in the face of»." },
+    { "n": 2, "stem": "GUIDE", "answers": ["misguided"], "why": "Adjetivo que valora una decisión: «misguided» significa desacertado, basado en un juicio equivocado.", "others": "«Guided» significa con guía («a guided tour») y «unguided», sin guía; ninguno valora una decisión." },
+    { "n": 3, "stem": "SELECT", "answers": ["selective"], "why": "Tras «be» hace falta un adjetivo que describa a las personas: «selective», que elige con criterio.", "others": "«Selected» significaría que alguien nos ha elegido a nosotros." },
+    { "n": 4, "stem": "COMPREHEND", "answers": ["comprehension"], "why": "Tras «very little» hace falta un sustantivo incontable: «comprehension». Fíjate en el cambio de «-d» a «-sion».", "others": "«Comprehensiveness» significa exhaustividad, justo lo contrario de lo que se quiere decir." },
+    { "n": 5, "stem": "CONSIDER", "answers": ["considerable"], "why": "Adjetivo que acompaña a «improvement»: «considerable», notable.", "others": "«Considerate» es un falso amigo: significa atento con los demás." },
+    { "n": 6, "stem": "WARM", "answers": ["warmth"], "why": "Sustantivo de «warm» con el sufijo «-th», como «strength» o «depth»: calidez.", "others": "«Warmness» apenas se usa; la forma normal es «warmth»." },
+    { "n": 7, "stem": "PERFECT", "answers": ["imperfections"], "why": "Sustantivo negativo y en plural: el verbo «reveal» va en plural y los ejemplos son tachones y líneas torcidas. El prefijo delante de «p» es «im-».", "others": "«Perfections» contradice los ejemplos, y el singular «imperfection» exigiría «reveals»." },
+    { "n": 8, "stem": "REGRET", "answers": ["regrettable"], "why": "«It would be regrettable if…»: sería lamentable que. Se dobla la «t» antes de «-able».", "others": "«Regretful» describe a la persona que siente pena, no la situación." }
+  ]
+}

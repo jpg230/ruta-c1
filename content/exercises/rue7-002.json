@@ -1,0 +1,50 @@
+{
+  "id": "rue7-002", "part": "rue7", "level": "exigente",
+  "title": "What the bins say", "topic": "Ciencia y sociedad",
+  "intro": "You are going to read an article about an unusual research project. Six paragraphs have been removed.",
+  "text": [
+    "Every Tuesday morning, in a warehouse on the outskirts of a northern port, a group of people in white overalls empty sacks of household waste on to a long steel table and begin to sort through it. They are not looking for anything in particular. They are archaeologists, and they are doing to the present what their colleagues do to the Bronze Age.",
+    1,
+    "It was this lack of guile that first attracted Marit Solheim, who directs the project. As a student she spent two summers cataloguing the contents of a Viking ditch, and was struck by how confidently her professors could describe the diet of people who had been dead for a thousand years. It occurred to her that nobody could have said the same, with anything like that certainty, about the family next door.",
+    2,
+    "Solheim's favourite illustration concerns fruit. Of the households that agreed to take part in the first year of the study, nine out of ten reported eating it daily. Their bins confirmed that they had bought it. They also contained, week after week, a remarkable quantity of it, soft, brown and untouched.",
+    3,
+    "Findings of this kind tend to be greeted with amusement, and newspapers have made the most of them. Solheim is wary of the laughter. It encourages the idea, she says, that the point of the exercise is to catch people out, when the participants are as surprised as anyone, and some have been moved to tears by the sight of a month's waste laid out on a table.",
+    4,
+    "Several councils have taken this advice to heart, with encouraging results. In one district, the introduction of a smaller food container, with no accompanying publicity whatsoever, cut waste by a fifth. Nobody there could explain why they were throwing less away. Most denied that they were.",
+    5,
+    "Such scruples set strict limits on the work. Anything bearing a name is shredded unread, sacks are identified only by a number, and volunteers may withdraw at any time and have their records destroyed. It is an ironic position for archaeologists, whose discipline has seldom troubled to ask the dead for their consent.",
+    6,
+    "Perhaps it is. But it seems to me to follow naturally from a morning spent at that steel table. By the time I left, I had stopped seeing rubbish, and had begun to see breakfasts, quarrels, birthdays and good intentions. I also went home and, rather furtively, looked in my own bin."
+  ],
+  "options": [
+    { "id": "A", "body": "One could, naturally, simply ask them. This is what market researchers do, and governments too, at considerable expense. The trouble is that the answers bear only a passing resemblance to the facts, and not necessarily because anybody is lying. We are, it turns out, remarkably poor witnesses to our own lives." },
+    { "id": "B", "body": "She herself draws a rather different conclusion. If we are so badly informed about our own habits, then campaigns that merely urge us to change them are bound to fail, since each of us is convinced that the message is meant for somebody else. Far better, in her view, to redesign the packet, the portion or the bin." },
+    { "id": "C", "body": "This is not lost on Solheim, who confesses that she can no longer walk round a museum with an easy conscience. She finds herself wondering whether the owner of a particular comb, or of a child's shoe, would have wished to have it displayed behind glass. Her former professors regard this as sentimental." },
+    { "id": "D", "body": "The comparison is less fanciful than it sounds. Most of what we know about early societies comes not from their temples but from their rubbish heaps, which have the great merit of never having been intended for our eyes. A monument tells you how its builders wished to be seen; a heap of broken pots and oyster shells has no such ambitions." },
+    { "id": "E", "body": "Persuading offices to take part has proved harder still. Managers who would happily discuss their recycling targets for an hour became evasive at the mention of a steel table. In the end only one firm of accountants agreed, on condition that it would not be named and that it would be shown the results before anybody else." },
+    { "id": "F", "body": "What interested the team was the pattern into which such discrepancies fell. People overstated whatever they felt they ought to be doing and understated the rest, and they did so by such predictable margins that it became possible to draw up a kind of exchange rate. Three declared glasses of wine, for example, can safely be converted into five." },
+    { "id": "G", "body": "Success on this scale has inevitably brought offers of funding, and not all of them are welcome. A supermarket chain that had been hoping for a profile of its customers, street by street, was politely shown the door. What people throw away may have ceased to be their property, but that does not, the team insists, make it anybody else's business." }
+  ],
+  "questions": [
+    { "n": 1, "answer": "D", "evidence": ["they are doing to the present what their colleagues do to the Bronze Age", "The comparison is less fanciful than it sounds.", "It was this lack of guile that first attracted Marit Solheim"],
+      "why": "«The comparison» es la que se acaba de hacer con la Edad del Bronce. «This lack of guile» (esta falta de doblez) resume la idea de que un basurero no pretende dar ninguna imagen.",
+      "others": "Ningún otro párrafo da sentido a «this lack of guile»: hace falta el contraste entre el monumento y el montón de basura." },
+    { "n": 2, "answer": "A", "evidence": ["about the family next door", "One could, naturally, simply ask them.", "Solheim's favourite illustration concerns fruit."],
+      "why": "«Them» es la familia de al lado: lo lógico sería preguntarles. El problema de que las respuestas no se ajusten a los hechos es lo que ilustra después el ejemplo de la fruta.",
+      "others": "F también trata de lo que la gente declara, pero «such discrepancies» necesita que antes se haya dado un caso concreto, y llega en el párrafo siguiente." },
+    { "n": 3, "answer": "F", "evidence": ["soft, brown and untouched", "What interested the team was the pattern into which such discrepancies fell.", "Findings of this kind tend to be greeted with amusement"],
+      "why": "«Such discrepancies» es la diferencia entre la fruta que dicen comer y la que tiran. «Findings of this kind» recoge después la equivalencia entre tres copas declaradas y cinco reales.",
+      "others": "E no encaja: «harder still» exige que antes se haya hablado de la dificultad de convencer a alguien." },
+    { "n": 4, "answer": "B", "evidence": ["It encourages the idea, she says, that the point of the exercise is to catch people out", "She herself draws a rather different conclusion.", "Several councils have taken this advice to heart"],
+      "why": "«A rather different conclusion» se opone a la idea de que se trata de pillar a la gente. «This advice» es rediseñar el envase, la ración o el cubo, y el ejemplo que sigue es precisamente un cubo más pequeño.",
+      "others": "G no contiene ningún consejo que los ayuntamientos pudieran seguir." },
+    { "n": 5, "answer": "G", "evidence": ["cut waste by a fifth", "Success on this scale has inevitably brought offers of funding", "Such scruples set strict limits on the work."],
+      "why": "«Success on this scale» se refiere a la reducción de un quinto. «Such scruples» son los reparos del equipo a compartir datos con el supermercado.",
+      "others": "E habla de condiciones para participar, pero las pone la empresa; «such scruples» se refiere a los escrúpulos del equipo." },
+    { "n": 6, "answer": "C", "evidence": ["It is an ironic position for archaeologists", "This is not lost on Solheim", "Her former professors regard this as sentimental.", "Perhaps it is."],
+      "why": "«This is not lost on Solheim» se refiere a la ironía de que los arqueólogos nunca pidan permiso a los muertos. El último párrafo contesta a «sentimental» con «Perhaps it is».",
+      "others": "B empieza también hablando de ella, pero «a rather different conclusion» no tendría con qué contrastar, y «Perhaps it is» quedaría sin adjetivo al que responder." }
+  ],
+  "spare": "Sobra el párrafo E. «Harder still» necesita que antes se haya hablado de lo difícil que fue convencer a otros participantes, y el texto nunca plantea ese problema: solo menciona a los hogares que aceptaron."
+}

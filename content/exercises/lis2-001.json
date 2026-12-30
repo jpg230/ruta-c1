@@ -1,0 +1,36 @@
+{
+  "id": "lis2-001", "part": "lis2", "level": "examen",
+  "title": "The sound of snow", "topic": "Cine y profesiones",
+  "intro": "You will hear a woman called Rebecca Lyle talking to a group of students about her work as a foley artist, creating sound effects for films.",
+  "heading": "WORKING AS A FOLEY ARTIST",
+  "audio": "lis2-001",
+  "speakers": { "R": { "name": "Rebecca Lyle", "voice": "bf_emma" } },
+  "script": [
+    { "s": "R", "t": "Good afternoon, everyone. I'm Rebecca Lyle, and I'm what's known in the film business as a foley artist. What that means is that I make the everyday sounds you hear in a film, the footsteps, the doors, the rustling of a coat, because the microphones on set are there to pick up the actors' voices, and not much else." },
+    { "s": "R", "gap": 0.8, "t": "People tend to assume I came to this through music, or perhaps drama. In fact I did a degree in furniture design, and I was working in a theatre, building sets, when a sound engineer heard me, um, dragging a cupboard across the stage, of all things, and asked me if I'd ever thought about doing it for a living." },
+    { "s": "R", "gap": 0.8, "t": "So, my studio. It's not at all glamorous. You'd probably expect a lot of electronic equipment, but what visitors generally say is that it looks like a junk shop. My husband calls it the garage, and he's not being kind. There are eleven different floor surfaces, forty or so handbags, and about two hundred pairs of shoes." },
+    { "s": "R", "gap": 0.8, "t": "Now, the sound that you use is very often not the sound of the real thing. That's the first lesson. Take snow. Real snow is hopeless; it's far too quiet, and it melts. Some people use salt, but I've always had the best results from cornflour, in a leather pouch. You squeeze it, and it creaks, just like a boot. And when you hear a bird taking off, well, you might imagine we'd use feathers, or an umbrella being opened and shut. No, it's nearly always gloves, flapped about, like this." },
+    { "s": "R", "gap": 0.8, "t": "What do you need to be good at it? Well, a good ear, naturally. And you've got to be fit; I've run the equivalent of a marathon, on the spot, in high heels. But if you asked me what I look for above all when I take somebody on, I'd say patience. You may spend an entire morning on one teacup." },
+    { "s": "R", "gap": 0.8, "t": "The film I'm asked about most is a thing called The Ninth Winter, which was full of battles. Everyone wants to know about the swords. But honestly, the swords were easy. What nearly defeated me was a scene where a woman eats an orange, in silence, while she's reading a letter. I must have got through three crates of them." },
+    { "s": "R", "gap": 0.8, "t": "I'm often asked whether computers will put us out of a job. There are enormous digital libraries of recorded sounds now, and we do use them, for things like, er, traffic. But a footstep from a library is always the same footstep. What it lacks is what I'd call hesitation. A person walking towards bad news doesn't walk like a person going to lunch." },
+    { "s": "R", "gap": 0.8, "t": "If you'd like to get into this, don't rush out and buy a microphone. Start by listening. I tell all my students to keep a sound diary, just a line or two a day, what you heard and what it reminded you of. And then, if you're still interested, write to a small studio, not a big one, and offer to sweep the floor. That's literally how my last assistant started. Thank you." }
+  ],
+  "questions": [
+    { "n": 1, "before": "The subject that Rebecca studied at university was", "after": ".", "answers": ["furniture design"], "evidence": ["I did a degree in furniture design"],
+      "why": "Se licenció en diseño de muebles.", "others": "«Music» y «drama» son lo que la gente supone. «Building sets» era su trabajo en el teatro, no su carrera." },
+    { "n": 2, "before": "Rebecca's studio is often compared to a", "after": "by people who visit it.", "answers": ["junk shop"], "evidence": ["what visitors generally say is that it looks like a junk shop"],
+      "why": "Los visitantes dicen que parece una tienda de trastos viejos.", "others": "«Garage» es como lo llama su marido, no los visitantes." },
+    { "n": 3, "before": "When imitating footsteps in snow, Rebecca prefers", "after": "to any other material.", "answers": ["cornflour", "corn flour", "cornstarch", "corn starch"], "evidence": ["I've always had the best results from cornflour, in a leather pouch"],
+      "why": "Usa harina de maíz dentro de una bolsa de cuero. En inglés americano se llama «cornstarch».", "others": "«Salt» es lo que usan otras personas. La nieve de verdad no sirve: casi no suena y se derrite." },
+    { "n": 4, "before": "Rebecca says that", "after": "are normally used to imitate the sound of a bird taking off.", "answers": ["gloves", "pairs of gloves"], "evidence": ["it's nearly always gloves, flapped about, like this"],
+      "why": "El aleteo se consigue agitando unos guantes.", "others": "«Feathers» y «an umbrella» son lo que uno podría imaginar, y ella lo descarta con «No»." },
+    { "n": 5, "before": "Rebecca considers", "after": "to be the most important quality in an assistant.", "answers": ["patience"], "evidence": ["if you asked me what I look for above all when I take somebody on, I'd say patience"],
+      "why": "«Above all» marca lo principal: la paciencia.", "others": "«A good ear» y estar en forma («fit») también hacen falta, pero no son lo que busca por encima de todo." },
+    { "n": 6, "before": "The sound of a woman eating", "after": "was the hardest to create for the film The Ninth Winter.", "answers": ["an orange", "orange", "oranges"], "evidence": ["What nearly defeated me was a scene where a woman eats an orange"],
+      "why": "Lo que casi pudo con ella fue una mujer comiéndose una naranja en silencio.", "others": "«Swords» y «battles» es por lo que todos preguntan, pero dice que las espadas fueron fáciles." },
+    { "n": 7, "before": "Rebecca uses the word", "after": "to describe what is missing from recorded footsteps.", "answers": ["hesitation"], "evidence": ["What it lacks is what I'd call hesitation."],
+      "why": "A una pisada grabada le falta la vacilación de quien camina hacia una mala noticia.", "others": "«Traffic» es el tipo de sonido para el que sí usa esas bibliotecas." },
+    { "n": 8, "before": "Keeping a", "after": "is the first thing that Rebecca recommends to beginners.", "answers": ["sound diary", "daily sound diary"], "evidence": ["I tell all my students to keep a sound diary"],
+      "why": "Recomienda llevar un diario de sonidos con una o dos líneas al día.", "others": "Desaconseja comprar un micrófono, y escribir a un estudio pequeño es el paso siguiente. «Diary» a secas pierde el dato importante: es un diario de sonidos." }
+  ]
+}

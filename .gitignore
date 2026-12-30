@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.cache/
+test-results/
+playwright-report/
+capturas/
+*.log
+.env*
+prompt-app-ingles-c1.md
+src/generated/
+.vite/
+.sheet.mjs
