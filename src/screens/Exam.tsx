@@ -1,0 +1,47 @@
+import { Link, useParams } from 'react-router-dom'
+import { useLiveQuery } from 'dexie-react-hooks'
+import { BookOpenText, ChevronRight, Headphones } from 'lucide-react'
+import { db } from '../lib/db.ts'
+import { practice } from '../lib/content.ts'
+import { partMax, PARTS, PART_IDS } from '../lib/scoring.ts'
+import type { PartId } from '../content/schema.ts'
+import { Bar } from '../ui/base.tsx'
+import { DownloadAudios } from './Settings.tsx'
+
+export function ExamHome() {
+  return (
+    <div className="main">
+      <Bar title="Práctica de examen" back={false} />
+      <nav className="big" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 16rem), 1fr))' }}>
+        <Link to="/examen/reading"><BookOpenText /><strong>Reading and Use of English</strong><span className="soft small">Ocho partes, 56 preguntas</span></Link>
+        <Link to="/examen/listening"><Headphones /><strong>Listening</strong><span className="soft small">Cuatro partes, 30 preguntas</span></Link>
+      </nav>
+    </div>
+  )
+}
+
+export default function Exam() {
+  const { paper } = useParams()
+  const listening = paper === 'listening'
+  const data = useLiveQuery(async () => ({ attempts: await db.attempts.where('kind').equals('exam').toArray(), drafts: new Set((await db.drafts.toArray()).map((d) => d.id)) }))
+  const parts = PART_IDS.filter((p) => PARTS[p].paper === (listening ? 'listening' : 'rue') && practice.some((e) => e.part === p))
+  return (
+    <div className="main">
+      <Bar title={listening ? 'Listening' : 'Reading and Use of English'} />
+      <div className="stack" style={{ gap: '1.6rem' }}>
+        {listening && <DownloadAudios />}
+        {parts.map((p) => (
+          <section key={p} aria-labelledby={p}>
+            <h2 id={p}>Parte {PARTS[p].number}. <span lang="en">{PARTS[p].name}</span></h2>
+            <p className="soft small">{PARTS[p].questions} preguntas · {partMax(p)} puntos · {PARTS[p].minutes} min</p>
+            <ol className="trail">{practice.filter((e) => e.part === p).map((e) => {
+              const mine = data?.attempts.filter((a) => a.ref === e.id) ?? [], best = mine.reduce((m, a) => Math.max(m, a.score), 0)
+              return <li key={e.id} className={mine.length ? 'done' : ''}><Link className="entry" to={`/ejercicio/${e.id}`}><span className="grow"><strong lang={e.part === 'rue4' ? 'es' : 'en'}>{e.title}</strong><br /><span className="soft small">{e.topic}</span></span>
+                {data?.drafts.has(e.id) && <span className="tag go">A medias</span>}{e.level === 'exigente' && <span className="tag hard">Exigente</span>}{mine.length > 0 && <span className="num soft">{best}/{partMax(p as PartId)}</span>}<ChevronRight className="chev" /></Link></li>
+            })}</ol>
+          </section>
+        ))}
+      </div>
+    </div>
+  )
+}

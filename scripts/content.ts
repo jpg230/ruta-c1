@@ -172,7 +172,7 @@ for (const s of speaking) for (const p of s.part2.flatMap((x) => x.photos)) if (
 
 // Audios
 const manifestPath = join(root, 'public/audio/manifest.json')
-const manifest: Record<string, { seconds: number }> = existsSync(manifestPath) ? JSON.parse(readFileSync(manifestPath, 'utf8')) : {}
+const manifest: Record<string, { seconds: number; hash: string; turns: number[] }> = existsSync(manifestPath) ? JSON.parse(readFileSync(manifestPath, 'utf8')) : {}
 for (const ex of exercises) {
   const ids = ex.part === 'lis1' ? ex.extracts.map((e) => e.audio) : 'audio' in ex ? [ex.audio] : []
   for (const a of ids) if (!manifest[a] || !existsSync(join(root, 'public/audio', `${a}.mp3`))) (process.env.CI ? err : warn)(ex.id, `falta el audio ${a}`)
@@ -221,6 +221,7 @@ const index = {
   writing: writing.map((w) => ({ id: w.id, part: w.part, type: w.type, title: w.title, model: !!w.model })),
   speaking: speaking.map((s) => ({ id: s.id, title: s.title })),
   counts: { verbs: verbs.length, phrasals: phrasals.length },
+  audio: manifest,
   phrasalTopics: [...new Set(phrasals.map((p) => p.topic))].sort(strings.compare),
 }
 mkdirSync(join(root, 'src/generated'), { recursive: true })
