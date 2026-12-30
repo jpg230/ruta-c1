@@ -5,7 +5,7 @@
 Lee content/exercises/lis*.json. Solo regenera un audio si su guion o sus voces han cambiado
 (se compara la huella con public/audio/manifest.json).
 """
-import argparse, glob, hashlib, json, os, random, re, sys
+import argparse, glob, hashlib, json, os, random, re, subprocess
 import numpy as np
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
@@ -135,6 +135,12 @@ def longest_silence(x):
     return best / 100
 
 
+def decode(mp3):
+    """Lee el MP3 ya codificado, a 16 kHz, que es lo que espera Whisper."""
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', mp3, '-f', 'f32le', '-ac', '1', '-ar', '16000', '-'], check=True, capture_output=True).stdout
+    return np.frombuffer(raw, np.float32)
+
+
 EXPECTED = {'lis1': (45, 100), 'lis2': (150, 235), 'lis3': (200, 330), 'lis4': (150, 270)}
 
 
@@ -168,7 +174,7 @@ def main():
         mp3 = os.path.join(a.out, t['id'] + '.mp3')
         data = enc.encode((audio * 32767).astype(np.int16).tobytes()) + enc.flush()
         open(mp3, 'wb').write(data)
-        heard = ' '.join(s.text for s in ear.transcribe(mp3, language='en', beam_size=5, condition_on_previous_text=False)[0])
+        heard = ' '.join(s.text for s in ear.transcribe(decode(mp3), language='en', beam_size=5, condition_on_previous_text=False)[0])
         said = ' '.join((f"Speaker {NUMBERS[int(x['s'])]}. " if t['part'] == 'lis4' else '') + x['t'] for x in t['script'])
         wer, diffs = compare(words(said), words(heard))
         quiet = longest_silence(audio)
