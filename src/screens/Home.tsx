@@ -39,7 +39,7 @@ export default function Home() {
         <nav className="big" aria-label="Práctica principal">
           <Link to="/gramatica"><SpellCheck /><strong>Gramática</strong><span className="soft small">Temas y listas</span></Link>
           <Link to="/examen/reading"><BookOpenText /><strong>Reading</strong><span className="soft small">y Use of English</span></Link>
-          <Link to="/examen/listening"><Headphones /><strong>Listening</strong><span className="soft small">Cuatro partes</span></Link>
+          {practice.some((e) => e.part.startsWith('lis')) && <Link to="/examen/listening"><Headphones /><strong>Listening</strong><span className="soft small">Cuatro partes</span></Link>}
         </nav>
         {(index.writing.length > 0 || index.speaking.length > 0) && <div className="pair">
           {index.writing.length > 0 && <Link className="card entry" to="/expresion"><PencilLine /><strong className="grow">Writing</strong><ChevronRight className="chev" /></Link>}

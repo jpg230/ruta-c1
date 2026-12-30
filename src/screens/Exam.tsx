@@ -14,7 +14,7 @@ export function ExamHome() {
       <Bar title="Práctica de examen" back={false} />
       <nav className="big" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 16rem), 1fr))' }}>
         <Link to="/examen/reading"><BookOpenText /><strong>Reading and Use of English</strong><span className="soft small">Ocho partes, 56 preguntas</span></Link>
-        <Link to="/examen/listening"><Headphones /><strong>Listening</strong><span className="soft small">Cuatro partes, 30 preguntas</span></Link>
+        {practice.some((e) => e.part.startsWith('lis')) && <Link to="/examen/listening"><Headphones /><strong>Listening</strong><span className="soft small">Cuatro partes, 30 preguntas</span></Link>}
       </nav>
     </div>
   )

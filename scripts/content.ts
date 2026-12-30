@@ -173,9 +173,11 @@ for (const s of speaking) for (const p of s.part2.flatMap((x) => x.photos)) if (
 // Audios
 const manifestPath = join(root, 'public/audio/manifest.json')
 const manifest: Record<string, { seconds: number; hash: string; turns: number[] }> = existsSync(manifestPath) ? JSON.parse(readFileSync(manifestPath, 'utf8')) : {}
+// Un Listening sin audio no se enseña en la app: se avisa y se deja fuera del índice.
+const silent = new Set<string>()
 for (const ex of exercises) {
   const ids = ex.part === 'lis1' ? ex.extracts.map((e) => e.audio) : 'audio' in ex ? [ex.audio] : []
-  for (const a of ids) if (!manifest[a] || !existsSync(join(root, 'public/audio', `${a}.mp3`))) (process.env.CI ? err : warn)(ex.id, `falta el audio ${a}`)
+  for (const a of ids) if (!manifest[a] || !existsSync(join(root, 'public/audio', `${a}.mp3`))) { silent.add(ex.id); warn(ex.id, `falta el audio ${a}: el ejercicio no se mostrará`) }
 }
 
 // ------------------------------------------------------------------ Salidas
@@ -216,7 +218,7 @@ if (args[0] === '--report') {
 
 const strings = new Intl.Collator('es')
 const index = {
-  exercises: exercises.map((e) => ({ id: e.id, part: e.part, title: e.title, level: e.level, topic: e.topic, ...(e.mock ? { mock: true } : {}), ...('text' in e || 'sections' in e ? { words: lengths[e.id] } : {}) })),
+  exercises: exercises.filter((e) => !silent.has(e.id)).map((e) => ({ id: e.id, part: e.part, title: e.title, level: e.level, topic: e.topic, ...(e.mock ? { mock: true } : {}), ...('text' in e || 'sections' in e ? { words: lengths[e.id] } : {}) })),
   grammar: grammar.map((g) => ({ id: g.id, title: g.title, summary: g.summary, keywords: g.keywords, exercises: g.exercises.length })),
   writing: writing.map((w) => ({ id: w.id, part: w.part, type: w.type, title: w.title, model: !!w.model })),
   speaking: speaking.map((s) => ({ id: s.id, title: s.title })),
