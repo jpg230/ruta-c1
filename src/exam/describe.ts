@@ -129,5 +129,5 @@ export function toCopy(d: Described, answers: Answers, ex?: Exercise): QuestionC
 /** Unas palabras a cada lado del hueco, para reconocerlo en la corrección. */
 export function snippet(d: Described): string {
   const [a, b] = (d.context ?? '').split(BLANK)
-  return b === undefined ? '' : `…${a.split(' ').slice(-6).join(' ')}${BLANK}${b.split(' ').slice(0, 5).join(' ')}…`
+  return b === undefined ? '' : `…${a.split(' ').slice(-6).join(' ')}${BLANK}${b.split(' ').slice(0, 5).join(' ').replace(/[\s,.;:…]+$/, '')}…`
 }

@@ -10,3 +10,4 @@ prompt-app-ingles-c1.md
 src/generated/
 .vite/
 .sheet.mjs
+.caps.mjs

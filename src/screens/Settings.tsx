@@ -22,7 +22,7 @@ export function DownloadAudios() {
   return <div className="stack tight"><button type="button" className="btn" style={{ justifySelf: 'start' }} disabled={busy} onClick={async () => {
     setBusy(true); setFailed(false)
     try { for (const id of left) { await downloadAudio(id); setSaved(await savedAudios()) } } catch { setFailed(true) } finally { setBusy(false) }
-  }}><Download />{busy ? `Descargando… ${ids.length - left.length} de ${ids.length}` : `Descargar para usar sin conexión (${Math.max(1, Math.round(mb))} MB)`}</button>{failed && <p className="error">No se han podido descargar todos. Comprueba la conexión y vuelve a intentarlo.</p>}</div>
+  }}><Download />{busy ? `Descargando… ${ids.length - left.length} de ${ids.length}` : `Descargar los audios (${Math.max(1, Math.round(mb))} MB)`}</button>{failed && <p className="error">No se han podido descargar todos. Comprueba la conexión y vuelve a intentarlo.</p>}</div>
 }
 
 function Choice<K extends keyof S>({ name, label, options }: { name: K; label: string; options: [S[K], string][] }) {
