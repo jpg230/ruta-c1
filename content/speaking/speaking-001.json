@@ -1,0 +1,82 @@
+{
+  "id": "speaking-001",
+  "title": "Working together, working by hand",
+  "part1": {
+    "questions": [
+      "What do you enjoy most about the area where you live?",
+      "How do you usually spend your time when you have a day with nothing planned?",
+      "Is there a skill you learned as a child that you still use today?",
+      "Do you prefer working on your own or as part of a group? (Why?)",
+      "What would you most like to be better at?",
+      "How important is it for you to have a routine?"
+    ],
+    "model": {
+      "q": "Is there a skill you learned as a child that you still use today?",
+      "a": "Yes, funnily enough, it's sewing. My grandmother taught me when I was about eight, largely to keep me quiet, I suspect. I'm no expert, but I can take up a pair of trousers or replace a zip, and it's saved me a fair amount of money over the years."
+    }
+  },
+  "part2": [
+    {
+      "instruction": "Here are your pictures. They show people working together. I'd like you to compare two of the pictures, and say why it might be necessary for these people to work together, and how they might be feeling.",
+      "prompts": ["Why might it be necessary for these people to work together?", "How might they be feeling?"],
+      "photos": [
+        { "file": "planting-volunteers.jpg", "alt": "Two people in high-visibility vests bending down to plant something in dry, open countryside.", "author": "Joshua Tree National Park (NPS / Claire Baker)", "license": "dominio público", "source": "https://commons.wikimedia.org/wiki/File:Volunteers_planting_(55066598042).jpg" },
+        { "file": "orchestra-rehearsal.jpg", "alt": "An orchestra rehearsing with its conductor on the stage of a large concert hall.", "author": "Jorge Royan", "license": "CC BY-SA 3.0, recortada", "source": "https://commons.wikimedia.org/wiki/File:Munich_-_Orchestra_rehearsal_in_the_Musikschule_-_5671.jpg" },
+        { "file": "rope-workers.jpg", "alt": "Two workers hanging from ropes on the outside of a tall building.", "author": "Dmitry Ivanov", "license": "CC BY-SA 3.0, recortada", "source": "https://commons.wikimedia.org/wiki/File:Industrial_climbers_in_Korolyov.jpg" }
+      ],
+      "followUp": "Which of these groups do you think depends most on good communication? (Why?)",
+      "model": "I'm going to talk about the musicians and the two people working on ropes. What both pictures have in common is that nobody could do the job single-handed, but the reasons are quite different. An orchestra needs dozens of players simply because of the music itself: each section has its own part, and it only makes sense when they are all put together. The workers on the building, on the other hand, are presumably in a pair for safety. If one of them ran into difficulty, the other would be there to help. As for how they might be feeling, I'd imagine the musicians are concentrating hard, and perhaps a little frustrated if the conductor keeps stopping them, whereas the workers must be far more alert to danger. That said, they've probably done this so often that they feel quite relaxed, while I'd be absolutely terrified. So, although both groups rely on each other, in one case a mistake means a wrong note, and in the other it could cost somebody their life.",
+      "followUpModel": "I'd say the rope workers, without a doubt. They may not be able to see each other's equipment clearly, so they have to say exactly what they're doing at every stage. The musicians can at least follow the conductor, and nobody gets hurt if they misunderstand him."
+    },
+    {
+      "instruction": "Here are your pictures. They show people doing skilled work with their hands. I'd like you to compare two of the pictures, and say what might be difficult about the work these people are doing, and what satisfaction they might get from it.",
+      "prompts": ["What might be difficult about the work these people are doing?", "What satisfaction might they get from it?"],
+      "photos": [
+        { "file": "watchmaker.jpg", "alt": "A man with a magnifying lens on his head repairing a watch at a small table in the street.", "author": "Yılmaz Kilim", "license": "CC0", "source": "https://commons.wikimedia.org/wiki/File:Watchmaker_(184539829).jpeg" },
+        { "file": "potter.jpg", "alt": "A potter seen from above, shaping clay on a wheel and surrounded by finished pots.", "author": "Arjit Chowdhury", "license": "CC BY-SA 4.0, recortada", "source": "https://commons.wikimedia.org/wiki/File:Play_with_a_wheel.jpg" },
+        { "file": "luthier.jpg", "alt": "A craftsman's hands measuring the thickness of a piece of wood for a violin.", "author": "Kritzolina", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:In_the_workshop_of_a_luthier_03.jpg" }
+      ],
+      "followUp": "Which of these kinds of work do you think takes longest to learn? (Why?)",
+      "model": "I've chosen the man repairing a watch and the potter. They're both doing something that takes years to master, but the challenges are not the same. The watchmaker is dealing with tiny parts, so he needs excellent eyesight and incredibly steady hands. What's more, he seems to be working out in the street, which can't make it any easier to concentrate. The potter's work looks much more physical. He's sitting on the ground, bent over the wheel, and judging by the number of pots around him, he's been at it for hours. I imagine his back must be killing him. When it comes to satisfaction, the watchmaker probably enjoys solving a problem: something was broken, and now it works again. For the potter, it's more a question of creating something out of nothing. He can look around at the end of the day and actually see what he has achieved, which is more than most people who work in an office can say.",
+      "followUpModel": "Probably making violins, I'd have thought. It isn't enough to be good with your hands; you also need to understand how the wood will affect the sound. And presumably you only find out whether you got it right months later, when somebody finally plays it."
+    }
+  ],
+  "part3": {
+    "instruction": "Here are some things that can help people to learn a practical skill, and a question for you to discuss. First you have some time to look at the task. Now, talk to each other about how these things might help someone who is learning a practical skill.",
+    "question": "How might these things help someone who is learning a practical skill?",
+    "prompts": ["watching an expert", "being allowed to make mistakes", "having the right equipment", "practising with other people", "having a clear goal"],
+    "decision": "Now you have about a minute to decide which of these things makes the biggest difference to a complete beginner.",
+    "model": [
+      { "who": "A", "t": "Shall we start with watching an expert? It strikes me as the most natural way to learn anything practical." },
+      { "who": "B", "t": "Up to a point, yes. You can pick up a great deal just by seeing how somebody holds a tool. Mind you, experts tend to make everything look so easy that it can put you off." },
+      { "who": "A", "t": "That's a good point. I remember watching my uncle lay bricks and thinking there was nothing to it. Which brings us to making mistakes, I suppose." },
+      { "who": "B", "t": "Exactly. If you're terrified of getting it wrong, you'll never try anything new. What do you think about equipment, though? Is it really that important?" },
+      { "who": "A", "t": "Less than people imagine, I'd say. Plenty of beginners spend a fortune and then give up after a fortnight. Practising with others seems far more valuable to me, because you feel obliged to turn up." },
+      { "who": "B", "t": "I couldn't agree more, and you can learn from their mistakes as well as your own. So, if we had to choose one for a complete beginner, would you go for that?" },
+      { "who": "A", "t": "I'm tempted to, but if nobody in the group knows what they're doing, you may all end up with the same bad habits." },
+      { "who": "B", "t": "True. In that case, perhaps the freedom to make mistakes comes first, since without it none of the others will work." },
+      { "who": "A", "t": "Yes, I'd go along with that. Let's settle on that one, then." }
+    ]
+  },
+  "part4": {
+    "questions": [
+      "Some people say that schools should spend more time on practical skills. Do you agree? (Why? / Why not?)",
+      "Why do you think many traditional crafts are disappearing?",
+      "Is it possible to become really good at something without natural talent?",
+      "Do you think people respect manual work as much as they should?",
+      "How has the internet changed the way people learn new skills?",
+      "Is it better to do one thing extremely well or many things reasonably well? (Why?)"
+    ],
+    "model": {
+      "q": "Do you think people respect manual work as much as they should?",
+      "a": "Not really, no. Where I come from, parents still tend to see university as the only sensible option, and a job in a workshop as some kind of failure. What's odd is that everybody complains about how hard it is to find a decent plumber. Having said that, I do get the impression that attitudes are starting to shift, partly because these jobs can be very well paid, and partly because it's hard to see a machine replacing them any time soon."
+    }
+  },
+  "phrases": [
+    { "use": "Comparar las fotografías", "items": ["What both pictures have in common is…", "…, whereas in the other one…", "The most obvious difference is that…"] },
+    { "use": "Hacer suposiciones", "items": ["Judging by…, I'd say…", "They must have been… for hours.", "I'd imagine they're feeling…"] },
+    { "use": "Dar paso al otro candidato", "items": ["What's your take on this?", "Would you go along with that?", "Shall we move on to…?"] },
+    { "use": "Mostrar acuerdo o matizar", "items": ["That's a good point, and what's more…", "Up to a point, yes, but…", "I see what you mean. Having said that, …"] },
+    { "use": "Ganar tiempo", "items": ["That's not something I've given much thought to, but…", "Let me think about that for a moment.", "It depends on what you mean by…"] }
+  ]
+}

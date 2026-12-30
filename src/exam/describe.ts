@@ -16,6 +16,8 @@ export type Described = {
   answer?: string
   accepted?: string[]
   correct: string
+  /** Forma corta de la respuesta, para no repetir un párrafo entero. */
+  brief?: string
   why: string
   others: { letter?: string; text: string }[]
   evidence: string[]
@@ -73,7 +75,7 @@ export function describe(ex: Exercise, n: number): Described {
     case 'rue7': {
       const q = ex.questions[n - 1], i = ex.text.indexOf(n)
       const near = (step: number) => { for (let j = i + step; j >= 0 && j < ex.text.length; j += step) if (typeof ex.text[j] === 'string') return ex.text[j] as string; return '' }
-      return { ...base, context: [near(-1), `[ ${BLANK} ]`, near(1)].filter(Boolean).join('\n\n'), question: '¿Qué párrafo va en el hueco?', ...pick(ex.options.map((o) => o.body), q.answer) }
+      return { ...base, context: [near(-1), `[ ${BLANK} ]`, near(1)].filter(Boolean).join('\n\n'), question: '¿Qué párrafo va en el hueco?', ...pick(ex.options.map((o) => o.body), q.answer), brief: `párrafo ${q.answer}` }
     }
     case 'lis1': {
       const e = ex.extracts.find((x) => x.questions.some((y) => y.n === n))!, q = e.questions.find((y) => y.n === n)!
@@ -122,4 +124,10 @@ export function toCopy(d: Described, answers: Answers, ex?: Exercise): QuestionC
     task: d.task, context, question: d.question, options: d.options?.map((o, i) => `${LETTERS[i]}. ${o}`), mine: givenText(d, answers), correct: d.correct,
     why: [d.why, ...d.others.map((o) => (o.letter ? `${o.letter}: ${o.text}` : o.text))].join('\n'),
   }
+}
+
+/** Unas palabras a cada lado del hueco, para reconocerlo en la corrección. */
+export function snippet(d: Described): string {
+  const [a, b] = (d.context ?? '').split(BLANK)
+  return b === undefined ? '' : `…${a.split(' ').slice(-6).join(' ')}${BLANK}${b.split(' ').slice(0, 5).join(' ')}…`
 }

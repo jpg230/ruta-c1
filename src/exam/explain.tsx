@@ -32,7 +32,7 @@ export function Explain({ d, mark, answers, flagRef, cardId, ex, showGiven = tru
       )}
       {showGiven && !good && mine && <p>Tu respuesta: <span lang="en">{mine}</span></p>}
       {(!good || (accepted && accepted.length > 1)) && (
-        <p>{good ? 'También valen' : 'Respuesta correcta'}: <strong lang="en">{accepted ? (all || accepted.length < 4 ? accepted.join(' / ') : accepted[0]) : d.correct}</strong>{' '}
+        <p>{good ? 'También valen' : 'Respuesta correcta'}: <strong lang="en">{accepted ? (all || accepted.length < 4 ? accepted.join(' / ') : accepted[0]) : d.brief ?? d.correct}</strong>{' '}
           {accepted && accepted.length >= 4 && <button type="button" className="btn quiet" onClick={() => setAll(!all)}>{all ? 'Ver menos' : `Ver las ${accepted.length} variantes`}</button>}
         </p>
       )}

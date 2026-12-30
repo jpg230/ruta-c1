@@ -6,7 +6,7 @@ import { index } from '../lib/content.ts'
 import { Ico, Md } from '../ui/base.tsx'
 import type { AudioCtl } from '../ui/audio.tsx'
 import { isGood, markOf, type ExamCtx } from './ctx.ts'
-import { describe } from './describe.ts'
+import { describe, snippet } from './describe.ts'
 import { Explain } from './explain.tsx'
 import { LETTERS } from './info.ts'
 
@@ -127,6 +127,7 @@ function nextInput(e: React.KeyboardEvent<HTMLInputElement>) {
 function Cloze({ c }: { c: ExamCtx & { ex: ExerciseOf<'rue1'> | ExerciseOf<'rue2'> | ExerciseOf<'rue3'> } }) {
   const { ex } = c
   const example = ex.part === 'rue1' ? ex.example.options[LETTERS.indexOf(ex.example.answer)] : ex.part === 'rue2' ? ex.example : ex.example.answer
+  const around = (n: number) => <span className="en" lang="en">{snippet(describe(ex, n))}</span>
   const gap = (n: number) => {
     if (n === 0) return <span className="example"><span className="gapno">0</span>{example}{ex.part === 'rue3' && ` (${ex.example.stem.toUpperCase()})`}</span>
     const good = isGood(markOf(c, n)), mine = c.answers[n] ?? ''
@@ -149,9 +150,9 @@ function Cloze({ c }: { c: ExamCtx & { ex: ExerciseOf<'rue1'> | ExerciseOf<'rue2
       {ex.text.map((p, i) => <p key={i} style={{ lineHeight: 2.1 }}>{p.split(/\{\{(\d+)\}\}/).map((s, j) => <Fragment key={j}>{j % 2 ? gap(+s) : s}</Fragment>)}</p>)}
     </article>
   )
-  if (ex.part === 'rue1') return <Split c={c} docked={!c.marks} text={text} questions={ex.questions.map((q) => <Question key={q.n} c={c} n={q.n} stem={<span className="soft">{c.marks ? '' : 'Elige la palabra'}</span>} showGiven={false}><Options c={c} n={q.n} options={q.options} answer={q.answer} /></Question>)} />
+  if (ex.part === 'rue1') return <Split c={c} docked={!c.marks} text={text} questions={ex.questions.map((q) => <Question key={q.n} c={c} n={q.n} stem={c.marks ? around(q.n) : <span className="soft">Elige la palabra</span>} showGiven={false}><Options c={c} n={q.n} options={q.options} answer={q.answer} /></Question>)} />
   if (!c.marks) return <Split c={c} text={text} />
-  return <Split c={c} text={text} questions={ex.questions.map((q) => <Question key={q.n} c={c} n={q.n} stem={'stem' in q ? <span lang="en">{(q.stem as string).toUpperCase()}</span> : 'Hueco'} />)} />
+  return <Split c={c} text={text} questions={ex.questions.map((q) => <Question key={q.n} c={c} n={q.n} stem={<>{around(q.n)}{'stem' in q && <span className="key" lang="en"> {(q.stem as string).toUpperCase()}</span>}</>} />)} />
 }
 
 // ----------------------------------------------------------------- Parte 4
@@ -277,9 +278,10 @@ function Listening({ c, ctl, player }: { c: ExamCtx & { ex: ExerciseOf<'lis1'> |
         <Question key={q.n} c={c} n={q.n} onEvidence={evidence(q.n)} stem={<span lang="en" className="kwt" style={{ fontWeight: 400 }}>{q.before} <input {...inputProps} style={{ width: 'min(100%, 14rem)' }} data-gap={q.n} aria-label={`Respuesta ${q.n}`} enterKeyHint="next" disabled={!!c.marks} className={c.marks ? (isGood(markOf(c, q.n)) ? 'good-in' : 'wrong-in') : ''} value={c.answers[q.n] ?? ''} onFocus={() => c.setCurrent(q.n)} onKeyDown={nextInput} onChange={(e) => c.set(q.n, e.target.value)} /> {q.after}</span>} />
       ))}</>}
       {ex.part === 'lis3' && ex.questions.map((q) => <Question key={q.n} c={c} n={q.n} stem={<span lang="en">{q.stem}</span>} showGiven={false} onEvidence={evidence(q.n)}><Options c={c} n={q.n} options={q.options} answer={q.answer} /></Question>)}
-      {ex.part === 'lis4' && ex.tasks.map((t, k) => (
+      {ex.part === 'lis4' && <div className="twotasks">{ex.tasks.map((t, k) => (
         <section key={k} className="stack tight">
           <h2>Tarea {k + 1}</h2><p lang="en" className="en">{t.title}</p>
+          <ol className="card key8" lang="en">{t.options.map((o, j) => <li key={o}><b>{LETTERS[j]}</b> {o}</li>)}</ol>
           {ex.questions.slice(k * 5, k * 5 + 5).map((q, i) => (
             <Question key={q.n} c={c} n={q.n} onEvidence={evidence(q.n)} stem={<span lang="en">Speaker {i + 1}</span>}>
               <select className={`field ${c.marks ? (isGood(markOf(c, q.n)) ? 'good-in' : 'wrong-in') : ''}`} style={{ marginTop: '.5rem' }} lang="en" aria-label={`Hablante ${i + 1}, tarea ${k + 1}`} value={c.answers[q.n] ?? ''} disabled={!!c.marks} onFocus={() => c.setCurrent(q.n)} onChange={(e) => c.set(q.n, e.target.value)}>
@@ -289,10 +291,10 @@ function Listening({ c, ctl, player }: { c: ExamCtx & { ex: ExerciseOf<'lis1'> |
             </Question>
           ))}
         </section>
-      ))}
+      ))}</div>}
     </>
   )
-  if (!c.marks) return <Split c={c} text={<div className="stack" style={{ maxWidth: '46rem' }}>{questions}</div>} />
+  if (!c.marks) return <Split c={c} text={<div className="stack" style={{ maxWidth: ex.part === 'lis4' ? '76rem' : '46rem' }}>{questions}</div>} />
   return <Split c={c} textLabel="Transcripción" questions={questions} text={<div className="stack" lang="en" data-select>{tracks.map((t, i) => <section key={t.audio} className="stack tight">{tracks.length > 1 && <h2 lang="es">Extracto {i + 1}</h2>}<Transcript c={c} audio={t.audio} script={t.script} speakers={t.speakers} ctl={ctl} /></section>)}</div>} />
 }
 
