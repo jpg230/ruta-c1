@@ -1,4 +1,4 @@
-import { useDeferredValue, useEffect, useMemo, useState } from 'react'
+import { useDeferredValue, useEffect, useMemo, useState, useSyncExternalStore, type ReactNode } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { ArrowRight, Check, ChevronRight, ClipboardCheck, RotateCw, Search, Volume2, X } from 'lucide-react'
@@ -42,8 +42,8 @@ export function GrammarHome() {
           <div className="stack" aria-live="polite">
             {!found.topics.length && !found.verbs.length && !found.phrasals.length && <p>No hay resultados para «{text}».</p>}
             {found.topics.length > 0 && <section className="stack tight"><h2>Temas</h2><ul className="list">{found.topics.map(({ g, where }) => <li key={g.id}><Link className="entry" to={`/gramatica/tema/${g.id}`}><span className="grow"><strong>{g.title}</strong><br /><span className="soft small">{where}</span></span><ChevronRight className="chev" /></Link></li>)}</ul></section>}
-            {found.verbs.length > 0 && <section className="stack tight"><h2>Verbos irregulares</h2><ul className="list">{found.verbs.map((v) => <VerbRow key={v.id} v={v} />)}</ul></section>}
-            {found.phrasals.length > 0 && <section className="stack tight"><h2>Phrasal verbs</h2><ul className="list">{found.phrasals.map((p) => <PhrasalRow key={p.id} p={p} />)}</ul></section>}
+            {found.verbs.length > 0 && <section className="stack tight"><h2>Verbos irregulares</h2><div className="lines"><ul>{found.verbs.map((v) => <VerbRow key={v.id} v={v} />)}</ul></div></section>}
+            {found.phrasals.length > 0 && <section className="stack tight"><h2>Phrasal verbs</h2><div className="lines"><ul>{found.phrasals.map((p) => <PhrasalRow key={p.id} p={p} />)}</ul></div></section>}
           </div>
         ) : (
           <>
@@ -52,7 +52,7 @@ export function GrammarHome() {
               return <li key={g.id}><Link className="entry" to={`/gramatica/tema/${g.id}`}><span className="grow"><strong>{g.title}</strong><br /><span className="soft small">{g.summary}</span></span><span className={`tag ${cls}`}>{name}</span><ChevronRight className="chev" /></Link></li>
             })}</ul></section>
             <section className="stack tight"><h2>Listas</h2><ul className="list">
-              <li><Link className="entry" to="/gramatica/verbos"><span className="grow"><strong>Verbos irregulares</strong><br /><span className="soft small">{index.counts.verbs} verbos, por patrón y con prueba</span></span><ChevronRight className="chev" /></Link></li>
+              <li><Link className="entry" to="/gramatica/verbos"><span className="grow"><strong>Verbos irregulares</strong><br /><span className="soft small">{index.counts.verbs} verbos, de la A a la Z o por tipos</span></span><ChevronRight className="chev" /></Link></li>
               <li><Link className="entry" to="/gramatica/phrasal"><span className="grow"><strong>Phrasal verbs</strong><br /><span className="soft small">{index.counts.phrasals} de nivel B2 a C1</span></span><ChevronRight className="chev" /></Link></li>
             </ul></section>
           </>
@@ -97,44 +97,73 @@ export function Topic() {
 
 // ----------------------------------------------------------------- Listas
 
-function RowActions({ say, card }: { say: string; card: string }) {
+const wide = window.matchMedia('(min-width: 900px)')
+const useWide = () => useSyncExternalStore((f) => { wide.addEventListener('change', f); return () => wide.removeEventListener('change', f) }, () => wide.matches)
+
+function RowActions({ say, card, wide }: { say: string; card: string; wide?: boolean }) {
   const c = useLiveQuery(() => db.cards.get(card), [card]), saved = !!c && !c.deleted
+  const toggle = () => { void toggleCard(card); notify(saved ? 'Quitado del repaso.' : 'Añadido al repaso.') }
+  const label = saved ? 'Quitar del repaso' : 'Añadir al repaso'
+  if (wide) return <div className="row">
+    {canSpeak && <button type="button" className="btn quiet" onClick={() => speak(say)}><Volume2 />Escuchar</button>}
+    <button type="button" className="btn quiet" aria-pressed={saved} onClick={toggle}><RotateCw />{label}</button>
+  </div>
   return <div className="acts2">
     {canSpeak && <Ico label={`Escuchar ${say}`} onClick={() => speak(say)}><Volume2 /></Ico>}
-    <Ico label={saved ? 'Quitar del repaso' : 'Añadir al repaso'} pressed={saved} onClick={() => { void toggleCard(card); notify(saved ? 'Quitado del repaso.' : 'Añadido al repaso.') }}><RotateCw /></Ico>
+    <Ico label={label} pressed={saved} onClick={toggle}><RotateCw /></Ico>
   </div>
 }
+/** Fila de lista: lo esencial a la vista y el resto al tocarla. En pantallas anchas los botones están siempre visibles. */
+function Row({ kind, say, card, cells, more }: { kind: string; say: string; card: string; cells: ReactNode; more: ReactNode }) {
+  const [open, setOpen] = useState(false)
+  const desk = useWide()
+  return <li className={`line ${kind}`}>
+    <button type="button" className="cells" aria-expanded={open} onClick={() => setOpen(!open)}>{cells}</button>
+    {desk && <RowActions say={say} card={card} />}
+    {open && <div className="more stack tight">{more}{!desk && <RowActions wide say={say} card={card} />}</div>}
+  </li>
+}
+/** Puntos de corte invisibles para que las palabras largas se partan bien en columnas estrechas. */
+const soft = (s: string) => s.replace(/\b(mis|under|over|with|broad)(?=[a-z]{5})/g, '$1\u00ad').replace(/\(se\)/g, '\u200b(se)')
 function VerbRow({ v }: { v: Verb }) {
-  return <li className="word"><RowActions say={`${v.base}, ${v.past.join(' or ')}, ${v.participle.join(' or ')}`} card={`iv:${v.id}`} />
-    <p className="forms" lang="en">{v.base} · {v.past.join(' / ')} · {v.participle.join(' / ')}</p>
-    <p><span className="ipa small">/{v.ipa.join('/ · /')}/</span> {v.es}</p>
-    <p className="small"><span className="en" lang="en"><Md>{v.example}</Md></span>{v.note && <><br /><span className="soft"><Md>{v.note}</Md></span></>}</p></li>
+  return <Row kind="verb" say={`${v.base}, ${v.past.join(' or ')}, ${v.participle.join(' or ')}`} card={`iv:${v.id}`}
+    cells={<><strong lang="en">{soft(v.base)}</strong><span lang="en">{soft(v.past.join(' / '))}</span><span lang="en">{soft(v.participle.join(' / '))}</span><span className="soft">{soft(v.es)}</span></>}
+    more={<><p className="ipa small">/{v.ipa.join('/ · /')}/</p><p className="en" lang="en"><Md>{v.example}</Md></p>{v.note && <p className="soft small"><Md>{v.note}</Md></p>}</>} />
 }
 const SEP = { si: 'Separable', no: 'No separable', intransitivo: 'Sin objeto' }
 function PhrasalRow({ p }: { p: Phrasal }) {
-  return <li className="word"><RowActions say={`${p.verb} ${p.particle}`} card={`pv:${p.id}`} />
-    <p><span className="forms" lang="en">{p.verb} {p.particle}</span> <span className="tag">{SEP[p.separable]}</span>{p.register !== 'neutro' && <> <span className="tag">{p.register === 'formal' ? 'Formal' : 'Informal'}</span></>}</p>
-    <p>{p.es} <span className="soft small" lang="en">({p.def})</span></p>
-    <p className="small"><span className="en" lang="en"><Md>{p.example}</Md></span>{p.note && <><br /><span className="soft"><Md>{p.note}</Md></span></>}</p></li>
+  return <Row kind="phrasal" say={`${p.verb} ${p.particle}`} card={`pv:${p.id}`}
+    cells={<><strong lang="en">{p.verb} {p.particle}</strong><span>{p.es}</span><span className="wide en small" lang="en"><Md>{p.example}</Md></span>{p.note && <span className="wide soft small"><Md>{p.note}</Md></span>}</>}
+    more={<><p className="small soft" lang="en">{p.def}</p><p className="row"><span className="tag">{SEP[p.separable]}</span>{p.register !== 'neutro' && <span className="tag">{p.register === 'formal' ? 'Formal' : 'Informal'}</span>}</p>{p.use && <p className="small"><Md>{p.use}</Md></p>}</>} />
 }
 function Select({ label, value, options, onChange }: { label: string; value: string; options: string[]; onChange: (v: string) => void }) {
   return <select aria-label={label} value={value} onChange={(e) => onChange(e.target.value)}><option value="">{label}</option>{options.map((o) => <option key={o}>{o}</option>)}</select>
 }
 const uniq = (a: string[]) => [...new Set(a)].sort((x, y) => x.localeCompare(y, 'es'))
 
+const VerbHead = () => <div className="vhead" aria-hidden="true"><span>Infinitivo</span><span>Pasado</span><span>Participio</span><span>Español</span></div>
+const byBase = (a: Verb, b: Verb) => a.base.localeCompare(b.base, 'en')
+
 export function Verbs() {
   const list = useVerbs()
-  const [text, setText] = useState(''), [pattern, setPattern] = useState('')
-  const q = plain(text.trim())
-  const shown = list.filter((v) => (!pattern || v.pattern === pattern) && (!q || plain([v.base, ...v.past, ...v.participle, v.es].join(' ')).includes(q)))
-  const groups = pattern || q ? [['', shown] as const] : uniq(list.map((v) => v.pattern)).map((p) => [p, shown.filter((v) => v.pattern === p)] as const)
+  const [params, setParams] = useSearchParams()
+  const grouped = params.get('orden') === 'tipo'
+  const [text, setText] = useState('')
+  const q = plain(useDeferredValue(text).trim())
+  const shown = useMemo(() => list.filter((v) => !q || plain([v.base, ...v.past, ...v.participle, v.es].join(' ')).includes(q)).sort(byBase), [list, q])
+  const order = (tipo: boolean) => setParams(tipo ? { orden: 'tipo' } : {}, { replace: true })
   return (
     <div className="main">
-      <Bar title="Verbos irregulares" sub={`${shown.length} verbos`}><Link className="btn" to={`/gramatica/verbos/prueba${pattern ? `?patron=${encodeURIComponent(pattern)}` : ''}`}><ClipboardCheck />Ponme a prueba</Link></Bar>
+      <Bar title="Verbos irregulares" sub={`${shown.length} verbos`}><Link className="btn" to="/gramatica/verbos/prueba"><ClipboardCheck />Prueba</Link></Bar>
       <div className="stack">
         <div className="search"><Search /><input className="field" type="search" value={text} onChange={(e) => setText(e.target.value)} placeholder="Verbo o significado" aria-label="Buscar verbo" /></div>
-        <div className="filters"><Select label="Todos los patrones" value={pattern} options={uniq(list.map((v) => v.pattern))} onChange={setPattern} /></div>
-        {shown.length ? groups.map(([name, items]) => <section key={name} className="stack tight">{name && <h2>{name}</h2>}<ul className="list">{items.map((v) => <VerbRow key={v.id} v={v} />)}</ul></section>) : <p>Ningún verbo coincide.</p>}
+        <div className="seg" role="group" aria-label="Orden" style={{ justifySelf: 'start' }}><button type="button" aria-pressed={!grouped} onClick={() => order(false)}>Todos, A-Z</button><button type="button" aria-pressed={grouped} onClick={() => order(true)}>Por tipos</button></div>
+        {!shown.length ? <p>Ningún verbo coincide.</p>
+          : !grouped ? <div className="lines"><VerbHead /><ul>{shown.map((v) => <VerbRow key={v.id} v={v} />)}</ul></div>
+          : uniq(shown.map((v) => v.pattern)).map((name) => <section key={name} className="stack tight">
+            <div className="row between"><h2>{name}</h2><Link className="btn quiet" to={`/gramatica/verbos/prueba?patron=${encodeURIComponent(name)}`} aria-label={`Ponme a prueba: ${name}`}><ClipboardCheck />Prueba</Link></div>
+            <div className="lines"><VerbHead /><ul>{shown.filter((v) => v.pattern === name).map((v) => <VerbRow key={v.id} v={v} />)}</ul></div>
+          </section>)}
       </div>
     </div>
   )
@@ -184,16 +213,16 @@ export function VerbTest() {
 export function Phrasals() {
   const list = usePhrasals()
   const [text, setText] = useState(''), [verb, setVerb] = useState(''), [particle, setParticle] = useState(''), [topic, setTopic] = useState('')
-  const q = plain(text.trim())
-  const shown = list.filter((p) => (!verb || p.verb === verb) && (!particle || p.particle.split(' ').includes(particle)) && (!topic || p.topic === topic) && (!q || plain(`${p.verb} ${p.particle} ${p.es} ${p.def}`).includes(q)))
+  const q = plain(useDeferredValue(text).trim())
+  const shown = useMemo(() => list.filter((p) => (!verb || p.verb === verb) && (!particle || p.particle.split(' ').includes(particle)) && (!topic || p.topic === topic) && (!q || plain(`${p.verb} ${p.particle} ${p.es} ${p.def}`).includes(q))).sort((a, b) => `${a.verb} ${a.particle}`.localeCompare(`${b.verb} ${b.particle}`, 'en')), [list, verb, particle, topic, q])
   return (
     <div className="main">
       <Bar title="Phrasal verbs" sub={`${shown.length} de ${list.length}`} />
       <div className="stack">
         <div className="search"><Search /><input className="field" type="search" value={text} onChange={(e) => setText(e.target.value)} placeholder="Phrasal verb o significado" aria-label="Buscar phrasal verb" /></div>
-        <div className="filters"><Select label="Verbo" value={verb} options={uniq(list.map((p) => p.verb))} onChange={setVerb} /><Select label="Partícula" value={particle} options={uniq(list.flatMap((p) => p.particle.split(' ')))} onChange={setParticle} /><Select label="Tema" value={topic} options={index.phrasalTopics} onChange={setTopic} />
+        <div className="filters three"><Select label="Verbo" value={verb} options={uniq(list.map((p) => p.verb))} onChange={setVerb} /><Select label="Partícula" value={particle} options={uniq(list.flatMap((p) => p.particle.split(' ')))} onChange={setParticle} /><Select label="Tema" value={topic} options={index.phrasalTopics} onChange={setTopic} />
           {(verb || particle || topic || text) && <button type="button" className="btn quiet" onClick={() => { setVerb(''); setParticle(''); setTopic(''); setText('') }}><X />Quitar filtros</button>}</div>
-        {shown.length ? <ul className="list">{shown.map((p) => <PhrasalRow key={p.id} p={p} />)}</ul> : <p>Ninguno coincide con los filtros.</p>}
+        {shown.length ? <div className="lines"><ul>{shown.map((p) => <PhrasalRow key={p.id} p={p} />)}</ul></div> : <p>Ninguno coincide con los filtros.</p>}
       </div>
     </div>
   )

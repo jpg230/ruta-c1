@@ -218,7 +218,10 @@ export const Phrasal = z.object({
   separable: z.enum(['si', 'no', 'intransitivo']),
   register: z.enum(['neutro', 'informal', 'formal']),
   topic: text,
+  /** Contraste con otro phrasal verb o error frecuente: se ve siempre en la lista. */
   note: text.optional(),
+  /** Matiz de uso (separable según el sentido): solo al abrir la entrada. */
+  use: text.optional(),
 })
 
 // ------------------------------------------------------- Writing y Speaking

@@ -7,7 +7,7 @@ Todo el contenido son archivos JSON en `content/`. Para añadir algo basta con c
 | `content/exercises/` | Un ejercicio de examen por archivo (`rue1-001`, `lis3-002`…) |
 | `content/grammar/` | Un tema por archivo, con teoría y al menos 15 ejercicios |
 | `content/lists/irregular-verbs.json` | Verbos irregulares |
-| `content/lists/phrasal-verbs.json` | Phrasal verbs |
+| `content/lists/phrasal-verbs.json` | Phrasal verbs. `note` se ve siempre en la lista: resérvalo para distinguirlo de otro o para un error frecuente. `use` recoge matices y solo aparece al abrir la entrada |
 | `content/writing/` | Tareas de Writing |
 | `content/speaking/` | Juegos de Speaking; las fotos van en `public/photos/` |
 
