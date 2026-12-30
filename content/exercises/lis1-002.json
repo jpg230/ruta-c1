@@ -4,7 +4,7 @@
   "extracts": [
     {
       "audio": "lis1-002-1", "context": "You hear two friends discussing a play they have just seen.",
-      "speakers": { "W": { "name": "Woman", "voice": "bf_isabella" }, "M": { "name": "Man", "voice": "bm_george" } },
+      "speakers": { "W": { "name": "Woman", "voice": "bf_isabella", "speed": 0.96 }, "M": { "name": "Man", "voice": "bm_george", "speed": 0.96 } },
       "script": [
         { "s": "W", "t": "I'm still not sure what I think about setting it in a call centre." },
         { "s": "M", "t": "Really? I thought it was inspired. I mean, everyone's on the phone, nobody's listening to anybody. It did half the work before they'd opened their mouths." },

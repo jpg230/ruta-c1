@@ -3,7 +3,7 @@
   "title": "Saving the Regal", "topic": "Comunidad y cine",
   "intro": "You will hear a radio interview with Fiona Grant and Marcus Bell, who helped to reopen an old cinema in their town.",
   "audio": "lis3-001",
-  "speakers": { "I": { "name": "Interviewer", "voice": "bm_daniel" }, "F": { "name": "Fiona", "voice": "bf_emma" }, "M": { "name": "Marcus", "voice": "am_michael" } },
+  "speakers": { "I": { "name": "Interviewer", "voice": "bm_daniel", "speed": 0.93 }, "F": { "name": "Fiona", "voice": "bf_emma", "speed": 0.93 }, "M": { "name": "Marcus", "voice": "am_michael", "speed": 0.93 } },
   "script": [
     { "s": "I", "t": "My guests today took a derelict cinema and turned it into one of the busiest in the region. Fiona Grant, Marcus Bell, welcome. Fiona, it began with you. What made you do it?" },
     { "s": "F", "t": "Well, people like to think it was a passion for film, and I've rather stopped correcting them. I was on the town council, and for three years I'd been sitting through meetings about that building, whether to sell it, whether to knock it down, and each time we'd agree to commission another report. I'd never even set foot in the place, it closed when I was six. And one evening I just heard myself say, 'Oh, give me the keys, then.' It was pure exasperation. If they'd said no, I think I'd have been relieved." },

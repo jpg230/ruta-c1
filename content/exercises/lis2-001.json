@@ -4,7 +4,7 @@
   "intro": "You will hear a woman called Rebecca Lyle talking to a group of students about her work as a foley artist, creating sound effects for films.",
   "heading": "WORKING AS A FOLEY ARTIST",
   "audio": "lis2-001",
-  "speakers": { "R": { "name": "Rebecca Lyle", "voice": "bf_emma" } },
+  "speakers": { "R": { "name": "Rebecca Lyle", "voice": "bf_emma", "speed": 0.88 } },
   "script": [
     { "s": "R", "t": "Good afternoon, everyone. I'm Rebecca Lyle, and I'm what's known in the film business as a foley artist. What that means is that I make the everyday sounds you hear in a film, the footsteps, the doors, the rustling of a coat, because the microphones on set are there to pick up the actors' voices, and not much else." },
     { "s": "R", "gap": 0.8, "t": "People tend to assume I came to this through music, or perhaps drama. In fact I did a degree in furniture design, and I was working in a theatre, building sets, when a sound engineer heard me, um, dragging a cupboard across the stage, of all things, and asked me if I'd ever thought about doing it for a living." },

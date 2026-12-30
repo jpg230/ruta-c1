@@ -9,23 +9,23 @@
   "speakers": {
     "1": {
       "name": "Speaker 1",
-      "voice": "bm_daniel"
+      "voice": "bm_daniel", "speed": 0.95
     },
     "2": {
       "name": "Speaker 2",
-      "voice": "bf_isabella"
+      "voice": "bf_isabella", "speed": 0.95
     },
     "3": {
       "name": "Speaker 3",
-      "voice": "bm_fable"
+      "voice": "bm_fable", "speed": 0.95
     },
     "4": {
       "name": "Speaker 4",
-      "voice": "bf_emma"
+      "voice": "bf_emma", "speed": 0.95
     },
     "5": {
       "name": "Speaker 5",
-      "voice": "bm_george"
+      "voice": "bm_george", "speed": 0.95
     }
   },
   "script": [
