@@ -109,6 +109,7 @@ describe('estadísticas y navegación', () => {
     const list = [attempt('1', { score: 8, max: 8 }), attempt('2', { part: 'rue5', ref: 'rue5-001', score: 0, max: 12 })]
     expect(partFraction('rue1', list)).toBe(1)
     expect(partFraction('rue2', list)).toBeNull()
+    expect(partFraction('rue1', [...list, attempt('3', { score: 0, max: 8, finishedAt: 2000, helped: true })])).toBe(1)
     expect(skillFraction('reading', list)).toMatchObject({ fraction: 0.4, missing: ['rue6', 'rue7', 'rue8'] })
     expect(skillFraction('listening', list)).toBeNull()
     expect(weakest(list, []).map((w) => w.id)).toEqual(['rue5'])

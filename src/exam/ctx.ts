@@ -16,6 +16,8 @@ export type ExamCtx = {
   unhighlight: (h: Highlight) => void
   tab: 'texto' | 'preguntas'
   setTab: (t: 'texto' | 'preguntas') => void
+  /** Guion durante la escucha (solo en práctica): audios que lo tienen abierto. */
+  script?: { open: string[]; toggle: (audio: string) => void }
   /** Guarda y recupera el desplazamiento de cada panel. */
   scroll: { get: (k: string) => number; set: (k: string, v: number) => void }
 }

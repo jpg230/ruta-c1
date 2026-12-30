@@ -123,7 +123,7 @@ export const Rue8 = z.object({
 })
 
 /** Turno de un audio. `gap` es la pausa previa en segundos. */
-const turn = z.object({ s: text, t: text, /** lectura para la voz, si difiere del texto */ say: text.optional(), gap: z.number().min(0).max(3).optional() })
+const turn = z.object({ s: text, t: text, /** lectura para la voz, si difiere del texto */ say: text.optional(), gap: z.number().min(0).max(3).optional(), /** ánimo con el que se dice; sin él, conversación tranquila */ mood: z.enum(['alegre', 'divertido', 'molesto', 'triste']).optional() })
 const speakers = z.record(z.string(), z.object({ name: text, voice: text, speed: z.number().min(0.8).max(1.25).optional() }))
 const track = { audio: id, speakers, script: z.array(turn).min(1) }
 

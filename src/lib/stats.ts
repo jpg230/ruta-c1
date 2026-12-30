@@ -11,9 +11,9 @@ export function topicStatus(id: string, attempts: Attempt[], opened: Set<string>
   return last || opened.has(id) ? 'en-marcha' : 'sin-ver'
 }
 
-/** Media de los tres últimos intentos de cada parte. */
+/** Media de los tres últimos intentos de cada parte, sin contar los hechos leyendo el guion. */
 export function partFraction(part: PartId, attempts: Attempt[]): number | null {
-  const last = attempts.filter((a) => a.part === part).sort((a, b) => b.finishedAt - a.finishedAt).slice(0, 3)
+  const last = attempts.filter((a) => a.part === part && !a.helped).sort((a, b) => b.finishedAt - a.finishedAt).slice(0, 3)
   return last.length ? last.reduce((s, a) => s + a.score / a.max, 0) / last.length : null
 }
 

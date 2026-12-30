@@ -33,7 +33,7 @@ function Intro({ ex, start }: { ex: Exercise; start: (m: Draft['mode']) => void 
         <p className="en" lang="en">{HELP[ex.part].rubric}</p>
         <p className="soft">Qué mide: {HELP[ex.part].tests}</p>
         <div className="pair">
-          <button type="button" className="card entry" onClick={() => start('ritmo')}>{listening ? <Headphones /> : <Clock />}<span><strong>{listening ? 'Práctica' : 'A tu ritmo'}</strong><br /><span className="soft small">{listening ? 'Pausa, retroceso y velocidad a tu gusto' : 'Sin límite de tiempo'}</span></span></button>
+          <button type="button" className="card entry" onClick={() => start('ritmo')}>{listening ? <Headphones /> : <Clock />}<span><strong>{listening ? 'Práctica' : 'A tu ritmo'}</strong><br /><span className="soft small">{listening ? 'Pausa, velocidad y guion a tu gusto' : 'Sin límite de tiempo'}</span></span></button>
           <button type="button" className="card entry" onClick={() => start(listening ? 'examen' : 'crono')}><Timer /><span><strong>{listening ? 'Modo examen' : 'Cronometrado'}</strong><br /><span className="soft small">{listening ? 'Dos escuchas seguidas, sin pausa' : `${p.minutes} minutos, como en la prueba`}</span></span></button>
         </div>
         {!listening && <p className="soft small shortcuts"><Keyboard style={{ width: 18, verticalAlign: 'middle' }} /> En el ordenador: <b>A</b>–<b>D</b> responde, <b>↑ ↓</b> cambia de pregunta, <b>Mayús + letra</b> descarta una opción.</p>}
@@ -71,6 +71,7 @@ function Running({ ex, d, draft }: { ex: Exercise; d: ReturnType<typeof useDraft
     ex, answers: draft.answers, set, current: draft.current ?? 1, setCurrent, discarded: draft.discarded ?? {}, discard,
     highlights: draft.highlights ?? [], unhighlight: (h: Highlight) => patch((x) => ({ highlights: x.highlights?.filter((y) => y !== h) })),
     tab: draft.tab ?? 'texto', setTab: (tab) => patch(() => ({ tab })),
+    script: draft.mode === 'examen' ? undefined : { open: draft.script ?? [], toggle: (a) => patch((x) => { const now = x.script ?? []; return { script: now.includes(a) ? now.filter((y) => y !== a) : [...now, a], helped: true } }) },
     scroll: { get: (k) => d.live.current?.scroll?.[k] ?? 0, set: (k, v) => quiet((x) => { x.scroll = { ...x.scroll, [k]: Math.round(v) } }) },
   }), [ex, draft, set, setCurrent, discard, patch, quiet, d.live])
 
@@ -100,7 +101,7 @@ function Running({ ex, d, draft }: { ex: Exercise; d: ReturnType<typeof useDraft
     if (!x) return
     ctl.pause()
     const marks = scoreExercise(ex, x.answers), t = total(marks), now = Date.now()
-    const attempt: Attempt = { id: crypto.randomUUID(), kind: 'exam', ref: ex.id, part: ex.part, level: ex.level, mode: x.mode, startedAt: x.startedAt, finishedAt: now, seconds: x.seconds, answers: x.answers, marks, score: t.score, max: t.max }
+    const attempt: Attempt = { id: crypto.randomUUID(), kind: 'exam', ref: ex.id, part: ex.part, level: ex.level, mode: x.mode, startedAt: x.startedAt, finishedAt: now, seconds: x.seconds, answers: x.answers, marks, score: t.score, max: t.max, ...(x.helped ? { helped: true } : {}) }
     await saveAttempt(attempt, marks.filter((m) => m.points < m.max).map((m) => `q:${ex.id}:${m.n}`))
     navigate(`/intento/${attempt.id}`, { replace: true })
   }
@@ -116,7 +117,7 @@ function Running({ ex, d, draft }: { ex: Exercise; d: ReturnType<typeof useDraft
       </Bar>
       {exam && <Sequence ex={ex} ctl={ctl} step={draft.step ?? 0} setStep={(s) => patch(() => ({ step: s }))} />}
       </div>
-      <ExamView c={c} ctl={ctl} player={(audio) => (exam ? null : <Player ctl={ctl} audio={audio} />)} />
+      <ExamView c={c} ctl={ctl} player={(audio) => (exam ? null : <Player ctl={ctl} audio={audio} script={c.script} />)} />
       <SelectionBar words={false} onHighlight={(h) => patch((x) => ({ highlights: [...(x.highlights ?? []), ...h] }))} />
       <Dialog open={ask === 'finish'} onClose={() => setAsk(null)} title="¿Corregir ya?">
         <p>{count - answered === 1 ? 'Queda 1 pregunta' : `Quedan ${count - answered} preguntas`} sin responder.</p>

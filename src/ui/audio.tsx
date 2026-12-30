@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
-import { Pause, Play, RotateCcw } from 'lucide-react'
+import { Pause, Play, RotateCcw, ScrollText } from 'lucide-react'
 import { audioUrl } from '../lib/audio.ts'
 import { index } from '../lib/content.ts'
 import { clock, Ico } from './base.tsx'
@@ -68,7 +68,8 @@ export function useAudio() {
 
 const RATES = [0.75, 0.9, 1, 1.1, 1.25]
 
-export function Player({ ctl, audio }: { ctl: AudioCtl; audio: string }) {
+export function Player({ ctl, audio, script }: { ctl: AudioCtl; audio: string; script?: { open: string[]; toggle: (audio: string) => void } }) {
+  const open = script?.open.includes(audio)
   const mine = ctl.id === audio
   const total = index.audio[audio]?.seconds ?? 0
   const time = mine ? ctl.time : 0
@@ -84,6 +85,7 @@ export function Player({ ctl, audio }: { ctl: AudioCtl; audio: string }) {
       <select aria-label="Velocidad" value={ctl.rate} onChange={(e) => ctl.setRate(+e.target.value)}>
         {RATES.map((r) => <option key={r} value={r}>{String(r).replace('.', ',')}×</option>)}
       </select>
+      {script && <button type="button" className={`btn ${open ? 'primary' : ''}`} aria-pressed={open} title={open ? 'Ocultar el guion' : 'Leer el guion mientras escuchas'} onClick={() => script.toggle(audio)}><ScrollText />Guion</button>}
       {mine && ctl.status === 'loading' && <span className="small soft">Descargando…</span>}
       {mine && ctl.status === 'error' && <span className="small error">No se ha podido cargar el audio. Comprueba la conexión y vuelve a intentarlo.</span>}
     </div>

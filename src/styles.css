@@ -174,7 +174,7 @@ mark.hl { cursor: pointer; }
 .split.docked > .text, .split.docked > .qs { visibility: visible; }
 .split.docked > .qs { grid-area: 2 / 1; border-top: 1px solid var(--line); background: var(--surface); padding-block: .5rem calc(.6rem + env(safe-area-inset-bottom)); max-height: 55dvh; }
 @media (max-width: 899px) { .docked .q:not(.now) { display: none; } .docked .q { border: 0; padding: 0; background: none; } .docked .options { grid-template-columns: 1fr 1fr; } .docked .discard { display: none; } }
-@media (max-width: 899px) { .main .player input[type=range] { order: -1; flex-basis: 100%; height: 32px; } .player select { margin-left: auto; } }
+@media (max-width: 899px) { .main .player input[type=range] { order: -2; flex: 1 1 60%; height: 32px; } .player > .num { order: -1; margin-right: .3rem; } .player { gap: .15rem; } .player select { margin-left: auto; } .player .btn { padding-inline: .5rem; gap: .3rem; } }
 @media (min-width: 900px) {
   .paneswitch { display: none; }
   .runner { padding-bottom: 0; padding-right: 0; }
@@ -233,6 +233,11 @@ button.para:hover { border-color: var(--brand); } .para.on { border-color: var(-
 .key8 { display: grid; gap: .3rem; padding: .7rem .9rem; } .key8 b { color: var(--brand); display: inline-block; min-width: 1.2rem; }
 .twotasks { display: grid; gap: 1.4rem; }
 .turn { display: grid; grid-template-columns: auto 1fr; gap: .1rem .4rem; align-items: start; font-family: var(--read); line-height: 1.6; }
+.turn.now { background: var(--brand-soft); box-shadow: 0 0 0 .3rem var(--brand-soft); border-radius: 4px; }
+.along { display: grid; gap: 1rem; align-items: start; }
+.script { position: relative; max-height: 42dvh; overflow-y: auto; overscroll-behavior: contain; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: .7rem .9rem .9rem .5rem; }
+.script > p { padding: 0 0 .5rem .4rem; }
+@media (min-width: 1100px) { .along { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .along > .script { grid-column: 2; grid-row: 1; position: sticky; top: 0; max-height: calc(100dvh - 7rem); } .along .twotasks { grid-template-columns: 1fr; } }
 .turn .who { font: 700 .85rem var(--ui); color: var(--soft); }
 .scorebox { display: grid; gap: .5rem; } .scorebox .big-n { font-size: 2rem; font-weight: 750; line-height: 1; font-variant-numeric: tabular-nums; }
 .selbar { position: fixed; z-index: 40; left: 50%; transform: translateX(-50%); bottom: calc(1rem + env(safe-area-inset-bottom)); background: var(--ink); color: var(--bg); border-radius: 12px; display: flex; padding: .2rem; box-shadow: 0 4px 18px rgb(0 0 0 / .3); }

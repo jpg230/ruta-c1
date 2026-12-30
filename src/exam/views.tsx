@@ -245,12 +245,36 @@ function Gapped({ c }: { c: ExamCtx & { ex: ExerciseOf<'rue7'> } }) {
 
 function Transcript({ c, audio, script, speakers, ctl }: { c: ExamCtx; audio: string; script: Turn[]; speakers: Speakers; ctl: AudioCtl }) {
   const starts = index.audio[audio]?.turns ?? []
+  const now = ctl.id === audio && (ctl.playing || ctl.time > 0) ? starts.findLastIndex((s) => s <= ctl.time + 0.15) : -1
+  const third = now < 0 ? 0 : Math.floor((3 * (ctl.time - starts[now])) / ((starts[now + 1] ?? index.audio[audio].seconds) - starts[now]))
+  const active = useRef<HTMLDivElement>(null)
+  // Dentro del guion que acompaña a la escucha, lo que suena se mantiene a la vista sin mover el resto de la página.
+  useEffect(() => {
+    const box = active.current?.closest<HTMLElement>('.script')
+    if (!box || !ctl.playing) return
+    const el = active.current!, tall = el.offsetHeight > box.clientHeight - 60
+    box.scrollTop = el.offsetTop - 48 + (tall ? Math.max(0, (third / 3) * el.offsetHeight - box.clientHeight * 0.1) : 0)
+  }, [now, third]) // eslint-disable-line
   return <>{script.map((t, i) => (
-    <div className="turn" key={i}>
+    <div className={`turn ${i === now ? 'now' : ''}`} ref={i === now ? active : undefined} key={i}>
       <Ico label="Escuchar desde aquí" disabled={!starts.length} onClick={() => void ctl.play(audio, starts[i])}><Play /></Ico>
       <div style={{ paddingTop: '.55rem' }}><span className="who">{speakers[t.s].name}</span><Para c={c} k={`t${audio}${i}`} text={t.t} /></div>
     </div>
   ))}</>
+}
+
+/** Preguntas y, si se ha pedido, el guion al lado (en el móvil, encima). */
+function Along({ c, ctl, track, children }: { c: ExamCtx; ctl: AudioCtl; track: { audio: string; script: Turn[]; speakers: Speakers }; children: ReactNode }) {
+  if (!c.script?.open.includes(track.audio)) return <>{children}</>
+  return (
+    <div className="along">
+      <div className="script" role="region" aria-label="Guion" tabIndex={0} data-select>
+        <p className="small soft">Con el guion a la vista, este intento no contará en tu nivel estimado.</p>
+        <div className="stack tight" lang="en"><Transcript c={c} audio={track.audio} script={track.script} speakers={track.speakers} ctl={ctl} /></div>
+      </div>
+      <div className="stack">{children}</div>
+    </div>
+  )
 }
 
 /** Reproduce el turno que contiene la prueba. */
@@ -273,12 +297,13 @@ function Listening({ c, ctl, player }: { c: ExamCtx & { ex: ExerciseOf<'lis1'> |
     <section key={e.audio} className="stack tight" id={`ex${i}`}>
       <h2>Extracto {i + 1}</h2><p lang="en" className="en">{e.context}</p>
       {player(e.audio)}
-      {e.questions.map((q) => <Question key={q.n} c={c} n={q.n} stem={<span lang="en">{q.stem}</span>} showGiven={false} onEvidence={evidence(q.n)}><Options c={c} n={q.n} options={q.options} answer={q.answer} /></Question>)}
+      <Along c={c} ctl={ctl} track={e}>{e.questions.map((q) => <Question key={q.n} c={c} n={q.n} stem={<span lang="en">{q.stem}</span>} showGiven={false} onEvidence={evidence(q.n)}><Options c={c} n={q.n} options={q.options} answer={q.answer} /></Question>)}</Along>
     </section>
   )) : (
     <>
       <p lang="en" className="en">{ex.intro}</p>
       {player(ex.audio)}
+      <Along c={c} ctl={ctl} track={ex}>
       {ex.part === 'lis2' && <><h2 lang="en">{ex.heading}</h2>{ex.questions.map((q) => (
         <Question key={q.n} c={c} n={q.n} onEvidence={evidence(q.n)} stem={<span lang="en" className="kwt" style={{ fontWeight: 400 }}>{q.before} <input {...inputProps} style={{ width: 'min(100%, 14rem)' }} data-gap={q.n} aria-label={`Respuesta ${q.n}`} enterKeyHint="next" disabled={!!c.marks} className={c.marks ? (isGood(markOf(c, q.n)) ? 'good-in' : 'wrong-in') : ''} value={c.answers[q.n] ?? ''} onFocus={() => c.setCurrent(q.n)} onKeyDown={nextInput} onChange={(e) => c.set(q.n, e.target.value)} /> {q.after}</span>} />
       ))}</>}
@@ -297,9 +322,10 @@ function Listening({ c, ctl, player }: { c: ExamCtx & { ex: ExerciseOf<'lis1'> |
           ))}
         </section>
       ))}</div>}
+      </Along>
     </>
   )
-  if (!c.marks) return <Split c={c} text={<div className="stack" style={{ maxWidth: ex.part === 'lis4' ? '76rem' : '46rem' }}>{questions}</div>} />
+  if (!c.marks) return <Split c={c} text={<div className="stack" style={{ maxWidth: ex.part === 'lis4' || c.script?.open.length ? '76rem' : '46rem' }}>{questions}</div>} />
   return <Split c={c} textLabel="Transcripción" questions={questions} text={<div className="stack" lang="en" data-select>{tracks.map((t, i) => <section key={t.audio} className="stack tight">{tracks.length > 1 && <h2 lang="es">Extracto {i + 1}</h2>}<Transcript c={c} audio={t.audio} script={t.script} speakers={t.speakers} ctl={ctl} /></section>)}</div>} />
 }
 

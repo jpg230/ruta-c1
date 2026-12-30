@@ -48,7 +48,7 @@ function ExamReview({ attempt }: { attempt: Attempt }) {
         </Bar>
         <details className="scoreline">
           <summary><span className="num">{attempt.score} de {attempt.max} puntos</span></summary>
-          <p className="small soft" style={{ paddingBottom: '.6rem' }}><Estimate skill={p.skill} fraction={attempt.score / attempt.max} />. {ESTIMATE_NOTE} Los fallos ya están en tu repaso. Selecciona cualquier palabra para añadirla también.</p>
+          <p className="small soft" style={{ paddingBottom: '.6rem' }}>{attempt.helped ? 'Lo hiciste con el guion a la vista, así que no cuenta en tu nivel estimado.' : <><Estimate skill={p.skill} fraction={attempt.score / attempt.max} />. {ESTIMATE_NOTE}</>} Los fallos ya están en tu repaso. Selecciona cualquier palabra para añadirla también.</p>
         </details>
       </div>
       <ExamView c={c} ctl={ctl} player={(audio) => <Player ctl={ctl} audio={audio} />} />

@@ -47,7 +47,7 @@ export default function Progress() {
 function AttemptRow({ a }: { a: Attempt }) {
   const title = a.kind === 'exam' ? exerciseInfo.get(a.ref)?.title : a.kind === 'grammar' ? topicInfo.get(a.ref)?.title : 'Prueba de verbos irregulares'
   const sub = a.part ? `${PARTS[a.part].paper === 'rue' ? 'Reading' : 'Listening'} ${PARTS[a.part].number}` : 'Gramática'
-  const body = <><span className="grow"><strong>{title ?? 'Contenido retirado'}</strong><br /><span className="soft small">{sub} · {day(a.finishedAt)} · {clock(a.seconds)}{a.mode !== 'ritmo' && (a.mode === 'crono' ? ' · cronometrado' : ' · modo examen')}</span></span><span className="num">{a.score}/{a.max}</span></>
+  const body = <><span className="grow"><strong>{title ?? 'Contenido retirado'}</strong><br /><span className="soft small">{sub} · {day(a.finishedAt)} · {clock(a.seconds)}{a.mode !== 'ritmo' && (a.mode === 'crono' ? ' · cronometrado' : ' · modo examen')}{a.helped && ' · con guion'}</span></span><span className="num">{a.score}/{a.max}</span></>
   return <li>{title && a.kind !== 'verbs' ? <Link className="entry" to={`/intento/${a.id}`}>{body}<ChevronRight className="chev" /></Link> : <div className="entry">{body}</div>}</li>
 }
 

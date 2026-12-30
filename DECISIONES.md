@@ -13,6 +13,7 @@
 - **Voces de referencia del corpus VCTK (CC BY 4.0).** Las voces inventadas por Qwen a partir de una descripción salían con acento americano. De 24 hablantes de VCTK se eligieron 11 que conservan el acento británico al imitarlos y dos americanos.
 - La app descarga cada audio entero la primera vez y lo guarda. Así funciona después sin conexión.
 - Un Listening sin audio no se muestra.
+- **Guion durante la escucha:** el encargo lo daba solo al terminar; el usuario pidió poder leerlo mientras suena. Está cerrado por defecto y solo en modo práctica. Se resalta lo que suena y se puede saltar a cualquier intervención. Un intento con el guion abierto se guarda y sus fallos van al repaso, pero no cuenta en el nivel estimado.
 
 ## Listas de estudio
 - **Verbos irregulares:** todos seguidos de la A a la Z; la agrupación por tipos es opcional.

@@ -16,6 +16,8 @@ export type Attempt = {
   marks: Mark[]
   score: number
   max: number
+  /** Listening hecho con el guion a la vista: no cuenta para la estimación de nivel. */
+  helped?: boolean
 }
 
 /** Estado de una tarjeta FSRS, con las fechas en milisegundos para poder exportarlo. */
@@ -57,6 +59,9 @@ export type Draft = {
   scroll?: Record<string, number>
   /** Paso del modo examen de Listening. */
   step?: number
+  /** Audios con el guion abierto, y si se ha llegado a abrir alguno. */
+  script?: string[]
+  helped?: boolean
   /** Preguntas de gramática ya comprobadas. */
   checked?: number[]
 }
