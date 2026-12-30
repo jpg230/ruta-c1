@@ -502,7 +502,7 @@
         },
         {
           "type": "p",
-          "text": "*Catch, find, leave* y *keep* llevan solo -ing: *I caught him* **reading** *my messages*; *Sorry to keep you* **waiting**."
+          "text": "*Catch, find, leave* y *keep* llevan -ing, no infinitivo sin «to»: *I caught him* **reading** *my messages*; *Sorry to keep you* **waiting**."
         }
       ]
     }
@@ -780,7 +780,10 @@
         "regrets turning down",
         "regrets having turned down",
         "regrets having rejected",
-        "regrets having refused"
+        "regrets having refused",
+        "regrets not taking up",
+        "regrets not having taken up",
+        "regrets having declined"
       ],
       "why": "«Regret + -ing» expresa arrepentimiento por algo pasado. No la aceptó, así que el gerundio va en negativo.",
       "others": "«Regrets to not accept» confunde el patrón: «regret to» solo se usa para comunicar malas noticias."
@@ -813,7 +816,7 @@
         "so looking forward to starting"
       ],
       "why": "«Look forward to» lleva «-ing», porque «to» es una preposición.",
-      "others": "«Looking forward to start» es el error más repetido con esta expresión."
+      "others": "«Looking forward to start» es el error más repetido con esta expresión. «Looking forward to her new job» es inglés correcto, pero deja fuera la idea de «start»."
     },
     {
       "n": 18,
@@ -828,7 +831,12 @@
         "so as to avoid getting",
         "to avoid being",
         "in order to avoid being",
-        "so as to avoid being"
+        "so as to avoid being",
+        "to avoid becoming",
+        "so they could avoid getting",
+        "so that they could avoid getting",
+        "so they would avoid getting",
+        "so that they would avoid getting"
       ],
       "why": "Dos patrones en uno: «to» para la finalidad y «avoid + -ing».",
       "others": "«For avoiding» no expresa la intención de una persona, y «avoid to get» no existe."
@@ -860,7 +868,9 @@
         "Despite the fact that he had a broken wrist, he finished the race",
         "In spite of a broken wrist, he finished the race",
         "In spite of his broken wrist, he finished the race",
-        "He finished the race despite having a broken wrist"
+        "He finished the race despite having a broken wrist",
+        "In spite of the fact that he had a broken wrist, he finished the race",
+        "He finished the race in spite of having a broken wrist"
       ],
       "why": "«Despite» funciona como una preposición: va con «-ing» o con un sustantivo, nunca con infinitivo."
     }

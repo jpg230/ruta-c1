@@ -184,7 +184,7 @@
             ],
             [
               "the way (that / in which)",
-              "**The way they do it here is** much simpler."
+              "**The way I learnt was** by making mistakes."
             ],
             [
               "the last thing",
@@ -385,7 +385,7 @@
             [
               "in the least / in the slightest",
               "tras una negación",
-              "I wasn't **in the slightest** worried."
+              "I wasn't **in the least** worried."
             ],
             [
               "by no means / far from",
@@ -505,7 +505,7 @@
     {
       "bad": "This book I read it last summer.",
       "good": "This book I read last summer.",
-      "why": "El español repite el objeto («este libro lo leí»); el inglés no."
+      "why": "El español repite el objeto («este libro lo leí»); el inglés estándar no. Al hablar se oye con una pausa (*This book, I read it last summer*), pero no lo uses en el examen."
     },
     {
       "bad": "Although strange it may seem, I like it.",
@@ -735,6 +735,7 @@
         "all I really want is",
         "all I would like is",
         "all I am asking for is",
+        "all I am after is",
         "all I want is to have",
         "all I want is to get"
       ],
@@ -784,7 +785,9 @@
         "was not in the least",
         "was not in the least bit",
         "was not the least bit",
-        "was not the least"
+        "was not the least",
+        "was not even the least bit",
+        "was not even in the least"
       ],
       "why": "«Not in the least» significa en absoluto, ni lo más mínimo.",
       "others": "«At least» (al menos) es otra expresión."

@@ -284,7 +284,7 @@
             [
               "do it / do that",
               "neutro; una acción concreta",
-              "He said he'd ring, but he didn't **do it**."
+              "I'll fix the tap if you show me how to **do it**."
             ],
             [
               "do the same",
@@ -378,7 +378,7 @@
         {
           "type": "list",
           "items": [
-            "**Un adjetivo no va solo** si sustituye a un nombre contable: «el azul» es *the blue* **one**.",
+            "**Un adjetivo no va solo** si sustituye a un nombre contable: «el azul» es *the blue* **one**. Los superlativos y los ordinales sí pueden: *the cheapest*, *the second*.",
             "**Con incontables no hay «one»:** *I prefer brown rice to* **white**.",
             "**Posesivos:** *mine*, *yours*, *Ana's*. *My one* se oye al hablar, pero evítalo en el Writing. Con adjetivo es correcto: *my old* **one**.",
             "**Tras un número**, solo con adjetivo: *I'll take* **two**, pero *two large* **ones**."
@@ -797,8 +797,8 @@
       "type": "rewrite",
       "lead": "'Can I pay by card?' 'No, I'm sorry, you can't.'",
       "key": "AFRAID",
-      "before": "'Can I pay by card?'",
-      "after": "",
+      "before": "'Can I pay by card?' '",
+      "after": "'",
       "answers": [
         "I am afraid not",
         "No, I am afraid not",
@@ -820,6 +820,7 @@
       "after": ".",
       "answers": [
         "cheaper than expected",
+        "cheaper than was expected",
         "cheaper than we expected",
         "cheaper than we had expected",
         "less expensive than expected",

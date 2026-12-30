@@ -74,7 +74,7 @@
    "accessible",
    "inaccessible"
   ],
-  "example": "The beach is **inaccessible** at high tide."
+  "example": "The cove is **inaccessible** by road; you can only get there by boat."
  },
  {
   "id": "accident",
@@ -191,7 +191,7 @@
   "adv": [
    "actively"
   ],
-  "example": "The council was criticised for its **inaction**."
+  "example": "The council was accused of **inaction** while the houses flooded."
  },
  {
   "id": "adapt",
@@ -318,9 +318,6 @@
    "advantaged",
    "disadvantaged"
   ],
-  "adv": [
-   "advantageously"
-  ],
   "example": "The scheme supports **disadvantaged** teenagers."
  },
  {
@@ -364,22 +361,30 @@
   "id": "affect",
   "base": "affect",
   "es": "afectar",
-  "noun": [
-   "affection"
-  ],
   "verb": [
    "affect"
   ],
   "adj": [
    "affected",
-   "unaffected",
+   "unaffected"
+  ],
+  "example": "Luckily, our own flight was **unaffected** by the strike.",
+  "note": "El sustantivo que le corresponde es *effect* (efecto)."
+ },
+ {
+  "id": "affection",
+  "base": "affection",
+  "es": "cariño",
+  "noun": [
+   "affection"
+  ],
+  "adj": [
    "affectionate"
   ],
   "adv": [
    "affectionately"
   ],
-  "example": "My grandmother was a warm, **affectionate** woman.",
-  "note": "El sustantivo de *affect* (afectar) es *effect*."
+  "example": "My grandmother was a warm, **affectionate** woman."
  },
  {
   "id": "afford",
@@ -417,7 +422,7 @@
    "ageing",
    "ageless"
   ],
-  "example": "The country has an **ageing** population."
+  "example": "The country has a rapidly **ageing** population."
  },
  {
   "id": "aggressive",
@@ -434,7 +439,7 @@
   "adv": [
    "aggressively"
   ],
-  "example": "The dog showed no signs of **aggression**."
+  "example": "It was an unprovoked act of **aggression**."
  },
  {
   "id": "agree",
@@ -456,7 +461,7 @@
   "adv": [
    "agreeably"
   ],
-  "example": "There was some **disagreement** about the route."
+  "example": "They had a **disagreement** about the route and didn't speak all day."
  },
  {
   "id": "allow",
@@ -653,7 +658,7 @@
   "adv": [
    "apparently"
   ],
-  "example": "The **disappearance** of the ring was never explained."
+  "example": "Police are investigating the **disappearance** of a ten-year-old boy."
  },
  {
   "id": "apply",
@@ -672,7 +677,7 @@
    "applied",
    "inapplicable"
   ],
-  "example": "We received over sixty **applicants** for the post."
+  "example": "All **applicants** will be interviewed by a panel of three."
  },
  {
   "id": "appoint",
@@ -768,7 +773,7 @@
   "adj": [
    "arranged"
   ],
-  "example": "We had to **rearrange** the furniture to fit the tree in."
+  "example": "She's always **rearranging** the furniture; the sofa is never in the same place twice."
  },
  {
   "id": "arrive",
@@ -819,7 +824,7 @@
    "unashamedly",
    "shamefully"
   ],
-  "example": "He told one **shameless** lie after another."
+  "example": "It's **shameful** that so many children go to bed hungry."
  },
  {
   "id": "assess",
@@ -1099,9 +1104,6 @@
   "adj": [
    "beneficial"
   ],
-  "adv": [
-   "beneficially"
-  ],
   "example": "Regular walks are **beneficial** to your health."
  },
  {
@@ -1129,17 +1131,14 @@
   "base": "bound",
   "es": "límite",
   "noun": [
-   "bound",
+   "bounds",
    "boundary"
   ],
   "adj": [
    "boundless",
    "unbounded"
   ],
-  "adv": [
-   "boundlessly"
-  ],
-  "example": "She faces every day with **boundless** energy."
+  "example": "The river forms the **boundary** between the two counties."
  },
  {
   "id": "brave",
@@ -1204,8 +1203,7 @@
   "base": "broad",
   "es": "ancho",
   "noun": [
-   "breadth",
-   "broadening"
+   "breadth"
   ],
   "verb": [
    "broaden"
@@ -1332,7 +1330,7 @@
    "celebrated",
    "celebratory"
   ],
-  "example": "We went out for a **celebratory** dinner."
+  "example": "She is one of the most **celebrated** poets of her generation."
  },
  {
   "id": "certain",
@@ -1416,7 +1414,7 @@
   "adv": [
    "characteristically"
   ],
-  "example": "She lost her temper, which was quite **uncharacteristic**."
+  "example": "She's normally so calm that losing her temper was quite **uncharacteristic**."
  },
  {
   "id": "charity",
@@ -1557,6 +1555,24 @@
   "example": "The **closure** of the factory cost 300 jobs."
  },
  {
+  "id": "coincide",
+  "base": "coincide",
+  "es": "coincidir",
+  "noun": [
+   "coincidence"
+  ],
+  "verb": [
+   "coincide"
+  ],
+  "adj": [
+   "coincidental"
+  ],
+  "adv": [
+   "coincidentally"
+  ],
+  "example": "By pure **coincidence**, we were staying at the same hotel."
+ },
+ {
   "id": "collect",
   "base": "collect",
   "es": "recoger; coleccionar",
@@ -1670,6 +1686,26 @@
   "example": "The exam was **comparatively** easy this year."
  },
  {
+  "id": "compel",
+  "base": "compel",
+  "es": "obligar",
+  "noun": [
+   "compulsion"
+  ],
+  "verb": [
+   "compel"
+  ],
+  "adj": [
+   "compulsory",
+   "compelling",
+   "compulsive"
+  ],
+  "adv": [
+   "compulsively"
+  ],
+  "example": "Wearing a helmet is **compulsory** on the building site."
+ },
+ {
   "id": "compete",
   "base": "compete",
   "es": "competir",
@@ -1688,7 +1724,7 @@
   "adv": [
    "competitively"
   ],
-  "example": "Our main **competitor** has cut its prices."
+  "example": "She's very **competitive** and hates losing, even at cards."
  },
  {
   "id": "complain",
@@ -1742,6 +1778,28 @@
   "example": "I hadn't grasped the **complexity** of the problem."
  },
  {
+  "id": "comprehend",
+  "base": "comprehend",
+  "es": "comprender",
+  "noun": [
+   "comprehension",
+   "incomprehension"
+  ],
+  "verb": [
+   "comprehend"
+  ],
+  "adj": [
+   "comprehensible",
+   "incomprehensible",
+   "comprehensive"
+  ],
+  "adv": [
+   "comprehensively"
+  ],
+  "example": "His handwriting is so bad that the note was **incomprehensible**.",
+  "note": "*Comprehensive* es completo, exhaustivo."
+ },
+ {
   "id": "conclude",
   "base": "conclude",
   "es": "concluir",
@@ -1759,7 +1817,7 @@
   "adv": [
    "conclusively"
   ],
-  "example": "The results of the tests were **inconclusive**."
+  "example": "The results were **inconclusive**, so more tests are needed."
  },
  {
   "id": "confident",
@@ -1797,7 +1855,7 @@
    "confirmed",
    "unconfirmed"
   ],
-  "example": "There are **unconfirmed** reports of an explosion."
+  "example": "The reports are still **unconfirmed**, so treat them with caution."
  },
  {
   "id": "confuse",
@@ -1976,6 +2034,21 @@
   "example": "The machines run **continuously**, day and night."
  },
  {
+  "id": "contradict",
+  "base": "contradict",
+  "es": "contradecir",
+  "noun": [
+   "contradiction"
+  ],
+  "verb": [
+   "contradict"
+  ],
+  "adj": [
+   "contradictory"
+  ],
+  "example": "The two witnesses gave **contradictory** accounts of the accident."
+ },
+ {
   "id": "contribute",
   "base": "contribute",
   "es": "contribuir",
@@ -2012,6 +2085,22 @@
    "uncontrollably"
   ],
   "example": "He began to laugh **uncontrollably**."
+ },
+ {
+  "id": "controversy",
+  "base": "controversy",
+  "es": "polémica",
+  "noun": [
+   "controversy"
+  ],
+  "adj": [
+   "controversial",
+   "uncontroversial"
+  ],
+  "adv": [
+   "controversially"
+  ],
+  "example": "The new motorway is highly **controversial**, and protests are planned."
  },
  {
   "id": "convenient",
@@ -2052,7 +2141,7 @@
   "adv": [
    "convincingly"
   ],
-  "example": "His excuse was thoroughly **unconvincing**."
+  "example": "His excuse was so **unconvincing** that nobody believed him."
  },
  {
   "id": "cook",
@@ -2070,9 +2159,10 @@
   "adj": [
    "cooked",
    "uncooked",
-   "undercooked"
+   "undercooked",
+   "overcooked"
   ],
-  "example": "Never eat chicken that is **undercooked**.",
+  "example": "The beans were **overcooked** and had turned to mush.",
   "note": "*Cook* es la persona; *cooker*, el aparato."
  },
  {
@@ -2114,7 +2204,7 @@
    "correctly",
    "incorrectly"
   ],
-  "example": "My name was spelt **incorrectly** on the ticket."
+  "example": "My name was spelt **incorrectly** on the ticket, so they wouldn't let me board."
  },
  {
   "id": "courage",
@@ -2458,7 +2548,7 @@
   "adv": [
    "defensively"
   ],
-  "example": "The minister's behaviour was **indefensible**."
+  "example": "Hitting a child is morally **indefensible**."
  },
  {
   "id": "define",
@@ -2576,7 +2666,6 @@
    "nondescript"
   ],
   "adv": [
-   "descriptively",
    "indescribably"
   ],
   "example": "The smell in the cellar was **indescribable**."
@@ -2596,9 +2685,6 @@
    "desirable",
    "undesirable",
    "desired"
-  ],
-  "adv": [
-   "desirably"
   ],
   "example": "The drug may have **undesirable** side effects."
  },
@@ -2664,7 +2750,7 @@
   "adv": [
    "developmentally"
   ],
-  "example": "The **redevelopment** of the docks took ten years."
+  "example": "Fresh air and exercise are essential for a child's **development**."
  },
  {
   "id": "differ",
@@ -2723,7 +2809,7 @@
    "directly",
    "indirectly"
   ],
-  "example": "We are all **indirectly** affected by the cuts."
+  "example": "Even people who kept their jobs were **indirectly** affected by the closure."
  },
  {
   "id": "discover",
@@ -2820,6 +2906,22 @@
   "example": "She worked **undisturbed** until lunchtime."
  },
  {
+  "id": "diverse",
+  "base": "diverse",
+  "es": "diverso",
+  "noun": [
+   "diversity",
+   "diversification"
+  ],
+  "verb": [
+   "diversify"
+  ],
+  "adj": [
+   "diverse"
+  ],
+  "example": "The forest is known for the **diversity** of its wildlife."
+ },
+ {
   "id": "divide",
   "base": "divide",
   "es": "dividir",
@@ -2859,7 +2961,7 @@
    "undoubtedly",
    "doubtfully"
   ],
-  "example": "He is **undoubtedly** the best player in the squad."
+  "example": "It's **doubtful** whether the match will go ahead."
  },
  {
   "id": "dramatic",
@@ -3005,7 +3107,7 @@
   "adv": [
    "emotionally"
   ],
-  "example": "Immigration is a highly **emotive** issue."
+  "example": "She gave a calm, **unemotional** account of the crash."
  },
  {
   "id": "emphasis",
@@ -3045,7 +3147,7 @@
    "employable",
    "self-employed"
   ],
-  "example": "**Unemployment** has fallen for the third month running."
+  "example": "**Unemployment** is rising as more and more factories close."
  },
  {
   "id": "empty",
@@ -3075,9 +3177,6 @@
   "adj": [
    "enduring",
    "unendurable"
-  ],
-  "adv": [
-   "enduringly"
   ],
   "example": "A marathon is a test of **endurance**."
  },
@@ -3172,7 +3271,7 @@
    "equally",
    "unequally"
   ],
-  "example": "The report highlights growing social **inequality**."
+  "example": "The report blames low wages for the growing **inequality** between rich and poor."
  },
  {
   "id": "essence",
@@ -3430,7 +3529,7 @@
    "expensively",
    "inexpensively"
   ],
-  "example": "The café serves simple, **inexpensive** food."
+  "example": "The café is **inexpensive**, so it's popular with students."
  },
  {
   "id": "experience",
@@ -3602,7 +3701,7 @@
    "fairly",
    "unfairly"
   ],
-  "example": "She felt she'd been treated **unfairly**."
+  "example": "She felt she'd been treated **unfairly** and complained to her boss."
  },
  {
   "id": "faith",
@@ -3619,7 +3718,7 @@
   "adv": [
    "faithfully"
   ],
-  "example": "The translation is **faithful** to the original."
+  "example": "The translation is remarkably **faithful** to the original."
  },
  {
   "id": "familiar",
@@ -3659,7 +3758,7 @@
   "adv": [
    "fashionably"
   ],
-  "example": "They live in an **unfashionable** part of the city."
+  "example": "Rents are low because it's such an **unfashionable** area."
  },
  {
   "id": "favour",
@@ -3682,7 +3781,7 @@
    "favourably",
    "unfavourably"
   ],
-  "example": "The film received mostly **favourable** reviews."
+  "example": "The reviews were **favourable**, and the show sold out."
  },
  {
   "id": "fear",
@@ -3940,8 +4039,7 @@
   "base": "frequent",
   "es": "frecuente",
   "noun": [
-   "frequency",
-   "infrequency"
+   "frequency"
   ],
   "verb": [
    "frequent"
@@ -3994,7 +4092,7 @@
    "frighteningly",
    "frightfully"
   ],
-  "example": "The river was rising **frighteningly** fast."
+  "example": "Don't shout, or you'll **frighten** the horses."
  },
  {
   "id": "function",
@@ -4062,8 +4160,7 @@
    "guilt"
   ],
   "adj": [
-   "guilty",
-   "guiltless"
+   "guilty"
   ],
   "adv": [
    "guiltily"
@@ -4090,8 +4187,7 @@
   "base": "harm",
   "es": "daño",
   "noun": [
-   "harm",
-   "harmlessness"
+   "harm"
   ],
   "verb": [
    "harm"
@@ -4102,7 +4198,6 @@
    "unharmed"
   ],
   "adv": [
-   "harmfully",
    "harmlessly"
   ],
   "example": "The passengers escaped **unharmed**."
@@ -4149,12 +4244,32 @@
   "example": "We watched **helplessly** as the boat drifted away."
  },
  {
+  "id": "hesitate",
+  "base": "hesitate",
+  "es": "dudar, vacilar",
+  "noun": [
+   "hesitation",
+   "hesitancy"
+  ],
+  "verb": [
+   "hesitate"
+  ],
+  "adj": [
+   "hesitant",
+   "unhesitating"
+  ],
+  "adv": [
+   "hesitantly",
+   "unhesitatingly"
+  ],
+  "example": "She accepted the job without a moment's **hesitation**."
+ },
+ {
   "id": "high",
   "base": "high",
   "es": "alto",
   "noun": [
-   "height",
-   "highness"
+   "height"
   ],
   "verb": [
    "heighten"
@@ -4166,7 +4281,7 @@
    "highly"
   ],
   "example": "The film **heightens** the tension with silence.",
-  "note": "El sustantivo es *height*, sin g al final y sin *-th*."
+  "note": "El sustantivo es *height*: acaba en *-ht*, no en *-th*."
  },
  {
   "id": "hope",
@@ -4174,7 +4289,6 @@
   "es": "esperanza",
   "noun": [
    "hope",
-   "hopefulness",
    "hopelessness"
   ],
   "verb": [
@@ -4208,18 +4322,40 @@
    "humane",
    "inhuman",
    "inhumane",
-   "superhuman"
+   "superhuman",
+   "humanitarian"
   ],
   "adv": [
    "humanely",
    "humanly"
   ],
-  "example": "The prisoners were kept in **inhumane** conditions."
+  "example": "The charity sends **humanitarian** aid to war zones."
+ },
+ {
+  "id": "identity",
+  "base": "identity",
+  "es": "identidad",
+  "noun": [
+   "identity",
+   "identification"
+  ],
+  "verb": [
+   "identify"
+  ],
+  "adj": [
+   "identifiable",
+   "unidentified",
+   "identical"
+  ],
+  "adv": [
+   "identically"
+  ],
+  "example": "The twins are so **identical** that even their father mixes them up."
  },
  {
   "id": "ignore",
   "base": "ignore",
-  "es": "ignorar",
+  "es": "no hacer caso de",
   "noun": [
    "ignorance"
   ],
@@ -4228,9 +4364,6 @@
   ],
   "adj": [
    "ignorant"
-  ],
-  "adv": [
-   "ignorantly"
   ],
   "example": "His remarks were based on **ignorance**."
  },
@@ -4280,8 +4413,7 @@
   "base": "important",
   "es": "importante",
   "noun": [
-   "importance",
-   "unimportance"
+   "importance"
   ],
   "adj": [
    "important",
@@ -4332,7 +4464,6 @@
    "included"
   ],
   "adv": [
-   "inclusively",
    "exclusively"
   ],
   "example": "The club is **exclusively** for residents."
@@ -4400,6 +4531,21 @@
   "example": "She was a quiet, **industrious** student."
  },
  {
+  "id": "influence",
+  "base": "influence",
+  "es": "influencia",
+  "noun": [
+   "influence"
+  ],
+  "verb": [
+   "influence"
+  ],
+  "adj": [
+   "influential"
+  ],
+  "example": "She is one of the most **influential** scientists in the world."
+ },
+ {
   "id": "inform",
   "base": "inform",
   "es": "informar",
@@ -4418,9 +4564,6 @@
    "informed",
    "ill-informed"
   ],
-  "adv": [
-   "informatively"
-  ],
   "example": "The leaflet was clear and **informative**."
  },
  {
@@ -4438,7 +4581,7 @@
    "uninhabited",
    "uninhabitable"
   ],
-  "example": "The flood left dozens of homes **uninhabitable**."
+  "example": "The house is so damp that it's **uninhabitable**."
  },
  {
   "id": "insist",
@@ -4474,7 +4617,7 @@
    "uninspired",
    "inspirational"
   ],
-  "example": "Her speech was truly **inspirational**."
+  "example": "A week in the mountains gave her the **inspiration** for her first novel."
  },
  {
   "id": "instruct",
@@ -4489,9 +4632,6 @@
   ],
   "adj": [
    "instructive"
-  ],
-  "adv": [
-   "instructively"
   ],
   "example": "Our ski **instructor** was extremely patient."
  },
@@ -4516,7 +4656,7 @@
    "intentionally",
    "unintentionally"
   ],
-  "example": "If I offended you, it was quite **unintentional**."
+  "example": "I'm sorry if I hurt you; I didn't do it **intentionally**."
  },
  {
   "id": "interpret",
@@ -4715,7 +4855,7 @@
    "lawfully",
    "unlawfully"
   ],
-  "example": "The court ruled that the arrest was **unlawful**."
+  "example": "The court ruled that the arrest was **unlawful** and ordered his release."
  },
  {
   "id": "legal",
@@ -4828,7 +4968,7 @@
    "lifeless",
    "living"
   ],
-  "example": "Many families depend on fishing for their **livelihood**."
+  "example": "At ninety-four, she has **outlived** all her friends."
  },
  {
   "id": "logic",
@@ -4851,8 +4991,7 @@
   "base": "long",
   "es": "largo",
   "noun": [
-   "length",
-   "longing"
+   "length"
   ],
   "verb": [
    "lengthen",
@@ -4864,10 +5003,9 @@
    "prolonged"
   ],
   "adv": [
-   "lengthways",
-   "longingly"
+   "lengthways"
   ],
-  "example": "After a **lengthy** discussion, they agreed to wait."
+  "example": "Could you **lengthen** these trousers? They're too short."
  },
  {
   "id": "lose",
@@ -4990,8 +5128,7 @@
    "meaningless"
   ],
   "adv": [
-   "meaningfully",
-   "meaninglessly"
+   "meaningfully"
   ],
   "example": "Without context, the figures are **meaningless**."
  },
@@ -5015,7 +5152,7 @@
    "measurably",
    "immeasurably"
   ],
-  "example": "My life has improved **immeasurably** since I moved."
+  "example": "The difference was so small that it was barely **measurable**."
  },
  {
   "id": "memory",
@@ -5048,7 +5185,8 @@
    "migrant",
    "immigrant",
    "immigration",
-   "emigration"
+   "emigration",
+   "emigrant"
   ],
   "verb": [
    "migrate",
@@ -5058,7 +5196,26 @@
   "adj": [
    "migratory"
   ],
-  "example": "The lake is a resting place for **migratory** birds."
+  "example": "Swallows begin their **migration** to Africa in September."
+ },
+ {
+  "id": "mobile",
+  "base": "mobile",
+  "es": "móvil",
+  "noun": [
+   "mobility",
+   "immobility",
+   "mobilisation"
+  ],
+  "verb": [
+   "mobilise",
+   "immobilise"
+  ],
+  "adj": [
+   "mobile",
+   "immobile"
+  ],
+  "example": "The exercises are designed to improve **mobility** in older people."
  },
  {
   "id": "moral",
@@ -5081,6 +5238,24 @@
    "morally"
   ],
   "example": "Is it ever **morally** right to lie?"
+ },
+ {
+  "id": "motivate",
+  "base": "motivate",
+  "es": "motivar",
+  "noun": [
+   "motivation",
+   "motive"
+  ],
+  "verb": [
+   "motivate"
+  ],
+  "adj": [
+   "motivated",
+   "unmotivated",
+   "motivational"
+  ],
+  "example": "He was bright but lacked the **motivation** to study."
  },
  {
   "id": "mystery",
@@ -5147,7 +5322,7 @@
    "naturally",
    "unnaturally"
   ],
-  "example": "The house was **unnaturally** quiet."
+  "example": "The woods were **unnaturally** quiet, without a single bird singing."
  },
  {
   "id": "necessary",
@@ -5187,8 +5362,7 @@
    "negligible"
   ],
   "adv": [
-   "negligently",
-   "negligibly"
+   "negligently"
   ],
   "example": "The difference in price is **negligible**."
  },
@@ -5215,6 +5389,27 @@
   "example": "She laughed **nervously** and looked away."
  },
  {
+  "id": "new",
+  "base": "new",
+  "es": "nuevo",
+  "noun": [
+   "renewal",
+   "news"
+  ],
+  "verb": [
+   "renew"
+  ],
+  "adj": [
+   "new",
+   "renewable",
+   "renewed"
+  ],
+  "adv": [
+   "newly"
+  ],
+  "example": "Wind is a clean, **renewable** source of energy."
+ },
+ {
   "id": "notice",
   "base": "notice",
   "es": "notar; aviso",
@@ -5226,8 +5421,7 @@
   ],
   "adj": [
    "noticeable",
-   "unnoticed",
-   "unnoticeable"
+   "unnoticed"
   ],
   "adv": [
    "noticeably"
@@ -5303,6 +5497,26 @@
   "example": "Nobody raised any **objection** to the plan."
  },
  {
+  "id": "oblige",
+  "base": "oblige",
+  "es": "obligar",
+  "noun": [
+   "obligation"
+  ],
+  "verb": [
+   "oblige"
+  ],
+  "adj": [
+   "obligatory",
+   "obliged",
+   "obliging"
+  ],
+  "adv": [
+   "obligingly"
+  ],
+  "example": "You can try it free for a month, with no **obligation** to buy."
+ },
+ {
   "id": "observe",
   "base": "observe",
   "es": "observar",
@@ -5319,9 +5533,6 @@
    "observant",
    "observable",
    "unobserved"
-  ],
-  "adv": [
-   "observantly"
   ],
   "example": "How **observant** of you to spot the mistake!"
  },
@@ -5587,9 +5798,6 @@
    "impermissible",
    "permissive"
   ],
-  "adv": [
-   "permissively"
-  ],
   "example": "You need written **permission** to film here."
  },
  {
@@ -5672,9 +5880,6 @@
   "adj": [
    "photographic",
    "photogenic"
-  ],
-  "adv": [
-   "photographically"
   ],
   "example": "She has a **photographic** memory."
  },
@@ -5876,10 +6081,9 @@
    "overpowering"
   ],
   "adv": [
-   "powerfully",
-   "powerlessly"
+   "powerfully"
   ],
-  "example": "The smell of paint was **overpowering**."
+  "example": "Without evidence, the police are **powerless** to act."
  },
  {
   "id": "practice",
@@ -5920,9 +6124,6 @@
   "adj": [
    "preceding",
    "unprecedented"
-  ],
-  "adv": [
-   "unprecedentedly"
   ],
   "example": "The town has seen an **unprecedented** number of visitors."
  },
@@ -6040,9 +6241,6 @@
    "pressed",
    "pressurised"
   ],
-  "adv": [
-   "pressingly"
-  ],
   "example": "I've been under a lot of **pressure** at work."
  },
  {
@@ -6106,7 +6304,7 @@
   "adv": [
    "productively"
   ],
-  "example": "Shouting at them would be **counterproductive**."
+  "example": "Shouting at them would be **counterproductive**: they'd only behave worse."
  },
  {
   "id": "profession",
@@ -6200,7 +6398,7 @@
    "properly",
    "improperly"
   ],
-  "example": "The complaint was **improperly** handled."
+  "example": "The meat had been **improperly** stored and had to be thrown away."
  },
  {
   "id": "protect",
@@ -6237,8 +6435,7 @@
   ],
   "adj": [
    "proven",
-   "unproven",
-   "foolproof"
+   "unproven"
   ],
   "example": "There's no **proof** that the treatment works."
  },
@@ -6252,9 +6449,6 @@
   ],
   "verb": [
    "provide"
-  ],
-  "adj": [
-   "provided"
   ],
   "example": "The contract makes no **provision** for early retirement."
  },
@@ -6371,7 +6565,7 @@
    "unqualified",
    "overqualified"
   ],
-  "example": "I was told I was **overqualified** for the post."
+  "example": "With two PhDs, I was told I was **overqualified** for a job in a café."
  },
  {
   "id": "quantity",
@@ -6538,9 +6732,6 @@
    "receptive",
    "unreceptive"
   ],
-  "adv": [
-   "receptively"
-  ],
   "example": "Management weren't very **receptive** to our ideas."
  },
  {
@@ -6591,9 +6782,6 @@
   "verb": [
    "refer"
   ],
-  "adj": [
-   "referential"
-  ],
   "example": "There was no **reference** to money in the letter."
  },
  {
@@ -6609,9 +6797,6 @@
   ],
   "adj": [
    "reflective"
-  ],
-  "adv": [
-   "reflectively"
   ],
   "example": "Cyclists should wear **reflective** clothing at night."
  },
@@ -6666,7 +6851,7 @@
    "regrettably",
    "regretfully"
   ],
-  "example": "**Regrettably**, the concert has been cancelled."
+  "example": "It's **regrettable** that nobody thought to warn us."
  },
  {
   "id": "regular",
@@ -6713,7 +6898,7 @@
   "adv": [
    "relatively"
   ],
-  "example": "The two incidents were **unrelated**."
+  "example": "Police believe the two incidents are **unrelated** and that it was pure coincidence."
  },
  {
   "id": "relevant",
@@ -6726,9 +6911,6 @@
   "adj": [
    "relevant",
    "irrelevant"
-  ],
-  "adv": [
-   "relevantly"
   ],
   "example": "What you earn is **irrelevant** to this discussion."
  },
@@ -6794,7 +6976,7 @@
    "repeatedly",
    "repetitively"
   ],
-  "example": "Work on the assembly line is dull and **repetitive**."
+  "example": "She had warned him **repeatedly** not to touch the stove."
  },
  {
   "id": "represent",
@@ -6947,9 +7129,6 @@
    "responsive",
    "unresponsive"
   ],
-  "adv": [
-   "responsively"
-  ],
   "example": "Eighty per cent of **respondents** said they were happy."
  },
  {
@@ -7008,9 +7187,6 @@
    "restricted",
    "unrestricted"
   ],
-  "adv": [
-   "restrictively"
-  ],
   "example": "There are **restrictions** on the use of hosepipes."
  },
  {
@@ -7049,7 +7225,7 @@
   "adv": [
    "irreversibly"
   ],
-  "example": "The damage to the reef may be **irreversible**."
+  "example": "The damage to the reef is **irreversible**; it will never recover."
  },
  {
   "id": "revolution",
@@ -7146,7 +7322,7 @@
   "adv": [
    "satisfactorily"
   ],
-  "example": "There's growing **dissatisfaction** with the train service."
+  "example": "Passengers' **dissatisfaction** with the service led to hundreds of complaints."
  },
  {
   "id": "science",
@@ -7338,8 +7514,7 @@
   "base": "shape",
   "es": "forma",
   "noun": [
-   "shape",
-   "reshape"
+   "shape"
   ],
   "verb": [
    "shape",
@@ -7349,7 +7524,7 @@
    "shapeless",
    "misshapen"
   ],
-  "example": "She wore a **shapeless** grey jumper."
+  "example": "She hid her figure under **shapeless** grey jumpers."
  },
  {
   "id": "short",
@@ -7580,9 +7755,6 @@
    "unspoken",
    "speechless"
   ],
-  "adv": [
-   "outspokenly"
-  ],
   "example": "I was **speechless** when I saw the bill."
  },
  {
@@ -7626,7 +7798,7 @@
   "adv": [
    "specifically"
   ],
-  "example": "The money was paid by an **unspecified** donor."
+  "example": "The form doesn't **specify** how many copies you need."
  },
  {
   "id": "spontaneous",
@@ -7660,6 +7832,27 @@
    "unstable"
   ],
   "example": "Political **instability** has frightened off investors."
+ },
+ {
+  "id": "state",
+  "base": "state",
+  "es": "afirmar; estado",
+  "noun": [
+   "state",
+   "statement",
+   "understatement",
+   "overstatement"
+  ],
+  "verb": [
+   "state",
+   "understate",
+   "overstate"
+  ],
+  "adj": [
+   "stated",
+   "understated"
+  ],
+  "example": "To say I was tired is an **understatement**: I could barely stand."
  },
  {
   "id": "strategy",
@@ -7860,7 +8053,7 @@
   "adv": [
    "suitably"
   ],
-  "example": "The film is **unsuitable** for young children."
+  "example": "The film is very violent and **unsuitable** for young children."
  },
  {
   "id": "superior",
@@ -7887,11 +8080,7 @@
   ],
   "adj": [
    "supportive",
-   "unsupported",
-   "insupportable"
-  ],
-  "adv": [
-   "supportively"
+   "unsupported"
   ],
   "example": "My family were very **supportive** when I was ill."
  },
@@ -8055,7 +8244,7 @@
    "tastefully",
    "tastelessly"
   ],
-  "example": "The flat was **tastefully** decorated."
+  "example": "The flat was simply but **tastefully** decorated."
  },
  {
   "id": "teach",
@@ -8116,7 +8305,7 @@
    "terribly",
    "terrifyingly"
   ],
-  "example": "The gang **terrorised** the neighbourhood for years."
+  "example": "I'm absolutely **terrified** of spiders."
  },
  {
   "id": "theory",
@@ -8228,7 +8417,7 @@
    "intolerantly",
    "intolerably"
   ],
-  "example": "The noise from the road was **intolerable**."
+  "example": "The noise from the road was so **intolerable** that we moved out."
  },
  {
   "id": "tradition",
@@ -8239,8 +8428,7 @@
    "traditionalist"
   ],
   "adj": [
-   "traditional",
-   "untraditional"
+   "traditional"
   ],
   "adv": [
    "traditionally"
@@ -8426,7 +8614,7 @@
    "usefully",
    "uselessly"
   ],
-  "example": "We only sell **reusable** cups."
+  "example": "To cut down on waste, we only sell **reusable** cups."
  },
  {
   "id": "usual",
@@ -8823,9 +9011,6 @@
   "adj": [
    "young",
    "youthful"
-  ],
-  "adv": [
-   "youthfully"
   ],
   "example": "He has kept his **youthful** good looks."
  }

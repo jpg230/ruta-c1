@@ -807,7 +807,8 @@
         "apologised to me for not replying",
         "apologised for not having replied",
         "apologised that he had not replied",
-        "apologised because he had not replied"
+        "apologised because he had not replied",
+        "apologised for failing to reply"
       ],
       "why": "«Apologise for + -ing». La negación va delante del gerundio: «not replying».",
       "others": "«Apologised for don't reply» y «apologised to not reply» no son posibles. Si añades a la persona, va con «to»: «apologised to me for»."
@@ -843,7 +844,8 @@
         "warned us to not sign",
         "warned us never to sign",
         "warned us we should not sign",
-        "warned us we must not sign"
+        "warned us we must not sign",
+        "warned that we should not sign"
       ],
       "why": "«Warn somebody not to do» y «warn somebody against doing» significan lo mismo.",
       "others": "«Warned us to sign» diría lo contrario: la negación tiene que aparecer, o bien en «not to» o bien en «against»."
@@ -862,7 +864,11 @@
         "suggested he should ask",
         "suggested that he asked",
         "suggested he asked",
-        "suggested to him that he ask"
+        "suggested to him that he ask",
+        "suggested that he might ask",
+        "suggested he might ask",
+        "suggested that he could ask",
+        "suggested he could ask"
       ],
       "why": "«Suggest (that) + sujeto + infinitivo sin to», con «should» o con pasado.",
       "others": "«Suggested him to ask» es el error típico. «Suggested asking» no deja claro quién tiene que hacerlo."
@@ -893,7 +899,9 @@
         "He explained how the heating worked to me",
         "He explained how the heating worked",
         "He told me how the heating worked",
-        "He showed me how the heating worked"
+        "He showed me how the heating worked",
+        "He explained to me how the heating works",
+        "He explained how the heating works"
       ],
       "why": "«Explain» necesita «to» delante de la persona: «explained to me how…». Con «tell» y «show», en cambio, la persona va directamente detrás."
     }

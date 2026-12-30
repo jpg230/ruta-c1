@@ -185,6 +185,13 @@
   "topic": "Con «make»"
  },
  {
+  "id": "make-a-contribution-to",
+  "en": "make a contribution to",
+  "es": "contribuir a",
+  "example": "She has **made a** huge **contribution to** cancer research.",
+  "topic": "Con «make»"
+ },
+ {
   "id": "do-harm",
   "en": "do harm",
   "es": "hacer daño",
@@ -232,7 +239,8 @@
   "en": "do the trick",
   "es": "dar resultado, funcionar",
   "example": "A drop of oil should **do the trick**.",
-  "topic": "Con «do»"
+  "topic": "Con «do»",
+  "register": "informal"
  },
  {
   "id": "do-without",
@@ -274,7 +282,8 @@
   "en": "do time",
   "es": "cumplir condena",
   "example": "His uncle **did time** for fraud.",
-  "topic": "Con «do»"
+  "topic": "Con «do»",
+  "register": "informal"
  },
  {
   "id": "do-a-degree-in",
@@ -351,7 +360,7 @@
  {
   "id": "take-exception-to",
   "en": "take exception to",
-  "es": "molestarse por, objetar a",
+  "es": "ofenderse por, tomarse a mal",
   "example": "He **took exception to** being called a beginner.",
   "topic": "Con «take»"
  },
@@ -481,6 +490,14 @@
   "es": "tomarse el tiempo necesario",
   "example": "There's no rush; **take your time**.",
   "topic": "Con «take»"
+ },
+ {
+  "id": "take-precedence-over",
+  "en": "take precedence over",
+  "es": "tener prioridad sobre",
+  "example": "Safety must **take precedence over** profit.",
+  "topic": "Con «take»",
+  "register": "formal"
  },
  {
   "id": "have-a-go-at",
@@ -650,6 +667,21 @@
   "en": "get to the bottom of",
   "es": "llegar al fondo de",
   "example": "The police want to **get to the bottom of** the affair.",
+  "topic": "Con «have» y «get»"
+ },
+ {
+  "id": "have-no-intention-of",
+  "en": "have no intention of",
+  "es": "no tener ninguna intención de",
+  "example": "I **have no intention of** apologising.",
+  "topic": "Con «have» y «get»",
+  "note": "Le sigue un gerundio."
+ },
+ {
+  "id": "have-a-profound-impact-on",
+  "en": "have a profound impact on",
+  "es": "tener un profundo impacto en",
+  "example": "The internet has **had a profound impact on** the way we shop.",
   "topic": "Con «have» y «get»"
  },
  {
@@ -1373,6 +1405,28 @@
   "topic": "Otros verbos con sustantivo"
  },
  {
+  "id": "reach-a-compromise",
+  "en": "reach a compromise",
+  "es": "llegar a una solución intermedia",
+  "example": "Neither side got all it wanted, but they **reached a compromise**.",
+  "topic": "Otros verbos con sustantivo",
+  "note": "*Compromise* no es compromiso (*commitment*)."
+ },
+ {
+  "id": "bridge-the-gap-between",
+  "en": "bridge the gap between",
+  "es": "reducir la distancia entre",
+  "example": "The scheme aims to **bridge the gap between** rich and poor.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "lay-the-foundations-for",
+  "en": "lay the foundations for",
+  "es": "sentar las bases de",
+  "example": "Her early work **laid the foundations for** modern genetics.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
   "id": "heavy-traffic",
   "en": "heavy traffic",
   "es": "tráfico denso",
@@ -1460,7 +1514,7 @@
  {
   "id": "narrow-escape",
   "en": "narrow escape",
-  "es": "escapada por los pelos",
+  "es": "salvación por los pelos, de milagro",
   "example": "We had a **narrow escape** when the tree fell.",
   "topic": "Adjetivo y sustantivo"
  },
@@ -1485,13 +1539,6 @@
   "example": "My sister always gives **sound advice**.",
   "topic": "Adjetivo y sustantivo",
   "note": "*Advice* es incontable: *a piece of advice*."
- },
- {
-  "id": "sound-asleep",
-  "en": "sound asleep",
-  "es": "profundamente dormido",
-  "example": "The children were **sound asleep** by eight.",
-  "topic": "Adjetivo y sustantivo"
  },
  {
   "id": "foregone-conclusion",
@@ -1580,7 +1627,7 @@
  {
   "id": "burning-question",
   "en": "burning question",
-  "es": "pregunta candente",
+  "es": "cuestión candente",
   "example": "The **burning question** is who will pay.",
   "topic": "Adjetivo y sustantivo"
  },
@@ -1730,13 +1777,21 @@
   "en": "whole new ball game",
   "es": "algo totalmente distinto",
   "example": "Having two children is a **whole new ball game**.",
-  "topic": "Adjetivo y sustantivo"
+  "topic": "Adjetivo y sustantivo",
+  "register": "informal"
  },
  {
   "id": "wishful-thinking",
   "en": "wishful thinking",
   "es": "hacerse ilusiones",
   "example": "His plan is just **wishful thinking**.",
+  "topic": "Adjetivo y sustantivo"
+ },
+ {
+  "id": "heated-argument",
+  "en": "heated argument",
+  "es": "discusión acalorada",
+  "example": "They had a **heated argument** about money.",
   "topic": "Adjetivo y sustantivo"
  },
  {
@@ -1819,7 +1874,7 @@
  {
   "id": "perfectly-capable-of",
   "en": "perfectly capable of",
-  "es": "muy capaz de",
+  "es": "perfectamente capaz de",
   "example": "He's **perfectly capable of** cooking his own dinner.",
   "topic": "Con adverbio"
  },
@@ -1985,6 +2040,20 @@
   "topic": "Con adverbio"
  },
  {
+  "id": "sound-asleep",
+  "en": "sound asleep",
+  "es": "profundamente dormido",
+  "example": "The children were **sound asleep** by eight.",
+  "topic": "Con adverbio"
+ },
+ {
+  "id": "widely-regarded-as",
+  "en": "widely regarded as",
+  "es": "considerado por la mayoría como",
+  "example": "She is **widely regarded as** the best player of her generation.",
+  "topic": "Con adverbio"
+ },
+ {
   "id": "at-all-costs",
   "en": "at all costs",
   "es": "a toda costa",
@@ -2081,7 +2150,8 @@
   "en": "by virtue of",
   "es": "en virtud de",
   "example": "She got the seat **by virtue of** her experience.",
-  "topic": "Expresiones fijas con preposición"
+  "topic": "Expresiones fijas con preposición",
+  "register": "formal"
  },
  {
   "id": "by-no-means",
@@ -2130,7 +2200,8 @@
   "en": "in accordance with",
   "es": "conforme a",
   "example": "The work was done **in accordance with** the regulations.",
-  "topic": "Expresiones fijas con preposición"
+  "topic": "Expresiones fijas con preposición",
+  "register": "formal"
  },
  {
   "id": "in-charge-of",
@@ -2255,7 +2326,7 @@
  {
   "id": "on-the-verge-of",
   "en": "on the verge of",
-  "es": "a punto de",
+  "es": "al borde de, a punto de",
   "example": "He was **on the verge of** tears.",
   "topic": "Expresiones fijas con preposición"
  },
@@ -2337,9 +2408,30 @@
   "topic": "Expresiones fijas con preposición"
  },
  {
+  "id": "at-the-forefront-of",
+  "en": "at the forefront of",
+  "es": "a la vanguardia de",
+  "example": "The university is **at the forefront of** medical research.",
+  "topic": "Expresiones fijas con preposición"
+ },
+ {
+  "id": "on-the-brink-of",
+  "en": "on the brink of",
+  "es": "al borde de",
+  "example": "The company was **on the brink of** collapse.",
+  "topic": "Expresiones fijas con preposición"
+ },
+ {
+  "id": "in-the-wake-of",
+  "en": "in the wake of",
+  "es": "a raíz de, tras",
+  "example": "Security was tightened **in the wake of** the attack.",
+  "topic": "Expresiones fijas con preposición"
+ },
+ {
   "id": "a-blessing-in-disguise",
   "en": "a blessing in disguise",
-  "es": "no hay mal que por bien no venga",
+  "es": "algo que parecía malo y acaba siendo bueno",
   "example": "Losing that job was **a blessing in disguise**.",
   "topic": "Expresiones idiomáticas"
  },
@@ -2392,7 +2484,8 @@
   "en": "be under the weather",
   "es": "estar pachucho",
   "example": "He's a bit **under the weather** today.",
-  "topic": "Expresiones idiomáticas"
+  "topic": "Expresiones idiomáticas",
+  "register": "informal"
  },
  {
   "id": "beat-about-the-bush",
@@ -2500,7 +2593,7 @@
  {
   "id": "rule-of-thumb",
   "en": "rule of thumb",
-  "es": "regla general",
+  "es": "regla práctica, orientativa",
   "example": "As a **rule of thumb**, allow an hour per chapter.",
   "topic": "Expresiones idiomáticas"
  },

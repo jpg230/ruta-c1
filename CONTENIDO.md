@@ -8,6 +8,9 @@ Todo el contenido son archivos JSON en `content/`. Para añadir algo basta con c
 | `content/grammar/` | Un tema por archivo, con teoría y al menos 15 ejercicios |
 | `content/lists/irregular-verbs.json` | Verbos irregulares |
 | `content/lists/phrasal-verbs.json` | Phrasal verbs. `note` se ve siempre en la lista: resérvalo para distinguirlo de otro o para un error frecuente. `use` recoge matices y solo aparece al abrir la entrada |
+| `content/lists/collocations.json`, `connectors.json`, `vocabulary.json` | Mismo formato: `en`, `es`, `example` con la expresión en **negrita**, `topic` (el grupo en que se muestra), y si hace falta `register` y `note` |
+| `content/lists/word-families.json` | Familias: `base`, `es`, `noun`, `verb`, `adj`, `adv`. El `example` marca en negrita una forma derivada, que es la que se pregunta en el repaso |
+| `content/lists/confusables.json` | Grupos de 2 a 4 palabras (`items`), cada una con un ejemplo en el que solo cabe ella |
 | `content/writing/` | Tareas de Writing |
 | `content/speaking/` | Juegos de Speaking; las fotos van en `public/photos/` |
 

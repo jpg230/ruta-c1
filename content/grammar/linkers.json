@@ -108,6 +108,11 @@
               "**Much as I admire him**, I couldn't work for him."
             ],
             [
+              "regardless of",
+              "+ sustantivo o «wh-»: sin que importe",
+              "They'll go ahead **regardless of the cost**."
+            ],
+            [
               "while / whilst",
               "+ oración, sobre todo al principio",
               "**While I see your point**, I can't agree."
@@ -796,7 +801,9 @@
       "answers": [
         "in spite of not having",
         "in spite of lacking",
-        "in spite of not having had"
+        "in spite of not having had",
+        "in spite of his not having",
+        "in spite of him not having"
       ],
       "why": "«Although + oración» se convierte en «in spite of + -ing», con «not» delante del gerundio.",
       "others": "«In spite he didn't have» omite «of» y mantiene el verbo conjugado."
@@ -846,6 +853,7 @@
       "after": "the discount.",
       "answers": [
         "otherwise you will lose",
+        "otherwise you lose",
         "otherwise you are going to lose",
         "otherwise you will not get",
         "otherwise you will miss",
@@ -877,7 +885,11 @@
         "The match went ahead despite the snow",
         "The match went ahead in spite of the snow",
         "The match went ahead despite the fact that it was snowing",
+        "The match went ahead in spite of the fact that it was snowing",
+        "The match went ahead despite it snowing",
+        "The match went ahead in spite of it snowing",
         "It was snowing, but the match went ahead",
+        "It was snowing, yet the match went ahead",
         "It was snowing; however, the match went ahead",
         "Although it was snowing, the match still went ahead"
       ],

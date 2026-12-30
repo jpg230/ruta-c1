@@ -89,6 +89,7 @@ test('en el móvil, cambiar entre texto y preguntas no pierde la posición', asy
   test.skip(info.project.name !== 'movil')
   await page.goto('./#/ejercicio/rue5-001')
   await start(page)
+  await page.evaluate(() => document.fonts.ready) // al entrar la fuente, el navegador reajusta la posición para no mover el texto
   await page.locator('.pane.text').evaluate((e) => e.scrollTo(0, 700))
   await page.waitForTimeout(100)
   await page.getByRole('button', { name: 'Preguntas' }).click()
@@ -187,6 +188,33 @@ test('buscador, filtros y añadir al repaso con un toque', async ({ page }) => {
   await expect(page.getByText('Los fallos ya están en tu repaso.')).toBeVisible()
   await page.goto('./#/repaso')
   await expect(page.getByText('Tus tarjetas (11)')).toBeVisible()
+})
+
+test('listas de vocabulario: filtrar, añadir y completar la frase en el repaso', async ({ page }) => {
+  type Word = { id: string; en: string; topic: string; example: string }
+  const list = read<Word[]>('lists/collocations'), first = list[0]
+  await page.goto('./#/gramatica')
+  await page.getByRole('button', { name: /^Listas/ }).click()
+  await page.getByRole('link', { name: /Collocations/ }).click()
+  await expect(page.locator('.line')).toHaveCount(list.length)
+  await page.getByLabel('Tipo').selectOption(first.topic)
+  await expect(page.locator('.line')).toHaveCount(list.filter((x) => x.topic === first.topic).length)
+  await page.getByRole('searchbox').fill(first.en)
+  await page.locator('.line .cells').first().click()
+  await page.getByRole('button', { name: 'Añadir al repaso' }).first().click()
+  await expect(page.getByRole('button', { name: 'Quitar del repaso' }).first()).toBeVisible()
+  for (const [path, text] of [['familias', 'inability'], ['confusiones', 'actualmente'], ['conectores', 'albeit'], ['vocabulario', 'carga de trabajo']]) {
+    await page.goto(`./#/gramatica/${path}`)
+    await page.getByRole('searchbox').fill(text)
+    await expect(page.locator('.line').first()).toBeVisible()
+  }
+  await page.goto('./#/repaso/sesion')
+  await expect(page.locator('form .en')).toContainText('_____')
+  await page.getByRole('textbox', { name: 'Tu respuesta' }).fill(first.en)
+  await page.getByRole('button', { name: 'Ver la respuesta' }).click()
+  await expect(page.locator('.good-in')).toBeVisible()
+  await page.getByRole('button', { name: /^Bien/ }).click()
+  await expect(page.getByText('Has repasado 1 tarjeta')).toBeVisible()
 })
 
 test('añadir una palabra seleccionada, marcar dudosa y preguntar a Claude', async ({ page, context }) => {
@@ -376,7 +404,7 @@ for (const theme of ['light', 'dark']) test(`accesibilidad AA (${theme})`, async
   await check('preguntas')
   await finishExam(page)
   await check('corrección')
-  for (const r of ['', 'gramatica', 'gramatica/tema/inversion', 'gramatica/verbos', 'gramatica/verbos?orden=tipo', 'gramatica/phrasal', 'examen/reading', 'examen/listening', 'writing/essay-001', 'speaking/speaking-001', 'repaso', 'repaso/sesion', 'progreso', 'ajustes', 'ejercicio/rue3-001']) {
+  for (const r of ['', 'gramatica', 'gramatica/tema/inversion', 'gramatica/verbos', 'gramatica/verbos?orden=tipo', 'gramatica/phrasal', 'gramatica?ver=listas', 'gramatica/tema/word-formation', 'gramatica/familias', 'gramatica/confusiones', 'gramatica/conectores', 'examen/reading', 'examen/listening', 'writing/essay-001', 'speaking/speaking-001', 'repaso', 'repaso/sesion', 'progreso', 'ajustes', 'ejercicio/rue3-001']) {
     await page.goto(`./#/${r}`)
     await page.waitForTimeout(500)
     await check(r || 'inicio')

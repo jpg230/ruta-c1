@@ -1766,7 +1766,7 @@
         },
         {
           "type": "p",
-          "text": "Una preposición tampoco puede ir seguida de «that». Hay que cambiar la estructura: *in spite of* **the fact that** *it rained*, *It depends on* **whether** *they agree*."
+          "text": "Una preposición tampoco puede ir seguida de «that», salvo en *in that* y *except that*. Hay que cambiar la estructura: *in spite of* **the fact that** *it rained*, *It depends on* **whether** *they agree*."
         }
       ]
     },
@@ -1968,7 +1968,7 @@
       "answer": "B",
       "why": "«In the end» significa finalmente, después de todo lo anterior.",
       "others": {
-        "A": "«At the end» señala la parte final de algo y necesita «of»: «at the end of the month».",
+        "A": "«At the end» señala la parte final de algo, no el desenlace, y suele llevar «of»: «at the end of the month».",
         "C": "«By the end» indica un límite temporal («by the end, everyone was asleep»), no el desenlace.",
         "D": "«To the end» significa «hasta el final»: «We stayed to the end»."
       }
@@ -2121,7 +2121,10 @@
         "by the lack of",
         "because there was a lack of",
         "as there was a lack of",
-        "since there was a lack of"
+        "since there was a lack of",
+        "as a result of a lack of",
+        "as a result of the lack of",
+        "in view of the lack of"
       ],
       "why": "El sustantivo «lack» lleva «of». Delante hace falta una expresión de causa, como «because of» o «due to».",
       "others": "El verbo «lack», en cambio, no lleva preposición: «They lacked staff»."

@@ -313,7 +313,7 @@
             [
               "much / many",
               "incontable / plural",
-              "Preguntas y negativas; en afirmativas suena formal"
+              "Preguntas, negativas y tras *so, too, as*; en afirmativas, «much» suena raro o formal"
             ],
             [
               "a lot of, lots of",
@@ -389,7 +389,7 @@
         },
         {
           "type": "p",
-          "text": "Con «of» hace falta otro determinante: **most** *people*, pero **most of the** *people I know*; **many** *students*, pero **many of my** *students*."
+          "text": "Con «of» hace falta otro determinante o un pronombre (*most of* **them**): **most** *people*, pero **most of the** *people I know*; **many** *students*, pero **many of my** *students*."
         }
       ]
     },
@@ -642,7 +642,7 @@
     {
       "bad": "The most of my colleagues work from home.",
       "good": "Most of my colleagues work from home.",
-      "why": "«La mayoría de» es «most of», sin artículo. «The most» es el superlativo."
+      "why": "«La mayoría de mis…» es «most of my…», sin «the» delante. En general, tampoco lleva «of»: «most people». «The most» es el superlativo."
     },
     {
       "bad": "Do you have another questions?",
@@ -921,7 +921,8 @@
         "Quite a few of the guests",
         "A good few guests",
         "A good few of the guests",
-        "Quite a few hotel guests"
+        "Quite a few hotel guests",
+        "Not a few guests"
       ],
       "why": "«Quite a few» significa bastantes, aunque contenga la palabra «few».",
       "others": "«A few guests» se queda corto y «few guests» diría lo contrario."

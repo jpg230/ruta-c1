@@ -690,7 +690,8 @@
         "should not have been reading",
         "should not have looked at",
         "should not have been looking at",
-        "were wrong to have read"
+        "were wrong to have read",
+        "should have never read"
       ],
       "why": "Se critica algo que sí ocurrió: «shouldn't have + participio».",
       "others": "«Mustn't have read» no expresa crítica, y «shouldn't read» hablaría del presente."
@@ -773,7 +774,10 @@
         "He may have missed the train; it isn't like him to be late",
         "He could have missed the train; it isn't like him to be late",
         "He must have missed the train; it isn't like him to be late",
-        "He will have missed the train; it isn't like him to be late"
+        "He will have missed the train; it isn't like him to be late",
+        "He may well have missed the train; it isn't like him to be late",
+        "He might well have missed the train; it isn't like him to be late",
+        "He could well have missed the train; it isn't like him to be late"
       ],
       "why": "«Can have» no se usa en afirmativa para especular. Según tu seguridad: «might / may / could have» o «must have»."
     },

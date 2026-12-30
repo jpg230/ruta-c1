@@ -28,6 +28,8 @@ async function loadAll(): Promise<All> {
 }
 
 export function GrammarHome() {
+  const [params, setParams] = useSearchParams()
+  const lists = params.get('ver') === 'listas'
   const [text, setText] = useState('')
   const q = plain(useDeferredValue(text).trim())
   const data = useLiveQuery(async () => ({ attempts: await db.attempts.where('kind').equals('grammar').toArray(), opened: new Set((await db.topics.toArray()).map((t) => t.id)) }))
@@ -66,11 +68,12 @@ export function GrammarHome() {
           </div>
         ) : (
           <>
-            <section className="stack tight"><h2>Temas</h2><ul className="list">{index.grammar.map((g) => {
+            <div className="seg" role="group" aria-label="Ver" style={{ justifySelf: 'start' }}><button type="button" aria-pressed={!lists} onClick={() => setParams({}, { replace: true })}>Temas ({index.grammar.length})</button><button type="button" aria-pressed={lists} onClick={() => setParams({ ver: 'listas' }, { replace: true })}>Listas ({LISTS.length})</button></div>
+            {lists ? <ul className="list">{LISTS.map((l) => <li key={l.to}><Link className="entry" to={`/gramatica/${l.to}`}><span className="grow"><strong>{l.title}</strong><br /><span className="soft small">{l.about}</span></span><ChevronRight className="chev" /></Link></li>)}</ul>
+            : <ul className="list">{index.grammar.map((g) => {
               const [name, cls] = STATUS[data ? topicStatus(g.id, data.attempts, data.opened) : 'sin-ver']
               return <li key={g.id}><Link className="entry" to={`/gramatica/tema/${g.id}`}><span className="grow"><strong>{g.title}</strong><br /><span className="soft small">{g.summary}</span></span><span className={`tag ${cls}`}>{name}</span><ChevronRight className="chev" /></Link></li>
-            })}</ul></section>
-            <section className="stack tight"><h2>Listas</h2><ul className="list">{LISTS.map((l) => <li key={l.to}><Link className="entry" to={`/gramatica/${l.to}`}><span className="grow"><strong>{l.title}</strong><br /><span className="soft small">{l.about}</span></span><ChevronRight className="chev" /></Link></li>)}</ul></section>
+            })}</ul>}
           </>
         )}
       </div>

@@ -226,7 +226,7 @@
           "rows": [
             [
               "be that as it may",
-              "sea como sea; aun así",
+              "puede ser, pero aun así",
               "**Be that as it may**, rules are rules."
             ],
             [
@@ -588,7 +588,8 @@
       "hint": "Una palabra: «… no lo quiera».",
       "answers": [
         "God",
-        "Heaven"
+        "Heaven",
+        "Lord"
       ],
       "why": "«God forbid» y «Heaven forbid» son subjuntivos fijos: Dios no lo quiera.",
       "others": "El verbo no lleva «-s» porque expresa un deseo, no un hecho."
@@ -615,7 +616,8 @@
         "recommended she see",
         "recommended she should see",
         "recommended that she saw",
-        "recommended that she sees"
+        "recommended that she sees",
+        "recommended to Nina that she see"
       ],
       "why": "«Recommend that + sujeto + (should) + infinitivo». «Recommended Nina to see» también es correcto en inglés británico.",
       "others": "«Recommended to Nina to see» no es correcto. «Saw» y «sees» se admiten, pero son menos formales."
@@ -714,7 +716,8 @@
         "The judge ordered the documents be destroyed",
         "The judge ordered the documents should be destroyed",
         "The judge ordered that the documents were destroyed",
-        "The judge ordered that the documents were to be destroyed"
+        "The judge ordered that the documents were to be destroyed",
+        "The judge ordered the documents destroyed"
       ],
       "why": "Se mezclan dos construcciones: «order that + sujeto + (should) be» y «order + objeto + to be»."
     },
@@ -730,7 +733,8 @@
         "It is important he not be disturbed while he's working",
         "It is important he should not be disturbed while he's working",
         "It is important for him not to be disturbed while he's working",
-        "It is important not to disturb him while he's working"
+        "It is important not to disturb him while he's working",
+        "It is important that he doesn't get disturbed while he's working"
       ],
       "why": "El subjuntivo negativo es «not + infinitivo», sin auxiliar: «not be disturbed». «Should not be» e «isn't disturbed» también son correctos."
     }

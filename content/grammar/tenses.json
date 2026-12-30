@@ -413,7 +413,7 @@
         },
         {
           "type": "p",
-          "text": "La pista habitual es **by** (*by then, by Friday, by the end of the year*): pide futuro perfecto. *At this time tomorrow* o *when you land* suelen pedir futuro continuo."
+          "text": "La pista habitual es **by** (*by then, by Friday, by the end of the year*): pide futuro perfecto. *This time tomorrow* o *when you land* suelen pedir futuro continuo."
         },
         {
           "type": "note",
@@ -685,7 +685,7 @@
         "was bound"
       ],
       "answer": "A",
-      "why": "«Be due to» indica algo previsto para una hora concreta. En pasado, el plan no se ha cumplido.",
+      "why": "«Be due to» indica algo previsto para una hora concreta. En pasado, sirve a menudo, como aquí, para un plan que no se cumplió.",
       "others": {
         "B": "«Would» va seguido del infinitivo sin «to».",
         "C": "Se construye con «of + -ing»: «was on the point of making».",
@@ -798,11 +798,10 @@
         "will have completed",
         "will already have completed",
         "will have already completed",
-        "are going to have finished",
-        "should have finished"
+        "are going to have finished"
       ],
       "why": "«By the time» pone un límite futuro y la acción estará acabada antes: future perfect.",
-      "others": "«Will finish» diría que terminan después de ese momento o justo en él, y además falta la palabra clave."
+      "others": "«Will finish» no deja claro que acaben antes de ese momento, y además falta la palabra clave. «Should have finished» expresaría una previsión, no la seguridad de la frase original."
     },
     {
       "n": 16,

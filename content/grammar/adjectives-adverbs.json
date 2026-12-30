@@ -192,7 +192,7 @@
             ],
             [
               "adverbio + participio",
-              "well-paid, badly-lit"
+              "well-paid, hard-earned"
             ],
             [
               "nombre + participio",
@@ -526,7 +526,7 @@
         },
         {
           "type": "p",
-          "text": "**Nunca entre el verbo y su objeto:** *She speaks French* **fluently**, no *She speaks fluently French*. *I* **really** *like it* o *I like it* **very much**."
+          "text": "**No van entre el verbo y su objeto**, salvo que el objeto sea muy largo: *She speaks French* **fluently**, no *She speaks fluently French*. *I* **really** *like it* o *I like it* **very much**."
         },
         {
           "type": "table",
@@ -543,7 +543,7 @@
             ],
             [
               "still + negación",
-              "Aún no, con impaciencia",
+              "Aún no; a menudo, con impaciencia",
               "They **still haven't** paid me."
             ],
             [
@@ -861,7 +861,9 @@
         "is yet to respond",
         "has not yet responded",
         "hasn't yet responded",
-        "has yet to write a reply"
+        "has yet to write a reply",
+        "hasn't replied yet",
+        "hasn't responded yet"
       ],
       "why": "«Has yet to reply» equivale a «hasn't replied so far», en registro formal, y el verbo va en afirmativo.",
       "others": "«Hasn't yet to reply» niega dos veces."
@@ -877,7 +879,9 @@
         "was hardly anyone",
         "was hardly anybody",
         "were hardly any people",
-        "was hardly a soul"
+        "was hardly a soul",
+        "was hardly anyone present",
+        "was hardly anybody present"
       ],
       "why": "«Almost nobody» pasa a «hardly anyone»: «hardly» ya aporta la negación.",
       "others": "«Hardly nobody» niega dos veces."
@@ -893,7 +897,9 @@
         "thought very highly of",
         "thought highly of",
         "used to think very highly of",
-        "used to think highly of"
+        "used to think highly of",
+        "had a highly favourable opinion of",
+        "had a highly positive opinion of"
       ],
       "why": "«Think highly of somebody» es tener muy buena opinión de alguien.",
       "others": "«Speak highly of» es hablar bien de alguien, que no es lo mismo que pensarlo."
@@ -914,7 +920,10 @@
         "felt bitterly disappointed at",
         "felt bitterly disappointed about",
         "felt bitterly disappointed by",
-        "felt bitterly disappointed after"
+        "felt bitterly disappointed after",
+        "were left bitterly disappointed at",
+        "were left bitterly disappointed by",
+        "were left bitterly disappointed after"
       ],
       "why": "«Bitterly disappointed» es la collocation para una gran decepción. Los jugadores la sienten: «-ed».",
       "others": "«Bitterly disappointing» describiría la derrota, no a los jugadores."

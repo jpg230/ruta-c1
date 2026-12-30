@@ -71,13 +71,6 @@
   "topic": "Trabajo"
  },
  {
-  "id": "salary-increase",
-  "en": "salary increase",
-  "es": "aumento de sueldo",
-  "example": "They were offered a small **salary increase**.",
-  "topic": "Trabajo"
- },
- {
   "id": "work-overtime",
   "en": "work overtime",
   "es": "hacer horas extra",
@@ -106,13 +99,6 @@
   "topic": "Trabajo"
  },
  {
-  "id": "apply-for-a-position",
-  "en": "apply for a position",
-  "es": "solicitar un puesto",
-  "example": "Over a hundred people **applied for the position**.",
-  "topic": "Trabajo"
- },
- {
   "id": "shortlist",
   "en": "shortlist",
   "es": "preseleccionar; lista de finalistas",
@@ -124,13 +110,6 @@
   "en": "probation period",
   "es": "periodo de prueba",
   "example": "Your **probation period** lasts three months.",
-  "topic": "Trabajo"
- },
- {
-  "id": "be-promoted",
-  "en": "be promoted",
-  "es": "ser ascendido",
-  "example": "She **was promoted** after only a year.",
   "topic": "Trabajo"
  },
  {
@@ -152,14 +131,8 @@
   "en": "employee turnover",
   "es": "rotación de personal",
   "example": "High **employee turnover** is a sign of trouble.",
-  "topic": "Trabajo"
- },
- {
-  "id": "delegate",
-  "en": "delegate",
-  "es": "delegar",
-  "example": "Good managers know how to **delegate**.",
-  "topic": "Trabajo"
+  "topic": "Trabajo",
+  "note": "En inglés británico, también *staff turnover*."
  },
  {
   "id": "nine-to-five",
@@ -176,18 +149,48 @@
   "topic": "Trabajo"
  },
  {
+  "id": "lucrative",
+  "en": "lucrative",
+  "es": "lucrativo, muy rentable",
+  "example": "She left teaching for a more **lucrative** career in law.",
+  "topic": "Trabajo"
+ },
+ {
+  "id": "be-snowed-under",
+  "en": "be snowed under",
+  "es": "estar desbordado de trabajo",
+  "example": "I can't take that on; I**'m snowed under**.",
+  "topic": "Trabajo",
+  "register": "informal"
+ },
+ {
+  "id": "climb-the-career-ladder",
+  "en": "climb the career ladder",
+  "es": "ascender profesionalmente",
+  "example": "She had no wish to **climb the career ladder**.",
+  "topic": "Trabajo"
+ },
+ {
+  "id": "thankless-task",
+  "en": "thankless task",
+  "es": "tarea ingrata",
+  "example": "Chairing the committee is a **thankless task**.",
+  "topic": "Trabajo"
+ },
+ {
+  "id": "menial",
+  "en": "menial",
+  "es": "de poca categoría, poco cualificado",
+  "example": "He took a series of **menial** jobs to get by.",
+  "topic": "Trabajo"
+ },
+ {
   "id": "curriculum",
   "en": "curriculum",
   "es": "plan de estudios",
   "example": "Coding is now part of the **curriculum**.",
-  "topic": "Educación"
- },
- {
-  "id": "compulsory",
-  "en": "compulsory",
-  "es": "obligatorio",
-  "example": "Maths is **compulsory** until the age of sixteen.",
-  "topic": "Educación"
+  "topic": "Educación",
+  "note": "El currículum para un empleo es *CV*."
  },
  {
   "id": "tuition-fees",
@@ -201,20 +204,6 @@
   "en": "scholarship",
   "es": "beca (por méritos)",
   "example": "She won a **scholarship** to study in Boston.",
-  "topic": "Educación"
- },
- {
-  "id": "grant",
-  "en": "grant",
-  "es": "beca, ayuda económica",
-  "example": "He got a **grant** to cover his rent.",
-  "topic": "Educación"
- },
- {
-  "id": "undergraduate",
-  "en": "undergraduate",
-  "es": "estudiante de grado",
-  "example": "The library is full of **undergraduates** in May.",
   "topic": "Educación"
  },
  {
@@ -317,13 +306,6 @@
   "note": "*Pass an exam* es aprobarlo."
  },
  {
-  "id": "mark",
-  "en": "mark",
-  "es": "corregir; nota",
-  "example": "She spends her weekends **marking** essays.",
-  "topic": "Educación"
- },
- {
   "id": "thought-provoking",
   "en": "thought-provoking",
   "es": "que hace pensar",
@@ -338,17 +320,52 @@
   "topic": "Educación"
  },
  {
-  "id": "bully",
-  "en": "bully",
-  "es": "acosar; acosador",
-  "example": "He was **bullied** at his first school.",
-  "topic": "Educación"
- },
- {
   "id": "attention-span",
   "en": "attention span",
   "es": "capacidad de concentración",
   "example": "Toddlers have a very short **attention span**.",
+  "topic": "Educación"
+ },
+ {
+  "id": "literacy",
+  "en": "literacy",
+  "es": "alfabetización, saber leer y escribir",
+  "example": "The project aims to improve adult **literacy**.",
+  "topic": "Educación"
+ },
+ {
+  "id": "academic-achievement",
+  "en": "academic achievement",
+  "es": "rendimiento académico",
+  "example": "Sleep has a clear effect on **academic achievement**.",
+  "topic": "Educación"
+ },
+ {
+  "id": "excel-at",
+  "en": "excel at",
+  "es": "destacar en",
+  "example": "She **excelled at** chemistry.",
+  "topic": "Educación"
+ },
+ {
+  "id": "play-truant",
+  "en": "play truant",
+  "es": "hacer novillos",
+  "example": "He was caught **playing truant** twice in one week.",
+  "topic": "Educación"
+ },
+ {
+  "id": "spoon-feed",
+  "en": "spoon-feed",
+  "es": "dárselo todo hecho a",
+  "example": "Good teachers don't **spoon-feed** their students.",
+  "topic": "Educación"
+ },
+ {
+  "id": "brush-up-on",
+  "en": "brush up on",
+  "es": "refrescar (conocimientos)",
+  "example": "I need to **brush up on** my French before the trip.",
   "topic": "Educación"
  },
  {
@@ -380,24 +397,10 @@
   "topic": "Medio ambiente"
  },
  {
-  "id": "wildlife",
-  "en": "wildlife",
-  "es": "fauna, vida silvestre",
-  "example": "The road is a danger to local **wildlife**.",
-  "topic": "Medio ambiente"
- },
- {
-  "id": "habitat",
-  "en": "habitat",
-  "es": "hábitat",
-  "example": "The frogs are losing their natural **habitat**.",
-  "topic": "Medio ambiente"
- },
- {
   "id": "endangered-species",
   "en": "endangered species",
   "es": "especie en peligro de extinción",
-  "example": "The lynx is no longer the most **endangered species** in Europe.",
+  "example": "The Iberian lynx is no longer classed as an **endangered species**.",
   "topic": "Medio ambiente"
  },
  {
@@ -419,13 +422,6 @@
   "en": "drought",
   "es": "sequía",
   "example": "After months of **drought**, the river dried up.",
-  "topic": "Medio ambiente"
- },
- {
-  "id": "flood",
-  "en": "flood",
-  "es": "inundación; inundar",
-  "example": "The **flood** swept away two bridges.",
   "topic": "Medio ambiente"
  },
  {
@@ -513,17 +509,59 @@
   "topic": "Medio ambiente"
  },
  {
-  "id": "solar-panel",
-  "en": "solar panel",
-  "es": "placa solar",
-  "example": "We've had **solar panels** put on the roof.",
-  "topic": "Medio ambiente"
- },
- {
   "id": "irreversible-damage",
   "en": "irreversible damage",
   "es": "daño irreversible",
   "example": "The spill caused **irreversible damage**.",
+  "topic": "Medio ambiente"
+ },
+ {
+  "id": "climate-change",
+  "en": "climate change",
+  "es": "cambio climático",
+  "example": "**Climate change** is already affecting harvests.",
+  "topic": "Medio ambiente"
+ },
+ {
+  "id": "sustainable",
+  "en": "sustainable",
+  "es": "sostenible",
+  "example": "We need a more **sustainable** way of farming.",
+  "topic": "Medio ambiente"
+ },
+ {
+  "id": "shortage",
+  "en": "shortage",
+  "es": "escasez",
+  "example": "The dry winter led to a water **shortage**.",
+  "topic": "Medio ambiente"
+ },
+ {
+  "id": "deplete",
+  "en": "deplete",
+  "es": "agotar, mermar",
+  "example": "Overfishing has **depleted** cod stocks.",
+  "topic": "Medio ambiente"
+ },
+ {
+  "id": "ecosystem",
+  "en": "ecosystem",
+  "es": "ecosistema",
+  "example": "One new species can upset an entire **ecosystem**.",
+  "topic": "Medio ambiente"
+ },
+ {
+  "id": "eco-conscious",
+  "en": "eco-conscious",
+  "es": "con conciencia ecológica",
+  "example": "The shop is popular with **eco-conscious** parents.",
+  "topic": "Medio ambiente"
+ },
+ {
+  "id": "wreak-havoc-on",
+  "en": "wreak havoc on",
+  "es": "causar estragos en",
+  "example": "The storms **wreaked havoc on** the coast.",
   "topic": "Medio ambiente"
  },
  {
@@ -548,24 +586,10 @@
   "topic": "Tecnología"
  },
  {
-  "id": "device",
-  "en": "device",
-  "es": "dispositivo",
-  "example": "Please switch off all electronic **devices**.",
-  "topic": "Tecnología"
- },
- {
   "id": "glitch",
   "en": "glitch",
   "es": "fallo técnico pasajero",
   "example": "A **glitch** in the system deleted my booking.",
-  "topic": "Tecnología"
- },
- {
-  "id": "crash",
-  "en": "crash",
-  "es": "colgarse, bloquearse",
-  "example": "My laptop **crashed** just before the deadline.",
   "topic": "Tecnología"
  },
  {
@@ -618,13 +642,6 @@
   "topic": "Tecnología"
  },
  {
-  "id": "innovation",
-  "en": "innovation",
-  "es": "innovación",
-  "example": "The firm is known for its **innovation**.",
-  "topic": "Tecnología"
- },
- {
   "id": "screen-time",
   "en": "screen time",
   "es": "tiempo ante la pantalla",
@@ -639,24 +656,10 @@
   "topic": "Tecnología"
  },
  {
-  "id": "password",
-  "en": "password",
-  "es": "contraseña",
-  "example": "Never use your birthday as a **password**.",
-  "topic": "Tecnología"
- },
- {
   "id": "backup",
   "en": "backup",
   "es": "copia de seguridad",
   "example": "Always keep a **backup** of your work.",
-  "topic": "Tecnología"
- },
- {
-  "id": "wireless",
-  "en": "wireless",
-  "es": "inalámbrico",
-  "example": "I've lost one of my **wireless** earphones.",
   "topic": "Tecnología"
  },
  {
@@ -702,11 +705,39 @@
   "topic": "Tecnología"
  },
  {
-  "id": "balanced-diet",
-  "en": "balanced diet",
-  "es": "dieta equilibrada",
-  "example": "A **balanced diet** includes plenty of fibre.",
-  "topic": "Salud"
+  "id": "at-the-touch-of-a-button",
+  "en": "at the touch of a button",
+  "es": "con solo pulsar un botón",
+  "example": "You can order dinner **at the touch of a button**.",
+  "topic": "Tecnología"
+ },
+ {
+  "id": "revolutionise",
+  "en": "revolutionise",
+  "es": "revolucionar",
+  "example": "Smartphones have **revolutionised** the way we travel.",
+  "topic": "Tecnología"
+ },
+ {
+  "id": "tamper-with",
+  "en": "tamper with",
+  "es": "manipular sin permiso",
+  "example": "Someone had **tampered with** the lock.",
+  "topic": "Tecnología"
+ },
+ {
+  "id": "be-superseded-by",
+  "en": "be superseded by",
+  "es": "ser sustituido por algo más moderno",
+  "example": "The fax machine **was superseded by** email.",
+  "topic": "Tecnología"
+ },
+ {
+  "id": "seamless",
+  "en": "seamless",
+  "es": "sin interrupciones, perfecto",
+  "example": "The change to the new system was **seamless**.",
+  "topic": "Tecnología"
  },
  {
   "id": "sedentary-lifestyle",
@@ -751,24 +782,10 @@
   "topic": "Salud"
  },
  {
-  "id": "symptom",
-  "en": "symptom",
-  "es": "síntoma",
-  "example": "The first **symptom** is a high temperature.",
-  "topic": "Salud"
- },
- {
   "id": "diagnose",
   "en": "diagnose",
   "es": "diagnosticar",
   "example": "She was **diagnosed** with asthma at six.",
-  "topic": "Salud"
- },
- {
-  "id": "treatment",
-  "en": "treatment",
-  "es": "tratamiento",
-  "example": "He's responding well to the **treatment**.",
   "topic": "Salud"
  },
  {
@@ -786,13 +803,6 @@
   "topic": "Salud"
  },
  {
-  "id": "allergic-to",
-  "en": "allergic to",
-  "es": "alérgico a",
-  "example": "I'm **allergic to** cats.",
-  "topic": "Salud"
- },
- {
   "id": "life-expectancy",
   "en": "life expectancy",
   "es": "esperanza de vida",
@@ -804,13 +814,6 @@
   "en": "in good shape",
   "es": "en buena forma",
   "example": "He's **in good shape** for a man of eighty.",
-  "topic": "Salud"
- },
- {
-  "id": "overweight",
-  "en": "overweight",
-  "es": "con sobrepeso",
-  "example": "The vet says our cat is **overweight**.",
   "topic": "Salud"
  },
  {
@@ -877,6 +880,49 @@
   "topic": "Salud"
  },
  {
+  "id": "detrimental-to",
+  "en": "detrimental to",
+  "es": "perjudicial para",
+  "example": "Lack of sleep is **detrimental to** your health.",
+  "topic": "Salud",
+  "register": "formal"
+ },
+ {
+  "id": "alleviate",
+  "en": "alleviate",
+  "es": "aliviar",
+  "example": "These tablets will **alleviate** the pain.",
+  "topic": "Salud"
+ },
+ {
+  "id": "chronic",
+  "en": "chronic",
+  "es": "crónico",
+  "example": "He suffers from **chronic** back pain.",
+  "topic": "Salud"
+ },
+ {
+  "id": "be-prone-to",
+  "en": "be prone to",
+  "es": "ser propenso a",
+  "example": "I**'m prone to** headaches.",
+  "topic": "Salud"
+ },
+ {
+  "id": "frail",
+  "en": "frail",
+  "es": "frágil, delicado de salud",
+  "example": "My grandmother looked small and **frail**.",
+  "topic": "Salud"
+ },
+ {
+  "id": "make-a-full-recovery",
+  "en": "make a full recovery",
+  "es": "recuperarse del todo",
+  "example": "The doctors expect her to **make a full recovery**.",
+  "topic": "Salud"
+ },
+ {
   "id": "off-the-beaten-track",
   "en": "off the beaten track",
   "es": "apartado, poco turístico",
@@ -910,14 +956,6 @@
   "es": "con todo incluido",
   "example": "I've never liked **all-inclusive** resorts.",
   "topic": "Viajes y turismo"
- },
- {
-  "id": "accommodation",
-  "en": "accommodation",
-  "es": "alojamiento",
-  "example": "The price includes **accommodation**.",
-  "topic": "Viajes y turismo",
-  "note": "Dos ces y dos emes. En inglés británico es incontable."
  },
  {
   "id": "itinerary",
@@ -997,20 +1035,6 @@
   "topic": "Viajes y turismo"
  },
  {
-  "id": "destination",
-  "en": "destination",
-  "es": "destino",
-  "example": "Lisbon is a popular **destination**.",
-  "topic": "Viajes y turismo"
- },
- {
-  "id": "remote",
-  "en": "remote",
-  "es": "remoto",
-  "example": "They run a school in a **remote** valley.",
-  "topic": "Viajes y turismo"
- },
- {
   "id": "low-season",
   "en": "low season",
   "es": "temporada baja",
@@ -1039,17 +1063,39 @@
   "topic": "Viajes y turismo"
  },
  {
-  "id": "journey",
-  "en": "journey",
-  "es": "viaje, trayecto",
-  "example": "It was a long, bumpy **journey**.",
+  "id": "itchy-feet",
+  "en": "itchy feet",
+  "es": "ganas de viajar o de cambiar",
+  "example": "After a year in one place, I get **itchy feet**.",
+  "topic": "Viajes y turismo",
+  "register": "informal"
+ },
+ {
+  "id": "secluded",
+  "en": "secluded",
+  "es": "apartado, recogido",
+  "example": "We swam in a **secluded** cove.",
   "topic": "Viajes y turismo"
  },
  {
-  "id": "hospitality",
-  "en": "hospitality",
-  "es": "hospitalidad",
-  "example": "We were touched by the villagers' **hospitality**.",
+  "id": "wanderlust",
+  "en": "wanderlust",
+  "es": "ansias de viajar",
+  "example": "Her **wanderlust** took her to forty countries.",
+  "topic": "Viajes y turismo"
+ },
+ {
+  "id": "hordes-of",
+  "en": "hordes of",
+  "es": "hordas de",
+  "example": "By noon, **hordes of** visitors had arrived.",
+  "topic": "Viajes y turismo"
+ },
+ {
+  "id": "live-out-of-a-suitcase",
+  "en": "live out of a suitcase",
+  "es": "vivir con la maleta a cuestas",
+  "example": "I'm tired of **living out of a suitcase**.",
   "topic": "Viajes y turismo"
  },
  {
@@ -1067,24 +1113,10 @@
   "topic": "Ciudad y vivienda"
  },
  {
-  "id": "rush-hour",
-  "en": "rush hour",
-  "es": "hora punta",
-  "example": "Never drive there in the **rush hour**.",
-  "topic": "Ciudad y vivienda"
- },
- {
   "id": "traffic-congestion",
   "en": "traffic congestion",
   "es": "congestión de tráfico",
   "example": "The tram has reduced **traffic congestion**.",
-  "topic": "Ciudad y vivienda"
- },
- {
-  "id": "public-transport",
-  "en": "public transport",
-  "es": "transporte público",
-  "example": "**Public transport** is free for pensioners.",
   "topic": "Ciudad y vivienda"
  },
  {
@@ -1137,24 +1169,10 @@
   "topic": "Ciudad y vivienda"
  },
  {
-  "id": "spacious",
-  "en": "spacious",
-  "es": "amplio",
-  "example": "The flat is light and **spacious**.",
-  "topic": "Ciudad y vivienda"
- },
- {
   "id": "cramped",
   "en": "cramped",
   "es": "estrecho, sin espacio",
   "example": "Six of us shared a **cramped** cottage.",
-  "topic": "Ciudad y vivienda"
- },
- {
-  "id": "cosy",
-  "en": "cosy",
-  "es": "acogedor",
-  "example": "The pub is small and **cosy**.",
   "topic": "Ciudad y vivienda"
  },
  {
@@ -1183,13 +1201,6 @@
   "en": "do up",
   "es": "reformar, arreglar",
   "example": "They bought an old farm and **did it up**.",
-  "topic": "Ciudad y vivienda"
- },
- {
-  "id": "infrastructure",
-  "en": "infrastructure",
-  "es": "infraestructura",
-  "example": "The region lacks basic **infrastructure**.",
   "topic": "Ciudad y vivienda"
  },
  {
@@ -1228,11 +1239,54 @@
   "topic": "Ciudad y vivienda"
  },
  {
+  "id": "affordable-housing",
+  "en": "affordable housing",
+  "es": "vivienda asequible",
+  "example": "There is a lack of **affordable housing** for young people.",
+  "topic": "Ciudad y vivienda"
+ },
+ {
+  "id": "gentrification",
+  "en": "gentrification",
+  "es": "gentrificación",
+  "example": "**Gentrification** has pushed up rents in the old quarter.",
+  "topic": "Ciudad y vivienda"
+ },
+ {
+  "id": "soulless",
+  "en": "soulless",
+  "es": "sin alma, impersonal",
+  "example": "They moved to a **soulless** new development.",
+  "topic": "Ciudad y vivienda"
+ },
+ {
+  "id": "deprived-area",
+  "en": "deprived area",
+  "es": "zona desfavorecida",
+  "example": "The fund helps schools in **deprived areas**.",
+  "topic": "Ciudad y vivienda"
+ },
+ {
+  "id": "hustle-and-bustle",
+  "en": "hustle and bustle",
+  "es": "ajetreo",
+  "example": "We left to escape the **hustle and bustle** of the city.",
+  "topic": "Ciudad y vivienda"
+ },
+ {
+  "id": "dilapidated",
+  "en": "dilapidated",
+  "es": "destartalado",
+  "example": "They inherited a **dilapidated** cottage.",
+  "topic": "Ciudad y vivienda"
+ },
+ {
   "id": "be-broke",
   "en": "be broke",
   "es": "estar sin blanca",
   "example": "I can't come out; I**'m broke**.",
-  "topic": "Dinero y consumo"
+  "topic": "Dinero y consumo",
+  "register": "informal"
  },
  {
   "id": "be-in-debt",
@@ -1253,7 +1307,8 @@
   "en": "splash out on",
   "es": "permitirse el lujo de",
   "example": "We **splashed out on** a taxi home.",
-  "topic": "Dinero y consumo"
+  "topic": "Dinero y consumo",
+  "register": "informal"
  },
  {
   "id": "bargain",
@@ -1274,7 +1329,8 @@
   "en": "rip-off",
   "es": "timo, robo",
   "example": "Five pounds for water? What a **rip-off**!",
-  "topic": "Dinero y consumo"
+  "topic": "Dinero y consumo",
+  "register": "informal"
  },
  {
   "id": "afford-to",
@@ -1288,13 +1344,6 @@
   "en": "household bills",
   "es": "facturas de la casa",
   "example": "We split the **household bills** equally.",
-  "topic": "Dinero y consumo"
- },
- {
-  "id": "brand",
-  "en": "brand",
-  "es": "marca (comercial)",
-  "example": "I always buy the same **brand** of coffee.",
   "topic": "Dinero y consumo"
  },
  {
@@ -1319,38 +1368,10 @@
   "topic": "Dinero y consumo"
  },
  {
-  "id": "refund",
-  "en": "refund",
-  "es": "reembolso",
-  "example": "They gave me a full **refund**.",
-  "topic": "Dinero y consumo"
- },
- {
-  "id": "guarantee",
-  "en": "guarantee",
-  "es": "garantía",
-  "example": "The kettle comes with a two-year **guarantee**.",
-  "topic": "Dinero y consumo"
- },
- {
   "id": "interest-rate",
   "en": "interest rate",
   "es": "tipo de interés",
   "example": "The bank has raised its **interest rate**.",
-  "topic": "Dinero y consumo"
- },
- {
-  "id": "income",
-  "en": "income",
-  "es": "ingresos",
-  "example": "Most of her **income** comes from teaching.",
-  "topic": "Dinero y consumo"
- },
- {
-  "id": "wealthy",
-  "en": "wealthy",
-  "es": "adinerado",
-  "example": "He comes from a **wealthy** family.",
   "topic": "Dinero y consumo"
  },
  {
@@ -1383,45 +1404,67 @@
   "topic": "Dinero y consumo"
  },
  {
-  "id": "charge",
-  "en": "charge",
-  "es": "cobrar",
-  "example": "They **charged** us for the bread.",
+  "id": "live-beyond-your-means",
+  "en": "live beyond your means",
+  "es": "vivir por encima de tus posibilidades",
+  "example": "For years they had **lived beyond their means**.",
   "topic": "Dinero y consumo"
  },
  {
-  "id": "currency",
-  "en": "currency",
-  "es": "moneda, divisa",
-  "example": "What's the **currency** in Norway?",
+  "id": "tighten-your-belt",
+  "en": "tighten your belt",
+  "es": "apretarse el cinturón",
+  "example": "With prices rising, we've had to **tighten our belts**.",
   "topic": "Dinero y consumo"
  },
  {
-  "id": "tax",
-  "en": "tax",
-  "es": "impuesto",
-  "example": "There's a new **tax** on sugary drinks.",
+  "id": "squander",
+  "en": "squander",
+  "es": "derrochar",
+  "example": "She **squandered** her inheritance in a year.",
   "topic": "Dinero y consumo"
  },
  {
-  "id": "headline",
-  "en": "headline",
-  "es": "titular",
-  "example": "The story made the **headlines**.",
-  "topic": "Medios de comunicación"
+  "id": "affluent",
+  "en": "affluent",
+  "es": "adinerado, próspero",
+  "example": "They live in an **affluent** suburb.",
+  "topic": "Dinero y consumo"
+ },
+ {
+  "id": "overheads",
+  "en": "overheads",
+  "es": "gastos fijos (de un negocio)",
+  "example": "Working from home keeps our **overheads** low.",
+  "topic": "Dinero y consumo"
+ },
+ {
+  "id": "daylight-robbery",
+  "en": "daylight robbery",
+  "es": "un robo a mano armada (precio)",
+  "example": "Eight pounds for a sandwich is **daylight robbery**!",
+  "topic": "Dinero y consumo",
+  "register": "informal"
+ },
+ {
+  "id": "exorbitant",
+  "en": "exorbitant",
+  "es": "desorbitado",
+  "example": "The hotel charges **exorbitant** prices for breakfast.",
+  "topic": "Dinero y consumo"
+ },
+ {
+  "id": "nest-egg",
+  "en": "nest egg",
+  "es": "ahorros, colchón económico",
+  "example": "They've built up a small **nest egg** for their old age.",
+  "topic": "Dinero y consumo"
  },
  {
   "id": "biased",
   "en": "biased",
   "es": "parcial, sesgado",
   "example": "The report was clearly **biased**.",
-  "topic": "Medios de comunicación"
- },
- {
-  "id": "objective",
-  "en": "objective",
-  "es": "objetivo, imparcial",
-  "example": "A judge must remain **objective**.",
   "topic": "Medios de comunicación"
  },
  {
@@ -1477,7 +1520,7 @@
   "id": "freedom-of-speech",
   "en": "freedom of speech",
   "es": "libertad de expresión",
-  "example": "Protest is a form of **freedom of speech**.",
+  "example": "Journalists were jailed and **freedom of speech** disappeared.",
   "topic": "Medios de comunicación"
  },
  {
@@ -1516,24 +1559,10 @@
   "topic": "Medios de comunicación"
  },
  {
-  "id": "influence",
-  "en": "influence",
-  "es": "influir en; influencia",
-  "example": "Adverts **influence** us more than we admit.",
-  "topic": "Medios de comunicación"
- },
- {
   "id": "invasion-of-privacy",
   "en": "invasion of privacy",
   "es": "invasión de la intimidad",
   "example": "Reading my emails is an **invasion of privacy**.",
-  "topic": "Medios de comunicación"
- },
- {
-  "id": "celebrity",
-  "en": "celebrity",
-  "es": "famoso",
-  "example": "The café is popular with minor **celebrities**.",
   "topic": "Medios de comunicación"
  },
  {
@@ -1558,24 +1587,52 @@
   "topic": "Medios de comunicación"
  },
  {
-  "id": "viewer",
-  "en": "viewer",
-  "es": "telespectador",
-  "example": "Millions of **viewers** watched the final.",
-  "topic": "Medios de comunicación"
- },
- {
-  "id": "journalist",
-  "en": "journalist",
-  "es": "periodista",
-  "example": "The **journalist** refused to name her source.",
-  "topic": "Medios de comunicación"
- },
- {
   "id": "breaking-news",
   "en": "breaking news",
   "es": "noticia de última hora",
   "example": "We interrupt this programme for some **breaking news**.",
+  "topic": "Medios de comunicación"
+ },
+ {
+  "id": "hit-the-headlines",
+  "en": "hit the headlines",
+  "es": "saltar a los titulares",
+  "example": "The case **hit the headlines** last spring.",
+  "topic": "Medios de comunicación"
+ },
+ {
+  "id": "impartial",
+  "en": "impartial",
+  "es": "imparcial",
+  "example": "Judges are expected to be **impartial**.",
+  "topic": "Medios de comunicación"
+ },
+ {
+  "id": "blow-out-of-proportion",
+  "en": "blow out of proportion",
+  "es": "sacar de quicio, exagerar",
+  "example": "The papers **blew** the whole thing **out of proportion**.",
+  "topic": "Medios de comunicación"
+ },
+ {
+  "id": "public-outcry",
+  "en": "public outcry",
+  "es": "indignación popular",
+  "example": "The closure caused a **public outcry**.",
+  "topic": "Medios de comunicación"
+ },
+ {
+  "id": "hype",
+  "en": "hype",
+  "es": "bombo publicitario",
+  "example": "The film doesn't live up to the **hype**.",
+  "topic": "Medios de comunicación"
+ },
+ {
+  "id": "make-something-up",
+  "en": "make something up",
+  "es": "inventarse algo",
+  "example": "He admitted that he'd **made** the quotes **up**.",
   "topic": "Medios de comunicación"
  },
  {
@@ -1635,13 +1692,6 @@
   "topic": "Relaciones personales"
  },
  {
-  "id": "bring-up",
-  "en": "bring up",
-  "es": "criar",
-  "example": "He was **brought up** by his aunt.",
-  "topic": "Relaciones personales"
- },
- {
   "id": "settle-down",
   "en": "settle down",
   "es": "sentar la cabeza",
@@ -1660,13 +1710,6 @@
   "en": "rely on",
   "es": "contar con, confiar en",
   "example": "You can always **rely on** Joan.",
-  "topic": "Relaciones personales"
- },
- {
-  "id": "trust",
-  "en": "trust",
-  "es": "confianza; confiar en",
-  "example": "It takes years to build **trust**.",
   "topic": "Relaciones personales"
  },
  {
@@ -1733,24 +1776,39 @@
   "topic": "Relaciones personales"
  },
  {
-  "id": "household-chores",
-  "en": "household chores",
-  "es": "tareas domésticas",
-  "example": "They share the **household chores**.",
-  "topic": "Relaciones personales"
- },
- {
-  "id": "get-to-know",
-  "en": "get to know",
-  "es": "llegar a conocer",
-  "example": "It takes time to **get to know** him.",
-  "topic": "Relaciones personales"
- },
- {
   "id": "stand-by",
   "en": "stand by",
   "es": "apoyar, no abandonar",
   "example": "She **stood by** him during the trial.",
+  "topic": "Relaciones personales"
+ },
+ {
+  "id": "hit-it-off",
+  "en": "hit it off",
+  "es": "congeniar desde el principio",
+  "example": "We **hit it off** the moment we met.",
+  "topic": "Relaciones personales",
+  "register": "informal"
+ },
+ {
+  "id": "estranged",
+  "en": "estranged",
+  "es": "distanciado, sin trato (con un familiar)",
+  "example": "He's **estranged** from his father.",
+  "topic": "Relaciones personales"
+ },
+ {
+  "id": "bear-a-grudge-against",
+  "en": "bear a grudge against",
+  "es": "guardar rencor a",
+  "example": "She doesn't **bear a grudge against** him.",
+  "topic": "Relaciones personales"
+ },
+ {
+  "id": "through-thick-and-thin",
+  "en": "through thick and thin",
+  "es": "en las duras y en las maduras",
+  "example": "They've stuck together **through thick and thin**.",
   "topic": "Relaciones personales"
  },
  {
@@ -1793,27 +1851,6 @@
   "en": "absent-minded",
   "es": "despistado",
   "example": "I'm so **absent-minded** that I went out in slippers.",
-  "topic": "Carácter y emociones"
- },
- {
-  "id": "reserved",
-  "en": "reserved",
-  "es": "reservado",
-  "example": "He's friendly but quite **reserved**.",
-  "topic": "Carácter y emociones"
- },
- {
-  "id": "arrogant",
-  "en": "arrogant",
-  "es": "arrogante",
-  "example": "He was so **arrogant** that nobody would work with him.",
-  "topic": "Carácter y emociones"
- },
- {
-  "id": "modest",
-  "en": "modest",
-  "es": "modesto",
-  "example": "She's too **modest** to mention the prize.",
   "topic": "Carácter y emociones"
  },
  {
@@ -1873,31 +1910,10 @@
   "topic": "Carácter y emociones"
  },
  {
-  "id": "furious",
-  "en": "furious",
-  "es": "furioso",
-  "example": "She was **furious** with me for being late.",
-  "topic": "Carácter y emociones"
- },
- {
   "id": "homesick",
   "en": "homesick",
   "es": "que echa de menos su casa",
   "example": "He was **homesick** for the first month.",
-  "topic": "Carácter y emociones"
- },
- {
-  "id": "jealous",
-  "en": "jealous",
-  "es": "celoso, envidioso",
-  "example": "The dog is **jealous** of the baby.",
-  "topic": "Carácter y emociones"
- },
- {
-  "id": "grateful",
-  "en": "grateful",
-  "es": "agradecido",
-  "example": "I'm **grateful** for all your help.",
   "topic": "Carácter y emociones"
  },
  {
@@ -1918,7 +1934,7 @@
  {
   "id": "be-in-two-minds-about",
   "en": "be in two minds about",
-  "es": "no saber qué hacer con",
+  "es": "estar indeciso sobre, dudar si",
   "example": "I**'m in two minds about** selling the car.",
   "topic": "Carácter y emociones"
  },
@@ -1927,6 +1943,56 @@
   "en": "be over the moon",
   "es": "estar en el séptimo cielo",
   "example": "She **was over the moon** when she passed.",
+  "topic": "Carácter y emociones",
+  "register": "informal"
+ },
+ {
+  "id": "conscientious",
+  "en": "conscientious",
+  "es": "concienzudo, aplicado",
+  "example": "He's a **conscientious** student who never misses a class.",
+  "topic": "Carácter y emociones"
+ },
+ {
+  "id": "apprehensive",
+  "en": "apprehensive",
+  "es": "inquieto, con aprensión",
+  "example": "I felt **apprehensive** about my first day at work.",
+  "topic": "Carácter y emociones"
+ },
+ {
+  "id": "self-esteem",
+  "en": "self-esteem",
+  "es": "autoestima",
+  "example": "Constant criticism damaged her **self-esteem**.",
+  "topic": "Carácter y emociones"
+ },
+ {
+  "id": "short-tempered",
+  "en": "short-tempered",
+  "es": "irascible",
+  "example": "Lack of sleep makes me **short-tempered**.",
+  "topic": "Carácter y emociones"
+ },
+ {
+  "id": "gullible",
+  "en": "gullible",
+  "es": "crédulo",
+  "example": "He's so **gullible** that he believed every word.",
+  "topic": "Carácter y emociones"
+ },
+ {
+  "id": "smug",
+  "en": "smug",
+  "es": "petulante, pagado de sí mismo",
+  "example": "He gave a **smug** little smile when he won.",
+  "topic": "Carácter y emociones"
+ },
+ {
+  "id": "level-headed",
+  "en": "level-headed",
+  "es": "sensato, equilibrado",
+  "example": "We need someone **level-headed** in a crisis.",
   "topic": "Carácter y emociones"
  },
  {
@@ -1934,34 +2000,6 @@
   "en": "masterpiece",
   "es": "obra maestra",
   "example": "It's considered a **masterpiece** of Gothic art.",
-  "topic": "Arte y cultura"
- },
- {
-  "id": "exhibition",
-  "en": "exhibition",
-  "es": "exposición",
-  "example": "The **exhibition** runs until May.",
-  "topic": "Arte y cultura"
- },
- {
-  "id": "sculpture",
-  "en": "sculpture",
-  "es": "escultura",
-  "example": "There's a bronze **sculpture** in the garden.",
-  "topic": "Arte y cultura"
- },
- {
-  "id": "performance",
-  "en": "performance",
-  "es": "actuación, representación",
-  "example": "The evening **performance** is sold out.",
-  "topic": "Arte y cultura"
- },
- {
-  "id": "audience",
-  "en": "audience",
-  "es": "público",
-  "example": "The **audience** refused to leave.",
   "topic": "Arte y cultura"
  },
  {
@@ -2000,13 +2038,6 @@
   "topic": "Arte y cultura"
  },
  {
-  "id": "based-on",
-  "en": "based on",
-  "es": "basado en",
-  "example": "The play is **based on** a true story.",
-  "topic": "Arte y cultura"
- },
- {
   "id": "soundtrack",
   "en": "soundtrack",
   "es": "banda sonora",
@@ -2023,7 +2054,7 @@
  {
   "id": "craftsmanship",
   "en": "craftsmanship",
-  "es": "artesanía, buen hacer",
+  "es": "destreza artesanal, buen hacer",
   "example": "The **craftsmanship** of these chairs is superb.",
   "topic": "Arte y cultura"
  },
@@ -2053,13 +2084,6 @@
   "en": "page-turner",
   "es": "libro que no se puede soltar",
   "example": "It's a real **page-turner**.",
-  "topic": "Arte y cultura"
- },
- {
-  "id": "predictable",
-  "en": "predictable",
-  "es": "previsible",
-  "example": "The ending was disappointingly **predictable**.",
   "topic": "Arte y cultura"
  },
  {
@@ -2098,18 +2122,53 @@
   "topic": "Arte y cultura"
  },
  {
-  "id": "talented",
-  "en": "talented",
-  "es": "con talento",
-  "example": "She's a very **talented** violinist.",
+  "id": "compelling",
+  "en": "compelling",
+  "es": "cautivador; convincente",
+  "example": "It's a **compelling** story, and I read it in one sitting.",
   "topic": "Arte y cultura"
  },
  {
-  "id": "experiment",
-  "en": "experiment",
-  "es": "experimento",
-  "example": "The **experiment** had to be repeated.",
-  "topic": "Ciencia e investigación"
+  "id": "far-fetched",
+  "en": "far-fetched",
+  "es": "inverosímil",
+  "example": "The plot is entertaining but **far-fetched**.",
+  "topic": "Arte y cultura"
+ },
+ {
+  "id": "avant-garde",
+  "en": "avant-garde",
+  "es": "vanguardista",
+  "example": "She was part of an **avant-garde** theatre group.",
+  "topic": "Arte y cultura"
+ },
+ {
+  "id": "rave-review",
+  "en": "rave review",
+  "es": "crítica entusiasta",
+  "example": "The musical got **rave reviews**.",
+  "topic": "Arte y cultura"
+ },
+ {
+  "id": "live-up-to",
+  "en": "live up to",
+  "es": "estar a la altura de",
+  "example": "The sequel doesn't **live up to** the original.",
+  "topic": "Arte y cultura"
+ },
+ {
+  "id": "evocative",
+  "en": "evocative",
+  "es": "evocador",
+  "example": "The photographs are wonderfully **evocative**.",
+  "topic": "Arte y cultura"
+ },
+ {
+  "id": "an-acquired-taste",
+  "en": "an acquired taste",
+  "es": "algo que se aprende a apreciar",
+  "example": "His music is **an acquired taste**.",
+  "topic": "Arte y cultura"
  },
  {
   "id": "findings",
@@ -2163,17 +2222,10 @@
   "topic": "Ciencia e investigación"
  },
  {
-  "id": "laboratory",
-  "en": "laboratory",
-  "es": "laboratorio",
-  "example": "The **laboratory** is closed on Sundays.",
-  "topic": "Ciencia e investigación"
- },
- {
   "id": "genetically-modified",
   "en": "genetically modified",
   "es": "modificado genéticamente",
-  "example": "The label says it contains no **genetically modified** corn.",
+  "example": "The label says it contains no **genetically modified** maize.",
   "topic": "Ciencia e investigación"
  },
  {
@@ -2188,13 +2240,6 @@
   "en": "conclusive",
   "es": "concluyente",
   "example": "The results are not **conclusive**.",
-  "topic": "Ciencia e investigación"
- },
- {
-  "id": "theory",
-  "en": "theory",
-  "es": "teoría",
-  "example": "His **theory** was laughed at for years.",
   "topic": "Ciencia e investigación"
  },
  {
@@ -2216,27 +2261,6 @@
   "en": "trial and error",
   "es": "ensayo y error",
   "example": "I learned to bake by **trial and error**.",
-  "topic": "Ciencia e investigación"
- },
- {
-  "id": "measure",
-  "en": "measure",
-  "es": "medir",
-  "example": "The device **measures** tiny movements.",
-  "topic": "Ciencia e investigación"
- },
- {
-  "id": "outer-space",
-  "en": "outer space",
-  "es": "espacio exterior",
-  "example": "The probe has reached **outer space**.",
-  "topic": "Ciencia e investigación"
- },
- {
-  "id": "orbit",
-  "en": "orbit",
-  "es": "órbita; orbitar",
-  "example": "The satellite is in **orbit** around Mars.",
   "topic": "Ciencia e investigación"
  },
  {
@@ -2283,6 +2307,55 @@
   "topic": "Ciencia e investigación"
  },
  {
+  "id": "unprecedented",
+  "en": "unprecedented",
+  "es": "sin precedentes",
+  "example": "The vaccine was developed at **unprecedented** speed.",
+  "topic": "Ciencia e investigación"
+ },
+ {
+  "id": "yield",
+  "en": "yield",
+  "es": "producir, arrojar (resultados)",
+  "example": "The tests **yielded** some surprising results.",
+  "topic": "Ciencia e investigación"
+ },
+ {
+  "id": "account-for",
+  "en": "account for",
+  "es": "explicar, justificar",
+  "example": "How do you **account for** the difference?",
+  "topic": "Ciencia e investigación"
+ },
+ {
+  "id": "plausible",
+  "en": "plausible",
+  "es": "verosímil, admisible",
+  "example": "It's a **plausible** explanation, but we need proof.",
+  "topic": "Ciencia e investigación"
+ },
+ {
+  "id": "painstaking",
+  "en": "painstaking",
+  "es": "minucioso, laborioso",
+  "example": "The discovery followed years of **painstaking** work.",
+  "topic": "Ciencia e investigación"
+ },
+ {
+  "id": "refute",
+  "en": "refute",
+  "es": "refutar",
+  "example": "Later studies **refuted** his claims.",
+  "topic": "Ciencia e investigación"
+ },
+ {
+  "id": "empirical",
+  "en": "empirical",
+  "es": "empírico",
+  "example": "There is little **empirical** evidence for the idea.",
+  "topic": "Ciencia e investigación"
+ },
+ {
   "id": "break-the-law",
   "en": "break the law",
   "es": "infringir la ley",
@@ -2294,13 +2367,6 @@
   "en": "burglary",
   "es": "robo en una vivienda",
   "example": "There's been another **burglary** in our street.",
-  "topic": "Delito y justicia"
- },
- {
-  "id": "theft",
-  "en": "theft",
-  "es": "robo, hurto",
-  "example": "She reported the **theft** of her bag.",
   "topic": "Delito y justicia"
  },
  {
@@ -2325,13 +2391,6 @@
   "topic": "Delito y justicia"
  },
  {
-  "id": "arrest",
-  "en": "arrest",
-  "es": "detener; detención",
-  "example": "Two men were **arrested** at the airport.",
-  "topic": "Delito y justicia"
- },
- {
   "id": "be-accused-of",
   "en": "be accused of",
   "es": "ser acusado de",
@@ -2346,20 +2405,6 @@
   "topic": "Delito y justicia"
  },
  {
-  "id": "witness",
-  "en": "witness",
-  "es": "testigo; presenciar",
-  "example": "The only **witness** was a taxi driver.",
-  "topic": "Delito y justicia"
- },
- {
-  "id": "trial",
-  "en": "trial",
-  "es": "juicio",
-  "example": "The **trial** lasted six weeks.",
-  "topic": "Delito y justicia"
- },
- {
   "id": "jury",
   "en": "jury",
   "es": "jurado",
@@ -2371,20 +2416,6 @@
   "en": "sentence",
   "es": "condena; condenar",
   "example": "He was **sentenced** to two years.",
-  "topic": "Delito y justicia"
- },
- {
-  "id": "innocent",
-  "en": "innocent",
-  "es": "inocente",
-  "example": "The court found her **innocent**.",
-  "topic": "Delito y justicia"
- },
- {
-  "id": "fine",
-  "en": "fine",
-  "es": "multa; multar",
-  "example": "I got a **fine** for parking there.",
   "topic": "Delito y justicia"
  },
  {
@@ -2458,17 +2489,52 @@
   "topic": "Delito y justicia"
  },
  {
+  "id": "plead-guilty",
+  "en": "plead guilty",
+  "es": "declararse culpable",
+  "example": "She **pleaded guilty** to fraud.",
+  "topic": "Delito y justicia"
+ },
+ {
+  "id": "convict",
+  "en": "convict",
+  "es": "condenar, declarar culpable",
+  "example": "He was **convicted** of fraud in 2015.",
+  "topic": "Delito y justicia"
+ },
+ {
+  "id": "acquit",
+  "en": "acquit",
+  "es": "absolver",
+  "example": "The jury **acquitted** her after an hour.",
+  "topic": "Delito y justicia"
+ },
+ {
+  "id": "on-parole",
+  "en": "on parole",
+  "es": "en libertad condicional",
+  "example": "She's out **on parole**.",
+  "topic": "Delito y justicia"
+ },
+ {
+  "id": "miscarriage-of-justice",
+  "en": "miscarriage of justice",
+  "es": "error judicial",
+  "example": "He spent ten years in jail because of a **miscarriage of justice**.",
+  "topic": "Delito y justicia"
+ },
+ {
+  "id": "crack-down-on",
+  "en": "crack down on",
+  "es": "tomar medidas enérgicas contra",
+  "example": "Police are **cracking down on** illegal parking.",
+  "topic": "Delito y justicia"
+ },
+ {
   "id": "processed-food",
   "en": "processed food",
   "es": "comida procesada",
   "example": "I'm trying to cut out **processed food**.",
-  "topic": "Comida"
- },
- {
-  "id": "home-made",
-  "en": "home-made",
-  "es": "casero",
-  "example": "The jam is **home-made**.",
   "topic": "Comida"
  },
  {
@@ -2479,18 +2545,12 @@
   "topic": "Comida"
  },
  {
-  "id": "ingredient",
-  "en": "ingredient",
-  "es": "ingrediente",
-  "example": "The secret **ingredient** is a pinch of salt.",
-  "topic": "Comida"
- },
- {
   "id": "starving",
   "en": "starving",
   "es": "muerto de hambre",
   "example": "What's for lunch? I'm **starving**.",
-  "topic": "Comida"
+  "topic": "Comida",
+  "register": "informal"
  },
  {
   "id": "mouth-watering",
@@ -2511,13 +2571,6 @@
   "en": "takeaway",
   "es": "comida para llevar",
   "example": "Shall we get a **takeaway** tonight?",
-  "topic": "Comida"
- },
- {
-  "id": "portion",
-  "en": "portion",
-  "es": "ración",
-  "example": "The **portions** are enormous.",
   "topic": "Comida"
  },
  {
@@ -2542,31 +2595,10 @@
   "topic": "Comida"
  },
  {
-  "id": "raw",
-  "en": "raw",
-  "es": "crudo",
-  "example": "I don't like **raw** fish.",
-  "topic": "Comida"
- },
- {
   "id": "bland",
   "en": "bland",
   "es": "soso",
   "example": "The curry was surprisingly **bland**.",
-  "topic": "Comida"
- },
- {
-  "id": "spicy",
-  "en": "spicy",
-  "es": "picante",
-  "example": "This sauce is too **spicy** for me.",
-  "topic": "Comida"
- },
- {
-  "id": "bitter",
-  "en": "bitter",
-  "es": "amargo",
-  "example": "Dark chocolate can taste **bitter**.",
   "topic": "Comida"
  },
  {
@@ -2616,14 +2648,16 @@
   "en": "picky eater",
   "es": "persona melindrosa para comer",
   "example": "My nephew is a **picky eater**.",
-  "topic": "Comida"
+  "topic": "Comida",
+  "note": "En inglés británico es más corriente *fussy eater*."
  },
  {
   "id": "wolf-down",
   "en": "wolf down",
   "es": "devorar, engullir",
   "example": "He **wolfed down** three sandwiches.",
-  "topic": "Comida"
+  "topic": "Comida",
+  "register": "informal"
  },
  {
   "id": "leftovers",
@@ -2633,59 +2667,52 @@
   "topic": "Comida"
  },
  {
+  "id": "stodgy",
+  "en": "stodgy",
+  "es": "pesado, indigesto",
+  "example": "School dinners used to be **stodgy**.",
+  "topic": "Comida"
+ },
+ {
+  "id": "savoury",
+  "en": "savoury",
+  "es": "salado (no dulce)",
+  "example": "I prefer **savoury** snacks to sweet ones.",
+  "topic": "Comida"
+ },
+ {
+  "id": "perishable",
+  "en": "perishable",
+  "es": "perecedero",
+  "example": "Keep **perishable** goods in the fridge.",
+  "topic": "Comida"
+ },
+ {
+  "id": "wholesome",
+  "en": "wholesome",
+  "es": "sano, saludable",
+  "example": "They serve simple, **wholesome** food.",
+  "topic": "Comida"
+ },
+ {
+  "id": "fussy-about",
+  "en": "fussy about",
+  "es": "maniático con",
+  "example": "He's very **fussy about** his coffee.",
+  "topic": "Comida"
+ },
+ {
+  "id": "quench-your-thirst",
+  "en": "quench your thirst",
+  "es": "calmar la sed",
+  "example": "Nothing **quenches your thirst** like cold water.",
+  "topic": "Comida"
+ },
+ {
   "id": "take-up",
   "en": "take up",
   "es": "empezar a practicar",
   "example": "I've **taken up** rowing.",
-  "topic": "Deporte y ocio"
- },
- {
-  "id": "keep-fit",
-  "en": "keep fit",
-  "es": "mantenerse en forma",
-  "example": "She swims to **keep fit**.",
-  "topic": "Deporte y ocio"
- },
- {
-  "id": "competitive",
-  "en": "competitive",
-  "es": "competitivo",
-  "example": "He's too **competitive** to play for fun.",
-  "topic": "Deporte y ocio"
- },
- {
-  "id": "opponent",
-  "en": "opponent",
-  "es": "adversario",
-  "example": "Her **opponent** was twice her age.",
-  "topic": "Deporte y ocio"
- },
- {
-  "id": "referee",
-  "en": "referee",
-  "es": "árbitro",
-  "example": "The **referee** blew his whistle.",
-  "topic": "Deporte y ocio"
- },
- {
-  "id": "spectator",
-  "en": "spectator",
-  "es": "espectador",
-  "example": "**Spectators** lined the streets.",
-  "topic": "Deporte y ocio"
- },
- {
-  "id": "draw",
-  "en": "draw",
-  "es": "empate; empatar",
-  "example": "The match ended in a **draw**.",
-  "topic": "Deporte y ocio"
- },
- {
-  "id": "defeat",
-  "en": "defeat",
-  "es": "derrota; derrotar",
-  "example": "It was their first **defeat** in a year.",
   "topic": "Deporte y ocio"
  },
  {
@@ -2752,13 +2779,6 @@
   "topic": "Deporte y ocio"
  },
  {
-  "id": "warm-up",
-  "en": "warm up",
-  "es": "calentar",
-  "example": "Always **warm up** before you run.",
-  "topic": "Deporte y ocio"
- },
- {
   "id": "stamina",
   "en": "stamina",
   "es": "resistencia",
@@ -2798,21 +2818,73 @@
   "en": "hang out with",
   "es": "pasar el rato con",
   "example": "I **hang out with** my cousins at weekends.",
+  "topic": "Deporte y ocio",
+  "register": "informal"
+ },
+ {
+  "id": "gruelling",
+  "en": "gruelling",
+  "es": "agotador, durísimo",
+  "example": "Cyclists face a **gruelling** climb on day three.",
   "topic": "Deporte y ocio"
  },
  {
-  "id": "spare-time",
-  "en": "spare time",
-  "es": "tiempo libre",
-  "example": "What do you do in your **spare time**?",
+  "id": "let-your-hair-down",
+  "en": "let your hair down",
+  "es": "soltarse el pelo, relajarse",
+  "example": "It's Friday: time to **let your hair down**.",
+  "topic": "Deporte y ocio",
+  "register": "informal"
+ },
+ {
+  "id": "push-yourself-to-the-limit",
+  "en": "push yourself to the limit",
+  "es": "llevarse al límite",
+  "example": "She **pushes herself to the limit** in every race.",
   "topic": "Deporte y ocio"
  },
  {
-  "id": "poverty",
-  "en": "poverty",
-  "es": "pobreza",
-  "example": "Thousands of families live in **poverty**.",
-  "topic": "Sociedad"
+  "id": "recharge-your-batteries",
+  "en": "recharge your batteries",
+  "es": "recargar las pilas",
+  "example": "We went to the coast to **recharge our batteries**.",
+  "topic": "Deporte y ocio"
+ },
+ {
+  "id": "couch-potato",
+  "en": "couch potato",
+  "es": "persona que no se levanta del sofá",
+  "example": "He's turned into a **couch potato** since he retired.",
+  "topic": "Deporte y ocio",
+  "register": "informal"
+ },
+ {
+  "id": "thrive-on",
+  "en": "thrive on",
+  "es": "crecerse con",
+  "example": "She **thrives on** competition.",
+  "topic": "Deporte y ocio"
+ },
+ {
+  "id": "be-in-with-a-chance-of",
+  "en": "be in with a chance of",
+  "es": "tener posibilidades de",
+  "example": "If we win tonight, we**'re in with a chance of** promotion.",
+  "topic": "Deporte y ocio"
+ },
+ {
+  "id": "neck-and-neck",
+  "en": "neck and neck",
+  "es": "igualados, codo con codo",
+  "example": "The two boats were **neck and neck** at the finish.",
+  "topic": "Deporte y ocio"
+ },
+ {
+  "id": "wind-down",
+  "en": "wind down",
+  "es": "relajarse poco a poco",
+  "example": "A bath helps me to **wind down**.",
+  "topic": "Deporte y ocio"
  },
  {
   "id": "inequality",
@@ -2843,13 +2915,6 @@
   "topic": "Sociedad"
  },
  {
-  "id": "minority",
-  "en": "minority",
-  "es": "minoría",
-  "example": "Only a small **minority** voted against it.",
-  "topic": "Sociedad"
- },
- {
   "id": "gender-equality",
   "en": "gender equality",
   "es": "igualdad de género",
@@ -2868,13 +2933,6 @@
   "en": "prejudice",
   "es": "prejuicio",
   "example": "Education helps to fight **prejudice**.",
-  "topic": "Sociedad"
- },
- {
-  "id": "immigrant",
-  "en": "immigrant",
-  "es": "inmigrante",
-  "example": "His grandparents were Italian **immigrants**.",
   "topic": "Sociedad"
  },
  {
@@ -2920,31 +2978,10 @@
   "topic": "Sociedad"
  },
  {
-  "id": "vote",
-  "en": "vote",
-  "es": "votar; voto",
-  "example": "Sixteen-year-olds can **vote** in Scotland.",
-  "topic": "Sociedad"
- },
- {
   "id": "protest-against",
   "en": "protest against",
   "es": "protestar contra",
   "example": "Farmers are **protesting against** the new rules.",
-  "topic": "Sociedad"
- },
- {
-  "id": "petition",
-  "en": "petition",
-  "es": "recogida de firmas",
-  "example": "Over 10,000 people signed the **petition**.",
-  "topic": "Sociedad"
- },
- {
-  "id": "human-rights",
-  "en": "human rights",
-  "es": "derechos humanos",
-  "example": "She's a **human rights** lawyer.",
   "topic": "Sociedad"
  },
  {
@@ -2980,6 +3017,62 @@
   "en": "vulnerable",
   "es": "vulnerable",
   "example": "Winter is hard for the most **vulnerable**.",
+  "topic": "Sociedad"
+ },
+ {
+  "id": "hardship",
+  "en": "hardship",
+  "es": "penurias, dificultades económicas",
+  "example": "Many families faced real **hardship** that winter.",
+  "topic": "Sociedad"
+ },
+ {
+  "id": "stigma",
+  "en": "stigma",
+  "es": "estigma",
+  "example": "There is still a **stigma** attached to mental illness.",
+  "topic": "Sociedad"
+ },
+ {
+  "id": "live-below-the-poverty-line",
+  "en": "live below the poverty line",
+  "es": "vivir por debajo del umbral de la pobreza",
+  "example": "One family in six **lives below the poverty line**.",
+  "topic": "Sociedad"
+ },
+ {
+  "id": "marginalised",
+  "en": "marginalised",
+  "es": "marginado",
+  "example": "The project works with **marginalised** communities.",
+  "topic": "Sociedad"
+ },
+ {
+  "id": "social-mobility",
+  "en": "social mobility",
+  "es": "movilidad social",
+  "example": "Education is the key to **social mobility**.",
+  "topic": "Sociedad"
+ },
+ {
+  "id": "integrate-into",
+  "en": "integrate into",
+  "es": "integrarse en",
+  "example": "It took them years to **integrate into** village life.",
+  "topic": "Sociedad"
+ },
+ {
+  "id": "turn-your-back-on",
+  "en": "turn your back on",
+  "es": "dar la espalda a",
+  "example": "We can't **turn our backs on** people in need.",
+  "topic": "Sociedad"
+ },
+ {
+  "id": "grassroots",
+  "en": "grassroots",
+  "es": "de base, popular",
+  "example": "It began as a **grassroots** movement.",
   "topic": "Sociedad"
  }
 ]

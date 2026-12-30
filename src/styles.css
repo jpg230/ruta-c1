@@ -259,6 +259,7 @@ caption { text-align: left; padding: .6rem .75rem; font-weight: 650; }
 .line.phrasal .cells { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); padding-block: .55rem; align-items: baseline; }
 .line.phrasal .cells strong { color: var(--brand); }
 .line .cells .wide { grid-column: 1 / -1; hyphens: manual; -webkit-hyphens: manual; }
+.line.phrasal .cells .wide + strong, .line.phrasal .cells .wide + strong + span { margin-top: .4rem; }
 .line .forms { display: flex; flex-wrap: wrap; gap: .1rem .9rem; }
 .line .more { grid-column: 1 / -1; padding: .5rem .8rem .6rem; background: var(--sunken); }
 .line .acts2 { display: flex; grid-column: 2; grid-row: 1; }

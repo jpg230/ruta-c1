@@ -40,14 +40,27 @@ Los revisores son modelos de lenguaje: detectan claves erróneas y ambigüedades
 
 `npm run content` verifica en cada compilación número de preguntas, extensión, límite de palabras de la parte 4, reparto de letras, identificadores únicos, textos repetidos, que las citas existan y que la propia clave obtenga la puntuación máxima.
 
-## Audios
+## Gramática y listas
 
-Los 12 audios se transcribieron con Whisper `small.en` y se compararon con el guion.
+Los 15 temas de la segunda entrega los escribieron unos agentes y los revisaron otros: primero resolvieron los 298 ejercicios sin ver la clave y después leyeron la teoría y las explicaciones.
 
 | | Resultado |
 |---|---|
-| Diferencias con el guion | entre 0 % y 2,9 %; casi todas son cifras o grafías («forty» y «40») |
-| Cortes o silencios anómalos | ninguno |
-| Ritmo | entre 176 y 198 palabras por minuto |
+| Aciertos a ciegas | 296 de 298; los dos fallos fueron del revisor o de formato, no de la clave |
+| Preguntas de opción con dos respuestas defendibles | ninguna |
+| Correcciones | unas 40: respuestas válidas que no se admitían, reglas demasiado tajantes y algún ejemplo o traducción |
 
-Ocho se regeneraron porque la primera versión superaba en varios casos las 200 palabras por minuto. La naturalidad de las voces no se ha juzgado de oído.
+Las listas se leyeron completas, entrada a entrada. Se corrigieron traducciones, ejemplos, registros y formas dudosas, se cambiaron unos 100 ejemplos en los que cabía otra palabra, y se sustituyeron unas 90 palabras de vocabulario por debajo del nivel C1. Las entradas y frases que añadieron los revisores se releyeron una vez más, pero no tuvieron una segunda revisión completa.
+
+## Audios
+
+Los 12 audios actuales se generaron con Qwen3-TTS y voces del corpus VCTK. Se transcribieron con Whisper `small.en` y se compararon con el guion.
+
+| | Resultado |
+|---|---|
+| Diferencias con el guion | entre 0 % y 1,1 %; ninguna afecta a una respuesta |
+| Cortes o silencios anómalos | ninguno |
+| Ritmo | entre 149 y 187 palabras por minuto |
+| Acento de las voces británicas | clasificado como inglés en todas |
+
+Tres audios se regeneraron con otra voz porque algunos turnos superaban las 210 palabras por minuto. Las voces se eligieron con medidas automáticas de naturalidad y entonación, no de oído.

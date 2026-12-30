@@ -6,12 +6,12 @@
    {
     "en": "actually",
     "es": "en realidad, de hecho",
-    "example": "I thought it was closed, but it's **actually** open till nine."
+    "example": "He looks about thirty, but he's **actually** forty-five."
    },
    {
     "en": "currently",
     "es": "actualmente",
-    "example": "She's **currently** working in Leeds."
+    "example": "The museum is **currently** closed for repairs and will reopen in May."
    }
   ]
  },
@@ -27,7 +27,7 @@
    {
     "en": "possibly",
     "es": "eventualmente, quizá",
-    "example": "We could **possibly** need more chairs."
+    "example": "It's **possibly** the best curry I've ever eaten."
    }
   ]
  },
@@ -38,7 +38,7 @@
    {
     "en": "assist",
     "es": "ayudar",
-    "example": "Two nurses **assisted** the surgeon."
+    "example": "A local man is **assisting** the police with their enquiries."
    },
    {
     "en": "attend",
@@ -75,12 +75,12 @@
    {
     "en": "sympathetic",
     "es": "comprensivo",
-    "example": "My boss was very **sympathetic** when my father died."
+    "example": "Many voters are **sympathetic** to the strikers' demands."
    },
    {
     "en": "nice",
     "es": "simpático",
-    "example": "Your cousin is really **nice**."
+    "example": "What a **nice** man! He had us laughing all evening."
    }
   ]
  },
@@ -230,7 +230,7 @@
    {
     "en": "advertisement",
     "es": "anuncio",
-    "example": "I saw the **advertisement** in the local paper."
+    "example": "We put an **advertisement** in the local paper to sell the piano."
    },
    {
     "en": "warning",
@@ -310,12 +310,12 @@
    {
     "en": "disgust",
     "es": "repugnancia, asco",
-    "example": "She looked at the plate with **disgust**."
+    "example": "The smell of rotting fish filled me with **disgust**."
    },
    {
     "en": "annoyance",
     "es": "disgusto, fastidio",
-    "example": "To my **annoyance**, the train had left."
+    "example": "The noise from the lift is only a minor **annoyance**."
    }
   ]
  },
@@ -421,7 +421,7 @@
   "items": [
    {
     "en": "physician",
-    "es": "médico",
+    "es": "médico (formal, sobre todo en inglés americano)",
     "example": "Ask your **physician** before taking the tablets."
    },
    {
@@ -471,7 +471,7 @@
    {
     "en": "preoccupied",
     "es": "absorto, con la cabeza en otra cosa",
-    "example": "He was too **preoccupied** to notice me."
+    "example": "She was so **preoccupied** with the wedding plans that she forgot my birthday."
    },
    {
     "en": "worried",
@@ -508,7 +508,7 @@
    {
     "en": "still",
     "es": "quieto",
-    "example": "Keep **still** while I take the photo."
+    "example": "Hold **still** while I take this splinter out."
    }
   ]
  },
@@ -706,7 +706,7 @@
    {
     "en": "driver",
     "es": "conductor",
-    "example": "The bus **driver** waited for us."
+    "example": "The taxi **driver** didn't know the way."
    }
   ]
  },
@@ -803,7 +803,7 @@
    {
     "en": "excited",
     "es": "emocionado, ilusionado",
-    "example": "The kids are **excited** about the trip."
+    "example": "The kids are so **excited** about the trip that they can't sleep."
    }
   ],
   "note": "*Excited* no tiene por sí solo sentido sexual; ese es *aroused*."
@@ -863,7 +863,7 @@
    {
     "en": "notorious",
     "es": "tristemente célebre",
-    "example": "The street is **notorious** for pickpockets."
+    "example": "He's a **notorious** liar, so don't believe a word he says."
    },
    {
     "en": "well-known",
@@ -895,12 +895,12 @@
    {
     "en": "petrol",
     "es": "gasolina",
-    "example": "We ran out of **petrol** near Bath."
+    "example": "I stopped at the garage to fill the car up with **petrol**."
    },
    {
     "en": "oil",
     "es": "petróleo, aceite",
-    "example": "The price of **oil** has doubled."
+    "example": "They struck **oil** in the North Sea in 1969."
    }
   ]
  },
@@ -927,12 +927,12 @@
    {
     "en": "reunion",
     "es": "reencuentro",
-    "example": "We're having a school **reunion** in June."
+    "example": "It was lovely to see my old classmates again at the school **reunion**."
    },
    {
     "en": "meeting",
     "es": "reunión",
-    "example": "The **meeting** lasted three hours."
+    "example": "I can't talk now; I've got a **meeting** with my boss in five minutes."
    }
   ]
  },
@@ -948,7 +948,7 @@
    {
     "en": "slum",
     "es": "suburbio pobre",
-    "example": "He grew up in a **slum** without running water."
+    "example": "He grew up in an overcrowded **slum** without running water."
    }
   ]
  },
@@ -1012,7 +1012,7 @@
    {
     "en": "uninhabited",
     "es": "deshabitado",
-    "example": "The island next to it is **uninhabited**."
+    "example": "The island is **uninhabited**; nobody has lived there since 1930."
    }
   ],
   "note": "El prefijo *in-* de *inhabited* no es negativo."
@@ -1029,7 +1029,7 @@
    {
     "en": "worthless",
     "es": "sin valor",
-    "example": "The painting turned out to be **worthless**."
+    "example": "The painting was a fake and completely **worthless**."
    }
   ]
  },
@@ -1040,12 +1040,92 @@
    {
     "en": "approve",
     "es": "aprobar (dar el visto bueno)",
-    "example": "The council **approved** the plan."
+    "example": "The headteacher has to **approve** any change to the timetable."
    },
    {
     "en": "pass",
     "es": "aprobar (un examen)",
     "example": "I **passed** my driving test first time."
+   }
+  ]
+ },
+ {
+  "id": "agenda-diary",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "agenda",
+    "es": "orden del día",
+    "example": "The next item on the **agenda** is the budget."
+   },
+   {
+    "en": "diary",
+    "es": "agenda; diario",
+    "example": "I'll put the appointment in my **diary**."
+   }
+  ]
+ },
+ {
+  "id": "career-degree",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "career",
+    "es": "trayectoria profesional",
+    "example": "She had a long and successful **career** in the police."
+   },
+   {
+    "en": "degree",
+    "es": "carrera universitaria, título",
+    "example": "He has a **degree** in law from York."
+   }
+  ]
+ },
+ {
+  "id": "educated-polite",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "educated",
+    "es": "culto, con estudios",
+    "example": "Highly **educated** people tend to earn more."
+   },
+   {
+    "en": "polite",
+    "es": "educado, cortés",
+    "example": "It's not **polite** to speak with your mouth full."
+   }
+  ]
+ },
+ {
+  "id": "genial-brilliant",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "genial",
+    "es": "afable, cordial",
+    "example": "Our **genial** host greeted every guest with a hug."
+   },
+   {
+    "en": "brilliant",
+    "es": "genial",
+    "example": "What a **brilliant** idea!"
+   }
+  ]
+ },
+ {
+  "id": "inconvenience-drawback",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "inconvenience",
+    "es": "molestia, trastorno",
+    "example": "We're sorry for any **inconvenience** caused."
+   },
+   {
+    "en": "drawback",
+    "es": "inconveniente",
+    "example": "The flat's one **drawback** is that it has no lift."
    }
   ]
  },
@@ -1137,7 +1217,7 @@
    {
     "en": "fetch",
     "es": "ir a buscar y traer",
-    "example": "Could you **fetch** my glasses from upstairs?"
+    "example": "I have to go and **fetch** the children from school at four."
    }
   ]
  },
@@ -1206,7 +1286,7 @@
    {
     "en": "watch",
     "es": "mirar con atención algo que se mueve",
-    "example": "We **watched** the boats come in."
+    "example": "I spend too much time **watching** television."
    }
   ]
  },
@@ -1239,17 +1319,17 @@
    {
     "en": "journey",
     "es": "trayecto",
-    "example": "The **journey** takes four hours."
+    "example": "My daily **journey** to work takes forty minutes."
    },
    {
     "en": "trip",
     "es": "viaje de ida y vuelta",
-    "example": "We went on a **trip** to the lakes."
+    "example": "We went on a day **trip** to Brighton."
    },
    {
     "en": "voyage",
     "es": "viaje largo por mar o por el espacio",
-    "example": "The ship sank on its first **voyage**."
+    "example": "The Titanic sank on its maiden **voyage**."
    }
   ]
  },
@@ -1329,7 +1409,7 @@
    {
     "en": "continual",
     "es": "repetido, constante",
-    "example": "I'm sick of his **continual** complaints."
+    "example": "I can't work with these **continual** interruptions."
    },
    {
     "en": "continuous",
@@ -1677,17 +1757,17 @@
    {
     "en": "hurt",
     "es": "hacer daño; doler",
-    "example": "I fell and **hurt** my knee."
+    "example": "My feet **hurt** after all that walking."
    },
    {
     "en": "injure",
     "es": "lesionar (en un accidente)",
-    "example": "Two cyclists were **injured** in the crash."
+    "example": "The **injured** player was carried off the pitch."
    },
    {
     "en": "wound",
     "es": "herir (con un arma)",
-    "example": "Three soldiers were **wounded**."
+    "example": "He was shot and badly **wounded** in the battle."
    }
   ]
  },
@@ -1703,7 +1783,7 @@
    {
     "en": "lonely",
     "es": "solo, que se siente solo",
-    "example": "He felt **lonely** after the move."
+    "example": "He was a **lonely** old man who rarely had visitors."
    }
   ]
  },
@@ -1719,7 +1799,7 @@
    {
     "en": "embarrassed",
     "es": "cohibido, con vergüenza",
-    "example": "He was **embarrassed** by his tiny flat."
+    "example": "She was **embarrassed** by all the compliments."
    }
   ]
  },
@@ -1798,7 +1878,7 @@
    {
     "en": "reject",
     "es": "rechazar (una propuesta, un trabajo)",
-    "example": "They **rejected** our offer."
+    "example": "Parliament **rejected** the bill by forty votes."
    }
   ]
  },
@@ -1809,7 +1889,7 @@
    {
     "en": "expect",
     "es": "esperar (creer que pasará)",
-    "example": "I **expect** it'll rain."
+    "example": "We're **expecting** a delivery this morning."
    },
    {
     "en": "hope",
@@ -1830,7 +1910,7 @@
    {
     "en": "fit",
     "es": "quedar bien de talla",
-    "example": "These jeans don't **fit** me any more."
+    "example": "These jeans don't **fit** me any more; they're too tight."
    },
    {
     "en": "suit",
@@ -1888,7 +1968,7 @@
    {
     "en": "disease",
     "es": "enfermedad (concreta)",
-    "example": "Measles is an infectious **disease**."
+    "example": "Smoking is a major cause of heart **disease**."
    }
   ]
  },
@@ -1952,12 +2032,12 @@
    {
     "en": "opportunity",
     "es": "oportunidad",
-    "example": "It's a great **opportunity** to travel."
+    "example": "I'd like to take this **opportunity** to thank you all."
    },
    {
     "en": "possibility",
     "es": "posibilidad de que algo ocurra",
-    "example": "There's a **possibility** of snow."
+    "example": "The doctors haven't ruled out the **possibility** of surgery."
    },
    {
     "en": "chance",
@@ -2101,7 +2181,7 @@
    {
     "en": "specially",
     "es": "expresamente",
-    "example": "The cake was made **specially** for her."
+    "example": "These dogs are **specially** trained to find drugs."
    },
    {
     "en": "especially",
@@ -2155,7 +2235,7 @@
    {
     "en": "adopt",
     "es": "adoptar",
-    "example": "The school has **adopted** a new method."
+    "example": "The couple have **adopted** a baby girl."
    }
   ]
  },
@@ -2267,12 +2347,12 @@
    {
     "en": "distinct",
     "es": "distinto, claro",
-    "example": "There's a **distinct** smell of gas."
+    "example": "The word has two **distinct** meanings."
    },
    {
     "en": "distinctive",
     "es": "característico",
-    "example": "The bird has a **distinctive** call."
+    "example": "You'd know her anywhere by her **distinctive** laugh."
    }
   ]
  },
@@ -2283,7 +2363,7 @@
    {
     "en": "end",
     "es": "final",
-    "example": "The **end** of the film made me cry."
+    "example": "We're going away at the **end** of the month."
    },
    {
     "en": "ending",
@@ -2401,6 +2481,123 @@
     "en": "worthy",
     "es": "digno",
     "example": "He's a **worthy** winner."
+   }
+  ]
+ },
+ {
+  "id": "stranger-foreigner",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "stranger",
+    "es": "desconocido",
+    "example": "Children are taught not to talk to **strangers**."
+   },
+   {
+    "en": "foreigner",
+    "es": "extranjero",
+    "example": "As a **foreigner**, I needed a visa to work there."
+   }
+  ]
+ },
+ {
+  "id": "miss-lose-waste",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "miss",
+    "es": "perder (un tren, una ocasión)",
+    "example": "Hurry up or we'll **miss** the train."
+   },
+   {
+    "en": "lose",
+    "es": "perder (algo que se tiene)",
+    "example": "If you **lose** your passport, contact the embassy."
+   },
+   {
+    "en": "waste",
+    "es": "malgastar, perder (tiempo)",
+    "example": "Don't **waste** your money on that rubbish."
+   }
+  ]
+ },
+ {
+  "id": "fun-funny",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "fun",
+    "es": "diversión; divertido (que se pasa bien)",
+    "example": "The party was great **fun**."
+   },
+   {
+    "en": "funny",
+    "es": "gracioso; raro",
+    "example": "He told us a very **funny** joke."
+   }
+  ]
+ },
+ {
+  "id": "do-make",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "do",
+    "es": "hacer (una tarea, una actividad)",
+    "example": "Could you **do** me a favour?"
+   },
+   {
+    "en": "make",
+    "es": "hacer (crear, producir)",
+    "example": "Everyone **makes** mistakes."
+   }
+  ]
+ },
+ {
+  "id": "as-like",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "as",
+    "es": "como, en calidad de",
+    "example": "He works **as** a waiter at weekends."
+   },
+   {
+    "en": "like",
+    "es": "como, igual que",
+    "example": "She swims **like** a fish."
+   }
+  ]
+ },
+ {
+  "id": "than-then",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "than",
+    "es": "que (en comparaciones)",
+    "example": "She's taller **than** her brother."
+   },
+   {
+    "en": "then",
+    "es": "entonces, luego",
+    "example": "We had dinner and **then** went home."
+   }
+  ]
+ },
+ {
+  "id": "its-it-is",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "its",
+    "es": "su (de una cosa o un animal)",
+    "example": "The dog has hurt **its** paw."
+   },
+   {
+    "en": "it's",
+    "es": "es, está; ha (it is, it has)",
+    "example": "I think **it's** going to rain."
    }
   ]
  }

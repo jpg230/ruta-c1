@@ -1,6 +1,6 @@
 # Progreso
 
-**Estado: primera entrega publicada, con los cambios que pidió el usuario; pendiente de su visto bueno. La segunda no se ha empezado y no debe empezarse hasta que conteste.**
+**Estado: segunda entrega en marcha. El usuario dio el visto bueno el 30-12-2026. Hecho el bloque de gramática y listas; lo siguiente es Reading y Use of English.**
 
 Publicada en https://jpg230.github.io/ruta-c1/
 
@@ -39,4 +39,12 @@ Para continuar en otro ordenador: clonar `https://github.com/jpg230/ruta-c1`, co
 
 ## Segunda entrega
 
-Sin empezar. Orden: gramática completa (las listas ya lo están); Reading y Use of English; Listening; Writing, Speaking, prueba de nivel y simulacros; cuentas y sincronización con el emulador de Firebase; revisión final.
+| Bloque | Estado |
+|---|---|
+| Gramática: 19 temas, 363 ejercicios | hecho, los 15 nuevos resueltos a ciegas y corregidos |
+| Listas: verbos, phrasal verbs, collocations, familias, palabras confusas, conectores y vocabulario por temas | hecho, revisadas entrada a entrada |
+| Reading y Use of English | pendiente |
+| Listening | pendiente |
+| Writing, Speaking, prueba de nivel y simulacros | pendiente |
+| Cuentas y sincronización con el emulador de Firebase | pendiente |
+| Revisión final | pendiente |

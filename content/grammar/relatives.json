@@ -295,7 +295,7 @@
           "items": [
             {
               "en": "He forgot my birthday, **which** hurt me.",
-              "es": "Lo que me dolió fue que lo olvidara."
+              "es": "Se olvidó de mi cumpleaños, lo que me dolió."
             },
             {
               "en": "The road was closed, **which is why** we were late.",
@@ -425,7 +425,7 @@
             ],
             [
               "wherever, whenever, however",
-              "dondequiera, cuando, por muy… que",
+              "dondequiera que, siempre que, por mucho que",
               "**However** hard I try, I can't do it."
             ],
             [
@@ -754,6 +754,7 @@
       "answers": [
         "which is why I came",
         "which explains why I came",
+        "which was why I came",
         "and that is why I came",
         "and this is why I came",
         "so that is why I came"

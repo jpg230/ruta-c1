@@ -18,6 +18,9 @@
 - **Verbos irregulares:** todos seguidos de la A a la Z; la agrupación por tipos es opcional.
 - **Phrasal verbs:** inglés, español y ejemplo siempre a la vista. La nota que distingue uno de otro solo aparece donde hace falta.
 - **Definición, pronunciación y matices** se abren al tocar la fila. En el móvil, también los botones de escuchar y añadir al repaso, para que la lista quede limpia.
+- **Vocabulario de C1:** se retiraron las palabras de nivel B1-B2 que ya se dan por sabidas (*password*, *journalist*).
+- **Repaso de las listas nuevas:** se completa la frase de ejemplo, como en Use of English; en las familias, a partir de la palabra base.
+- **Temas y listas** se separan con un selector, porque con 19 temas las listas quedaban muy abajo en el móvil.
 - **La pronunciación de las listas** usa la voz del dispositivo; se prefieren las neuronales y, entre ellas, la británica.
 
 ## Aplicación

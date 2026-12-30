@@ -32,7 +32,7 @@
  {
   "id": "what-is-more",
   "en": "what is more",
-  "es": "lo que es más",
+  "es": "es más, además",
   "example": "She speaks five languages. **What is more**, she taught herself.",
   "topic": "Añadir ideas"
  },
@@ -77,9 +77,23 @@
   "id": "likewise",
   "en": "likewise",
   "es": "asimismo",
-  "example": "The staff were delighted. **Likewise**, the customers approved.",
+  "example": "Staff must wear a badge. **Likewise**, visitors must carry a pass.",
   "topic": "Añadir ideas",
   "register": "formal"
+ },
+ {
+  "id": "similarly",
+  "en": "similarly",
+  "es": "del mismo modo",
+  "example": "Smoking is banned indoors. **Similarly**, vaping is not allowed.",
+  "topic": "Añadir ideas"
+ },
+ {
+  "id": "apart-from",
+  "en": "apart from",
+  "es": "aparte de, además de; salvo",
+  "example": "**Apart from** the cost, there is the question of time.",
+  "topic": "Añadir ideas"
  },
  {
   "id": "however",
@@ -168,7 +182,7 @@
   "id": "conversely",
   "en": "conversely",
   "es": "a la inversa",
-  "example": "Tall plants need shade. **Conversely**, small ones need sun.",
+  "example": "Prices rise when demand is high. **Conversely**, they fall when it is low.",
   "topic": "Contrastar",
   "register": "formal"
  },
@@ -232,10 +246,38 @@
   "topic": "Contrastar"
  },
  {
+  "id": "by-contrast",
+  "en": "by contrast",
+  "es": "en cambio",
+  "example": "The north is wet. The south, **by contrast**, is very dry.",
+  "topic": "Contrastar"
+ },
+ {
+  "id": "rather-than",
+  "en": "rather than",
+  "es": "en vez de, más que",
+  "example": "I decided to write **rather than** phone.",
+  "topic": "Contrastar"
+ },
+ {
+  "id": "as-opposed-to",
+  "en": "as opposed to",
+  "es": "en contraposición a, y no",
+  "example": "We need practical help, **as opposed to** vague promises.",
+  "topic": "Contrastar"
+ },
+ {
+  "id": "contrary-to",
+  "en": "contrary to",
+  "es": "en contra de, al contrario de",
+  "example": "**Contrary to** popular belief, bulls cannot see red.",
+  "topic": "Contrastar"
+ },
+ {
   "id": "because-of",
   "en": "because of",
   "es": "a causa de",
-  "example": "The game was called off **because of** the rain.",
+  "example": "The match was called off **because of** the rain.",
   "topic": "Expresar causa"
  },
  {
@@ -300,6 +342,14 @@
   "en": "in view of",
   "es": "en vista de",
   "example": "**In view of** the weather, the picnic is cancelled.",
+  "topic": "Expresar causa",
+  "register": "formal"
+ },
+ {
+  "id": "in-that",
+  "en": "in that",
+  "es": "en el sentido de que",
+  "example": "We were lucky **in that** nobody was hurt.",
   "topic": "Expresar causa",
   "register": "formal"
  },
@@ -379,6 +429,13 @@
   "example": "Tickets sell fast. **For this reason**, early booking is advised.",
   "topic": "Expresar resultado",
   "register": "formal"
+ },
+ {
+  "id": "so-much-so-that",
+  "en": "so much so that",
+  "es": "tanto es así que",
+  "example": "He loved the book, **so much so that** he read it twice.",
+  "topic": "Expresar resultado"
  },
  {
   "id": "in-order-to",
@@ -475,6 +532,28 @@
   "topic": "Poner condiciones"
  },
  {
+  "id": "on-condition-that",
+  "en": "on condition that",
+  "es": "con la condición de que",
+  "example": "She agreed to speak **on condition that** her name was not used.",
+  "topic": "Poner condiciones",
+  "register": "formal"
+ },
+ {
+  "id": "even-if",
+  "en": "even if",
+  "es": "aunque, incluso si",
+  "example": "I wouldn't take the job **even if** they doubled the salary.",
+  "topic": "Poner condiciones"
+ },
+ {
+  "id": "no-matter-how",
+  "en": "no matter how",
+  "es": "por muy… que, por mucho que",
+  "example": "**No matter how** hard I try, I can't remember his name.",
+  "topic": "Poner condiciones"
+ },
+ {
   "id": "to-begin-with",
   "en": "to begin with",
   "es": "para empezar",
@@ -549,6 +628,14 @@
   "topic": "Ordenar el texto"
  },
  {
+  "id": "subsequently",
+  "en": "subsequently",
+  "es": "posteriormente",
+  "example": "He was arrested and **subsequently** released.",
+  "topic": "Ordenar el texto",
+  "register": "formal"
+ },
+ {
   "id": "for-instance",
   "en": "for instance",
   "es": "por ejemplo",
@@ -580,7 +667,7 @@
   "id": "namely",
   "en": "namely",
   "es": "a saber, en concreto",
-  "example": "Only one person knew: **namely**, his brother.",
+  "example": "Only one person knew, **namely** his brother.",
   "topic": "Dar ejemplos y precisar"
  },
  {
@@ -594,7 +681,7 @@
   "id": "that-is-to-say",
   "en": "that is to say",
   "es": "es decir",
-  "example": "He's self-employed, **that is to say**, he has no boss.",
+  "example": "He's self-employed; **that is to say**, he has no boss.",
   "topic": "Dar ejemplos y precisar"
  },
  {
@@ -649,7 +736,7 @@
  {
   "id": "i-would-argue-that",
   "en": "I would argue that",
-  "es": "yo diría, sostengo que",
+  "es": "yo diría que, sostengo que",
   "example": "**I would argue that** libraries matter more than ever.",
   "topic": "Dar tu opinión",
   "register": "formal"
@@ -809,7 +896,8 @@
   "en": "be that as it may",
   "es": "sea como sea",
   "example": "**Be that as it may**, rules are rules.",
-  "topic": "Reconocer otro punto de vista"
+  "topic": "Reconocer otro punto de vista",
+  "register": "formal"
  },
  {
   "id": "above-all",
