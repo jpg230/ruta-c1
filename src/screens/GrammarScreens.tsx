@@ -124,7 +124,7 @@ function Row({ kind, say, card, cells, more }: { kind: string; say: string; card
   </li>
 }
 /** Puntos de corte invisibles para que las palabras largas se partan bien en columnas estrechas. */
-const soft = (s: string) => s.replace(/\b(mis|under|over|with|broad)(?=[a-z]{5})/g, '$1\u00ad').replace(/\(se\)/g, '\u200b(se)')
+const soft = (s: string) => s.replace(/\b(mis|under|over|with|broad)(?=[a-z]{5})/g, '$1\u00ad').replace(/(under)(?=st(?:an|oo)d)/g, '$1\u00ad').replace(/\(se\)/g, '\u200b(se)')
 function VerbRow({ v }: { v: Verb }) {
   return <Row kind="verb" say={`${v.base}, ${v.past.join(' or ')}, ${v.participle.join(' or ')}`} card={`iv:${v.id}`}
     cells={<><strong lang="en">{soft(v.base)}</strong><span lang="en">{soft(v.past.join(' / '))}</span><span lang="en">{soft(v.participle.join(' / '))}</span><span className="soft">{soft(v.es)}</span></>}

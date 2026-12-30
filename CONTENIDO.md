@@ -36,9 +36,9 @@ Campos comunes: `id`, `part`, `level` (`examen` o `exigente`), `title`, `topic` 
 
 ## Audios
 
-En `script`, cada turno tiene `s` (quién habla), `t` (texto), `gap` (pausa previa, en segundos) y `say` si la voz debe leerlo de otra forma. `speakers` asigna nombre, voz de Kokoro y `speed`.
+En `script`, cada turno tiene `s` (quién habla), `t` (texto), `gap` (pausa previa, en segundos) y `say` si la voz debe leerlo de otra forma. `speakers` asigna nombre, voz (una de las muestras de `tools/audio/voces`) y, si hace falta, `speed`.
 
-Los audios se generan con el flujo «Audios» de GitHub Actions, que solo rehace los que han cambiado y los comprueba con Whisper:
+Los audios se generan con el flujo «Audios» de GitHub Actions, que solo rehace los que han cambiado, cada uno en una máquina, y los comprueba con Whisper. Tarda entre 15 minutos y una hora larga:
 
 1. `gh workflow run Audios`
 2. `gh run download -n audios -D .cache/audios`

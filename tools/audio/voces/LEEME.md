@@ -4,6 +4,6 @@ Recortadas, unidas y remuestreadas a 24 kHz. Sus hablantes grabaron el corpus pa
 
 | Británicas | Americanas |
 |---|---|
-| Mujeres: p225, p228 (anuncia los hablantes), p231, p236, p240, p257, p276. Hombres: p226, p227, p243, p254, p274 | p294 (mujer), p345 (hombre) |
+| Mujeres: p228 (anuncia los hablantes), p231, p236, p240, p257, p276. Hombres: p226, p227, p243, p254, p274 | p294 (mujer), p345 (hombre) |
 
-La voz p227 se usa para personajes mayores. Otras del corpus perdían el acento británico al imitarlas.
+La voz p227 se usa para personajes mayores. Otras del corpus perdían el acento británico al imitarlas, y la p225 hablaba demasiado deprisa.

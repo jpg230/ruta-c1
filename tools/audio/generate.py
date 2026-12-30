@@ -81,7 +81,7 @@ class Voice:
             heard = ' '.join(s.text for s in self.ear.transcribe(librosa.resample(x, orig_sr=RATE, target_sr=16000), language='en', beam_size=5, condition_on_previous_text=False)[0])
             wer, diffs = compare(words(target), words(heard))
             wpm = n / (len(x) / RATE) * 60
-            odd = n > 7 and not 125 <= wpm <= 245 or n <= 7 and len(x) / RATE > 1.6 + n * 0.75 or longest_silence(x) > 1.2
+            odd = n > 7 and not 125 <= wpm <= (245 if n <= 20 else 210) or n <= 7 and len(x) / RATE > 1.6 + n * 0.75 or longest_silence(x) > 1.2
             score = wer + (0.2 if odd else 0)
             if best is None or score < best[0]: best = (score, x, diffs, take)
             if wer <= max(0.02, 1.01 / max(n, 1) if n > 25 else 0) and not odd: break

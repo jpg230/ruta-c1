@@ -54,7 +54,7 @@
     },
     {
       "audio": "lis1-001-3", "context": "You hear part of a radio interview with a woman who has opened a repair shop.",
-      "speakers": { "M": { "name": "Interviewer", "voice": "p227" }, "W": { "name": "Shop owner", "voice": "p225" } },
+      "speakers": { "M": { "name": "Interviewer", "voice": "p227" }, "W": { "name": "Shop owner", "voice": "p257" } },
       "script": [
         { "s": "M", "t": "So you gave up a job in insurance to mend toasters. Did people think you'd lost your mind?" },
         { "s": "W", "t": "Most of them were too polite to say so. My mother wasn't! But, you know, it wasn't this great leap that people imagine. I'd been doing it at weekends for years, I had a waiting list as long as your arm, and I worked out that I could cover the rent on that alone. If the numbers hadn't added up, I'd still be in insurance, and quite content, I think." },

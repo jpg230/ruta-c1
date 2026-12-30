@@ -8,9 +8,17 @@
 - **Modo examen de Listening:** 15 s de lectura por extracto en la parte 1, 45 s en la 2, 70 s en la 3 y 45 s en la 4.
 
 ## Audios
-- **Se generan en GitHub Actions y no en el ordenador.** Windows bloqueó por directiva de control de aplicaciones el Python del entorno. No se ha intentado esquivar el bloqueo. En un repositorio público el servicio es gratuito, y el modelo es el mismo: Kokoro-82M.
+- **Se generan en GitHub Actions y no en el ordenador.** Windows bloqueó por directiva de control de aplicaciones el Python del entorno. No se ha intentado esquivar el bloqueo. En un repositorio público el servicio es gratuito.
+- **Qwen3-TTS (1.7B, Apache 2.0) en lugar de Kokoro.** Al usuario las voces de Kokoro le sonaron robóticas. Con el mismo diálogo se compararon Kokoro, Chatterbox, Chatterbox Turbo y dos tamaños de Qwen3-TTS: Qwen tuvo la mejor naturalidad estimada (4,50 frente a 4,29 de Kokoro) y más variación de entonación (3,95 frente a 3,02 semitonos), con el texto igual de fiel.
+- **Voces de referencia del corpus VCTK (CC BY 4.0).** Las voces inventadas por Qwen a partir de una descripción salían con acento americano. De 24 hablantes de VCTK se eligieron 11 que conservan el acento británico al imitarlos y dos americanos.
 - La app descarga cada audio entero la primera vez y lo guarda. Así funciona después sin conexión.
 - Un Listening sin audio no se muestra.
+
+## Listas de estudio
+- **Verbos irregulares:** todos seguidos de la A a la Z; la agrupación por tipos es opcional.
+- **Phrasal verbs:** inglés, español y ejemplo siempre a la vista. La nota que distingue uno de otro solo aparece donde hace falta.
+- **Definición, pronunciación y matices** se abren al tocar la fila. En el móvil, también los botones de escuchar y añadir al repaso, para que la lista quede limpia.
+- **La pronunciación de las listas** usa la voz del dispositivo; se prefieren las neuronales y, entre ellas, la británica.
 
 ## Aplicación
 - **Rutas con `#`:** GitHub Pages no permite redirigir rutas interiores, y así recargar nunca falla.
