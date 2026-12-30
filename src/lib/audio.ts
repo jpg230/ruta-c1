@@ -43,7 +43,9 @@ export async function savedAudios(): Promise<Set<string>> {
 export function speak(text: string) {
   const u = new SpeechSynthesisUtterance(text)
   const voices = speechSynthesis.getVoices()
-  const voice = voices.find((v) => /en[-_]GB/i.test(v.lang)) ?? voices.find((v) => /^en/i.test(v.lang))
+  // Las voces neuronales del dispositivo suenan mucho mejor que las clásicas; entre iguales, la británica.
+  const rank = (v: SpeechSynthesisVoice) => (/natural|neural|premium|enhanced|siri/i.test(v.name) ? 4 : /google/i.test(v.name) ? 2 : 0) + (/en[-_]GB/i.test(v.lang) ? 3 : 0)
+  const voice = voices.filter((v) => /^en/i.test(v.lang)).sort((a, b) => rank(b) - rank(a))[0]
   if (voice) u.voice = voice
   u.lang = voice?.lang ?? 'en-GB'
   u.rate = 0.9

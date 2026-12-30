@@ -4,7 +4,7 @@
   "extracts": [
     {
       "audio": "lis1-002-1", "context": "You hear two friends discussing a play they have just seen.",
-      "speakers": { "W": { "name": "Woman", "voice": "bf_isabella", "speed": 0.96 }, "M": { "name": "Man", "voice": "bm_george", "speed": 0.96 } },
+      "speakers": { "W": { "name": "Woman", "voice": "p257" }, "M": { "name": "Man", "voice": "p226" } },
       "script": [
         { "s": "W", "t": "I'm still not sure what I think about setting it in a call centre." },
         { "s": "M", "t": "Really? I thought it was inspired. I mean, everyone's on the phone, nobody's listening to anybody. It did half the work before they'd opened their mouths." },
@@ -30,7 +30,7 @@
     },
     {
       "audio": "lis1-002-2", "context": "You hear a scientist talking to a colleague about a newspaper article on her research.",
-      "speakers": { "M": { "name": "Colleague", "voice": "bm_fable" }, "W": { "name": "Scientist", "voice": "bf_emma" } },
+      "speakers": { "M": { "name": "Colleague", "voice": "p274" }, "W": { "name": "Scientist", "voice": "p231" } },
       "script": [
         { "s": "M", "t": "I saw your name in the paper. 'Scientists prove that naps make you a genius.' Congratulations!" },
         { "s": "W", "t": "Oh, don't. I've had my head of department on the phone." },
@@ -56,7 +56,7 @@
     },
     {
       "audio": "lis1-002-3", "context": "You hear part of an interview with a man who has redesigned a town centre.",
-      "speakers": { "W": { "name": "Interviewer", "voice": "bf_lily" }, "M": { "name": "Town planner", "voice": "bm_lewis" } },
+      "speakers": { "W": { "name": "Interviewer", "voice": "p236" }, "M": { "name": "Town planner", "voice": "p243" } },
       "script": [
         { "s": "W", "t": "Now, you've just taken every traffic light and road sign out of a town centre. I have to say, as a cyclist, my heart's in my mouth just thinking about it." },
         { "s": "M", "t": "And that's rather the idea, actually! Not that I want you terrified. But when a junction feels a bit uncertain, people slow down, they look up, they catch each other's eye. A green light tells you that you needn't bother. Accidents there are down by a third." },

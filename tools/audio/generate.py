@@ -1,17 +1,25 @@
-"""Genera los audios de Listening con Kokoro-82M y los comprueba con Whisper.
+"""Genera los audios de Listening con Qwen3-TTS y los comprueba con Whisper.
 
+    python generate.py --list                       identificadores pendientes, en JSON
     python generate.py SALIDA [--only id1,id2] [--force]
+    python generate.py SALIDA --merge PARTES        une lo generado por separado
+
+Cada voz imita una muestra de tools/audio/voces (corpus VCTK, CC BY 4.0). Cada intervención se transcribe
+al momento y se repite con otra semilla si no coincide con el guion o tiene un ritmo anómalo.
 
 Lee content/exercises/lis*.json. Solo regenera un audio si su guion o sus voces han cambiado
 (se compara la huella con public/audio/manifest.json).
 """
-import argparse, glob, hashlib, json, os, random, re, subprocess
+import argparse, glob, hashlib, json, os, random, re, shutil, subprocess
 import numpy as np
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 RATE = 24000
-VERSION = 3          # súbelo para regenerar todo
-ANNOUNCER = 'bf_lily'
+VERSION = 4          # súbelo para regenerar todo
+ANNOUNCER = 'p228'
+MODEL = 'Qwen/Qwen3-TTS-12Hz-1.7B-Base'
+TAKES = 4
+X_VECTOR = True     # solo se toma el timbre de la muestra; la entonación la pone el modelo, que suena más viva
 NUMBERS = ['zero', 'one', 'two', 'three', 'four', 'five']
 
 
@@ -48,38 +56,44 @@ def level(x, target=0.075):
 
 
 class Voice:
-    def __init__(self, models):
-        from kokoro_onnx import Kokoro
-        from misaki import en, espeak
-        self.k = Kokoro(os.path.join(models, 'kokoro-v1.0.onnx'), os.path.join(models, 'voices-v1.0.bin'))
-        self.g2p = {b: en.G2P(trf=False, british=b, fallback=espeak.EspeakFallback(british=b)) for b in (True, False)}
+    def __init__(self, ear):
+        import torch
+        from qwen_tts import Qwen3TTSModel
+        self.torch, self.ear, self.prompts, self.notes = torch, ear, {}, []
+        self.model = Qwen3TTSModel.from_pretrained(MODEL, device_map='cpu', dtype=torch.float32)
 
-    def phonemes(self, text, voice):
-        text = text.replace('’', "'").replace('‘', "'").replace("' ", '" ').replace(" '", ' "')
-        return self.g2p[voice[0] == 'b'](text)[0]
+    def prompt(self, voice):
+        if voice not in self.prompts:
+            ref = os.path.join(ROOT, 'tools/audio/voces', voice)
+            self.prompts[voice] = self.model.create_voice_clone_prompt(ref_audio=ref + '.wav', ref_text=open(ref + '.txt', encoding='utf8').read().strip(), x_vector_only_mode=X_VECTOR)
+        return self.prompts[voice]
 
-    def say(self, text, voice, speed):
-        """Una intervención completa, por frases, para que no se corten las largas."""
-        sentences = re.findall(r'[^.!?…]+[.!?…]+[\'"’]?\s*|[^.!?…]+$', text)
-        groups, current = [], ''
-        for s in sentences:
-            if current and len(self.phonemes(current + s, voice)) > 330:
-                groups.append(current)
-                current = s
-            else:
-                current += s
-        groups.append(current)
-        out = []
-        for g in groups:
-            audio, rate = self.k.create(self.phonemes(g.strip(), voice), voice=voice, speed=speed, is_phonemes=True, trim=False)
+    def say(self, text, voice, speed, target=None):
+        """Una intervención completa. Se queda con la primera toma buena o, si no la hay, con la mejor."""
+        import librosa
+        target = target or text
+        best, n = None, len(words(target))
+        for take in range(TAKES):
+            self.torch.manual_seed(100 + take); np.random.seed(100 + take)
+            w, rate = self.model.generate_voice_clone(text=text, language='English', voice_clone_prompt=self.prompt(voice))
             assert rate == RATE
-            out += [trim(audio), silence(0.26)]
-        return level(np.concatenate(out[:-1]))
+            x = trim(np.asarray(w[0], dtype=np.float32), 0.01)
+            heard = ' '.join(s.text for s in self.ear.transcribe(librosa.resample(x, orig_sr=RATE, target_sr=16000), language='en', beam_size=5, condition_on_previous_text=False)[0])
+            wer, diffs = compare(words(target), words(heard))
+            wpm = n / (len(x) / RATE) * 60
+            odd = n > 7 and not 125 <= wpm <= 245 or n <= 7 and len(x) / RATE > 1.6 + n * 0.75 or longest_silence(x) > 1.2
+            score = wer + (0.2 if odd else 0)
+            if best is None or score < best[0]: best = (score, x, diffs, take)
+            if wer <= max(0.02, 1.01 / max(n, 1) if n > 25 else 0) and not odd: break
+        if best[0] > 0: self.notes.append(f"toma {best[3] + 1}, {best[0]:.2f}: {' | '.join(best[2])}")
+        x = best[1]
+        if speed != 1: x = librosa.effects.time_stretch(x, rate=speed)
+        return level(x)
 
 
 def build(t, voice):
     rnd = random.Random(t['id'])
-    pieces, starts, at = [silence(0.4)], [], RATE * 0.4
+    pieces, starts, at, samples = [silence(0.4)], [], RATE * 0.4, {}
 
     def add(x):
         nonlocal at
@@ -97,10 +111,12 @@ def build(t, voice):
         elif previous:
             add(silence(turn.get('gap', rnd.uniform(0.22, 0.5))))
         starts.append(round(at / RATE, 2))
-        add(voice.say(turn.get('say', turn['t']), who['voice'], who.get('speed', 1.0)))
+        spoken = voice.say(turn.get('say', turn['t']), who['voice'], who.get('speed', 1.0), turn['t'])
+        add(spoken)
+        if len(spoken) > len(samples.get(turn['s'], [])): samples[turn['s']] = spoken
         previous = turn['s']
     add(silence(0.6))
-    return np.concatenate(pieces), starts
+    return np.concatenate(pieces), starts, samples
 
 
 def words(text):
@@ -109,6 +125,8 @@ def words(text):
     small = 'zero one two three four five six seven eight nine ten eleven twelve'.split()
     text = re.sub(r'\b(\d{1,2})\b', lambda m: small[int(m[1])] if int(m[1]) < 13 else m[1], text)
     text = re.sub(r"[^a-z0-9' ]+", ' ', text)
+    for a, b in ((r'(\w{2})is(e|ed|es|ing|ation)\b', r'\1iz\2'), (r'our(ed|s|ing|ful|ite)?\b', r'or\1'), (r'(cent|theat|met|lit|fib)re', r'\1er'), (r'draught', 'draft'), (r'll(ed|ing|er)\b', r'l\1')):
+        text = re.sub(a, b, text)        # Whisper escribe a la americana: se iguala en los dos lados
     drop = {'er', 'um', 'uh', 'hm', 'mm', 'oh', 'erm', 'hmm', 'mmm', 'ah'}
     return [w.strip("'") for w in text.split() if w.strip("'") and w.strip("'") not in drop]
 
@@ -119,6 +137,7 @@ def compare(a, b):
     m = difflib.SequenceMatcher(None, a, b, autojunk=False)
     diffs, errors = [], 0
     for op, i1, i2, j1, j2 in m.get_opcodes():
+        if op == 'replace' and any(w[0].isdigit() for w in b[j1:j2]): continue    # «forty» y «40»
         if op != 'equal' and ''.join(a[i1:i2]) != ''.join(b[j1:j2]):
             errors += max(i2 - i1, j2 - j1)
             diffs.append(f"{' '.join(a[i1:i2]) or '∅'} → {' '.join(b[j1:j2]) or '∅'}")
@@ -146,28 +165,47 @@ EXPECTED = {'lis1': (45, 100), 'lis2': (150, 235), 'lis3': (200, 330), 'lis4': (
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('out')
-    ap.add_argument('--models', default='models')
+    ap.add_argument('out', nargs='?', default='salida')
+    ap.add_argument('--list', action='store_true')
+    ap.add_argument('--merge')
     ap.add_argument('--only', default='')
     ap.add_argument('--force', action='store_true')
     ap.add_argument('--whisper', default='small.en')
     a = ap.parse_args()
-    os.makedirs(a.out, exist_ok=True)
     path = os.path.join(ROOT, 'public/audio/manifest.json')
     manifest = json.load(open(path, encoding='utf8')) if os.path.exists(path) else {}
     only = {x for x in a.only.split(',') if x}
     todo = [t for t in tracks() if (t['id'] in only if only else a.force or manifest.get(t['id'], {}).get('hash') != fingerprint(t))]
     manifest = {k: v for k, v in manifest.items() if k in {t['id'] for t in tracks()}}
+    if a.list: return print(json.dumps([t['id'] for t in todo]))
+    os.makedirs(a.out, exist_ok=True)
+    if a.merge:
+        report = []
+        for part in sorted(glob.glob(os.path.join(a.merge, '*'))):
+            mine = json.load(open(os.path.join(part, 'report.json'), encoding='utf8'))
+            made = json.load(open(os.path.join(part, 'manifest.json'), encoding='utf8'))
+            report += mine
+            for r in mine:
+                manifest[r['id']] = made[r['id']]
+                shutil.copy(os.path.join(part, r['id'] + '.mp3'), a.out)
+            shutil.copytree(os.path.join(part, 'muestras'), os.path.join(a.out, 'muestras'), dirs_exist_ok=True)
+        json.dump(manifest, open(os.path.join(a.out, 'manifest.json'), 'w', encoding='utf8', newline='\n'), indent=1, sort_keys=True)
+        json.dump(report, open(os.path.join(a.out, 'report.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)
+        return print(f"{len(report)} unidos, con avisos: {[r['id'] for r in report if r['problems']]}")
     if not todo:
         print('No hay audios que generar.')
     else:
         import lameenc
         from faster_whisper import WhisperModel
-        voice = Voice(a.models)
         ear = WhisperModel(a.whisper, device='cpu', compute_type='int8')
+        voice = Voice(ear)
     report, failed = [], []
     for t in todo:
-        audio, starts = build(t, voice)
+        voice.notes = []
+        audio, starts, samples = build(t, voice)
+        import soundfile
+        os.makedirs(os.path.join(a.out, 'muestras'), exist_ok=True)
+        for s, x in samples.items(): soundfile.write(os.path.join(a.out, 'muestras', f"{t['id']}-{t['speakers'][s]['voice']}.wav"), x[:RATE * 14], RATE)
         seconds = len(audio) / RATE
         enc = lameenc.Encoder()
         enc.set_bit_rate(64); enc.set_in_sample_rate(RATE); enc.set_channels(1); enc.set_quality(2)
@@ -185,9 +223,9 @@ def main():
         if quiet > (3.0 if t['part'] == 'lis4' else 1.4): problems.append(f'silencio de {quiet:.1f} s')
         if wer > 0.06: problems.append(f'diferencias con el guion: {wer:.1%}')
         manifest[t['id']] = {'seconds': round(seconds, 1), 'hash': fingerprint(t), 'turns': starts}
-        report.append({'id': t['id'], 'seconds': round(seconds, 1), 'wpm': round(n / seconds * 60), 'silence': quiet, 'wer': round(wer, 4), 'diffs': diffs, 'problems': problems})
+        report.append({'id': t['id'], 'seconds': round(seconds, 1), 'wpm': round(n / seconds * 60), 'silence': quiet, 'wer': round(wer, 4), 'diffs': diffs, 'problems': problems, 'takes': voice.notes})
         if problems: failed.append(t['id'])
-        print(('FALLO ' if problems else 'bien  ') + f"{t['id']}  {seconds:.0f} s  {n / seconds * 60:.0f} ppm  silencio {quiet:.1f} s  error {wer:.1%}  {'; '.join(problems)}\n      {' | '.join(diffs)}", flush=True)
+        print(('FALLO ' if problems else 'bien  ') + f"{t['id']}  {seconds:.0f} s  {n / seconds * 60:.0f} ppm  silencio {quiet:.1f} s  error {wer:.1%}  {'; '.join(problems)}\n      {' | '.join(diffs)}\n      tomas: {voice.notes}", flush=True)
     json.dump(manifest, open(os.path.join(a.out, 'manifest.json'), 'w', encoding='utf8', newline='\n'), indent=1, sort_keys=True)
     json.dump(report, open(os.path.join(a.out, 'report.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)
     print(f'{len(todo)} generados, {len(failed)} con avisos: {failed}')

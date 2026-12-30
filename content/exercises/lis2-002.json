@@ -4,7 +4,7 @@
   "intro": "You will hear a biologist called Martin Kerr talking about a project to return a small animal, the water vole, to a valley in England.",
   "heading": "THE WATER VOLE PROJECT",
   "audio": "lis2-002",
-  "speakers": { "K": { "name": "Martin Kerr", "voice": "bm_george" } },
+  "speakers": { "K": { "name": "Martin Kerr", "voice": "p227" } },
   "script": [
     { "s": "K", "t": "Hello. My name's Martin Kerr, and I've spent the past six years trying to persuade water voles to live in a valley in the west of England. If you've never seen one, it's a small brown rodent that swims, and most people who ring us to report a sighting have in fact seen a rat." },
     { "s": "K", "gap": 0.8, "t": "So why did they vanish? The culprit that usually gets the blame is the mink, which escaped from fur farms, and it certainly did a great deal of harm. Pollution played its part as well. But in our valley the records show that the voles had gone by the late forties, before any mink had got that far, and we're now fairly certain that the decisive factor was drainage. Once the wet meadows had gone, there was simply nowhere left to dig." },

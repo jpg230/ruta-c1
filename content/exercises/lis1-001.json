@@ -4,7 +4,7 @@
   "extracts": [
     {
       "audio": "lis1-001-1", "context": "You hear two colleagues talking about a workshop on giving presentations.",
-      "speakers": { "W": { "name": "Woman", "voice": "bf_emma", "speed": 0.94 }, "M": { "name": "Man", "voice": "bm_george", "speed": 0.94 } },
+      "speakers": { "W": { "name": "Woman", "voice": "p240" }, "M": { "name": "Man", "voice": "p243" } },
       "script": [
         { "s": "W", "t": "So, what did you make of yesterday?" },
         { "s": "M", "t": "Well, I went in expecting to be bored rigid, to be honest, because I've been on so many of those things. And she did spend, what, twenty minutes on breathing? But then, when she played back the recordings of us, I mean, it was excruciating, but I'd no idea I kept saying 'basically'." },
@@ -29,7 +29,7 @@
     },
     {
       "audio": "lis1-001-2", "context": "You hear two friends discussing a television documentary about foxes that live in cities.",
-      "speakers": { "M": { "name": "Man", "voice": "bm_lewis", "speed": 0.96 }, "W": { "name": "Woman", "voice": "bf_isabella", "speed": 0.96 } },
+      "speakers": { "M": { "name": "Man", "voice": "p254" }, "W": { "name": "Woman", "voice": "p276" } },
       "script": [
         { "s": "M", "t": "Did you watch that thing on urban foxes last night?" },
         { "s": "W", "t": "I did, yeah. I thought it was beautifully filmed, all those shots of the rooftops at dawn. But did you notice, every time a fox appeared, there was this sad piano? I kept thinking, just let me look at the animal! I can decide for myself how I feel about it." },
@@ -54,7 +54,7 @@
     },
     {
       "audio": "lis1-001-3", "context": "You hear part of a radio interview with a woman who has opened a repair shop.",
-      "speakers": { "M": { "name": "Interviewer", "voice": "bm_daniel", "speed": 0.88 }, "W": { "name": "Shop owner", "voice": "bf_alice", "speed": 0.88 } },
+      "speakers": { "M": { "name": "Interviewer", "voice": "p227" }, "W": { "name": "Shop owner", "voice": "p225" } },
       "script": [
         { "s": "M", "t": "So you gave up a job in insurance to mend toasters. Did people think you'd lost your mind?" },
         { "s": "W", "t": "Most of them were too polite to say so. My mother wasn't! But, you know, it wasn't this great leap that people imagine. I'd been doing it at weekends for years, I had a waiting list as long as your arm, and I worked out that I could cover the rent on that alone. If the numbers hadn't added up, I'd still be in insurance, and quite content, I think." },
