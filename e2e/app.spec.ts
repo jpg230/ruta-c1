@@ -262,15 +262,23 @@ test('Listening: el audio suena, retrocede y cambia de velocidad', async ({ page
   await expect(page.getByRole('button', { name: 'Reproducir' })).toBeVisible()
 })
 
-test('Listening en modo examen: lectura previa y dos escuchas sin controles', async ({ page }) => {
-  test.setTimeout(120_000)
+test('Listening en modo examen: lectura previa y dos escuchas sin controles', async ({ page }, info) => {
+  test.setTimeout(180_000)
   await page.goto('./#/ejercicio/lis1-001')
   await start(page, /Modo examen/)
   await expect(page.getByLabel('Posición del audio')).toHaveCount(0)
-  await page.getByRole('button', { name: 'Empezar' }).click()
+  await page.getByRole('button', { name: 'Empezar', exact: true }).click()
   await expect(page.getByText('Lee las preguntas del extracto 1')).toBeVisible()
   await expect(page.getByText('Primera escucha')).toBeVisible({ timeout: 25_000 })
   await expect(page.getByText('Sonando')).toBeVisible()
+  if (info.project.name !== 'ordenador') return
+  await expect(page.getByText('Segunda escucha')).toBeVisible({ timeout: 90_000 })
+  await expect(page.getByText('Sonando')).toBeVisible()
+  // Al salir y volver se retoma desde el mismo paso.
+  await page.reload()
+  await expect(page.getByText('Escucha interrumpida')).toBeVisible()
+  await page.getByRole('button', { name: 'Continuar' }).click()
+  await expect(page.getByText('Segunda escucha')).toBeVisible()
 })
 
 test('funciona sin conexión, también al recargar', async ({ page, context }) => {
