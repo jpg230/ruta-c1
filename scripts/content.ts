@@ -177,6 +177,8 @@ const manifest: Record<string, { seconds: number; hash: string; turns: number[] 
 const silent = new Set<string>()
 for (const ex of exercises) {
   const ids = ex.part === 'lis1' ? ex.extracts.map((e) => e.audio) : 'audio' in ex ? [ex.audio] : []
+  for (const src of ex.part === 'lis1' ? ex.extracts : 'speakers' in ex ? [ex] : []) for (const s of Object.values(src.speakers))
+    if (!existsSync(join(root, 'tools/audio/voces', `${s.voice}.wav`))) err(ex.id, `no existe la voz ${s.voice}`)
   for (const a of ids) if (!manifest[a] || !existsSync(join(root, 'public/audio', `${a}.mp3`))) { silent.add(ex.id); warn(ex.id, `falta el audio ${a}: el ejercicio no se mostrará`) }
 }
 
