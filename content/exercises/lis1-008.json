@@ -1,0 +1,85 @@
+{
+  "id": "lis1-008", "part": "lis1", "level": "exigente",
+  "title": "Un museo, una panadería y pingüinos", "topic": "Arte, trabajo y ciencia",
+  "extracts": [
+    {
+      "audio": "lis1-008-1", "context": "You hear two friends talking about an art exhibition where there was no information beside the paintings.",
+      "speakers": { "M": { "name": "Man", "voice": "p274" }, "W": { "name": "Woman", "voice": "p231" } },
+      "script": [
+        { "s": "M", "mood": "molesto", "t": "Not one label! I've been in there an hour, and I couldn't tell you who painted a single thing!" },
+        { "s": "W", "mood": "divertido", "t": "But did you look at them? Normally you read the card for a minute and give the picture three seconds! I've timed you!" },
+        { "s": "M", "t": "That's, well, that's probably true. All right, there was a blue one, by the stairs. I must have stood there for ten minutes, and I'd never have done that. But then I was dying to know who'd done it! A student? Somebody's granny? And there was nobody to ask!" },
+        { "s": "W", "t": "They give you a booklet on the way out." },
+        { "s": "M", "t": "On the way out! When I'm thinking about lunch! No, let me look first, by all means, but then let me lift up a little flap or something, there and then." },
+        { "s": "W", "mood": "molesto", "t": "Oh, a flap! I like that. No, what got my goat was that sign at the entrance. Forget the experts, there's no right way to see this. Oh, really? Somebody chose those forty pictures. Somebody hung the funeral next to the wedding. They were steering us round that room from start to finish! Which is fine, that's their job. Just don't stand there and tell me you're not doing it!" },
+        { "s": "M", "t": "Did you put that in the visitors' book?" },
+        { "s": "W", "t": "Two pages. I feel much better." }
+      ],
+      "questions": [
+        { "n": 1, "stem": "What does the man think about the lack of information?",
+          "options": ["It has its merits if details are quickly available.", "It prevented him from connecting with the works.", "It made him aware of how little he knows about art."],
+          "answer": "A", "evidence": ["I must have stood there for ten minutes, and I'd never have done that.", "No, let me look first, by all means, but then let me lift up a little flap or something, there and then."],
+          "why": "Reconoce que sin carteles miró un cuadro diez minutos, cosa que nunca habría hecho. Pero quiere poder levantar una solapa allí mismo («there and then»), no esperar a la salida.",
+          "others": { "B": "Empieza protestando, pero el cuadro azul lo atrapó precisamente porque no había nada que leer.", "C": "No sabe quién pintó nada porque no lo ponía, y le fastidia no poder averiguarlo. No habla de su cultura artística." } },
+        { "n": 2, "stem": "What does the woman object to about the sign?",
+          "options": ["It discourages people from learning more.", "It tells visitors how they ought to respond.", "It conceals the influence of the organisers."],
+          "answer": "C", "evidence": ["They were steering us round that room from start to finish! Which is fine, that's their job. Just don't stand there and tell me you're not doing it!"],
+          "why": "Alguien eligió los cuadros y decidió cuál iba junto a cuál: los estaban guiando («steering us») de principio a fin. Eso le parece bien. Lo que le molesta es que lo nieguen.",
+          "others": { "A": "El cartel dice que te olvides de los expertos, pero quien echa de menos la información es el hombre. A ella le fastidia otra cosa: que escondan que alguien ha decidido por ti.", "B": "El cartel dice justo lo contrario, que no hay una forma correcta de mirar. Y que los guíen le parece bien: «that's their job»." } }
+      ]
+    },
+    {
+      "audio": "lis1-008-2", "context": "You hear the owner of a bakery talking to an employee about how to train new staff.",
+      "speakers": { "W": { "name": "Owner", "voice": "p276" }, "M": { "name": "Employee", "voice": "p243" } },
+      "script": [
+        { "s": "W", "mood": "alegre", "t": "Finished! The staff manual! Sixty pages, with photographs!" },
+        { "s": "M", "t": "Gosh. It's very, um, thorough." },
+        { "s": "W", "t": "Oh dear. That bad?" },
+        { "s": "M", "t": "No, it's all in there! I wouldn't cut a word. It's just, there's a queue out of the door, the oven's beeping, and nobody's going to be thinking, ah yes, page thirty-one! I learned everything I know standing next to Frank." },
+        { "s": "W", "t": "You did. And who else leaves the flour bin open all night?" },
+        { "s": "M", "mood": "divertido", "t": "Frank. Oh! Oh no! I do, don't I?" },
+        { "s": "W", "t": "Every night! I love Frank to bits, but put somebody next to Frank and you get another Frank. That's why I wrote the thing!" },
+        { "s": "M", "t": "All right, all right. But what if they didn't get it until the second week? Let them spend a few days beside one of us, getting everything wrong. Then when they do open it, they'll be going, oh, so that's why we do that!" },
+        { "s": "W", "t": "So they'd already have the questions. Hm. And I was going to hand it over on the first morning and make them sign for it! No, I like that. Do you want to try it with the girl who's starting on Monday?" },
+        { "s": "M", "t": "Me? I'd love to! Are you sure?" },
+        { "s": "W", "t": "I wouldn't ask if I wasn't. You're good with people." }
+      ],
+      "questions": [
+        { "n": 3, "stem": "Why does the woman mention the flour bin?",
+          "options": ["to illustrate a drawback of learning by example", "to suggest that he should have read the manual", "to hint that he is not ready to teach other people"],
+          "answer": "A", "evidence": ["And who else leaves the flour bin open all night?", "put somebody next to Frank and you get another Frank"],
+          "why": "Él presume de haberlo aprendido todo al lado de Frank, y ella le hace ver que también se le pegó una mala costumbre: «put somebody next to Frank and you get another Frank».",
+          "others": { "B": "El manual acaba de terminarlo; él no ha podido usarlo. Lo menciona para explicar por qué lo ha escrito.", "C": "Al final le encarga a la chica nueva y le dice que se le da bien la gente." } },
+        { "n": 4, "stem": "What change does the man recommend?",
+          "options": ["altering the stage at which the manual is used", "reducing the manual to the most essential points", "replacing the manual with practical experience"],
+          "answer": "A", "evidence": ["But what if they didn't get it until the second week?", "Then when they do open it, they'll be going, oh, so that's why we do that!"],
+          "why": "Propone darlo en la segunda semana, cuando ya se hayan equivocado unos días y entiendan el porqué de cada cosa.",
+          "others": { "B": "Su «very, um, thorough» y lo de la página treinta y uno apuntan ahí, pero aclara que no quitaría ni una palabra («I wouldn't cut a word»).", "C": "Defiende aprender al lado de alguien, pero durante unos días y antes del manual, no en su lugar." } }
+      ]
+    },
+    {
+      "audio": "lis1-008-3", "context": "You hear part of an interview with a scientist who asks members of the public to count penguins in photographs.",
+      "speakers": { "M": { "name": "Interviewer", "voice": "p227" }, "W": { "name": "Scientist", "voice": "p240" } },
+      "script": [
+        { "s": "M", "t": "You have thousands of photographs of penguins, and you've got the public to count them for you. Isn't that rather cheeky?" },
+        { "s": "W", "mood": "divertido", "t": "It's outrageous! But have you ever tried it? They all look the same, and they will not stand still! I did it alone for a year. I was dreaming in black and white!" },
+        { "s": "M", "t": "But these are people on their phones, on the bus. Can you trust them?" },
+        { "s": "W", "t": "Well, I didn't! I counted a few hundred pictures myself, in secret, to check up on them. And, yes, one person can be miles out. We had a chap who was counting the rocks! But every picture goes to lots of different people, and once you put their answers together, well, they beat me. By Friday afternoon they were thrashing me!" },
+        { "s": "M", "t": "And why do they do it?" },
+        { "s": "W", "t": "I'd always assumed it was the chicks. Who doesn't love a chick? And then a lorry driver wrote to us. He does twenty pictures every night before bed. And one of his nests had been empty for three days, and was everything all right? His nests! That stopped me in my tracks. I'd gone looking for some free help, to be blunt. And there were all these people out there, keeping an eye on them for me." }
+      ],
+      "questions": [
+        { "n": 5, "stem": "What did the scientist discover about the volunteers' counts?",
+          "options": ["They need to be checked by a trained person.", "They become less accurate as the week goes on.", "They are dependable when taken as a whole."],
+          "answer": "C", "evidence": ["one person can be miles out", "once you put their answers together, well, they beat me"],
+          "why": "Una persona sola puede equivocarse muchísimo, pero al juntar las respuestas de un grupo el resultado era mejor que el de ella («they beat me»).",
+          "others": { "A": "Los comprobó en secreto porque no se fiaba, y descubrió que acertaban más que ella.", "B": "La que empeoraba el viernes por la tarde era ella: «they were thrashing me», le daban una paliza." } },
+        { "n": 6, "stem": "What did the lorry driver's message make the scientist realise?",
+          "options": ["The volunteers were giving up too much of their time.", "The volunteers felt a sense of responsibility.", "The volunteers were mainly attracted by the chicks."],
+          "answer": "B", "evidence": ["one of his nests had been empty for three days, and was everything all right? His nests! That stopped me in my tracks.", "And there were all these people out there, keeping an eye on them for me."],
+          "why": "El camionero hablaba de «sus» nidos y se preocupó al ver uno vacío. Ella buscaba ayuda gratis y se encontró con gente que cuidaba de los pingüinos («keeping an eye on them»).",
+          "others": { "A": "Cuenta que el camionero mira veinte fotos cada noche, pero no le parece demasiado. Lo que la deja parada es que hable de «sus» nidos («His nests!»).", "C": "Eso es lo que siempre había supuesto («I'd always assumed») y lo que el mensaje desmiente." } }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "lis2-004", "part": "lis2", "level": "examen",
+  "title": "Hide and seek", "topic": "Animales y trabajo",
+  "intro": "You will hear a man called Callum Reid talking to a walking club about training dogs to find people who are lost in the mountains.",
+  "heading": "TRAINING MOUNTAIN RESCUE DOGS",
+  "audio": "lis2-004",
+  "speakers": { "C": { "name": "Callum Reid", "voice": "p243" } },
+  "script": [
+    { "s": "C", "mood": "divertido", "t": "Evening, all. I'm Callum Reid, and this, asleep under the table, is Biscuit. She's supposed to be the professional. I've been training mountain rescue dogs for nineteen years, and nobody we've found has ever thanked me first. They thank the dog! Every single time." },
+    { "s": "C", "gap": 0.8, "t": "I got into it by accident. I was a postman, so dogs and I weren't exactly friends. I'd joined the local rescue team hoping to be a climber, and they took one look at me and made me the driver. Then one night, we'd spent eight hours looking for somebody in the fog, and a woman turned up with a spaniel and found him in twenty minutes. I went home and told my wife we were getting a dog." },
+    { "s": "C", "gap": 0.8, "t": "So what do I look for in a puppy? Impatience! I want a pup that simply can't bear to sit there when there's something to be found. People are always surprised it isn't brains, but a clever dog works out by Thursday that it can get the reward without climbing the hill. And courage? Brave dogs fall off things." },
+    { "s": "C", "gap": 0.8, "t": "The tricky bit is teaching them to tell you they've found somebody. Some dogs bark, which is fine until the wind gets up. My first dog used to pull at my sleeve, and I got through an awful lot of jackets. Biscuit comes racing back and throws herself at my rucksack, because she knows that's where the ball is." },
+    { "s": "C", "gap": 0.8, "t": "In films, the dog sniffs a sock and follows a trail. Ours just pick up any human scent that's drifting through the air. So a bit of rain does no harm, and fog, well, fog's miserable for me and makes no difference to them. What ruins a search is a day without wind. The scent just sits there, going nowhere." },
+    { "s": "C", "gap": 0.8, "mood": "divertido", "t": "Of course, to train a dog, you need somebody to find. So we have volunteers, bless them, who lie behind a rock for three hours in February! Most of them take a flask and a good novel, and that's up to them. But nobody goes up there without a sleeping bag. I won't have it, not since a lad of twenty came back, er, blue." },
+    { "s": "C", "gap": 0.8, "mood": "molesto", "t": "Can I have a little moan? Everybody thinks it's the wrong shoes that get walkers into trouble. Well, I did once meet a man up there in flip-flops! But what had got him into that mess was a flat battery. His map was on his phone, his torch was on his phone, and his phone was dead! I see it every month!" },
+    { "s": "C", "gap": 0.8, "mood": "triste", "t": "The hardest part isn't the cold, though. It's when they get old. My first dog, Moss, retired at eleven, and you can't explain that to a dog. If the phone rang at night, he'd be up. Not at the front door, as you'd expect. He'd go and sit by the washing machine, because that's where his harness used to hang. And I'd have to go without him." },
+    { "s": "C", "gap": 0.8, "mood": "alegre", "t": "Anyway! If you'd like to see Biscuit awake, we're giving a demonstration on Sunday. Now, the leaflet says the castle, and the leaflet's wrong, because I wrote it. And it's not the car park by the lake, that was last year. We'll be up at the old quarry, at ten. Bring the children, and please, no sausages. She's working! Right, who wants to come and say hello?" }
+  ],
+  "questions": [
+    { "n": 1, "before": "When Callum joined the rescue team, he was given the role of", "after": ".", "answers": ["driver", "the driver", "a driver", "team driver"], "evidence": ["they took one look at me and made me the driver"],
+      "why": "Lo pusieron de conductor nada más verlo.", "others": "«Climber» es lo que él esperaba ser. «Postman» era su trabajo, no su función en el equipo." },
+    { "n": 2, "before": "The quality that Callum values most in a young dog is", "after": ".", "answers": ["impatience", "its impatience", "being impatient"], "evidence": ["Impatience! I want a pup that simply can't bear to sit there"],
+      "why": "Quiere un cachorro impaciente, que no aguante quieto si hay algo que encontrar.", "others": "«Brains» y «courage» los descarta con humor: el perro listo hace trampas y el valiente se cae. Ojo: dice «impatience», no «patience»." },
+    { "n": 3, "before": "Biscuit jumps up at Callum's", "after": "to let him know that she has found someone.", "answers": ["rucksack"], "evidence": ["Biscuit comes racing back and throws herself at my rucksack"],
+      "why": "Se lanza contra su mochila, porque sabe que ahí está la pelota.", "others": "«Sleeve», la manga, es de lo que tiraba su primer perro, y por eso él gastaba tantas chaquetas («jackets»)." },
+    { "n": 4, "before": "What makes a search most difficult for the dogs is a lack of", "after": ".", "answers": ["wind"], "evidence": ["What ruins a search is a day without wind."],
+      "why": "Sin viento, el olor se queda quieto y no llega al perro.", "others": "«Rain» no perjudica si es poca, y «fog» solo le molesta a él." },
+    { "n": 5, "before": "Callum insists that the volunteers who hide on the mountain take a", "after": "with them.", "answers": ["sleeping bag", "sleeping-bag"], "evidence": ["nobody goes up there without a sleeping bag"],
+      "why": "Nadie sube sin saco de dormir desde que un chico volvió azul de frío.", "others": "«Flask», el termo, y «novel» los llevan casi todos, pero es cosa suya («that's up to them»)." },
+    { "n": 6, "before": "Callum complains that walkers often get into difficulty because of", "after": ".", "answers": ["a flat battery", "flat battery", "flat batteries", "a flat phone battery", "flat phone batteries", "a dead battery", "dead batteries", "a dead phone", "dead phones"], "evidence": ["what had got him into that mess was a flat battery"],
+      "why": "El hombre de las chanclas se vio en apuros por quedarse sin batería («flat battery»), y Callum lo ve todos los meses.", "others": "«The wrong shoes» es lo que cree todo el mundo. Las chanclas eran llamativas, pero no la causa." },
+    { "n": 7, "before": "After he retired, Moss used to wait next to the", "after": "when there was a call at night.", "answers": ["washing machine", "washing-machine"], "evidence": ["He'd go and sit by the washing machine"],
+      "why": "Se sentaba junto a la lavadora, donde antes colgaba su arnés.", "others": "«Front door» es donde uno esperaría encontrarlo, y Callum lo niega. «Harness» es lo que colgaba allí." },
+    { "n": 8, "before": "On Sunday, there will be a demonstration at the", "after": ".", "answers": ["old quarry", "quarry"], "evidence": ["We'll be up at the old quarry, at ten."],
+      "why": "La demostración es en la antigua cantera («quarry»).", "others": "«Castle» es lo que pone por error en el folleto. «The car park by the lake» fue el año pasado." }
+  ]
+}

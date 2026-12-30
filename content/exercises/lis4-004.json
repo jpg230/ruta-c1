@@ -1,0 +1,181 @@
+{
+  "id": "lis4-004",
+  "part": "lis4",
+  "level": "examen",
+  "title": "Time to go",
+  "topic": "Dejar un trabajo",
+  "intro": "You will hear five short extracts in which people are talking about leaving a job.",
+  "audio": "lis4-004",
+  "speakers": {
+    "1": {
+      "name": "Speaker 1",
+      "voice": "p274"
+    },
+    "2": {
+      "name": "Speaker 2",
+      "voice": "p276"
+    },
+    "3": {
+      "name": "Speaker 3",
+      "voice": "p227"
+    },
+    "4": {
+      "name": "Speaker 4",
+      "voice": "p236"
+    },
+    "5": {
+      "name": "Speaker 5",
+      "voice": "p254"
+    }
+  },
+  "script": [
+    {
+      "s": "1",
+      "t": "I was a chef for sixteen years, and I loved it. I'd even been offered a much bigger place, for silly money! But I've got two small boys, and I'd seen every one of their birthday parties on a phone, standing next to a fridge. So I said no to the big place, and then I said no to all of it. The kitchen lads still come round on Mondays, so I haven't lost them. No, what nearly finished me off was seven o'clock in the evening. In a kitchen, somebody's shouting for you every ten seconds. And there I was on a sofa, with my foot tapping, watching a programme about canals. Canals! I didn't know what to do with my hands."
+    },
+    {
+      "s": "2",
+      "t": "I gave guided tours of a castle, four a day, for eleven years. And one morning I got to the end, everyone clapped, and I realised I'd spent the whole hour planning a casserole. We'd just been given a new director, and people put two and two together, but he was a breath of fresh air, actually. So I wrote my letter. And I carried it round in my bag for nearly a month! Because I'd trained those girls, all four of them, and every time I opened my mouth, one of them would bring me a coffee. I was sorry to miss the new exhibition, after all that planning, but that was nothing compared with their faces.",
+      "mood": "divertido"
+    },
+    {
+      "s": "3",
+      "t": "I was a headmaster for twenty-two years, and never bored, not for a minute. But I'd always said that one day I'd stop, and paint. Well, I was having my hair cut, rambling on about the light in Cornwall, and the barber, he didn't even look up, said, you told me that last time, sir. That was it! I resigned on the Monday. My wife was overjoyed, and I've never regretted it. But people used to stand up when I walked into a room. I didn't think I cared. Then, at a party, someone asked me what I did, and nothing came out. I was just a man holding a sausage roll. That took some getting used to!",
+      "mood": "divertido"
+    },
+    {
+      "s": "4",
+      "t": "For eight months I ran that department. Eight months, on my old salary, while they searched high and low for the right person. And who did they choose? A lad I'd trained myself! He's a lovely boy, I'd have been quite happy working for him, it wasn't that. It's that nobody could look me in the eye and tell me why. So I went. I had a bit put by, so the bills were fine. But my parents! You'd think I'd joined a circus. My father cuts job adverts out of the newspaper and posts them to me. With a stamp! Every Sunday, I have to defend myself all over again before I get a potato.",
+      "mood": "molesto"
+    },
+    {
+      "s": "5",
+      "t": "It turned out to be indigestion. Can you believe it? But I'd had pains in my chest all through a sales meeting, and I spent four hours lying in a hospital corridor, and you do some thinking. I resigned the same week. These days I look after people's gardens, I've got my own little van, and everybody assumes that was the dream all along. It wasn't! It came to me months later. And I love the quiet, I took to that straight away. But I'd got used to never looking at a price. We'd done the sums, we knew it would be tight. It's another thing, though, standing in a supermarket, putting the nice cheese back on the shelf."
+    }
+  ],
+  "tasks": [
+    {
+      "title": "For questions 1 – 5, choose what led each speaker to leave a job.",
+      "options": [
+        "a lack of new challenges",
+        "a better offer from another employer",
+        "a casual comment",
+        "a decision they thought was unfair",
+        "a wish to run their own business",
+        "the arrival of a new manager",
+        "a health scare",
+        "a wish to see more of their family"
+      ]
+    },
+    {
+      "title": "For questions 6 – 10, choose what each speaker found most difficult about leaving.",
+      "options": [
+        "not seeing a project through to the end",
+        "living on a smaller income",
+        "losing touch with former workmates",
+        "adapting to a slower pace",
+        "having doubts about the decision",
+        "breaking the news to colleagues",
+        "dealing with other people's disapproval",
+        "no longer having a certain status"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "answer": "H",
+      "evidence": [
+        "I'd seen every one of their birthday parties on a phone, standing next to a fridge"
+      ],
+      "why": "Se perdía todos los cumpleaños de sus hijos por estar en la cocina del restaurante, y por eso lo dejó.",
+      "others": "Le ofrecieron dirigir un sitio más grande y mejor pagado (B), pero dijo que no. Tampoco se había cansado de cocinar (A): le encantaba."
+    },
+    {
+      "n": 2,
+      "answer": "A",
+      "evidence": [
+        "I got to the end, everyone clapped, and I realised I'd spent the whole hour planning a casserole."
+      ],
+      "why": "Hacía las visitas guiadas en piloto automático: una hora entera pensando en un guiso, y encima la aplaudieron. El trabajo ya no le exigía nada.",
+      "others": "Acababa de llegar un director nuevo (F) y la gente sacó sus conclusiones («put two and two together»), pero a ella le parecía «a breath of fresh air», un soplo de aire fresco. Se dio cuenta ella sola, no por algo que le dijera nadie (C)."
+    },
+    {
+      "n": 3,
+      "answer": "C",
+      "evidence": [
+        "the barber, he didn't even look up, said, you told me that last time, sir. That was it! I resigned on the Monday."
+      ],
+      "why": "El peluquero le dijo de pasada que siempre contaba lo mismo, y con eso le bastó para dimitir.",
+      "others": "No se aburría (A): «never bored, not for a minute». Su mujer se alegró muchísimo, pero no dice que lo dejara para estar con ella (H)."
+    },
+    {
+      "n": 4,
+      "answer": "D",
+      "evidence": [
+        "And who did they choose? A lad I'd trained myself!",
+        "It's that nobody could look me in the eye and tell me why."
+      ],
+      "why": "Dirigió el departamento ocho meses sin cobrar más y le dieron el puesto a otro, sin explicarle por qué.",
+      "others": "El chico iba a ser su jefe (F), pero ella habría trabajado con él encantada: «it wasn't that». No se fue porque tuviera una oferta mejor (B): sus padres le mandan anuncios de empleo."
+    },
+    {
+      "n": 5,
+      "answer": "G",
+      "evidence": [
+        "I'd had pains in my chest all through a sales meeting, and I spent four hours lying in a hospital corridor"
+      ],
+      "why": "Los dolores en el pecho resultaron ser una indigestión, pero el susto lo hizo pensar y dimitió esa misma semana.",
+      "others": "Ahora trabaja por su cuenta (E) y todos creen que era su sueño, pero la idea se le ocurrió meses después de irse. Habla en plural de las cuentas de casa («we'd done the sums»), pero no dice que lo dejara para estar más con los suyos (H)."
+    },
+    {
+      "n": 6,
+      "answer": "D",
+      "evidence": [
+        "In a kitchen, somebody's shouting for you every ten seconds. And there I was on a sofa, with my foot tapping",
+        "I didn't know what to do with my hands."
+      ],
+      "why": "Pasó de una cocina frenética a un sofá y no sabía estar quieto.",
+      "others": "Sus compañeros siguen yendo a verlo los lunes, así que no ha perdido el contacto (C). Rechazó «silly money», un dineral, pero no se queja de vivir con menos (B)."
+    },
+    {
+      "n": 7,
+      "answer": "F",
+      "evidence": [
+        "I carried it round in my bag for nearly a month! Because I'd trained those girls, all four of them, and every time I opened my mouth, one of them would bring me a coffee."
+      ],
+      "why": "Llevó la carta de dimisión en el bolso casi un mes porque no se atrevía a decírselo a las chicas a las que había formado.",
+      "others": "Sintió perderse la exposición que habían preparado (A), pero eso no fue nada comparado con la cara que pusieron. No tardó por falta de convicción (E): le costaba decírselo."
+    },
+    {
+      "n": 8,
+      "answer": "H",
+      "evidence": [
+        "people used to stand up when I walked into a room. I didn't think I cared.",
+        "I was just a man holding a sausage roll. That took some getting used to!"
+      ],
+      "why": "De director, la gente se levantaba al verlo entrar; en la fiesta ya no era nadie en particular, y le costó acostumbrarse.",
+      "others": "Se quedó sin palabras, pero no porque dudara (E): «I've never regretted it». Tampoco tuvo que soportar críticas (G): su mujer estaba feliz."
+    },
+    {
+      "n": 9,
+      "answer": "G",
+      "evidence": [
+        "My father cuts job adverts out of the newspaper and posts them to me.",
+        "Every Sunday, I have to defend myself all over again before I get a potato."
+      ],
+      "why": "Sus padres no aceptan que se haya ido, y cada domingo tiene que justificarse antes de comer.",
+      "others": "El dinero no le preocupaba (B): tenía ahorros («a bit put by»). Las dudas (E) son de sus padres, no suyas."
+    },
+    {
+      "n": 10,
+      "answer": "B",
+      "evidence": [
+        "But I'd got used to never looking at a price.",
+        "It's another thing, though, standing in a supermarket, putting the nice cheese back on the shelf."
+      ],
+      "why": "Antes no miraba los precios y ahora tiene que devolver el queso bueno a la estantería. Sabía que irían justos («tight»), pero vivirlo es otra cosa.",
+      "others": "La tranquilidad le gustó desde el primer día (D). Lo del queso le cuesta, pero no dice que se arrepienta (E)."
+    }
+  ]
+}

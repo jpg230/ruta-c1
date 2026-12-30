@@ -1,0 +1,179 @@
+{
+  "id": "lis4-005",
+  "part": "lis4",
+  "level": "examen",
+  "title": "Fancy meeting you here",
+  "topic": "Encuentros inesperados",
+  "intro": "You will hear five short extracts in which people are talking about an unexpected encounter.",
+  "audio": "lis4-005",
+  "speakers": {
+    "1": {
+      "name": "Speaker 1",
+      "voice": "p257"
+    },
+    "2": {
+      "name": "Speaker 2",
+      "voice": "p274"
+    },
+    "3": {
+      "name": "Speaker 3",
+      "voice": "p294"
+    },
+    "4": {
+      "name": "Speaker 4",
+      "voice": "p227"
+    },
+    "5": {
+      "name": "Speaker 5",
+      "voice": "p276"
+    }
+  },
+  "script": [
+    {
+      "s": "1",
+      "t": "I'd been to collect a prescription for my neighbour, and I was halfway home when the heavens opened. I mean, buckets! So I dived through the first open door, which was a launderette, and there, folding a pillowcase, was Mr Crane. He taught me maths for five years, and we all thought he was a monster. He once threw a shoe! And he looked so pleased to see me. He said he used to sit in his car every morning, trying to find the courage to come in and face us. Us! We were twelve! I haven't bumped into him since. But I used to tell that story about the shoe at parties, and I've stopped."
+    },
+    {
+      "s": "2",
+      "t": "My doctor's very keen on walking. But I can promise you, that's not what gets a man onto a beach at six in the morning, in January, in his slippers! My wedding ring had come off, somewhere between the car park and the sea, and I wanted it back on before my wife woke up. So I'm on my hands and knees, and I hear this sort of sneeze. And there's a seal, about as far away as that door, looking at me as if I was the odd one. I wasn't frightened, I was, I don't know, delighted! Well, I've got binoculars now. I've got three notebooks! My wife says I may as well move into the lighthouse.",
+      "mood": "alegre"
+    },
+    {
+      "s": "3",
+      "t": "So, I make hats. And I'd just done three days at this huge fashion fair in Chicago, and nobody, I mean nobody, was interested. Then something's wrong with the plane, and we're stuck at the airport for six hours. I'm on the floor, by the only outlet that works, and this guy asks if he can share it. I look up, and it's a singer I've had on my wall since I was fifteen! And he can't stop looking at my hat. By the time they called our flight, I was measuring his head! I did eleven, for the whole band. I've never seen him since, it all goes through his manager. But wow, what an afternoon!",
+      "mood": "alegre"
+    },
+    {
+      "s": "4",
+      "t": "My wife dropped me at the end of the road, because she knew I'd want to do it alone. I hadn't set eyes on that house since I was eleven. I only meant to look over the gate. Then a lady came out with a watering can and said, are you one of the Fletcher boys? And she fetched a biscuit tin, which they'd found under the stairs. My mother always said she'd been a typist. She was never a typist! She'd been a dancer, in Paris, with feathers! The lady and I send each other a card at Christmas, no more than that. And my wife was afraid I'd want to buy the place! No, the tin was quite enough."
+    },
+    {
+      "s": "5",
+      "t": "I was helping my sister-in-law carry her shopping, and I saw my old landlord coming towards us. That man can talk about drains for an hour! So I said, cover for me, and shot into the nearest shop. It sold fishing rods. I've never held a fishing rod in my life! And a voice behind the counter said, can I help you, and it was Julia. We'd shared a flat at college. Then there was a stupid business over a car, and we hadn't exchanged a word in nine years. Well, we both burst into tears, next to the maggots. Neither of us could remember whose fault it was. So we both apologised, and went for chips.",
+      "mood": "divertido"
+    }
+  ],
+  "tasks": [
+    {
+      "title": "For questions 1 – 5, choose what explains why each speaker was in the place where the encounter happened.",
+      "options": [
+        "They were facing a long wait to travel.",
+        "They were attending a professional event.",
+        "They were searching for a lost possession.",
+        "They were keeping out of somebody's way.",
+        "They were following a doctor's advice.",
+        "They were seeing a place they used to know.",
+        "They were doing a favour for someone.",
+        "They were sheltering from the weather."
+      ]
+    },
+    {
+      "title": "For questions 6 – 10, choose what happened as a result of each encounter.",
+      "options": [
+        "The speaker learned something about a relative.",
+        "The speaker overcame a fear.",
+        "The speaker made peace with someone.",
+        "The speaker realised they had misjudged somebody.",
+        "The speaker took up a new interest.",
+        "The speaker began a new friendship.",
+        "The speaker moved to a different area.",
+        "The speaker was given some work."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "answer": "H",
+      "evidence": [
+        "I was halfway home when the heavens opened. I mean, buckets! So I dived through the first open door, which was a launderette"
+      ],
+      "why": "Empezó a llover a cántaros («the heavens opened») y se metió en la primera puerta abierta, que era una lavandería.",
+      "others": "Venía de hacerle un recado a su vecina (G), pero a la lavandería entró por la lluvia. Mr Crane es de su época del colegio, pero la lavandería no era un sitio que ella conociera (F)."
+    },
+    {
+      "n": 2,
+      "answer": "C",
+      "evidence": [
+        "My wedding ring had come off, somewhere between the car park and the sea, and I wanted it back on before my wife woke up."
+      ],
+      "why": "Estaba a gatas en la playa buscando la alianza que se le había caído.",
+      "others": "A su médico le gusta mucho que la gente camine (E), pero él aclara que eso no es lo que lo sacó de casa a las seis de la mañana. Quería evitar que su mujer se enterara, pero no se escondía de nadie (D)."
+    },
+    {
+      "n": 3,
+      "answer": "A",
+      "evidence": [
+        "Then something's wrong with the plane, and we're stuck at the airport for six hours."
+      ],
+      "why": "El avión tenía una avería y pasó seis horas en el aeropuerto. Allí se encontró con el cantante.",
+      "others": "Había estado en una feria de moda (B), pero ya había terminado, y allí nadie le hizo caso. El retraso se debió al avión, no a una tormenta (H)."
+    },
+    {
+      "n": 4,
+      "answer": "F",
+      "evidence": [
+        "I hadn't set eyes on that house since I was eleven. I only meant to look over the gate"
+      ],
+      "why": "Fue a ver la casa de su infancia, que no pisaba desde los once años.",
+      "others": "Su mujer lo dejó al final de la calle para que fuera solo, pero él no huía de nadie (D). Sale con una caja que no conocía, así que no había ido a buscar nada perdido (C)."
+    },
+    {
+      "n": 5,
+      "answer": "D",
+      "evidence": [
+        "I saw my old landlord coming towards us.",
+        "So I said, cover for me, and shot into the nearest shop."
+      ],
+      "why": "Vio venir a su antiguo casero, un pesado que habla de desagües durante una hora, y se escondió en la primera tienda.",
+      "others": "Estaba ayudando a su cuñada con la compra (G), pero la dejó plantada para esconderse. La tienda no le sonaba de nada (F): lo que conocía de antes era a Julia."
+    },
+    {
+      "n": 6,
+      "answer": "D",
+      "evidence": [
+        "we all thought he was a monster",
+        "But I used to tell that story about the shoe at parties, and I've stopped."
+      ],
+      "why": "Siempre lo había tenido por un monstruo. Al saber que iba a clase muerto de miedo, ve que lo había juzgado mal («misjudged») y ya no le apetece burlarse de él.",
+      "others": "El miedo que se menciona es el del profesor (B), que necesitaba valor para entrar en clase. No se han hecho amigos (F): no ha vuelto a verlo. Tampoco estaban peleados (C)."
+    },
+    {
+      "n": 7,
+      "answer": "E",
+      "evidence": [
+        "Well, I've got binoculars now. I've got three notebooks!"
+      ],
+      "why": "La foca lo entusiasmó tanto que ahora sale con prismáticos y cuadernos: se ha aficionado a observar animales.",
+      "others": "No superó ningún miedo (B): «I wasn't frightened». Lo de mudarse al faro (G) es una broma de su mujer."
+    },
+    {
+      "n": 8,
+      "answer": "H",
+      "evidence": [
+        "By the time they called our flight, I was measuring his head! I did eleven, for the whole band."
+      ],
+      "why": "El cantante se fijó en su sombrero y acabó encargándole once para el grupo.",
+      "others": "No se hicieron amigos (F): no lo ha vuelto a ver y todo pasa por el mánager. Ya hacía sombreros antes, así que tampoco es una afición nueva (E)."
+    },
+    {
+      "n": 9,
+      "answer": "A",
+      "evidence": [
+        "My mother always said she'd been a typist. She was never a typist! She'd been a dancer, in Paris, with feathers!"
+      ],
+      "why": "Gracias a la caja que guardaba la señora, supo que su madre no había sido mecanógrafa, sino bailarina en París.",
+      "others": "Con la señora solo intercambia una felicitación de Navidad (F). Su mujer temía que quisiera comprar la casa (G), pero él no tenía esa intención."
+    },
+    {
+      "n": 10,
+      "answer": "C",
+      "evidence": [
+        "we hadn't exchanged a word in nine years",
+        "Neither of us could remember whose fault it was. So we both apologised"
+      ],
+      "why": "Llevaba nueve años sin hablarse con Julia por un asunto de un coche. Las dos se pidieron perdón y se fueron a comer patatas.",
+      "others": "No es una amistad nueva (F): habían compartido piso en la universidad. La tienda es de pesca, pero no dice que se haya aficionado (E)."
+    }
+  ]
+}

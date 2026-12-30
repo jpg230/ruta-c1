@@ -1,0 +1,93 @@
+{
+  "id": "lis1-005", "part": "lis1", "level": "examen",
+  "title": "Humor, una queja y volcanes", "topic": "Aficiones, trabajo y viajes",
+  "extracts": [
+    {
+      "audio": "lis1-005-1", "context": "You hear two friends talking about a stand-up comedy course that the woman is doing.",
+      "speakers": { "M": { "name": "Man", "voice": "p274" }, "W": { "name": "Woman", "voice": "p276" } },
+      "script": [
+        { "s": "M", "t": "Go on, then! Say something funny!" },
+        { "s": "W", "mood": "divertido", "t": "Don't! Everybody does that! My dentist did it, with both hands in my mouth!" },
+        { "s": "M", "t": "Well, that's funny. Use that." },
+        { "s": "W", "mood": "alegre", "t": "I have used it! On Tuesday. Eleven people and a man who'd come to mend the radiator, and they all roared! I was floating! I couldn't sleep!" },
+        { "s": "M", "t": "I still can't believe it's you. You wouldn't even do a reading at my wedding!" },
+        { "s": "W", "t": "I know, but I was never scared of the people. It was the piece of paper! Somebody else's words, and one slip and everyone knows. Here we're not allowed to write anything down. You just get up and tell it, and if it comes out differently, well, it comes out differently. Oh, it's such a relief!" },
+        { "s": "M", "t": "I thought they'd teach you how to build a joke." },
+        { "s": "W", "t": "They do, a bit. That's mostly homework, to be honest, and I'm hopeless at homework." },
+        { "s": "M", "t": "So when's the big show? I'm bringing the whole office." },
+        { "s": "W", "t": "You are not! Saturday week, and you're banned." },
+        { "s": "M", "t": "Banned? What have I done?" },
+        { "s": "W", "t": "Nothing! It's not nerves, before you say it. It's that you'd be in fits before I'd opened my mouth, just to be sweet. And then how would I know if any of it works? I want strangers. Grumpy ones." }
+      ],
+      "questions": [
+        { "n": 1, "stem": "What does the woman particularly like about the course?",
+          "options": ["not having to follow a fixed text", "losing her fear of facing an audience", "finding out how jokes are constructed"],
+          "answer": "A", "evidence": ["Here we're not allowed to write anything down. You just get up and tell it, and if it comes out differently, well, it comes out differently. Oh, it's such a relief!"],
+          "why": "Lo que le daba miedo era el papel y equivocarse con palabras ajenas. En el curso no pueden escribir nada y, si sale distinto, no pasa nada: «such a relief» (¡qué alivio!).",
+          "others": { "B": "Suena lógico por lo de la boda, pero ella lo niega: «I was never scared of the people».", "C": "Es lo que él se imaginaba. Ella dice que lo ven un poco, como deberes, y que se le da fatal." } },
+        { "n": 2, "stem": "Why doesn't the woman want the man to attend the show?",
+          "options": ["His presence would make her more anxious.", "His colleagues would be too big a group.", "His reaction would not be a reliable guide."],
+          "answer": "C", "evidence": ["you'd be in fits before I'd opened my mouth, just to be sweet. And then how would I know if any of it works?"],
+          "why": "Él se partiría de risa («in fits») antes de que ella abriera la boca, solo por cariño, y así no sabría si el número funciona.",
+          "others": { "A": "Ella se adelanta a esa idea y la descarta: «It's not nerves, before you say it».", "B": "Él quiere llevar a toda la oficina y ella le corta («You are not!»), pero al explicarse no habla de cuántos serían, sino de cómo reaccionaría él." } }
+      ]
+    },
+    {
+      "audio": "lis1-005-2", "context": "You hear a hotel manager talking to a member of her staff about a complaint from a guest.",
+      "speakers": { "M": { "name": "Employee", "voice": "p243" }, "W": { "name": "Manager", "voice": "p257" } },
+      "script": [
+        { "s": "M", "t": "Have you got a minute? It's the gentleman in room twelve. He wants his money back, because of the noise." },
+        { "s": "W", "t": "What noise? There's nobody next door!" },
+        { "s": "M", "t": "The sea." },
+        { "s": "W", "t": "The sea?" },
+        { "s": "M", "mood": "divertido", "t": "Apparently nobody warned him it'd go on all night." },
+        { "s": "W", "mood": "divertido", "t": "Oh, that's wonderful! It's a beach hotel! What did you say to him?" },
+        { "s": "M", "t": "I kept a straight face, I was rather proud of that. I offered him one at the back, and he said no, because you can't see the sea!" },
+        { "s": "W", "t": "Of course he did!" },
+        { "s": "M", "t": "So I thought, right, he's just trying it on. But then I went up there, and, well, the window doesn't shut. You could put your hand through the gap! He hadn't even noticed. I'd have been awake all night too." },
+        { "s": "W", "mood": "molesto", "t": "You are joking! I had that window mended in March! They stood there and told me it was as good as new! I paid them on the spot, like an idiot!" },
+        { "s": "M", "t": "Shall I give him the refund, then?" },
+        { "s": "W", "t": "No, no. Put him in twenty, it's the same view, and dinner's on us tonight. That's the least we can do. You've handled it very nicely, by the way. And then find me that builder's number, would you? I'd like a word with him." }
+      ],
+      "questions": [
+        { "n": 3, "stem": "What does the man think of the guest's complaint?",
+          "options": ["It was an attempt to avoid paying the bill.", "It was more reasonable than it had seemed.", "It came from a man who is never satisfied."],
+          "answer": "B", "evidence": ["But then I went up there, and, well, the window doesn't shut.", "I'd have been awake all night too."],
+          "why": "Al principio le hizo gracia y creyó que el cliente tenía mucha cara. Al ver que la ventana no cerraba cambió de opinión: él tampoco habría pegado ojo.",
+          "others": { "A": "Lo pensó («he's just trying it on», es decir, a ver si cuela), pero solo hasta que subió a la habitación.", "C": "El cliente rechazó la habitación de atrás, y eso les hace gracia, pero el empleado acaba poniéndose en su lugar." } },
+        { "n": 4, "stem": "What is the manager annoyed about?",
+          "options": ["a job that was not done properly", "the cost of keeping the guest happy", "the way her employee dealt with the guest"],
+          "answer": "A", "evidence": ["I had that window mended in March! They stood there and told me it was as good as new!"],
+          "why": "En marzo pagó por arreglar esa ventana y le aseguraron que había quedado como nueva. Por eso quiere «tener unas palabras» con quien hizo la reparación.",
+          "others": { "B": "Ofrece la cena de buena gana («That's the least we can do»). El dinero que le duele es el que pagó por la reparación.", "C": "Lo felicita: «You've handled it very nicely»." } }
+      ]
+    },
+    {
+      "audio": "lis1-005-3", "context": "You hear part of an interview with a scientist about tourists who visit active volcanoes.",
+      "speakers": { "W": { "name": "Interviewer", "voice": "p236" }, "M": { "name": "Scientist", "voice": "p227" } },
+      "script": [
+        { "s": "W", "t": "You've been climbing volcanoes for forty years, and now you share them with people in beach shoes!" },
+        { "s": "M", "mood": "molesto", "t": "Beach shoes! I met a man last summer with a pushchair! A pushchair, on the rim! I could have wept!" },
+        { "s": "W", "t": "So you'd close them to the public?" },
+        { "s": "M", "mood": "alegre", "t": "Heavens, no! I was a tourist myself. I was nine, I had an ice cream in my hand, and the ground growled at me. Well, that was that! I never wanted to do anything else." },
+        { "s": "M", "t": "No, let them come, whoever they are. What I can't stand is when it's sold as a nice day out, as if somebody had switched the danger off. Tell people the truth. Then let them make up their own minds." },
+        { "s": "W", "t": "But you scientists can see an eruption coming these days, surely?" },
+        { "s": "M", "t": "Often, yes. The instruments are marvellous. But a sudden blast of steam? That can come out of nowhere, and it can kill you. I heard a guide say to his group, don't you worry, the experts are watching it. My blood ran cold! We are watching it. That's quite true. Watching is all we can do!" },
+        { "s": "W", "t": "And will you be going up again?" },
+        { "s": "M", "t": "On Thursday. I still get butterflies, you know, every time. I'd be worried if I didn't." }
+      ],
+      "questions": [
+        { "n": 5, "stem": "What is the man's opinion of tourism on volcanoes?",
+          "options": ["Access should be limited to those with the right equipment.", "Visitors should be told clearly what the risks are.", "The most dangerous sites should be closed to the public."],
+          "answer": "B", "evidence": ["What I can't stand is when it's sold as a nice day out, as if somebody had switched the danger off. Tell people the truth."],
+          "why": "No soporta que se venda como una excursión agradable, como si alguien hubiera desconectado el peligro. Pide que se diga la verdad y que cada uno decida.",
+          "others": { "A": "Se escandaliza con el del cochecito, pero después dice «let them come, whoever they are»: que vaya quien quiera.", "C": "Cerrarlos lo plantea la entrevistadora, y él contesta «Heavens, no!»." } },
+        { "n": 6, "stem": "Why does the man mention something he heard a guide say?",
+          "options": ["to complain that experts' advice is being ignored", "to illustrate how far monitoring has progressed", "to show that people expect too much of science"],
+          "answer": "C", "evidence": ["don't you worry, the experts are watching it. My blood ran cold!", "Watching is all we can do!"],
+          "why": "El guía tranquilizaba al grupo diciendo que los expertos vigilan. A él se le heló la sangre («My blood ran cold»), porque vigilar no significa poder avisar siempre a tiempo.",
+          "others": { "A": "El guía no desoye a los expertos: se fía demasiado de ellos.", "B": "Reconoce que los instrumentos son estupendos, pero lo del guía lo cuenta para señalar su límite." } }
+      ]
+    }
+  ]
+}

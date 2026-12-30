@@ -1,0 +1,183 @@
+{
+  "id": "lis4-007",
+  "part": "lis4",
+  "level": "examen",
+  "title": "All under control",
+  "topic": "Organizar un acontecimiento",
+  "intro": "You will hear five short extracts in which people are talking about organising an event.",
+  "audio": "lis4-007",
+  "speakers": {
+    "1": {
+      "name": "Speaker 1",
+      "voice": "p236"
+    },
+    "2": {
+      "name": "Speaker 2",
+      "voice": "p345"
+    },
+    "3": {
+      "name": "Speaker 3",
+      "voice": "p276"
+    },
+    "4": {
+      "name": "Speaker 4",
+      "voice": "p243"
+    },
+    "5": {
+      "name": "Speaker 5",
+      "voice": "p257"
+    }
+  },
+  "script": [
+    {
+      "s": "1",
+      "t": "It was a street party, and I'd been having nightmares about the rain. Well, it was glorious! Blazing sunshine, forty metres of tables, and eleven people. Because I'd put Saturday the ninth on the posters, and the ninth was the Sunday. So half the street came on one day, and half on the other, and we ate egg sandwiches all weekend. And the thing is, I'd made those posters at one in the morning, after the tables, and the music. Three different neighbours had knocked on my door and said, can I do anything? And I'd said, no, no, all under control! So if somebody knocks, for goodness' sake, open the door and give them a job.",
+      "mood": "divertido"
+    },
+    {
+      "s": "2",
+      "t": "So, I help run the science night at our high school, and this year I'd found us an actual astronaut. The kids made a banner! Four hundred people in the gym, the microphone's working for once in its life, and there's this empty chair. I called him. He's at home, he's eating dinner! He said, oh, I thought we were still just talking about it. We shook hands! So I talked about the moon for forty minutes, and I teach French! Everybody tells me I should've had somebody else lined up, but come on, who keeps a spare astronaut? No. A handshake's very nice. Next time I want a signature, even if it's my own grandmother bringing cookies.",
+      "mood": "molesto"
+    },
+    {
+      "s": "3",
+      "t": "It was my mum's seventieth, a surprise, and I'd planned for thirty. But I'd told my uncle, and he'd told the choir, and the choir told, I don't know, the whole of Wales. They were climbing over the garden wall! It cost me a small fortune in the end, and I'd do it again tomorrow. Mum was over the moon. But do you know where I was? I was in the kitchen, cutting cakes into smaller and smaller pieces. I missed her face when she walked in. I missed her dancing, and she never dances! I'm not in a single photograph. So put the knife down, that's what I'd tell anybody. The washing-up will still be there at midnight.",
+      "mood": "alegre"
+    },
+    {
+      "s": "4",
+      "t": "You'd think a quiz night would be simple. We had a lovely room, we had some money left over from last year, and we had a committee. Six people! Two of them wanted it to be for families, two wanted a bar, and Graham wanted it to be about trains. We had five meetings just about the sandwiches! By the end, two of them were only speaking through me. And I was running round like a waiter, adding a bit for him, and a bit for her, until it wasn't really anything. It went all right. Somebody still complained about the chairs. And somebody always will! That's what I wish I'd known. Choose something, do it properly, and let Graham be cross.",
+      "mood": "molesto"
+    },
+    {
+      "s": "5",
+      "t": "It was the prize-giving for our running club, and I'd been to look at that hall three times. I'd measured it! Then, two days before, a pipe burst, and there was water up to here. So we did it in a barn, with a goat! It was freezing, and there was nowhere to sit, so I went through the programme and crossed out nearly all the speeches. We were done in half an hour, and people were hugging me! Now, everyone'll tell you to have something up your sleeve, in case of disaster. But if I'd had that, we'd have been sitting there until midnight, listening to the treasurer. So get your red pen out, that's my advice, goat or no goat.",
+      "mood": "alegre"
+    }
+  ],
+  "tasks": [
+    {
+      "title": "For questions 1 – 5, choose the main problem each speaker faced when organising the event.",
+      "options": [
+        "more guests than expected",
+        "a shortage of money",
+        "a mistake in the publicity",
+        "unsuitable weather",
+        "the loss of the venue",
+        "disagreements between the organisers",
+        "the absence of an important person",
+        "equipment that failed"
+      ]
+    },
+    {
+      "title": "For questions 6 – 10, choose the advice each speaker would give to somebody organising an event.",
+      "options": [
+        "Set yourself a firm budget.",
+        "Accept any help you are offered.",
+        "Inspect the venue in advance.",
+        "Find time to enjoy it yourself.",
+        "Have an alternative plan ready.",
+        "Get every promise in writing.",
+        "Keep the event short.",
+        "Accept that not everyone will be satisfied."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "answer": "C",
+      "evidence": [
+        "Because I'd put Saturday the ninth on the posters, and the ninth was the Sunday."
+      ],
+      "why": "En los carteles, el día de la semana no coincidía con la fecha, y media calle fue el sábado y la otra media el domingo.",
+      "others": "Tenía pesadillas con la lluvia (D), pero hizo un sol espléndido. Le sorprende el número de personas, pero porque eran muy pocas, once, y no más de las previstas (A)."
+    },
+    {
+      "n": 2,
+      "answer": "G",
+      "evidence": [
+        "there's this empty chair. I called him. He's at home, he's eating dinner!"
+      ],
+      "why": "El astronauta, la estrella de la noche, no se presentó: estaba en su casa cenando.",
+      "others": "El micrófono suele fallar (H), pero esa noche funcionó: «for once in its life». Había cuatrocientas personas, pero no dice que fueran más de las previstas (A)."
+    },
+    {
+      "n": 3,
+      "answer": "A",
+      "evidence": [
+        "I'd planned for thirty.",
+        "They were climbing over the garden wall!"
+      ],
+      "why": "Contaba con treinta invitados, se corrió la voz y la gente entraba hasta saltando la valla.",
+      "others": "Se gastó un dineral (B), pero porque vino mucha más gente, y no le importa. No faltó nadie importante (G): su madre estuvo allí, y quien se perdió la fiesta fue la hija, por estar en la cocina."
+    },
+    {
+      "n": 4,
+      "answer": "F",
+      "evidence": [
+        "Two of them wanted it to be for families, two wanted a bar, and Graham wanted it to be about trains.",
+        "two of them were only speaking through me"
+      ],
+      "why": "Los seis del comité no se ponían de acuerdo en nada, y dos acabaron sin dirigirse la palabra.",
+      "others": "Dinero tenían (B): les había sobrado del año anterior. El sitio era estupendo y no lo perdieron (E); solo hubo una queja por las sillas."
+    },
+    {
+      "n": 5,
+      "answer": "E",
+      "evidence": [
+        "two days before, a pipe burst, and there was water up to here. So we did it in a barn"
+      ],
+      "why": "Reventó una tubería, el salón se inundó y tuvieron que irse a un granero.",
+      "others": "El agua venía de la tubería, no de la lluvia (D). En el granero hacía un frío tremendo, pero eso llegó después, cuando ya se habían quedado sin salón. Una tubería rota no es un fallo del equipo del acto (H)."
+    },
+    {
+      "n": 6,
+      "answer": "B",
+      "evidence": [
+        "Three different neighbours had knocked on my door and said, can I do anything? And I'd said, no, no, all under control!",
+        "open the door and give them a job"
+      ],
+      "why": "Lo hizo todo ella, agotada, y así se equivocó en los carteles. Su consejo es dejar que los vecinos te echen una mano.",
+      "others": "Le preocupaba la lluvia, pero no recomienda tener otro plan (E). La fiesta duró dos días por el error, pero no aconseja hacerla más corta (G)."
+    },
+    {
+      "n": 7,
+      "answer": "F",
+      "evidence": [
+        "A handshake's very nice. Next time I want a signature"
+      ],
+      "why": "Se fio de un apretón de manos y el invitado creía que aún no era seguro. La próxima vez quiere una firma, aunque sea de su abuela.",
+      "others": "Todos le dicen que debería haber tenido un sustituto (E), pero a él le parece absurdo: nadie tiene un astronauta de repuesto. Tuvo que improvisar cuarenta minutos, pero no propone acortar el acto (G)."
+    },
+    {
+      "n": 8,
+      "answer": "D",
+      "evidence": [
+        "I missed her face when she walked in. I missed her dancing, and she never dances!",
+        "So put the knife down, that's what I'd tell anybody."
+      ],
+      "why": "Se pasó la fiesta cortando tarta y se perdió los mejores momentos. Aconseja dejar el cuchillo y disfrutar: ya se fregará después.",
+      "others": "Le costó mucho dinero, pero lo repetiría mañana mismo, así que no aconseja ponerse un límite (A). Que lo hiciera todo ella hace pensar en la B, pero no cuenta que nadie se ofreciera a ayudarla: lo que lamenta es no haber estado en la fiesta."
+    },
+    {
+      "n": 9,
+      "answer": "H",
+      "evidence": [
+        "And somebody always will! That's what I wish I'd known. Choose something, do it properly, and let Graham be cross."
+      ],
+      "why": "Intentó contentar a los seis y el resultado no era nada concreto. Siempre se quejará alguien, así que mejor decidir y que Graham se enfade.",
+      "others": "Cinco reuniones para hablar de los sándwiches son muchas, pero no dice que el acto tenga que ser corto (G). Habla de dinero, pero porque les sobraba (A)."
+    },
+    {
+      "n": 10,
+      "answer": "G",
+      "evidence": [
+        "crossed out nearly all the speeches. We were done in half an hour, and people were hugging me!",
+        "So get your red pen out, that's my advice"
+      ],
+      "why": "Tachó casi todos los discursos, acabaron en media hora y la gente estaba encantada. El «red pen» es para recortar el programa.",
+      "others": "Había visitado el salón tres veces (C) y no le sirvió de nada. Dice que todos recomiendan tener un plan de reserva (E, «something up your sleeve»), pero ella no está de acuerdo: habrían estado hasta medianoche oyendo discursos."
+    }
+  ]
+}

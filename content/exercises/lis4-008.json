@@ -1,0 +1,178 @@
+{
+  "id": "lis4-008",
+  "part": "lis4",
+  "level": "exigente",
+  "title": "Too close for comfort?",
+  "topic": "Trabajar con familia y amigos",
+  "intro": "You will hear five short extracts in which people are talking about working with a friend or a member of their family.",
+  "audio": "lis4-008",
+  "speakers": {
+    "1": {
+      "name": "Speaker 1",
+      "voice": "p254"
+    },
+    "2": {
+      "name": "Speaker 2",
+      "voice": "p231"
+    },
+    "3": {
+      "name": "Speaker 3",
+      "voice": "p274"
+    },
+    "4": {
+      "name": "Speaker 4",
+      "voice": "p236"
+    },
+    "5": {
+      "name": "Speaker 5",
+      "voice": "p226"
+    }
+  },
+  "script": [
+    {
+      "s": "1",
+      "t": "Dad's a roofer, and so was his dad, and they both always told me to get a nice dry office. Which I did! Then he came off a ladder, with three jobs half finished, and the rain coming in on some poor woman's piano. So I took a fortnight's holiday. That was four years ago! And I tell you what. At home, he sits there, he says, pass the salt. On a roof, he sings! He does impressions. The other lads ring him up about their divorces! I'd had Sunday lunch with that man every week for thirty-four years, and there I was, holding his hammer, thinking, who on earth is this? My mother says she could have told me!",
+      "mood": "divertido"
+    },
+    {
+      "s": "2",
+      "t": "Becky and I had had a lot of sun, and a fair bit of wine, and we invented this café where everything came in a flowerpot. We were crying with laughter! A month later, she rang and said, I've found a place. I had a perfectly good job! So did she! But there it is, full every weekend, flowerpots and all. People say money finishes friendships. We've never had a cross word about money. No, it was the soup. It was so salty, it made your eyes water. And if she'd been some chef off the street, I'd have told her by Tuesday. But it was Becky! So for five weeks I went, mm, lovely. A customer had to tell her.",
+      "mood": "divertido"
+    },
+    {
+      "s": "3",
+      "t": "I can mend any clock you like, but put me in front of a customer, and I turn into a piece of furniture. My sister, now, she could sell an umbrella to a fish! But she can't change a plug. So it made sense. And I'd always said she'd be the tricky one. Bossy, loud, everyone said so. Then we took on a lad to help out, and he lasted nine days. I said, see, you've frightened him off. And she gave me his letter. It was all about the sighing. Apparently, I sigh. Apparently, I take things out of people's hands and do them again. I read it out to my wife, and she, er, went to put the kettle on."
+    },
+    {
+      "s": "4",
+      "t": "We'd been married nine years, and one evening, with a calculator, I worked out we'd had dinner together forty-one times that year. He drove a lorry, I was at the hospital. So we bought a campsite. It cost us every penny we had, and neither of us could put up a tent! And it was heaven. Breakfast, bookings, blocked drains, all side by side! Then, the second winter, we sat down to supper, and I opened my mouth to tell him about my day. And he'd been there. He'd been there for all of it! So now he's got his choir, and I've got my Thursdays in town. And I come home, and I say, you'll never guess what!"
+    },
+    {
+      "s": "5",
+      "t": "Four o'clock in the morning, that's when a baker starts. I had a card in the window from January to June, and I had two replies, and one of those was a wrong number! So my wife said, what about Derek? Her brother! He wouldn't have been my first choice. He wouldn't have been my tenth! And he was happy at the post office, it cost me a fair bit to get him out. Customers think we're twins. We don't agree on a single thing! Politics, football, what he said at my wedding. We had one go at it, and we burnt two hundred rolls. So we talk about flour. Eleven years, we've talked about flour, and I've never been happier.",
+      "mood": "alegre"
+    }
+  ],
+  "tasks": [
+    {
+      "title": "For questions 1 – 5, choose what explains how each speaker came to work with a friend or relative.",
+      "options": [
+        "They wanted to see more of each other.",
+        "They were trying to keep costs down.",
+        "Each had skills the other one lacked.",
+        "One of them needed help in a crisis.",
+        "They felt it was a family tradition.",
+        "One of them was out of work.",
+        "There was a lack of other candidates.",
+        "A joke turned into a serious plan."
+      ]
+    },
+    {
+      "title": "For questions 6 – 10, choose what each speaker has realised as a result of working together.",
+      "options": [
+        "how similar they are to each other",
+        "how little they had known the other person",
+        "how much they would prefer to work alone",
+        "how difficult they themselves can be",
+        "how hard it is to criticise someone close",
+        "how useful it is to have some time apart",
+        "how easily money can damage a relationship",
+        "how wise it is to avoid certain subjects"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "answer": "D",
+      "evidence": [
+        "Then he came off a ladder, with three jobs half finished, and the rain coming in on some poor woman's piano. So I took a fortnight's holiday."
+      ],
+      "why": "Su padre se cayó de la escalera con tres tejados a medias y él fue a echarle una mano dos semanas. Se quedó cuatro años.",
+      "others": "El abuelo también era techador (E), pero los dos le aconsejaban que se buscara una oficina. No estaba en paro (F): usó sus vacaciones."
+    },
+    {
+      "n": 2,
+      "answer": "H",
+      "evidence": [
+        "we invented this café where everything came in a flowerpot. We were crying with laughter! A month later, she rang and said, I've found a place."
+      ],
+      "why": "La cafetería de las macetas era una ocurrencia de una tarde de sol y vino, hasta que Becky encontró un local.",
+      "others": "Las dos tenían trabajo (F). Ya eran amigas y se veían, y no dice que buscaran pasar más tiempo juntas (A)."
+    },
+    {
+      "n": 3,
+      "answer": "C",
+      "evidence": [
+        "put me in front of a customer, and I turn into a piece of furniture. My sister, now, she could sell an umbrella to a fish! But she can't change a plug."
+      ],
+      "why": "Él arregla relojes pero se queda mudo ante un cliente; ella vende lo que sea pero no sabe ni cambiar un enchufe. Se complementan.",
+      "others": "Son hermanos, pero no habla de un negocio heredado (E). Más tarde contrataron a un chico que duró nueve días, pero eso no explica por qué empezaron ellos (G)."
+    },
+    {
+      "n": 4,
+      "answer": "A",
+      "evidence": [
+        "I worked out we'd had dinner together forty-one times that year.",
+        "So we bought a campsite."
+      ],
+      "why": "Entre el camión y el hospital apenas coincidían, y compraron el camping para estar juntos.",
+      "others": "La calculadora no era para las cuentas (B): sumaba cenas, y el camping les costó todo lo que tenían. Los dos tenían trabajo (F). No sabían de tiendas de campaña, así que no se unieron por sus habilidades (C)."
+    },
+    {
+      "n": 5,
+      "answer": "G",
+      "evidence": [
+        "I had a card in the window from January to June, and I had two replies, and one of those was a wrong number!",
+        "He wouldn't have been my first choice."
+      ],
+      "why": "Nadie quería levantarse a las cuatro. Después de seis meses con el anuncio puesto, solo quedaba su cuñado, que no habría sido ni el décimo de su lista.",
+      "others": "Derek no estaba en paro (F): trabajaba a gusto en correos. Tampoco lo contrató por ahorrar (B): convencerlo le salió caro."
+    },
+    {
+      "n": 6,
+      "answer": "B",
+      "evidence": [
+        "I'd had Sunday lunch with that man every week for thirty-four years, and there I was, holding his hammer, thinking, who on earth is this?"
+      ],
+      "why": "En casa su padre casi no habla; en el tejado canta, hace imitaciones y aconseja a los compañeros. Descubrió a alguien que no conocía.",
+      "others": "No dice que se parezcan (A): lo que cuenta es lo distinto que es su padre fuera de casa. Con «pass the salt» no quiere decir que haya temas prohibidos (H), sino que en casa apenas abre la boca."
+    },
+    {
+      "n": 7,
+      "answer": "E",
+      "evidence": [
+        "if she'd been some chef off the street, I'd have told her by Tuesday. But it was Becky! So for five weeks I went, mm, lovely."
+      ],
+      "why": "A un cocinero cualquiera le habría dicho enseguida que la sopa estaba salada. Con su amiga no se atrevió en cinco semanas.",
+      "others": "La gente avisa de que el dinero acaba con las amistades (G), pero ellas nunca han discutido por eso. No cree que callarse fuera lo sensato (H): cuenta lo de la sopa riéndose de su propia cobardía."
+    },
+    {
+      "n": 8,
+      "answer": "D",
+      "evidence": [
+        "It was all about the sighing. Apparently, I sigh. Apparently, I take things out of people's hands and do them again."
+      ],
+      "why": "Echaba la culpa a su hermana, pero el chico se fue por él: suspira y rehace el trabajo de los demás. Su mujer se va a poner agua a hervir para no tener que opinar.",
+      "others": "Trata mal con los clientes, pero no dice que quiera trabajar solo (C). Siempre había creído que la difícil era su hermana, y lo que descubre es cómo es él, no cómo es ella (B)."
+    },
+    {
+      "n": 9,
+      "answer": "F",
+      "evidence": [
+        "And he'd been there. He'd been there for all of it! So now he's got his choir, and I've got my Thursdays in town."
+      ],
+      "why": "Como lo hacían todo juntos, ya no tenían nada que contarse. Ahora cada uno tiene su rato aparte y ella vuelve a casa con novedades.",
+      "others": "No quiere trabajar sola (C): siguen llevando el camping y solo se reserva los jueves. El camping les costó todos sus ahorros, pero no dice que eso los perjudicara como pareja (G)."
+    },
+    {
+      "n": 10,
+      "answer": "H",
+      "evidence": [
+        "We had one go at it, and we burnt two hundred rolls. So we talk about flour."
+      ],
+      "why": "La única vez que discutieron de política y fútbol se les quemó el pan. Desde entonces solo hablan de harina, y él está encantado.",
+      "others": "Los clientes los toman por gemelos (A), pero no coinciden en nada. No preferiría estar solo (C): «I've never been happier»."
+    }
+  ]
+}

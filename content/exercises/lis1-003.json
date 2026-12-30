@@ -1,0 +1,87 @@
+{
+  "id": "lis1-003", "part": "lis1", "level": "examen",
+  "title": "Una fiesta, un juego y un perro", "topic": "Vecinos y ocio",
+  "extracts": [
+    {
+      "audio": "lis1-003-1", "context": "You hear two neighbours talking about a street party that the woman organised.",
+      "speakers": { "W": { "name": "Woman", "voice": "p276" }, "M": { "name": "Man", "voice": "p227" } },
+      "script": [
+        { "s": "W", "t": "Gerald! I've been meaning to knock. I am so sorry about your fence!" },
+        { "s": "M", "mood": "divertido", "t": "Oh, forget the fence! It's been leaning for thirty years. The dancing just finished it off." },
+        { "s": "W", "t": "But three hundred people! Three hundred! I'd bought sausages for sixty!" },
+        { "s": "M", "t": "Well, that's what happens when you hire a brass band." },
+        { "s": "W", "mood": "molesto", "t": "It wasn't the band! Somebody put it on the town website, with a map, if you please, and never breathed a word to me. That's what I can't get over. I could've coped with the numbers, honestly, if I'd only known. I'd have closed the other end of the road, got some more tables out." },
+        { "s": "M", "mood": "alegre", "t": "I had a marvellous time. I talked to people I've been nodding at for ten years!" },
+        { "s": "W", "t": "Did you? Oh, good. Well, that was the idea." },
+        { "s": "M", "t": "So, same again next summer? Perhaps just our street this time, with a rope across the end." },
+        { "s": "W", "t": "Oh, I couldn't turn people away, that'd be horrible. No, let them come. But never again with me running it! Well, not me on my own, anyway. If there were four or five of us, and somebody else was dealing with the council, then, yes, I could be talked into it." },
+        { "s": "M", "t": "Put me down for the music, then." }
+      ],
+      "questions": [
+        { "n": 1, "stem": "What annoyed the woman most about the party?",
+          "options": ["the number of people who turned up", "the fact that nobody had warned her", "the damage caused to people's property"],
+          "answer": "B", "evidence": ["Somebody put it on the town website, with a map, if you please, and never breathed a word to me. That's what I can't get over."],
+          "why": "Lo que no se le pasa («what I can't get over») es que alguien lo anunciara en la web sin decirle ni una palabra. De haberlo sabido, se habría organizado.",
+          "others": { "A": "Lo de las trescientas personas la impresiona, pero aclara que con tanta gente habría podido («I could've coped with the numbers»).", "C": "Lamenta lo de la valla de Gerald y le pide perdón, pero él le quita importancia y ella no vuelve al tema." } },
+        { "n": 2, "stem": "How does the woman feel about organising another party?",
+          "options": ["willing, as long as she has some help", "determined to leave it to other people", "keen to restrict it to local residents"],
+          "answer": "A", "evidence": ["Well, not me on my own, anyway. If there were four or five of us, and somebody else was dealing with the council, then, yes, I could be talked into it."],
+          "why": "Primero dice que nunca más, pero se corrige: «not me on my own». Con cuatro o cinco personas y alguien que se ocupe del ayuntamiento, se dejaría convencer («I could be talked into it»).",
+          "others": { "B": "Es lo que parece con «never again with me running it!», pero rectifica en la frase siguiente.", "C": "La idea de cerrar la calle con una cuerda es del hombre. A ella le parecería horrible echar a la gente." } }
+      ]
+    },
+    {
+      "audio": "lis1-003-2", "context": "You hear two friends who have just played an escape room game with some other people.",
+      "speakers": { "M": { "name": "Man", "voice": "p274" }, "W": { "name": "Woman", "voice": "p231" } },
+      "script": [
+        { "s": "M", "mood": "alegre", "t": "Fifty-eight minutes! Two minutes to spare! Look at my hands, I'm shaking!" },
+        { "s": "W", "mood": "divertido", "t": "You're shaking? You spent a quarter of an hour trying to open a door that was painted on the wall!" },
+        { "s": "M", "t": "It was a very good painting! And who found the key in the teapot?" },
+        { "s": "W", "t": "You did, you did. You know, I nearly didn't come. I thought it'd be a cupboard with a padlock on it and some bored student in a cloak. And the puzzles were, well, you see harder ones in the paper. But the rest of it! The dust, the clock, even the smell, all old books and candles. I completely forgot there was a car park outside." },
+        { "s": "M", "t": "I hardly noticed. I was too busy shouting at your colleagues. I'd only just met them!" },
+        { "s": "W", "t": "Oh, they loved it. Martin wants to know if you're free next month. There's one in a submarine that's supposed to be twice as hard." },
+        { "s": "M", "t": "Is there? Hm. No, do you know what I'd really like? I want to bring my sister here, to this one, and just sit in the corner and not say a word. She thinks she's so clever! I want to see how long it takes her to get past that door." },
+        { "s": "W", "t": "That's a bit mean!" },
+        { "s": "M", "mood": "divertido", "t": "It's extremely mean. I can't wait!" }
+      ],
+      "questions": [
+        { "n": 3, "stem": "What impressed the woman about the escape room?",
+          "options": ["how challenging the puzzles were", "how entertaining the staff were", "how convincing the surroundings were"],
+          "answer": "C", "evidence": ["The dust, the clock, even the smell, all old books and candles. I completely forgot there was a car park outside."],
+          "why": "Se olvidó de que fuera había un aparcamiento gracias al polvo, el reloj y hasta el olor a libros viejos y velas. Es decir, la ambientación la metió de lleno en la historia.",
+          "others": { "A": "Al contrario: dice que en el periódico salen pasatiempos más difíciles («you see harder ones in the paper»). La que es el doble de difícil es la del submarino.", "B": "El estudiante aburrido con capa es lo que se temía antes de ir, no lo que encontró." } },
+        { "n": 4, "stem": "What does the man want to do next?",
+          "options": ["test himself with something more difficult", "watch another person attempt the same game", "play again with the woman's colleagues"],
+          "answer": "B", "evidence": ["I want to bring my sister here, to this one, and just sit in the corner and not say a word.", "I want to see how long it takes her to get past that door."],
+          "why": "Quiere llevar a su hermana a esa misma sala y quedarse en un rincón, callado, viendo cuánto tarda en descubrir lo de la puerta pintada.",
+          "others": { "A": "Es la propuesta de Martin, la sala del submarino. Él la oye, duda y responde «No, do you know what I'd really like?».", "C": "A ellos les encantó y Martin quiere repetir, pero él prefiere ir con su hermana." } }
+      ]
+    },
+    {
+      "audio": "lis1-003-3", "context": "You hear part of a radio interview with a woman who takes her dog to visit care homes and offices.",
+      "speakers": { "M": { "name": "Interviewer", "voice": "p243" }, "W": { "name": "Dog owner", "voice": "p257" } },
+      "script": [
+        { "s": "M", "t": "Ruth, you've brought a colleague with you, and I think he's eating my notes." },
+        { "s": "W", "mood": "divertido", "t": "Biscuit! Drop it! Oh, I'm so sorry! He's an angel with ninety-year-olds, and then you put him near a microphone!" },
+        { "s": "M", "t": "Now, you started with care homes, and these days you do offices as well. Isn't that a bit of a gimmick?" },
+        { "s": "W", "t": "That's exactly what I thought! A law firm rang me, and I very nearly said no. All those people on lovely salaries, what do they want with my old spaniel? And then a man in a beautiful suit got down on the carpet and stroked his ears for ten minutes, and he never said a word. Well, I went home and thought, right, Ruth, that's you told." },
+        { "s": "M", "t": "And are there places you turn down?" },
+        { "s": "W", "mood": "molesto", "t": "A few, yes. I had a care home on the phone last week. Could we pop in for twenty minutes, so they could get some nice photos? He wouldn't have got round the room! And then never go back, you see. No. I want the same chairs, the same faces, every single Tuesday, so there's something to look forward to." },
+        { "s": "M", "t": "And is it hard work for him?" },
+        { "s": "W", "t": "Look at him! The day he doesn't race me to the car, we'll stop." }
+      ],
+      "questions": [
+        { "n": 5, "stem": "What does the woman say about visiting offices?",
+          "options": ["She finds it less worthwhile than her other work.", "She has trouble getting the staff to respond.", "She had been wrong to have doubts about it."],
+          "answer": "C", "evidence": ["That's exactly what I thought! A law firm rang me, and I very nearly said no.", "Well, I went home and thought, right, Ruth, that's you told."],
+          "why": "Creía que en un bufete no pintaban nada, hasta que vio a aquel hombre acariciando al perro en silencio. «That's you told» equivale a «toma lección, Ruth».",
+          "others": { "A": "Eso pensaba antes de ir («what do they want with my old spaniel?»). La visita le hizo cambiar de idea.", "B": "El hombre del traje no dijo ni una palabra, pero se pasó diez minutos con el perro: esa fue su forma de responder." } },
+        { "n": 6, "stem": "Why did the woman refuse a recent request from a care home?",
+          "options": ["It would not have led to regular contact.", "It would have taken up too much of her time.", "It would have been too tiring for the dog."],
+          "answer": "A", "evidence": ["And then never go back, you see. No. I want the same chairs, the same faces, every single Tuesday"],
+          "why": "Querían una visita de veinte minutos y no volver a verla. Ella busca ir todos los martes y ver siempre a las mismas personas.",
+          "others": { "B": "Es al revés: los veinte minutos la indignan por escasos.", "C": "Dejará las visitas cuando el perro pierda las ganas, pero eso lo dice después, sobre el futuro, y ahora está encantado." } }
+      ]
+    }
+  ]
+}

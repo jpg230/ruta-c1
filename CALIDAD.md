@@ -56,6 +56,21 @@ Los revisores son modelos de lenguaje: detectan claves erróneas y ambigüedades
 
 `npm run content` verifica en cada compilación número de preguntas, extensión, límite de palabras de la parte 4, reparto de letras, identificadores únicos, textos repetidos, que las citas existan y que la propia clave obtenga la puntuación máxima.
 
+## Listening, segunda entrega
+
+24 ejercicios nuevos (seis por parte, dos de ellos «Exigente»), 180 preguntas. Cada parte la escribió una persona del equipo y la resolvió a ciegas otra distinta, sobre el guion escrito y sin la clave.
+
+| Parte | Preguntas | Aciertos a ciegas |
+|---|---|---|
+| 1 | 36 | 36 |
+| 2 | 48 | 48 |
+| 3 | 36 | 36 |
+| 4 | 60 | 60 |
+
+- **Corregido aunque la clave coincidiera:** preguntas que se acertaban sin oír el audio, opciones falsas sin apoyo en el guion, opciones de la parte 4 que valían para dos hablantes y enunciados que delataban la respuesta por la gramática.
+- **Segunda pasada:** 35 preguntas, las cambiadas y las de su misma tarea, resueltas de nuevo por alguien que no las había visto. 35 aciertos.
+- **Queda en duda:** `lis1-004` 6, `lis1-007` 6, `lis2-005` 3 y 7, `lis3-005` 6 y `lis3-008` 4 son algo previsibles.
+
 ## Gramática y listas
 
 Los 15 temas de la segunda entrega los escribieron unos agentes y los revisaron otros: primero resolvieron los 298 ejercicios sin ver la clave y después leyeron la teoría y las explicaciones.

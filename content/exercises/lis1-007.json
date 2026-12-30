@@ -1,0 +1,89 @@
+{
+  "id": "lis1-007", "part": "lis1", "level": "examen",
+  "title": "Vida a bordo, un hervidor y juguetes", "topic": "Vivienda y trabajo",
+  "extracts": [
+    {
+      "audio": "lis1-007-1", "context": "You hear a couple talking about their new life on a barge, a long narrow boat.",
+      "speakers": { "W": { "name": "Woman", "voice": "p257" }, "M": { "name": "Man", "voice": "p243" } },
+      "script": [
+        { "s": "W", "t": "Mind your head!" },
+        { "s": "M", "t": "Ow!" },
+        { "s": "W", "mood": "divertido", "t": "Every morning! Four weeks we've been here, and every single morning!" },
+        { "s": "M", "mood": "alegre", "t": "It was built for elves! I'm not complaining, though. There was a heron at the window while I was shaving! A heron! You don't get that on the ring road." },
+        { "s": "W", "t": "So you wouldn't go back?" },
+        { "s": "M", "t": "Never! But I did think I'd be lying on the roof with a book. Nobody told me about the jobs! You fill the water, you change the gas, you chop the wood, and then it's Monday again." },
+        { "s": "W", "t": "I told you about the jobs! I read you that whole blog. No, what I can't get over is all our stuff. Remember me sobbing over those boxes, when we put them in my sister's loft? I haven't given them a thought. I couldn't tell you what's in them." },
+        { "s": "M", "t": "Well, then, let's sell the lot! We could do it this weekend." },
+        { "s": "W", "t": "Hang on! You haven't seen this place in January. Let's get a winter behind us, and then we'll see." },
+        { "s": "M", "t": "Your sister wants her loft back." },
+        { "s": "W", "t": "My sister can wait till spring. She's got my piano, she's doing very nicely out of this." }
+      ],
+      "questions": [
+        { "n": 1, "stem": "What has surprised the woman about living on the barge?",
+          "options": ["how much physical work there is to do", "how close she feels to the natural world", "how easily she manages without her possessions"],
+          "answer": "C", "evidence": ["what I can't get over is all our stuff. Remember me sobbing over those boxes, when we put them in my sister's loft? I haven't given them a thought."],
+          "why": "Lloró al guardar las cajas en casa de su hermana y ahora ni se acuerda de ellas («I haven't given them a thought»). Eso es lo que no se acaba de creer.",
+          "others": { "A": "Eso le ha sorprendido a él. Ella ya lo sabía y se lo había leído en un blog.", "B": "El de la garza en la ventana, entusiasmado, es él." } },
+        { "n": 2, "stem": "What does the woman want to do about the things in the loft?",
+          "options": ["postpone making a decision", "get rid of them without delay", "give some of them to her sister"],
+          "answer": "A", "evidence": ["Let's get a winter behind us, and then we'll see."],
+          "why": "Quiere pasar antes un invierno en el barco («Let's get a winter behind us») y luego ya verán.",
+          "others": { "B": "Venderlo todo ese mismo fin de semana lo propone él, y ella lo frena con «Hang on!».", "C": "La hermana tiene el piano y disfruta de él mientras guarda las cosas, pero nadie habla de regalárselas." } }
+      ]
+    },
+    {
+      "audio": "lis1-007-2", "context": "You hear two colleagues talking about a new product, a talking kettle, that has failed to sell.",
+      "speakers": { "M": { "name": "Man", "voice": "p254" }, "W": { "name": "Woman", "voice": "p236" } },
+      "script": [
+        { "s": "M", "t": "Four hundred and twelve. That's how many we've sold. There are nine thousand in the warehouse!" },
+        { "s": "W", "t": "Oh, Dan." },
+        { "s": "M", "mood": "triste", "t": "Two years of my life, that kettle." },
+        { "s": "W", "mood": "divertido", "t": "But I love mine! It says good morning to me! It's the only one in the house who does!" },
+        { "s": "M", "t": "Marketing are blaming the price." },
+        { "s": "W", "t": "Well, they would. People pay twice that for a toaster! No, I got out all those interviews we did at the start. Pages and pages of them, ever so thorough. And everybody says, oh, what fun, and not one of them, not one, says, I'd buy it. It was staring us in the face! We just didn't want to see it. And I'm as guilty as anyone." },
+        { "s": "M", "t": "I remember thinking, they'll come round." },
+        { "s": "W", "t": "So what'll you say to the board on Thursday? Will you ask for another year?" },
+        { "s": "M", "t": "No. No, it's had its chance. And I'm not going in there to make excuses, either. But that little voice unit inside it, that's the best thing we've ever made! It's just in the wrong object. Put it in something for people who can't see very well, a cooker, say, and they'd be queuing up for it. That's what I want to talk about." },
+        { "s": "W", "mood": "alegre", "t": "Oh, now that is good! Dan, that's really good!" }
+      ],
+      "questions": [
+        { "n": 3, "stem": "Why does the woman think the product failed?",
+          "options": ["The product was too expensive for most people.", "The company overlooked a lack of real demand.", "The initial research was not detailed enough."],
+          "answer": "B", "evidence": ["not one of them, not one, says, I'd buy it. It was staring us in the face! We just didn't want to see it."],
+          "why": "En las entrevistas iniciales a todos les hacía gracia, pero nadie decía que lo compraría. Lo tenían delante («staring us in the face») y no quisieron verlo.",
+          "others": { "A": "Esa es la versión de marketing. Ella la rechaza: hay quien paga el doble por una tostadora.", "C": "Dice que las entrevistas eran muy completas («ever so thorough»). El fallo fue no hacerles caso." } },
+        { "n": 4, "stem": "What does the man intend to do at Thursday's meeting?",
+          "options": ["request more time to improve the product", "defend the decisions that were taken", "propose a new use for part of the design"],
+          "answer": "C", "evidence": ["It's just in the wrong object. Put it in something for people who can't see very well, a cooker, say, and they'd be queuing up for it. That's what I want to talk about."],
+          "why": "Quiere hablar del módulo de voz, que le parece lo mejor que han hecho, y de ponerlo en aparatos para personas que ven mal.",
+          "others": { "A": "Lo pregunta ella, y él dice que no, que el hervidor ya ha tenido su oportunidad.", "B": "Descarta ir a poner excusas («I'm not going in there to make excuses»)." } }
+      ]
+    },
+    {
+      "audio": "lis1-007-3", "context": "You hear part of an interview with a woman who designs toys.",
+      "speakers": { "M": { "name": "Interviewer", "voice": "p226" }, "W": { "name": "Toy designer", "voice": "p294" } },
+      "script": [
+        { "s": "M", "t": "This has been on my desk all morning, and I still have no idea what it is!" },
+        { "s": "W", "mood": "alegre", "t": "Perfect! That's the best review I've had all week!" },
+        { "s": "M", "t": "It's a sort of wooden lump with holes in it." },
+        { "s": "W", "mood": "divertido", "t": "It is a wooden lump with holes in it! And I've seen one little girl turn it into a phone, a cheese and a hospital. In that order!" },
+        { "s": "M", "t": "No batteries, no screen. Parents must adore you." },
+        { "s": "W", "t": "They do, and I feel like such a fraud! They think I live in a cabin in the woods, carving spoons. I spent nine years making video games! I loved it! Everything I know about play, I learned right there. My kids have tablets. I'm not on a mission here, I just like wood." },
+        { "s": "M", "t": "And do your children test everything for you?" },
+        { "s": "W", "t": "They used to. But they got smart. They'd say, oh, Mommy, it's beautiful, and then they'd ask for ice cream! So now I go to a preschool, and I sit on one of those tiny chairs, and I keep my mouth shut. And if they've wandered off after five minutes, that's it, it goes in the trash. I've thrown out some gorgeous things, believe me. It hurts every time." }
+      ],
+      "questions": [
+        { "n": 5, "stem": "Why does the woman mention her previous job?",
+          "options": ["to correct a false idea that people have of her", "to explain why she has turned against technology", "to show how much she has had to learn since then"],
+          "answer": "A", "evidence": ["They think I live in a cabin in the woods, carving spoons. I spent nine years making video games! I loved it!"],
+          "why": "Los padres se la imaginan en una cabaña tallando cucharas y ella se siente una farsante («such a fraud»): hizo videojuegos nueve años y le encantaba.",
+          "others": { "B": "No está en contra: sus hijos tienen tabletas y dice que no va de cruzada («I'm not on a mission here»).", "C": "Dice lo contrario: todo lo que sabe del juego lo aprendió allí." } },
+        { "n": 6, "stem": "How does the woman decide whether a toy is good enough?",
+          "options": ["by asking young children for their views", "by seeing if it holds children's attention", "by considering how attractive it looks"],
+          "answer": "B", "evidence": ["if they've wandered off after five minutes, that's it, it goes in the trash"],
+          "why": "Se sienta callada en una escuela infantil y observa. Si a los cinco minutos se han ido a otra cosa, el juguete va a la basura.",
+          "others": { "A": "Lo hacía con sus hijos, pero le decían lo que quería oír a cambio de un helado. Ahora no pregunta: «I keep my mouth shut».", "C": "Ha tirado cosas preciosas («gorgeous things»), así que la belleza no los salva." } }
+      ]
+    }
+  ]
+}

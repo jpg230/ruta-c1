@@ -1,0 +1,92 @@
+{
+  "id": "lis1-006", "part": "lis1", "level": "exigente",
+  "title": "Una novela, los móviles y una ruta en bici", "topic": "Cultura, educación y viajes",
+  "extracts": [
+    {
+      "audio": "lis1-006-1", "context": "You hear two novelists talking about a television series based on the woman's book.",
+      "speakers": { "M": { "name": "Man", "voice": "p226" }, "W": { "name": "Woman", "voice": "p231" } },
+      "script": [
+        { "s": "M", "mood": "alegre", "t": "I've watched it! Both episodes! It's terrific! But never mind me, how are you?" },
+        { "s": "W", "mood": "divertido", "t": "I'm fine! Why does everybody ask me like that? People are tiptoeing round me as if somebody had died!" },
+        { "s": "M", "t": "Well, they did get rid of the brother." },
+        { "s": "W", "t": "The brother! I know! He's half the book! And I sat there with my arms folded, all ready to be outraged. And I waited. And it just didn't come. I thought, oh, that's neat. I should have done that." },
+        { "s": "M", "t": "You're a better person than I am. When they did mine, I made a list of the changes." },
+        { "s": "W", "t": "You read it to me. Over dinner. All of it." },
+        { "s": "M", "t": "Did I? Oh, Lord. The worst of it was, their ending was better than mine." },
+        { "s": "W", "t": "No, if anything, it's Anna. I'd never really decided what she looked like, I'd left that nice and vague. And that actress is wonderful, I wouldn't change a hair on her head. But I sat down on Monday with the new book, chapter two, Anna walks in, and it's her! It's that face! I can't write her any other way." },
+        { "s": "M", "t": "It does wear off. It took me about a year." },
+        { "s": "W", "t": "A year? It says June in the contract!" }
+      ],
+      "questions": [
+        { "n": 1, "stem": "How did the woman react to the changes made to her story?",
+          "options": ["She felt that losing a key character was a mistake.", "She was surprised at how little they bothered her.", "She hid her disappointment from those around her."],
+          "answer": "B", "evidence": ["I sat there with my arms folded, all ready to be outraged. And I waited. And it just didn't come."],
+          "why": "Estaba de brazos cruzados, lista para indignarse, y la indignación no llegó («it just didn't come»). Hasta pensó que la idea tendría que habérsele ocurrido a ella.",
+          "others": { "A": "Exclama que el hermano es medio libro, pero al verlo le pareció un acierto («that's neat»).", "C": "Los demás la tratan con pinzas porque suponen que está dolida. Ella no lo está, y lo que le extraña es que se lo pregunten así." } },
+        { "n": 2, "stem": "What problem does the woman have as a result of the series?",
+          "options": ["She has been asked to finish her next book early.", "She has lost some of her freedom to imagine a character.", "She has doubts about the choice of actress for a main role."],
+          "answer": "B", "evidence": ["I'd never really decided what she looked like, I'd left that nice and vague.", "it's her! It's that face! I can't write her any other way."],
+          "why": "Había dejado vago el aspecto de Anna. Ahora, al escribir el libro nuevo, solo le sale con la cara de la actriz: «I can't write her any other way».",
+          "others": { "A": "Tiene que entregar en junio y le agobia porque la cara de Anna tardará en borrarse, pero esa fecha ya figuraba en el contrato: nadie se la ha adelantado.", "C": "La actriz le parece maravillosa: «I wouldn't change a hair on her head», no le tocaría ni un pelo." } }
+      ]
+    },
+    {
+      "audio": "lis1-006-2", "context": "You hear a head teacher and a teacher discussing a plan to lock pupils' phones away during the school day.",
+      "speakers": { "W": { "name": "Head teacher", "voice": "p240" }, "M": { "name": "Teacher", "voice": "p254" } },
+      "script": [
+        { "s": "W", "t": "So, phones in the lockers at half past eight, out again at four. Go on, you've got that look." },
+        { "s": "M", "mood": "divertido", "t": "No, the trial was lovely! I finished a sentence! I finished several!" },
+        { "s": "W", "t": "But?" },
+        { "s": "M", "t": "But that's what worries me. We'll all pat each other on the back, job done, and at one minute past four they're walking into lampposts again. What have they learned? Nothing!" },
+        { "s": "W", "t": "Yes, well, I've got parents on the phone every day, and I can't tell them we're having a think about it." },
+        { "s": "M", "t": "I know, and I'm not asking you to drop it. Do the lockers. But give me an hour a week with them as well, to look at how the things get their hooks into you. I'd use my own! I checked it forty times yesterday. I'm a grown man!" },
+        { "s": "W", "t": "An hour a week. And whose hour would that be?" },
+        { "s": "M", "t": "Ah." },
+        { "s": "W", "t": "Don't look so tragic, I'm not saying no! I like it. I'd come and sit at the back myself, goodness knows I need it. But I'm not the one who's going to tell the maths department. You go and find me that hour, and it's yours." },
+        { "s": "M", "t": "Right. Maths. I'll take biscuits." }
+      ],
+      "questions": [
+        { "n": 3, "stem": "What concerns the man about the plan?",
+          "options": ["It may prove difficult to put into practice.", "It may be introduced before parents are ready.", "It may leave the real problem unsolved."],
+          "answer": "C", "evidence": ["We'll all pat each other on the back, job done, and at one minute past four they're walking into lampposts again. What have they learned? Nothing!"],
+          "why": "En clase funciona, pero teme que todos se feliciten («pat each other on the back») y que a las cuatro y un minuto los alumnos vuelvan a lo mismo sin haber aprendido nada.",
+          "others": { "A": "La prueba fue estupenda: por fin pudo terminar una frase. Lo que le preocupa es lo que pasa fuera del horario escolar.", "B": "Es la directora quien habla de los padres, y porque la llaman a diario pidiendo medidas." } },
+        { "n": 4, "stem": "How does the head teacher respond to the man's suggestion?",
+          "options": ["She rejects it because she needs quicker results.", "She thinks that it should be extended to the staff.", "She leaves it to him to overcome an obstacle."],
+          "answer": "C", "evidence": ["But I'm not the one who's going to tell the maths department. You go and find me that hour, and it's yours."],
+          "why": "La idea le gusta, pero alguien tiene que ceder esa hora y no va a ser ella quien se lo diga a los de matemáticas. Si él la consigue, es suya.",
+          "others": { "A": "Al principio dice que a los padres no puede contarles que se lo están pensando, pero de la clase semanal dice «I'm not saying no! I like it».", "B": "Bromea con sentarse al fondo porque a ella también le hace falta. No propone que la clase sea para profesores." } }
+      ]
+    },
+    {
+      "audio": "lis1-006-3", "context": "You hear two friends talking about an organised cycling holiday they have just been on.",
+      "speakers": { "W": { "name": "Woman", "voice": "p276" }, "M": { "name": "Man", "voice": "p274" } },
+      "script": [
+        { "s": "W", "t": "I had to come down the stairs backwards this morning! My poor legs!" },
+        { "s": "M", "mood": "alegre", "t": "Oh, but it was worth it! That last hill, with the whole coast in front of you! I was singing!" },
+        { "s": "W", "mood": "divertido", "t": "We know. We all heard." },
+        { "s": "M", "t": "So, would you book with them again?" },
+        { "s": "W", "t": "Hm. The thing is, I can't fault it. Perfect bikes, somebody carrying my bag, hot soup at the top of every hill. And by Thursday I'd have given anything for a wrong turning." },
+        { "s": "M", "t": "A wrong turning? You cried when we got lost in Norfolk!" },
+        { "s": "W", "t": "I sat in a ditch and howled! And that's the one we still talk about, isn't it? The farmer, the tractor, that terrible pie. What'll we say about last week? Nice soup?" },
+        { "s": "M", "t": "I'd be very happy with nice soup! Look, you can take off whenever you like. I've got two small children and one week a year. I'm not spending half of it in a ditch. If somebody else wants to hold the map, wonderful, here's my money." },
+        { "s": "W", "t": "No, that's fair. I'd forgotten what a week's worth to you." },
+        { "s": "M", "t": "It's not that I didn't love Norfolk. I did. Well, afterwards." },
+        { "s": "W", "t": "Then let's do a weekend. Just us, no soup, and I'll bring the map." },
+        { "s": "M", "t": "One weekend. All right, you're on." }
+      ],
+      "questions": [
+        { "n": 5, "stem": "What was the woman's reservation about the holiday?",
+          "options": ["Everything went according to plan.", "The route was too demanding for her.", "The food was of disappointing quality."],
+          "answer": "A", "evidence": ["The thing is, I can't fault it.", "And by Thursday I'd have given anything for a wrong turning."],
+          "why": "No le encuentra un solo fallo («I can't fault it»), y ahí está la pega: habría dado cualquier cosa por equivocarse de camino, porque los viajes que se recuerdan son los accidentados.",
+          "others": { "B": "Le duelen las piernas y baja la escalera de espaldas, pero no se queja de que fuera duro.", "C": "La sopa caliente es uno de los aciertos. La empanada terrible es de Norfolk, y la recuerda con cariño." } },
+        { "n": 6, "stem": "What point does the man make about organised holidays?",
+          "options": ["They are worth paying for because of the scenery.", "They make sense for a person in his position.", "They leave him with better memories than other trips."],
+          "answer": "B", "evidence": ["I've got two small children and one week a year. I'm not spending half of it in a ditch. If somebody else wants to hold the map, wonderful, here's my money."],
+          "why": "Tiene dos hijos pequeños y una semana al año. Por eso paga encantado para que otro lleve el mapa y no perder la mitad de los días.",
+          "others": { "A": "Las vistas de la costa le entusiasmaron, pero lo que dice que paga es que otro se ocupe de la ruta.", "C": "Reconoce que Norfolk también le encantó, aunque «afterwards», cuando ya había pasado." } }
+      ]
+    }
+  ]
+}

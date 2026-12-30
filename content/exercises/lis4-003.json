@@ -1,0 +1,183 @@
+{
+  "id": "lis4-003",
+  "part": "lis4",
+  "level": "examen",
+  "title": "And the winner is",
+  "topic": "Premios y concursos",
+  "intro": "You will hear five short extracts in which people are talking about winning something.",
+  "audio": "lis4-003",
+  "speakers": {
+    "1": {
+      "name": "Speaker 1",
+      "voice": "p240"
+    },
+    "2": {
+      "name": "Speaker 2",
+      "voice": "p243"
+    },
+    "3": {
+      "name": "Speaker 3",
+      "voice": "p257"
+    },
+    "4": {
+      "name": "Speaker 4",
+      "voice": "p226"
+    },
+    "5": {
+      "name": "Speaker 5",
+      "voice": "p231"
+    }
+  },
+  "script": [
+    {
+      "s": "1",
+      "t": "We'd had a ridiculous summer for plums. Buckets of them! I'd given them to the neighbours, I'd given them to the postman, and they were going soft on the kitchen floor. So I made forty jars of jam, and one of those went to the village show. They sell it all off afterwards for the church roof, but I only heard about that on the day. And I won! My husband was cheering like it was the World Cup. But I couldn't stop looking at Margaret. She'd taken that prize eleven years running, and she'd bought a new hat. Honestly, I'd have given her the rosette if there'd been a polite way of doing it.",
+      "mood": "divertido"
+    },
+    {
+      "s": "2",
+      "t": "I can't sing. I really can't. But my mate Owen had been practising for this karaoke competition for weeks, and when it came to it, he went as white as a sheet. He said he'd only get up there if I did it too. So, muggins here put his name down. It was two pounds each for the children's hospital, and I'd have happily paid twenty to stay in my seat! Then they read out the winner, and it was me. Me! Owen was thrilled, he was hugging everyone. And they put this plastic crown on my head, and they've all got their phones out, chanting, and I just wanted the floor to open up. There's a video!",
+      "mood": "divertido"
+    },
+    {
+      "s": "3",
+      "t": "My brother has this theory that nobody ever wins those radio competitions. It's all actors, he says, it's all fixed, and he'd said it once too often. So I thought, right, and I entered every single week from Christmas to Easter, just so that I could wave something at him. A mug would have done! I hadn't even looked at what they were giving away. And then this man rings up, terribly jolly, and says I'm going to Madeira for ten days. Well, I know my brother, and he does voices. I said, very funny, Daniel, and put the phone down. Twice! I'm not mad about flying, but who cares? Best holiday I've ever had!",
+      "mood": "alegre"
+    },
+    {
+      "s": "4",
+      "t": "I've been making chairs for thirty-eight years. The customers have always been lovely, but as far as other furniture makers were concerned, I might as well not have existed. I'd see them all in the magazines, praising each other. So I sent my best one in for the national award. There was a cheque as well, I believe, but I never gave that a thought. And what does the chap with the microphone say, in front of the lot of them? First prize goes to Albert. Albert! It's Arthur! It was wrong on the glass thing they gave me, too. How hard can it be to check a name? I was fuming all the way home.",
+      "mood": "molesto"
+    },
+    {
+      "s": "5",
+      "t": "I'd been doing archery for about a year. My teacher's a sweetheart, but he says lovely shot to everybody, and that includes the man who hit the minibus. So I had no idea, really, if I was getting any better. My daughter thought a competition was a dreadful idea, but I thought, well, the target isn't going to be polite, is it? So off I went to the county championship, the beginners' section. And I won it! I'd always imagined I'd be leaping around, crying, ringing people up. They gave me this beautiful silver cup, and I stood there, waiting for it to hit me. And I started wondering if we had any bread in. It was very odd."
+    }
+  ],
+  "tasks": [
+    {
+      "title": "For questions 1 – 5, choose the reason each speaker gives for entering a competition.",
+      "options": [
+        "to find out how much progress they had made",
+        "to help raise money for a good cause",
+        "to gain recognition within their profession",
+        "to win a particular prize",
+        "to give a nervous friend some support",
+        "to avoid letting something go to waste",
+        "to please a member of the family",
+        "to prove that somebody was mistaken"
+      ]
+    },
+    {
+      "title": "For questions 6 – 10, choose how each speaker felt on finding out that they had won.",
+      "options": [
+        "relieved that the waiting was over",
+        "doubtful that it was true",
+        "sorry for another competitor",
+        "let down by the prize itself",
+        "uncomfortable at being the centre of attention",
+        "irritated by the organisers' carelessness",
+        "surprised to feel so little",
+        "proud of the work they had put in"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "answer": "F",
+      "evidence": [
+        "they were going soft on the kitchen floor. So I made forty jars of jam, and one of those went to the village show."
+      ],
+      "why": "Tenía tantas ciruelas que se le estaban estropeando en el suelo de la cocina; hizo mermelada para aprovecharlas y presentó un tarro.",
+      "others": "Lo que se vende va para el tejado de la iglesia (B), pero ella se enteró el mismo día. Su marido la animó mucho al ganar (G), no fue quien la llevó a presentarse."
+    },
+    {
+      "n": 2,
+      "answer": "E",
+      "evidence": [
+        "he went as white as a sheet. He said he'd only get up there if I did it too."
+      ],
+      "why": "A su amigo Owen le entró el pánico («as white as a sheet» = blanco como la pared) y solo se atrevía a cantar si él también salía.",
+      "others": "La inscripción era para el hospital infantil (B), pero él habría pagado diez veces más por no cantar. Tampoco quería comprobar cuánto había mejorado (A): el que llevaba semanas ensayando era Owen."
+    },
+    {
+      "n": 3,
+      "answer": "H",
+      "evidence": [
+        "nobody ever wins those radio competitions. It's all actors, he says, it's all fixed, and he'd said it once too often.",
+        "just so that I could wave something at him"
+      ],
+      "why": "Su hermano repetía que esos concursos están amañados («fixed»), y ella participó para restregarle un premio, el que fuera.",
+      "others": "Ganó un viaje estupendo, pero no iba a por él (D): ni había mirado qué regalaban y le habría bastado una taza. Con su hermano no quería quedar bien (G), sino llevarle la contraria."
+    },
+    {
+      "n": 4,
+      "answer": "C",
+      "evidence": [
+        "as far as other furniture makers were concerned, I might as well not have existed.",
+        "So I sent my best one in for the national award."
+      ],
+      "why": "Los clientes lo valoraban, pero para los demás fabricantes de muebles era como si no existiera. Buscaba que lo reconocieran los de su oficio.",
+      "others": "Había un cheque (D), pero dice que ni pensó en él. No pretendía comprobar si había mejorado (A): lleva treinta y ocho años haciendo sillas y sabe lo que valen."
+    },
+    {
+      "n": 5,
+      "answer": "A",
+      "evidence": [
+        "So I had no idea, really, if I was getting any better.",
+        "the target isn't going to be polite, is it?"
+      ],
+      "why": "Su profesor elogia a todo el mundo, así que no sabía si mejoraba. La diana, en cambio, no iba a ser amable con ella.",
+      "others": "A su hija le parecía una idea horrible, de modo que no lo hizo por contentarla (G). Tampoco quería quitarle la razón a nadie (H): solo necesitaba una opinión de la que fiarse."
+    },
+    {
+      "n": 6,
+      "answer": "C",
+      "evidence": [
+        "But I couldn't stop looking at Margaret. She'd taken that prize eleven years running, and she'd bought a new hat.",
+        "I'd have given her the rosette if there'd been a polite way of doing it."
+      ],
+      "why": "Le dio pena Margaret, que ganaba siempre y hasta había estrenado sombrero. Le habría cedido la escarapela («rosette»).",
+      "others": "Quien estaba orgulloso y daba gritos era su marido, no ella (H). Querer regalar la escarapela no significa que el premio le pareciera poco (D)."
+    },
+    {
+      "n": 7,
+      "answer": "E",
+      "evidence": [
+        "they've all got their phones out, chanting, and I just wanted the floor to open up"
+      ],
+      "why": "Le pusieron una corona, todos lo grababan y coreaban, y él quería que se lo tragara la tierra («I just wanted the floor to open up»).",
+      "others": "Podría haberle dado pena Owen (C), pero su amigo estaba encantado. La corona era de plástico, pero lo que le molesta no es el premio (D), sino que todos lo miren."
+    },
+    {
+      "n": 8,
+      "answer": "B",
+      "evidence": [
+        "I know my brother, and he does voices. I said, very funny, Daniel, and put the phone down. Twice!"
+      ],
+      "why": "Creyó que era su hermano imitando una voz para gastarle una broma y colgó dos veces.",
+      "others": "No le entusiasma volar, pero el premio no la decepcionó (D): fueron las mejores vacaciones de su vida. Participó durante meses, pero no habla de alivio (A) ni de orgullo por el esfuerzo (H)."
+    },
+    {
+      "n": 9,
+      "answer": "F",
+      "evidence": [
+        "First prize goes to Albert. Albert! It's Arthur!",
+        "How hard can it be to check a name? I was fuming all the way home."
+      ],
+      "why": "Se equivocaron con su nombre al anunciar el premio y también en el trofeo, y volvió a casa echando humo («fuming»).",
+      "others": "Lo anunciaron delante de todos (E), pero eso era justo lo que quería. Llama al trofeo «the glass thing», pero lo que le enfada es el nombre, no el premio (D). Había presentado su mejor silla, pero no habla de orgullo (H): se entera de que ha ganado y del error a la vez, y lo que siente es enfado."
+    },
+    {
+      "n": 10,
+      "answer": "G",
+      "evidence": [
+        "I'd always imagined I'd be leaping around, crying, ringing people up.",
+        "I stood there, waiting for it to hit me. And I started wondering if we had any bread in."
+      ],
+      "why": "Esperaba saltar y llorar, y se encontró pensando en si quedaba pan en casa. La emoción no llegaba, y eso le extrañó.",
+      "others": "La copa le parece preciosa, así que no la decepcionó (D). «Waiting for it to hit me» no habla de esperar el resultado (A), sino de esperar a sentir algo. Tampoco dice que se sintiera orgullosa (H)."
+    }
+  ]
+}

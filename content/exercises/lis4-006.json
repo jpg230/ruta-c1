@@ -1,0 +1,180 @@
+{
+  "id": "lis4-006",
+  "part": "lis4",
+  "level": "exigente",
+  "title": "If I were you",
+  "topic": "Consejos",
+  "intro": "You will hear five short extracts in which people are talking about a piece of advice they were given.",
+  "audio": "lis4-006",
+  "speakers": {
+    "1": {
+      "name": "Speaker 1",
+      "voice": "p243"
+    },
+    "2": {
+      "name": "Speaker 2",
+      "voice": "p231"
+    },
+    "3": {
+      "name": "Speaker 3",
+      "voice": "p254"
+    },
+    "4": {
+      "name": "Speaker 4",
+      "voice": "p240"
+    },
+    "5": {
+      "name": "Speaker 5",
+      "voice": "p226"
+    }
+  },
+  "script": [
+    {
+      "s": "1",
+      "t": "There was a job going in our Leeds office, and Priya, who sat opposite me, said, don't touch it. Just that, in front of everybody. Well, she'd been there longer than me. She was ambitious. And I thought, oh, I see, clear the field, why don't you? So I applied that very afternoon, feeling terribly clever. And I got it! It was a snake pit. I lasted five months. But that's not what keeps me awake. I found out later that she'd never put in for it. She'd worked with that manager before, that's all. And do you know what I'd done, my last week in the old place? I'd stopped saying good morning to her.",
+      "mood": "triste"
+    },
+    {
+      "s": "2",
+      "t": "We'd just got the keys, and I wanted that wall down by the weekend. I'd ordered the tiles! And my mother-in-law put her cup down and said, live in it for a year first. In that voice. My husband was on my side, and the builder was free. But you haven't met Jean. If we'd gone ahead, we'd have had it for breakfast, lunch and dinner until one of us died. So, fine, we waited, and I sulked. And around February, I noticed I was spending my entire life in that silly little room. It's the only one that gets the sun! I'd have turned it into a corridor. I haven't told Jean. The voice doesn't bother me now. I've started doing it myself.",
+      "mood": "divertido"
+    },
+    {
+      "s": "3",
+      "t": "I was in my third year of law, and I'd been offered a summer playing the piano on a ship. My parents, my tutor, they all said the same. Finish the degree! Then a man in a lift, I didn't know him from Adam, saw my music and said, life's short, lad, get on the boat. And I thought, at last, somebody sensible! I'd have taken it from a parrot, to be honest. So off I went! Twenty glorious years, and I wouldn't change a day! Only, my nephew came to see me, with his guitar, and his exams coming up. And I heard myself telling him about the others, the ones I'd started out with. I don't think it was what he'd come for.",
+      "mood": "alegre"
+    },
+    {
+      "s": "4",
+      "t": "I'd told them at the interview that my German was excellent. And it was, when I was nineteen! So when Peter said, get an interpreter in for the big meeting, I went hot and cold. He loves a joke, Peter, but he meant it. The firm would have paid. I had three weeks to arrange it. And I said, oh, no need! Well, what else could I say, after that interview? So I was up until two every night, learning the word for packaging. I said my beautiful opening sentence, and the woman at the end of the table said, oh, that's so sweet, but I'm from Bristol. They were all from Bristol! The poor interpreter would have sat there eating biscuits.",
+      "mood": "divertido"
+    },
+    {
+      "s": "5",
+      "t": "When I bought the hardware shop, the first thing I did was ask old Mr Dawson for his secret. He said, never waste a penny on advertising. Look after whoever walks in. Forty-four years, he'd stood behind that counter! Who was I to know better? I'd have spent a fortune if he'd told me to. And he was right. That street was packed! Then they built the new road, and people stopped walking in, because people stopped walking. My daughter kept saying, Dad, get a website. And I'd say, Mr Dawson never needed one. I must have said that for six years. We got there in the end. But I don't like to look at the accounts for those six years."
+    }
+  ],
+  "tasks": [
+    {
+      "title": "For questions 1 – 5, choose why each speaker decided to follow or ignore the advice.",
+      "options": [
+        "because they wanted to avoid an argument",
+        "because they trusted the adviser's experience",
+        "because most people agreed with it",
+        "because they doubted the adviser's motives",
+        "because there was too little time to act on it",
+        "because it matched what they already wanted",
+        "because of the expense involved",
+        "because they were unwilling to admit a weakness"
+      ]
+    },
+    {
+      "title": "For questions 6 – 10, choose how each speaker feels about the advice now.",
+      "options": [
+        "They would hesitate to pass it on to somebody else.",
+        "They are sorry to have misjudged the person who gave it.",
+        "They think it made no difference in the end.",
+        "They are annoyed about the way it was given.",
+        "They accept that it saved them from a mistake.",
+        "They wish they had asked for it sooner.",
+        "They believe they relied on it for too long.",
+        "They suspect it was not meant seriously."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "answer": "D",
+      "evidence": [
+        "She was ambitious. And I thought, oh, I see, clear the field, why don't you?"
+      ],
+      "why": "Creyó que Priya quería el puesto para ella y que intentaba quitárselo de encima como rival («clear the field» = dejar el campo libre). Por eso no le hizo caso.",
+      "others": "Sabía que ella llevaba más tiempo en la empresa, pero eso no le dio confianza (B), sino motivos para sospechar. Solicitó el puesto esa misma tarde por hacerse el listo, no porque hubiera prisa (E)."
+    },
+    {
+      "n": 2,
+      "answer": "A",
+      "evidence": [
+        "But you haven't met Jean. If we'd gone ahead, we'd have had it for breakfast, lunch and dinner until one of us died."
+      ],
+      "why": "Si tiraban la pared, su suegra se lo recordaría a todas horas. Esperó para no tener una guerra en la familia, y de mala gana («I sulked»).",
+      "others": "Nadie más estaba de acuerdo con la suegra (C): hasta el marido se había puesto de parte de la hablante. No esperó por el dinero (G): ya había encargado los azulejos y tenía albañil. Tampoco coincidía con lo que ella quería (F)."
+    },
+    {
+      "n": 3,
+      "answer": "F",
+      "evidence": [
+        "And I thought, at last, somebody sensible! I'd have taken it from a parrot, to be honest."
+      ],
+      "why": "Estaba deseando embarcarse y se agarró al único que le dijo lo que quería oír. Le habría servido hasta un loro.",
+      "others": "La mayoría opinaba lo contrario (C): que acabara la carrera. El hombre del ascensor era un desconocido («I didn't know him from Adam»), así que no podía fiarse de su experiencia (B)."
+    },
+    {
+      "n": 4,
+      "answer": "H",
+      "evidence": [
+        "I'd told them at the interview that my German was excellent. And it was, when I was nineteen!",
+        "Well, what else could I say, after that interview?"
+      ],
+      "why": "Había presumido de su alemán en la entrevista, y aceptar un intérprete habría sido reconocer que ya no lo hablaba tan bien.",
+      "others": "Descarta los otros dos motivos: la empresa lo habría pagado (G) y tenía tres semanas para organizarlo (E)."
+    },
+    {
+      "n": 5,
+      "answer": "B",
+      "evidence": [
+        "Forty-four years, he'd stood behind that counter! Who was I to know better?"
+      ],
+      "why": "Mr Dawson llevaba cuarenta y cuatro años en la tienda, y él no se veía capaz de llevarle la contraria a alguien así.",
+      "others": "No anunciarse salía barato, pero no lo hizo por ahorrar (G): se habría gastado una fortuna si Dawson se lo hubiera recomendado. No era lo que él ya pensaba (F): fue a preguntarle sin tener una idea propia."
+    },
+    {
+      "n": 6,
+      "answer": "B",
+      "evidence": [
+        "I found out later that she'd never put in for it.",
+        "I'd stopped saying good morning to her."
+      ],
+      "why": "Ella no quería el puesto: conocía al jefe y lo avisó de buena fe. Lo que le quita el sueño es haberla tratado mal.",
+      "others": "Se lo dijo delante de todos y sin explicarle nada, pero ahora no se lo reprocha (D). El consejo no lo salvó de nada (E), porque no lo siguió. Tampoco cree que diera igual (C): aguantó cinco meses en un sitio horrible."
+    },
+    {
+      "n": 7,
+      "answer": "E",
+      "evidence": [
+        "It's the only one that gets the sun! I'd have turned it into a corridor."
+      ],
+      "why": "Al vivir allí descubrió que ese cuarto era el mejor de la casa, y ella habría acabado con él. Reconoce que la suegra tenía razón, aunque no piense decírselo.",
+      "others": "El tono de la suegra la sacaba de quicio, pero ya no le molesta (D): hasta lo imita. No es que no cambiara nada (C): sin el consejo habría perdido el cuarto."
+    },
+    {
+      "n": 8,
+      "answer": "A",
+      "evidence": [
+        "And I heard myself telling him about the others, the ones I'd started out with. I don't think it was what he'd come for."
+      ],
+      "why": "A él le fue de maravilla, pero a su sobrino le habló de los que empezaron con él, dando a entender que no les fue igual. No se atreve a decirle «get on the boat».",
+      "others": "Fue el comentario de un desconocido en un ascensor, pero no dice que hablara en broma (H). No se arrepiente de haberle hecho caso, así que no cree haberlo seguido demasiado tiempo (G): «I wouldn't change a day»."
+    },
+    {
+      "n": 9,
+      "answer": "C",
+      "evidence": [
+        "They were all from Bristol! The poor interpreter would have sat there eating biscuits."
+      ],
+      "why": "Los de la reunión eran ingleses, de Bristol: con intérprete o sin él, habría salido igual.",
+      "others": "Peter es bromista, pero ella aclara que esta vez iba en serio (H). El consejo no le evitó ningún error (E), porque no lo siguió y tampoco hacía falta."
+    },
+    {
+      "n": 10,
+      "answer": "G",
+      "evidence": [
+        "And I'd say, Mr Dawson never needed one. I must have said that for six years.",
+        "But I don't like to look at the accounts for those six years."
+      ],
+      "why": "El consejo valía mientras la calle estaba llena. Cuando abrieron la carretera nueva, siguió aplicándolo seis años más, y las cuentas lo demuestran.",
+      "others": "Se lo pidió nada más comprar la tienda, así que no puede lamentar haberlo hecho tarde (F). Al principio fue un buen consejo, pero lo que le pesa no es que lo salvara de un error (E), sino haber tardado tanto en cambiar."
+    }
+  ]
+}

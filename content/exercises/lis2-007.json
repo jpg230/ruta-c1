@@ -1,0 +1,37 @@
+{
+  "id": "lis2-007", "part": "lis2", "level": "examen",
+  "title": "Behind the velvet", "topic": "Música y profesiones",
+  "intro": "You will hear a woman called Philippa Marsh talking to a group of visitors at an opera house about her work making costumes.",
+  "heading": "MAKING COSTUMES FOR THE OPERA",
+  "audio": "lis2-007",
+  "speakers": { "P": { "name": "Philippa Marsh", "voice": "p231" } },
+  "script": [
+    { "s": "P", "mood": "alegre", "t": "Good afternoon, and welcome backstage! I'm Philippa Marsh, and I run the costume workshop. You all know the outside of opera, the velvet, the tears, the people dying at enormous length. Well, this is the inside! It's eleven people, nineteen sewing machines and an awful lot of biscuits." },
+    { "s": "P", "gap": 0.8, "t": "When a new production comes in, everyone imagines that I put on the music and wait for inspiration. If only! The designer thinks about the colours. I just ring up with one question. Are there any stairs? Smoke I can deal with. Water, even. But if a soprano has to come down backwards, singing, with four metres of silk behind her, I need to know by Monday!" },
+    { "s": "P", "gap": 0.8, "mood": "divertido", "t": "Then, singers have to breathe, so the clothes must give a little. We used elastic for years, but after a dozen washes it simply gives up. And zips? Never again! I had a zip burst in the middle of a love duet, and the poor tenor had to stand behind her for the whole act. So now everything does up at the back with laces." },
+    { "s": "P", "gap": 0.8, "mood": "divertido", "t": "Costumes mustn't make a noise, either. We were in rehearsal once, and the conductor stopped everything. Something was hissing! Everybody stared at the boots, because the chorus had new ones. Then somebody blamed the king's chains. And it was the cloak! My beautiful silk cloak, six weeks' work, hissing like a snake!" },
+    { "s": "P", "gap": 0.8, "t": "New clothes look dreadful on stage, by the way. A beggar can't walk on looking as if he's just been ironed. So we stain things with tea, which is lovely for old shirts. Mud was the difficult one. Real mud dries, and then it drops on the violins. We tried coffee, and it looked like coffee. What finally did the trick was porridge! Dyed brown, with a bit of glue." },
+    { "s": "P", "gap": 0.8, "mood": "alegre", "t": "And do you know what I'm always after? Curtains! From hotels, from country houses, anywhere with tall windows. Tonight's queen is wearing somebody's dining room, and she looks magnificent! People picture me in Venice, stroking velvet. I wish! And kind ladies offer me their wedding dresses, but I have to say no, because there's never enough cloth." },
+    { "s": "P", "gap": 0.8, "t": "During a performance, I stand at the side of the stage with a bag, in case of disaster. There are safety pins in it, naturally, and a stapler for when I'm truly desperate. But what's saved more evenings than either of those is fishing line. You can't see it from the front row and, believe me, it'll hold up a very large man's trousers." },
+    { "s": "P", "gap": 0.8, "t": "Singers can be superstitious, too. A coin sewn into the hem is quite normal, and one lady can't go on without a photograph of her cat. But I remember a young man, in his first big part, white as a sheet. He'd brought me a button. It was off his grandfather's work jacket, and would I sew it in, just here, where nobody would see? I did it, of course, but I could hardly see the needle." },
+    { "s": "P", "gap": 0.8, "t": "Now, the tour. Please do touch things! Costumes are made to be handled, and you can try on the crowns if you like, they're only plastic. All I ask is that you leave the wigs alone. They're real hair, knotted in by hand, a few strands at a time. Is everybody ready? Follow me, then, and mind your heads." }
+  ],
+  "questions": [
+    { "n": 1, "before": "Before starting work on a production, Philippa asks if there will be any", "after": "on stage.", "answers": ["stairs"], "evidence": ["Are there any stairs?"],
+      "why": "Su única pregunta es si hay escaleras, por el peligro de bajarlas con metros de seda detrás.", "others": "«Smoke» y «water» no le preocupan («I can deal with»). De «the colours» se ocupa el diseñador." },
+    { "n": 2, "before": "Nowadays, the costumes in Philippa's workshop are fastened with", "after": ".", "answers": ["laces", "laces at the back"], "evidence": ["So now everything does up at the back with laces."],
+      "why": "«Does up» significa que se abrocha: ahora, con cordones.", "others": "«Elastic» es lo que usaban antes, pero se daba de sí con los lavados. «Zips» no quiere ni verlas desde que se reventó una en escena." },
+    { "n": 3, "before": "The conductor stopped a rehearsal because of the noise made by a singer's", "after": ".", "answers": ["cloak", "silk cloak"], "evidence": ["And it was the cloak!"],
+      "why": "El siseo venía de la capa de seda.", "others": "Primero todos miraron «the boots» y luego alguien culpó a «the king's chains», pero no eran ni unas ni otras." },
+    { "n": 4, "before": "Philippa's team eventually discovered that", "after": "could be used to imitate mud.", "answers": ["porridge", "brown porridge", "dyed porridge", "porridge and glue", "porridge with glue"], "evidence": ["What finally did the trick was porridge!"],
+      "why": "«Did the trick» quiere decir que funcionó: gachas de avena teñidas de marrón.", "others": "«Tea» sirve para envejecer camisas. «Coffee» lo probaron para el barro, pero seguía pareciendo café." },
+    { "n": 5, "before": "Philippa is particularly keen to get hold of", "after": "for her workshop.", "answers": ["curtains", "old curtains", "hotel curtains"], "evidence": ["And do you know what I'm always after? Curtains!"],
+      "why": "«To be after something» es andar buscándolo: cortinas de hoteles y casas grandes.", "others": "«Wedding dresses» se los ofrecen, pero dice que no porque llevan poca tela. Lo de «velvet» en Venecia es lo que imagina la gente." },
+    { "n": 6, "before": "What Philippa has found most useful during performances is", "after": ".", "answers": ["fishing line", "a fishing line", "some fishing line", "fishing-line"], "evidence": ["what's saved more evenings than either of those is fishing line"],
+      "why": "Lo que más funciones ha salvado es el hilo de pescar, que no se ve desde la primera fila.", "others": "«Safety pins» y «a stapler» también van en la bolsa, pero han salvado menos noches («more than either of those»)." },
+    { "n": 7, "before": "Philippa was asked to hide a", "after": "inside the costume of a nervous young singer.", "answers": ["button", "jacket button"], "evidence": ["He'd brought me a button."],
+      "why": "El chico le llevó un botón de la chaqueta de trabajo de su abuelo.", "others": "«A coin» es lo habitual entre cantantes y «a photograph» es la manía de otra cantante. «Jacket» es de donde salió el botón." },
+    { "n": 8, "before": "Visitors are asked not to touch the", "after": "during the tour.", "answers": ["wigs"], "evidence": ["All I ask is that you leave the wigs alone."],
+      "why": "«Leave alone» es no tocar: las pelucas, hechas a mano con pelo de verdad.", "others": "Los «costumes» se pueden tocar y las «crowns» hasta probárselas, porque son de plástico." }
+  ]
+}

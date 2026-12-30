@@ -1,0 +1,37 @@
+{
+  "id": "lis2-006", "part": "lis2", "level": "exigente",
+  "title": "All the fun of the fair", "topic": "Oficios y patrimonio",
+  "intro": "You will hear a man called Walter Pym talking to a local history society about his work restoring old fairground rides.",
+  "heading": "RESTORING FAIRGROUND RIDES",
+  "audio": "lis2-006",
+  "speakers": { "W": { "name": "Walter Pym", "voice": "p227" } },
+  "script": [
+    { "s": "W", "mood": "divertido", "t": "Good evening. Walter Pym. I've been mending old fairground rides for forty-four years, so if I tell you the same story twice, just cough. People assume I was born in a caravan with a toffee apple in my hand. I wish! My father was a dentist. He thought fairs were a conspiracy against teeth." },
+    { "s": "W", "gap": 0.8, "t": "What I wanted was to make furniture, but nobody would take me on, so I went into boat building instead. Best thing that could have happened! A boat teaches you about wood that's going to be soaked, and shaken, and shouted at, which is precisely what a carousel has to put up with. At the time, of course, I thought I'd failed." },
+    { "s": "W", "gap": 0.8, "mood": "divertido", "t": "My first complete ride was one of those tall wooden slides, and it was standing in the middle of a field. The whole village told me the farmer kept grain in it. The farmer said, oh, just a few old tools. Well, I opened the little door, and out came the hens! Dozens of them, absolutely furious! I was finding feathers for years." },
+    { "s": "W", "gap": 0.8, "t": "Now, how can you tell how old a ride is? If I had to bet my house on it, I'd go by the screws. Nobody has ever gone to the trouble of faking a screw! Beginners go straight to the maker's plate. Don't! Plates were swapped about all the time. The paint will tell you more, I once counted seventeen layers on one horse, but paint can be copied." },
+    { "s": "W", "gap": 0.8, "mood": "molesto", "t": "If the steam engine's past saving, put in an electric motor, I shan't weep. Modern light bulbs? Fine. But fibreglass! A man rang me last month, wanting six carved horses copied in fibreglass. I told him that wasn't a horse, it was a bath with ears. And I put the phone down. I did!" },
+    { "s": "W", "gap": 0.8, "t": "Visitors think the gold leaf must be the hard part. It isn't, you just hold your breath. The carving's slow, but I know where I am with carving. What keeps me awake is the mirrors. Old glass has a sort of softness to it, a bit grey, a bit wavy, and I can hardly find it any more." },
+    { "s": "W", "gap": 0.8, "t": "You'll be expecting me to complain about safety inspectors. Not at all! They've caught things I'd missed. And private collectors, well, they're an odd lot, but they do let the grandchildren have a go. It's museums I can't forgive. They mean well, I know. But they put a rope round it, and what have you got then? A very large ornament." },
+    { "s": "W", "gap": 0.8, "t": "There was one lady, eighty-eight, who'd ridden on this very carousel as a girl. We got her up on a horse, the organ started, and nothing. Not a flicker. Then the man rang the bell, just before it moves off. And her whole face changed! She was nine again! We couldn't get her off after that." },
+    { "s": "W", "gap": 0.8, "t": "Will any of this survive me? I used to think the money would run out, but it never quite does. And I've two apprentices who are better than I ever was, though I'd rather you didn't tell them. No, it's storage that'll finish us. A carousel in pieces would fill this hall, and I've had to turn three away this year already. Now, there's a wooden horse at the back, and you may all stroke it." }
+  ],
+  "questions": [
+    { "n": 1, "before": "Walter gained his knowledge of wood while he was working in", "after": ".", "answers": ["boat building", "boatbuilding", "boat-building"], "evidence": ["I went into boat building instead"],
+      "why": "Aprendió cómo se comporta la madera construyendo barcos.", "others": "Lo que quería era hacer muebles («make furniture»), pero nadie lo contrató. «Dentist» era su padre." },
+    { "n": 2, "before": "The first complete ride that Walter restored was being used to keep", "after": "in when he found it.", "answers": ["hens", "the hens", "some hens"], "evidence": ["I opened the little door, and out came the hens!"],
+      "why": "Al abrir la puertecita salieron las gallinas.", "others": "«Grain» es lo que decía el pueblo y «old tools» lo que decía el granjero. Ninguno de los dos decía la verdad." },
+    { "n": 3, "before": "In Walter's view, it is the", "after": "that can best be trusted to show how old a ride is.", "answers": ["screws"], "evidence": ["If I had to bet my house on it, I'd go by the screws."],
+      "why": "Si tuviera que jugarse la casa, se fiaría de los tornillos, porque nadie se molesta en falsificarlos.", "others": "La placa del fabricante («maker's plate») se cambiaba de una atracción a otra. «Paint» orienta más, pero se puede copiar." },
+    { "n": 4, "before": "Walter is unwilling to use", "after": "when he restores a ride.", "answers": ["fibreglass", "fiberglass", "fibre glass", "fibre-glass"], "evidence": ["But fibreglass! A man rang me last month, wanting six carved horses copied in fibreglass."],
+      "why": "La fibra de vidrio lo indigna: un caballo así es «a bath with ears», una bañera con orejas.", "others": "«Electric motor» y «modern light bulbs» sí los acepta sin problema." },
+    { "n": 5, "before": "What worries Walter most when he restores a ride is the", "after": ".", "answers": ["mirrors", "old mirrors", "old glass", "glass"], "evidence": ["What keeps me awake is the mirrors."],
+      "why": "Le quitan el sueño los espejos, porque apenas encuentra ya cristal antiguo.", "others": "«Gold leaf» es lo que los visitantes creen difícil. «Carving» es lento, pero lo domina («I know where I am with»)." },
+    { "n": 6, "before": "Walter is critical of the way in which", "after": "look after old rides.", "answers": ["museums", "the museums"], "evidence": ["It's museums I can't forgive."],
+      "why": "Reconoce su buena intención, pero no les perdona que pongan una cuerda y nadie pueda montar.", "others": "A los «safety inspectors» los defiende. Los «private collectors» le parecen raros, pero dejan montar a los nietos." },
+    { "n": 7, "before": "An elderly woman's childhood memories came back to her when she heard the", "after": ".", "answers": ["bell", "sound of the bell", "ringing of the bell", "sound of a bell"], "evidence": ["Then the man rang the bell, just before it moves off."],
+      "why": "Le cambió la cara al oír la campana que avisa de la salida.", "others": "La música del órgano («the organ») sonó antes, pero no le hizo ningún efecto: «not a flicker», ni un parpadeo." },
+    { "n": 8, "before": "Walter fears that a lack of", "after": "will lead to the disappearance of old rides.", "answers": ["storage", "storage space", "storage room", "storage facilities"], "evidence": ["it's storage that'll finish us"],
+      "why": "«It's storage that'll finish us»: lo que acabará con ellas es no tener dónde guardarlas.", "others": "«Money» era su miedo de antes, pero nunca llega a faltar. Y «apprentices» tiene dos, y mejores que él. «Space» va bien encaminado, pero hay que escribir la palabra que se oye." }
+  ]
+}

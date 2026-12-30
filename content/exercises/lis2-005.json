@@ -1,0 +1,37 @@
+{
+  "id": "lis2-005", "part": "lis2", "level": "examen",
+  "title": "Dinner for twenty-six", "topic": "Viajes y experiencias",
+  "intro": "You will hear an American woman called Dana Whitfield talking to a travel club about the time she spent working as a cook at a research station in Antarctica.",
+  "heading": "COOKING IN ANTARCTICA",
+  "audio": "lis2-005",
+  "speakers": { "D": { "name": "Dana Whitfield", "voice": "p294" } },
+  "script": [
+    { "s": "D", "t": "Hi, folks. I'm Dana Whitfield, I'm from Ohio, and I'm a cook. Nothing fancy! A few years back, I spent thirteen months making dinner for twenty-six people at a research station in Antarctica. No deliveries, no days off and, for part of the winter, no sun. My mother still tells people I was on a cruise." },
+    { "s": "D", "gap": 0.8, "mood": "divertido", "t": "Everybody asks how you get a job like that. I figured they'd like the fact that I'd worked on a ferry. You know, cold, wet. Or maybe the big hotel in Chicago. They didn't even mention the hotel! What they loved was that I'd spent two years in a prison. Cooking, I should add! If you can keep people happy who can't go eat anyplace else, you're hired." },
+    { "s": "D", "gap": 0.8, "t": "The food comes in by ship, once a year, so you'd better count right. I had nightmares about running out of coffee! Well, we had coffee to spare. We had enough flour for ten years. What I got wrong was onions. The last one went into a soup in June, with five months to go. Five months! You try making dinner without an onion." },
+    { "s": "D", "gap": 0.8, "t": "The best room in the place was the greenhouse. It was just a metal box with lamps, and honestly, the lettuce was a joke. You'd get maybe a leaf each. But there was always somebody in there! I thought they came for the warmth, or maybe the basil. Then our engineer told me, no, it was the smell of the soil. You don't get that on the ice. Grown men, with their noses in a flowerpot!" },
+    { "s": "D", "gap": 0.8, "t": "On a small station, everybody has a second job. I got the recycling. Every can and every jar has to be washed, sorted and shipped out. Glamorous, huh? The doctor cut hair, pretty badly. And the plumber took care of the library, and boy, was I jealous, because I'd asked for that one!" },
+    { "s": "D", "gap": 0.8, "mood": "divertido", "t": "Did we fight? Sure! Not about politics, and people were angels about doing the dishes. The worst fight of the whole winter, I mean two scientists not speaking for nine days, was over a jigsaw puzzle. Somebody had put in the last piece without telling anyone. I had to serve them at separate tables!" },
+    { "s": "D", "gap": 0.8, "mood": "alegre", "t": "The big party is midwinter, in June, and I went crazy. Seven courses! I did roast beef, I did a chocolate cake shaped like a penguin. And you know what they still write to me about? The pancakes! There was a storm one night, nobody could sleep, and at three in the morning I just started making pancakes. Best night of my life!" },
+    { "s": "D", "gap": 0.8, "mood": "triste", "t": "I missed people, sure, but I could call my sister. And the dark never bothered me. Then one evening, someone put on a recording to help us sleep. I was expecting waves or something. And it was rain. Rain on a roof. I hadn't heard that in almost a year. And, well, I had to go stand in the pantry for a while." },
+    { "s": "D", "gap": 0.8, "t": "They warn you that coming home is hard. Watch out for the crowds, they said, watch out for the traffic. Crowds? I loved them! I wanted to hug the whole airport! What I couldn't handle was supermarkets. Forty kinds of yogurt! I walked out with nothing. And yes, before anybody asks, I'd go back tomorrow." }
+  ],
+  "questions": [
+    { "n": 1, "before": "Dana was offered the job because she had previously been a cook in a", "after": ".", "answers": ["prison", "prison kitchen"], "evidence": ["What they loved was that I'd spent two years in a prison."],
+      "why": "Lo que gustó fue que había cocinado dos años en una cárcel, para gente que no podía irse a comer a otro sitio.", "others": "«Ferry» y «hotel» son los trabajos que ella creía que les interesarían. Del hotel ni le hablaron." },
+    { "n": 2, "before": "Dana had run out of", "after": "long before the end of her stay.", "answers": ["onions", "the onions"], "evidence": ["What I got wrong was onions."],
+      "why": "Calculó mal las cebollas: la última se gastó en junio, cuando quedaban cinco meses.", "others": "«Coffee» era lo que temía que se acabara, pero sobró. «Flour» había de sobra." },
+    { "n": 3, "before": "People enjoyed visiting the greenhouse because of the smell of the", "after": ".", "answers": ["soil"], "evidence": ["it was the smell of the soil"],
+      "why": "Iban por el olor de la tierra, que en el hielo no existe.", "others": "«Basil» y «the warmth» es lo que pensaba Dana, pero el ingeniero la sacó del error. «Lettuce» era lo que se cultivaba, y muy poca." },
+    { "n": 4, "before": "In addition to cooking, Dana was put in charge of the", "after": "at the station.", "answers": ["recycling"], "evidence": ["I got the recycling."],
+      "why": "A ella le tocó el reciclaje: lavar, clasificar y enviar de vuelta latas y tarros.", "others": "«Library» es lo que había pedido, pero se la dieron al fontanero. Cortar el pelo («cut hair») era cosa del médico." },
+    { "n": 5, "before": "The most serious argument that winter was about", "after": ".", "answers": ["a jigsaw puzzle", "jigsaw puzzle", "a jigsaw", "jigsaw", "the jigsaw", "a puzzle", "puzzle", "the puzzle", "the jigsaw puzzle"], "evidence": ["was over a jigsaw puzzle"],
+      "why": "«Fight» equivale aquí a «argument», una discusión: fue por un puzle.", "others": "«Politics» y «the dishes» es por lo que uno esperaría que discutieran, pero con los platos se portaban como ángeles." },
+    { "n": 6, "before": "The food that Dana's former colleagues remember most fondly is her", "after": ".", "answers": ["pancakes"], "evidence": ["And you know what they still write to me about? The pancakes!"],
+      "why": "Todavía le escriben para hablarle de las tortitas que hizo una noche de tormenta.", "others": "«Roast beef» y «chocolate cake» eran los platos de la gran fiesta, pero no son lo que recuerdan." },
+    { "n": 7, "before": "Dana became emotional when she heard a recording of", "after": ".", "answers": ["rain", "the rain", "rain falling", "the sound of rain", "rain on a roof", "rain on the roof", "rain falling on a roof"], "evidence": ["And it was rain. Rain on a roof."],
+      "why": "Al oír la grabación de la lluvia tuvo que irse un rato a la despensa.", "others": "«Waves», las olas, es lo que esperaba oír. A su hermana («my sister») podía llamarla por teléfono." },
+    { "n": 8, "before": "On her return home, Dana found it difficult to cope with", "after": ".", "answers": ["supermarkets", "the supermarket", "the supermarkets", "a supermarket", "going to supermarkets"], "evidence": ["What I couldn't handle was supermarkets."],
+      "why": "«Couldn't handle» equivale a «found it difficult to cope with»: los supermercados, con tanto donde elegir.", "others": "«Crowds» y «traffic» es de lo que la habían avisado, pero el gentío le encantó." }
+  ]
+}
