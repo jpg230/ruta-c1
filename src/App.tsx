@@ -29,6 +29,10 @@ const SpeakingScreen = lazy(() => x().then((m) => ({ default: m.SpeakingScreen }
 const ReviewHome = lazy(() => import('./screens/Review.tsx').then((m) => ({ default: m.ReviewHome })))
 const ReviewSession = lazy(() => import('./screens/Review.tsx'))
 const Progress = lazy(() => import('./screens/Progress.tsx'))
+const Mock = lazy(() => import('./screens/Mock.tsx'))
+const MockResult = lazy(() => import('./screens/Mock.tsx').then((m) => ({ default: m.MockResult })))
+const LevelTest = lazy(() => import('./screens/LevelTest.tsx'))
+const LevelResult = lazy(() => import('./screens/LevelTest.tsx').then((m) => ({ default: m.LevelResult })))
 const Settings = lazy(() => import('./screens/Settings.tsx'))
 
 class Guard extends Component<{ children: ReactNode; path: string }, { error?: Error; path: string }> {
@@ -57,8 +61,8 @@ export default function App() {
   const positions = useRef(new Map<string, number>())
   useRememberScreen()
   useSwipeBack()
-  const focus = /^\/(ejercicio|intento|repaso\/sesion|gramatica\/tema\/[^/]+\/ejercicios)/.test(pathname)
-  const section = /^\/(ejercicio|intento)/.test(pathname) ? '/examen' : /^\/(writing|speaking)/.test(pathname) ? '/expresion' : pathname
+  const focus = /^\/(ejercicio|intento|simulacro|repaso\/sesion|gramatica\/tema\/[^/]+\/ejercicios)/.test(pathname)
+  const section = /^\/(ejercicio|intento|simulacro|resultado)/.test(pathname) ? '/examen' : /^\/(writing|speaking)/.test(pathname) ? '/expresion' : pathname
   // Al avanzar se empieza arriba; al volver se recupera la altura.
   useLayoutEffect(() => {
     const y = kind === 'POP' ? positions.current.get(pathname) ?? 0 : 0
@@ -100,6 +104,10 @@ export default function App() {
             <Route path="/examen/:paper" element={<Exam />} />
             <Route path="/ejercicio/:id" element={<Runner key={pathname} />} />
             <Route path="/intento/:id" element={<AttemptView key={pathname} />} />
+            <Route path="/simulacro/:id" element={<Mock key={pathname} />} />
+            <Route path="/resultado/:id" element={<MockResult />} />
+            <Route path="/nivel" element={<LevelTest />} />
+            <Route path="/nivel/:id" element={<LevelResult />} />
             <Route path="/expresion" element={<ExpressionHome />} />
             <Route path="/writing/:id" element={<WritingScreen />} />
             <Route path="/speaking/:id" element={<SpeakingScreen />} />

@@ -1,28 +1,10 @@
 import AxeBuilder from '@axe-core/playwright'
-import { expect, test, type Page } from '@playwright/test'
+import { expect, test } from '@playwright/test'
 import { readFileSync, readdirSync } from 'node:fs'
 import type { Exercise, Grammar } from '../src/content/schema.ts'
-import { describe as describeQ, describeGrammar } from '../src/exam/describe.ts'
+import { describeGrammar } from '../src/exam/describe.ts'
 import { partMax, questionsOf } from '../src/lib/scoring.ts'
-import { finishExam, reopen, start } from './ayuda.ts'
-
-const read = <T,>(f: string) => JSON.parse(readFileSync(`content/${f}.json`, 'utf8')) as T
-const key = (ex: Exercise) => questionsOf(ex).map((q) => { const d = describeQ(ex, q.n); return { n: q.n, a: d.answer ?? d.accepted![0] } })
-
-async function answer(page: Page, ex: Exercise, n: number, a: string) {
-  const input = page.locator(`input[data-gap="${n}"]`)
-  if (await input.count()) return input.fill(a)
-  if (ex.part === 'rue7') {
-    await page.locator('.slot').nth(n - 1).click()
-    await page.locator('.para', { has: page.locator('.n', { hasText: new RegExp(`^${a}$`) }) }).click()
-    return
-  }
-  if (ex.part === 'rue1') await page.getByRole('button', { name: new RegExp(`^Hueco ${n}[,:]`) }).click()
-  const q = page.locator(`[data-q="${n}"]`)
-  if (await q.locator('select').count()) await q.locator('select').selectOption(a)
-  else await q.getByRole('button', { name: new RegExp(`^${a}(\\b|$)`) }).first().click()
-}
-const questionsTab = async (page: Page) => { const b = page.getByRole('button', { name: 'Preguntas' }); if (await b.isVisible()) await b.click() }
+import { answer, finishExam, key, questionsTab, read, reopen, start } from './ayuda.ts'
 
 // Uno por parte; con TODOS=1, todos los que tiene la app.
 test.describe('ejercicios', () => {

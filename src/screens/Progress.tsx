@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { ChevronRight } from 'lucide-react'
 import { db } from '../lib/db.ts'
-import { exerciseInfo, index, topicInfo } from '../lib/content.ts'
+import { exerciseInfo, index, mocks, topicInfo } from '../lib/content.ts'
 import { partFraction, skillFraction, topicStatus } from '../lib/stats.ts'
 import { PARTS, PART_IDS, type Skill } from '../lib/scoring.ts'
 import type { Attempt } from '../lib/types.ts'
@@ -21,6 +21,7 @@ export default function Progress() {
   const [more, setMore] = useState(15)
   if (!data) return <div className="main" />
   const { attempts, opened, writings } = data
+  const history = attempts.filter((a) => !a.session)
   const skills = (['reading', 'uoe', 'listening'] as Skill[]).map((s) => ({ s, r: skillFraction(s, attempts) })).filter((x) => x.r)
   const written = writings.slice(0, 3), writingF = written.length ? written.reduce((s, w) => s + marksTotal(w) / 20, 0) / written.length : null
   if (!attempts.length && !writings.length) return <div className="main"><Bar title="Progreso" back={false} /><p className="card">Cuando termines tu primer ejercicio verás aquí los resultados por destreza y por parte, y podrás volver a cada corrección.</p></div>
@@ -38,13 +39,17 @@ export default function Progress() {
         {attempts.some((a) => a.part) && <section className="stack tight"><h2>Por parte del examen</h2><ul className="list">{PART_IDS.map((p) => { const f = partFraction(p, attempts); return f === null ? null : <li key={p} className="entry" style={{ minHeight: 52 }}><span className="grow">{PARTS[p].paper === 'rue' ? 'Reading' : 'Listening'} {PARTS[p].number} <span className="soft small" lang="en">{PARTS[p].name}</span><Meter value={f} label={PARTS[p].name} /></span><span className="num">{pct(f)}</span></li> })}</ul></section>}
         {attempts.some((a) => a.kind === 'grammar') && <section className="stack tight"><h2>Temas de gramática</h2><ul className="list">{index.grammar.filter((g) => attempts.some((a) => a.ref === g.id)).map((g) => { const last = attempts.find((a) => a.ref === g.id)!, f = last.score / last.max; return <li key={g.id}><Link className="entry" to={`/gramatica/tema/${g.id}`}><span className="grow">{g.title}<Meter value={f} label={g.title} /></span><span className="num">{pct(f)}</span>{topicStatus(g.id, attempts, opened) === 'dominado' ? <span className="tag ok">Dominado</span> : <span className="tag go">Flojo</span>}<ChevronRight className="chev" /></Link></li> })}</ul></section>}
         {writings.length > 0 && <section className="stack tight"><h2>Textos corregidos</h2><ul className="list">{writings.map((w) => <li key={w.id}><Link className="entry" to={`/writing/${w.taskId}`}><span className="grow">{index.writing.find((x) => x.id === w.taskId)?.title ?? 'Writing'}<br /><span className="soft small">{day(w.updatedAt)}</span></span><span className="num">{String(marksTotal(w)).replace('.', ',')}/20</span><ChevronRight className="chev" /></Link></li>)}</ul></section>}
-        {attempts.length > 0 && <section className="stack tight"><h2>Historial</h2><ul className="list">{attempts.slice(0, more).map((a) => <AttemptRow key={a.id} a={a} />)}</ul>{attempts.length > more && <button type="button" className="btn" style={{ justifySelf: 'start' }} onClick={() => setMore(more + 30)}>Ver más</button>}</section>}
+        {history.length > 0 && <section className="stack tight"><h2>Historial</h2><ul className="list">{history.slice(0, more).map((a) => <AttemptRow key={a.id} a={a} />)}</ul>{history.length > more && <button type="button" className="btn" style={{ justifySelf: 'start' }} onClick={() => setMore(more + 30)}>Ver más</button>}</section>}
       </div>
     </div>
   )
 }
 
 function AttemptRow({ a }: { a: Attempt }) {
+  if (a.kind === 'mock' || a.kind === 'level') {
+    const m = mocks.find((x) => x.id === a.ref)
+    return <li><Link className="entry" to={a.kind === 'mock' ? `/resultado/${a.id}` : `/nivel/${a.id}`}><span className="grow"><strong>{a.kind === 'level' ? 'Prueba de nivel' : `Simulacro ${m?.number ?? ''}: ${m?.title ?? 'retirado'}`}</strong><br /><span className="soft small">{day(a.finishedAt)} · {clock(a.seconds)}</span></span><span className="num">{a.score}/{a.max}</span><ChevronRight className="chev" /></Link></li>
+  }
   const title = a.kind === 'exam' ? exerciseInfo.get(a.ref)?.title : a.kind === 'grammar' ? topicInfo.get(a.ref)?.title : 'Prueba de verbos irregulares'
   const sub = a.part ? `${PARTS[a.part].paper === 'rue' ? 'Reading' : 'Listening'} ${PARTS[a.part].number}` : 'Gramática'
   const body = <><span className="grow"><strong>{title ?? 'Contenido retirado'}</strong><br /><span className="soft small">{sub} · {day(a.finishedAt)} · {clock(a.seconds)}{a.mode !== 'ritmo' && (a.mode === 'crono' ? ' · cronometrado' : ' · modo examen')}{a.helped && ' · con guion'}</span></span><span className="num">{a.score}/{a.max}</span></>

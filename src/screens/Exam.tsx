@@ -1,21 +1,26 @@
 import { Link, useParams, useSearchParams } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { BookOpenText, ChevronRight, Headphones } from 'lucide-react'
+import { BookOpenText, ChevronRight, Compass, Headphones } from 'lucide-react'
 import { db } from '../lib/db.ts'
-import { practice } from '../lib/content.ts'
+import { index, practice } from '../lib/content.ts'
 import { partMax, PARTS, PART_IDS } from '../lib/scoring.ts'
 import type { PartId } from '../content/schema.ts'
 import { Bar } from '../ui/base.tsx'
 import { DownloadAudios } from './Settings.tsx'
+import { MockList } from './Mock.tsx'
 
 export function ExamHome() {
   return (
     <div className="main">
       <Bar title="Práctica de examen" back={false} />
+      <div className="stack" style={{ gap: '1.6rem' }}>
       <nav className="big" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 16rem), 1fr))' }}>
         <Link to="/examen/reading"><BookOpenText /><strong>Reading and Use of English</strong><span className="soft small">Ocho partes, 56 preguntas</span></Link>
         {practice.some((e) => e.part.startsWith('lis')) && <Link to="/examen/listening"><Headphones /><strong>Listening</strong><span className="soft small">Cuatro partes, 30 preguntas</span></Link>}
       </nav>
+      <MockList />
+      {index.levelTest && <Link className="card entry" to="/nivel"><Compass /><span className="grow"><strong>Prueba de nivel</strong><br /><span className="soft small">20 minutos para saber por dónde empezar</span></span><ChevronRight className="chev" /></Link>}
+      </div>
     </div>
   )
 }

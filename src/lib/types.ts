@@ -4,7 +4,8 @@ import type { Level, PartId } from '../content/schema.ts'
 /** Un intento terminado. Nunca se modifica: al fusionar basta con unir por id. */
 export type Attempt = {
   id: string
-  kind: 'exam' | 'grammar' | 'verbs'
+  /** `mock`: resumen de un simulacro, con una nota por parte. `level`: prueba de nivel. */
+  kind: 'exam' | 'grammar' | 'verbs' | 'mock' | 'level'
   ref: string
   part?: PartId
   level?: Level
@@ -18,6 +19,8 @@ export type Attempt = {
   max: number
   /** Listening hecho con el guion a la vista: no cuenta para la estimación de nivel. */
   helped?: boolean
+  /** Parte hecha dentro de un simulacro: id del intento que lo resume. */
+  session?: string
 }
 
 /** Estado de una tarjeta FSRS, con las fechas en milisegundos para poder exportarlo. */
@@ -44,26 +47,32 @@ export type Card = {
 }
 
 export type Highlight = { key: string; start: number; end: number }
-export type Draft = {
-  id: string
-  kind: 'exam' | 'grammar'
-  mode: Attempt['mode']
+/** Lo que se guarda de una parte mientras se hace. */
+export type PartState = {
   answers: Answers
-  startedAt: number
-  seconds: number
-  updatedAt: number
   highlights?: Highlight[]
   discarded?: Record<string, string[]>
   current?: number
   tab?: 'texto' | 'preguntas'
   scroll?: Record<string, number>
-  /** Paso del modo examen de Listening. */
+}
+export type Draft = PartState & {
+  id: string
+  kind: 'exam' | 'grammar' | 'mock' | 'level'
+  mode: Attempt['mode']
+  startedAt: number
+  seconds: number
+  updatedAt: number
+  /** Paso del modo examen de Listening, o pantalla de la prueba de nivel. */
   step?: number
   /** Audios con el guion abierto, y si se ha llegado a abrir alguno. */
   script?: string[]
   helped?: boolean
   /** Preguntas de gramática ya comprobadas. */
   checked?: number[]
+  /** Simulacro: estado y segundos de cada parte, y la que está a la vista. */
+  parts?: Partial<Record<PartId, PartState & { seconds: number }>>
+  part?: PartId
 }
 
 export type Flag = { id: string; ref: string; n: number; note: string; updatedAt: number; deleted?: boolean }

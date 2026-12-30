@@ -18,7 +18,7 @@ export function prepareHistory() {
 /** Pantalla superior de cada ruta, por si no hay historial al que volver. */
 export function parentOf(path: string): string {
   const parts = path.split('/').filter(Boolean)
-  if (parts[0] === 'ejercicio' || parts[0] === 'intento') return '/examen'
+  if (['ejercicio', 'intento', 'simulacro', 'resultado'].includes(parts[0])) return '/examen'
   if (parts[0] === 'writing' || parts[0] === 'speaking') return '/expresion'
   if (parts[1] === 'tema') return parts.length > 3 ? `/gramatica/tema/${parts[2]}` : '/gramatica'
   return '/' + parts.slice(0, -1).join('/')

@@ -28,8 +28,10 @@ export default defineConfig({
         ],
       },
       workbox: {
-        // Todo menos los audios, que se guardan al usarlos (src/lib/audio.ts).
+        // Todo menos los audios (src/lib/audio.ts) y las fotos de Speaking, que se guardan al usarlos.
         globPatterns: ['**/*.{js,css,html,svg,png,jpg,woff2,webmanifest}'],
+        globIgnores: ['photos/**'],
+        runtimeCaching: [{ urlPattern: ({ url }) => url.pathname.includes('/photos/'), handler: 'CacheFirst', options: { cacheName: 'fotos', cacheableResponse: { statuses: [200] } } }],
         navigateFallback: '/ruta-c1/index.html',
         cleanupOutdatedCaches: true,
         maximumFileSizeToCacheInBytes: 3_000_000,

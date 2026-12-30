@@ -28,6 +28,8 @@ def tracks():
         ex = json.load(open(path, encoding='utf8'))
         for part in ex['extracts'] if ex['part'] == 'lis1' else [ex]:
             yield {'id': part['audio'], 'part': ex['part'], 'speakers': part['speakers'], 'script': part['script']}
+    for part in json.load(open(os.path.join(ROOT, 'content/level-test.json'), encoding='utf8'))['listening']:
+        yield {'id': part['audio'], 'part': 'nivel', 'speakers': part['speakers'], 'script': part['script']}
 
 
 def fingerprint(t):
@@ -160,7 +162,7 @@ def decode(mp3):
     return np.frombuffer(raw, np.float32)
 
 
-EXPECTED = {'lis1': (45, 100), 'lis2': (150, 235), 'lis3': (200, 330), 'lis4': (150, 270)}
+EXPECTED = {'nivel': (35, 80), 'lis1': (45, 100), 'lis2': (150, 235), 'lis3': (200, 330), 'lis4': (150, 270)}
 
 
 def main():

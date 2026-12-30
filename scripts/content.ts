@@ -5,7 +5,7 @@
 import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync } from 'node:fs'
 import { join, basename } from 'node:path'
 import { z } from 'zod'
-import { Exercise, Grammar, Verb, Phrasal, Term, Family, Confusable, Writing, Speaking } from '../src/content/schema.ts'
+import { Exercise, Grammar, Verb, Phrasal, Term, Family, Confusable, Writing, Speaking, LevelTest } from '../src/content/schema.ts'
 import { countRunning, countWords, fullAnswers, scoreExercise, scoreGrammar, questionsOf, total, partMax, normalise } from '../src/lib/scoring.ts'
 
 const root = join(import.meta.dirname, '..')
@@ -199,8 +199,24 @@ for (const ex of exercises) {
   const ids = ex.part === 'lis1' ? ex.extracts.map((e) => e.audio) : 'audio' in ex ? [ex.audio] : []
   for (const src of ex.part === 'lis1' ? ex.extracts : 'speakers' in ex ? [ex] : []) for (const s of Object.values(src.speakers))
     if (!existsSync(join(root, 'tools/audio/voces', `${s.voice}.wav`))) err(ex.id, `no existe la voz ${s.voice}`)
-  for (const a of ids) if (!manifest[a] || !existsSync(join(root, 'public/audio', `${a}.mp3`))) { silent.add(ex.id); warn(ex.id, `falta el audio ${a}: el ejercicio no se mostrará`) }
+  for (const a of ids) if (!manifest[a] || !existsSync(join(root, 'public/audio', `${a}.mp3`))) silent.add(ex.id)
 }
+if (silent.size) warn('listening', `sin audio y por tanto ocultos: ${[...silent].join(', ')}`)
+
+// Prueba de nivel
+const level = LevelTest.parse(JSON.parse(readFileSync(join(root, 'content/level-test.json'), 'utf8')))
+const LISTS = ['phrasal', 'collocations', 'confusiones']
+const levelItems = [...level.language, ...level.reading.questions, ...level.listening.flatMap((x) => x.questions)]
+levelItems.forEach((q, i) => {
+  if (q.n !== i + 1) err('level-test', `la pregunta ${q.n} debería ser la ${i + 1}`)
+  if ('ABCD'.indexOf(q.answer) >= q.options.length) err('level-test', `${q.n}: letra fuera de rango`)
+  if ('topic' in q && !LISTS.includes(q.topic) && !grammar.some((g) => g.id === q.topic)) err('level-test', `${q.n}: no existe el tema ${q.topic}`)
+})
+const levelReady = level.listening.every((x) => manifest[x.audio] && existsSync(join(root, 'public/audio', `${x.audio}.mp3`)))
+if (!levelReady) warn('level-test', 'faltan sus audios: la prueba de nivel no se mostrará')
+
+// Simulacros: cada uno completo y todo su contenido marcado como reservado
+for (const ex of exercises) if (/-m\d$/.test(ex.id) !== !!ex.mock) err(ex.id, 'los simulacros llevan "mock": true y un id terminado en -m1, -m2 o -m3')
 
 // ------------------------------------------------------------------ Salidas
 
@@ -209,6 +225,7 @@ if (args[0] === '--blind') {
   const drop = new Set(['why', 'others', 'evidence', 'answer', 'answers', 'grammar', 'sets', 'spare', 'voice', 'level'])
   const clean = (v: unknown): unknown => Array.isArray(v) ? v.map(clean) : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).filter(([k]) => !drop.has(k)).map(([k, x]) => [k, k === 'example' ? x : clean(x)])) : v
   for (const ex of exercises) writeFileSync(join(args[1], `${ex.id}.json`), JSON.stringify(clean(ex), null, 1))
+  writeFileSync(join(args[1], 'level-test.json'), JSON.stringify(clean(level), null, 1))
   for (const g of grammar) writeFileSync(join(args[1], `grammar-${g.id}.json`), JSON.stringify(clean({ id: g.id, exercises: g.exercises }), null, 1))
 }
 
@@ -246,6 +263,7 @@ const index = {
   speaking: speaking.map((s) => ({ id: s.id, title: s.title })),
   counts: { verbs: verbs.length, phrasals: phrasals.length, collocations: terms.collocations.length, connectors: terms.connectors.length, vocabulary: terms.vocabulary.length, families: families.length, confusables: confusables.length },
   audio: manifest,
+  levelTest: levelReady,
   phrasalTopics: [...new Set(phrasals.map((p) => p.topic))].sort(strings.compare),
 }
 mkdirSync(join(root, 'src/generated'), { recursive: true })

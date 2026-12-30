@@ -1,0 +1,83 @@
+{
+  "language": [
+    { "n": 1, "topic": "tenses", "band": "B2", "prompt": "I ___ here since March, and I still don't know where the light switch is.", "options": ["work", "am working", "have been working", "was working"], "answer": "C", "why": "Con «since» y algo que sigue ocurriendo se usa el present perfect, aquí continuo: «llevo trabajando aquí desde marzo»." },
+    { "n": 2, "topic": "conditionals", "band": "B2", "prompt": "If you ___ me you were coming, I'd have cooked something decent.", "options": ["told", "would have told", "had told", "have told"], "answer": "C", "why": "Tercer condicional: «if» + past perfect para algo que no ocurrió. «Would» no va en la parte del «if»." },
+    { "n": 3, "topic": "verb-patterns", "band": "B2", "prompt": "She avoided ___ my question by asking me one of her own.", "options": ["to answer", "answering", "answer", "to have answered"], "answer": "B", "why": "Después de «avoid» va siempre la forma en -ing." },
+    { "n": 4, "topic": "passive", "band": "B2", "prompt": "We can't use the kitchen this week because it ___.", "options": ["is painting", "is being painted", "has painted", "is been painted"], "answer": "B", "why": "Pasiva en presente continuo: «is being» + participio. La cocina no pinta: la están pintando." },
+    { "n": 5, "topic": "reported-speech", "band": "B2", "prompt": "He asked me where ___ the car.", "options": ["had I left", "did I leave", "I had left", "have I left"], "answer": "C", "why": "En una pregunta indirecta el orden es el de una frase normal: sujeto y verbo, sin «did» ni inversión." },
+    { "n": 6, "topic": "relatives", "band": "B2", "prompt": "The hotel, ___ we had booked months before, turned out to be closed.", "options": ["that", "which", "where", "what"], "answer": "B", "why": "Entre comas no puede ir «that». Y no es «where» porque el hotel es lo que reservamos, el objeto de «booked»." },
+    { "n": 7, "topic": "prepositions", "band": "B2", "prompt": "It took me a year to get used to ___ on the left.", "options": ["drive", "have driven", "driving", "be driving"], "answer": "C", "why": "En «get used to», el «to» es preposición y pide -ing. No es el «used to» de las costumbres pasadas." },
+    { "n": 8, "topic": "linkers", "band": "B2", "prompt": "___ the forecast, we decided to have the party outside.", "options": ["Although", "Despite", "However", "Even though"], "answer": "B", "why": "«Despite» va delante de un nombre («the forecast»). «Although» y «even though» necesitan una frase con verbo." },
+    { "n": 9, "topic": "articles-quantifiers", "band": "B2", "prompt": "They gave us ___ about how to look after the plant.", "options": ["an advice", "some advices", "a few advice", "a lot of advice"], "answer": "D", "why": "«Advice» es incontable: ni «an», ni plural, ni «a few». Para contar se dice «a piece of advice»." },
+    { "n": 10, "topic": "phrasal", "band": "B2", "prompt": "The meeting has been ___ until Thursday because nobody could make it today.", "options": ["put off", "called off", "taken off", "set off"], "answer": "A", "why": "«Put off» es aplazar. «Call off» es cancelar, y no encaja con «until Thursday»." },
+    { "n": 11, "topic": "modals", "band": "C1", "prompt": "You ___ have carried all those boxes by yourself. There was a trolley right by the door!", "options": ["mustn't", "needn't", "can't", "couldn't"], "answer": "B", "why": "«Needn't have done»: lo hiciste, pero no hacía falta. «Can't have» sería una deducción: «es imposible que los llevaras»." },
+    { "n": 12, "topic": "wish", "band": "C1", "prompt": "I'd rather you ___ anyone about this just yet.", "options": ["won't tell", "haven't told", "didn't tell", "aren't telling"], "answer": "C", "why": "Con «would rather» y otro sujeto se usa el pasado, aunque se hable de ahora: «preferiría que no se lo dijeras a nadie»." },
+    { "n": 13, "topic": "inversion", "band": "C1", "prompt": "Not until I got home ___ that I had picked up someone else's coat.", "options": ["I realised", "did I realise", "had I realised", "I did realise"], "answer": "B", "why": "Con «Not until…» al principio hay inversión, y va en la parte principal: «did I realise»." },
+    { "n": 14, "topic": "subjunctive", "band": "C1", "prompt": "The doctor insisted that he ___ at least a fortnight off work.", "options": ["to take", "taking", "take", "to be taking"], "answer": "C", "why": "Cuando «insist that» expresa una exigencia, sigue el subjuntivo: la forma base, sin -s ni «to». Los británicos también dicen «should take»." },
+    { "n": 15, "topic": "emphasis", "band": "C1", "prompt": "___ annoys me isn't the noise; it's the fact that nobody apologises.", "options": ["That", "Which", "It", "What"], "answer": "D", "why": "«What annoys me» significa «lo que me molesta». Es una forma muy habitual de dar énfasis." },
+    { "n": 16, "topic": "comparatives", "band": "C1", "prompt": "The new flat is nowhere ___ as big as it looked in the photographs.", "options": ["close", "far", "much", "near"], "answer": "D", "why": "«Nowhere near as… as» equivale a «ni de lejos tan… como»." },
+    { "n": 17, "topic": "ellipsis", "band": "C1", "prompt": "\"Will there be anywhere to park?\" \"I ___, but I'd take the bus to be on the safe side.\"", "options": ["hope", "hope so", "hope it", "am hoping that"], "answer": "B", "why": "«So» sustituye a toda la frase anterior: «I hope so», «espero que sí»." },
+    { "n": 18, "topic": "adjectives-adverbs", "band": "C1", "prompt": "I've ___ had time to unpack, let alone explore the town.", "options": ["hardly", "hard", "nearly", "almost"], "answer": "A", "why": "«Hardly» es «apenas» y ya es negativo, por eso va con «let alone» («y mucho menos»). «Hard» como adverbio es «mucho» o «con fuerza»." },
+    { "n": 19, "topic": "register", "band": "C1", "prompt": "In a formal letter: \"Please do not ___ to contact me if you require any further information.\"", "options": ["doubt", "mind", "worry", "hesitate"], "answer": "D", "why": "«Do not hesitate to contact me» es la fórmula de cierre: «no dude en ponerse en contacto». «Doubt» es dudar de que algo sea cierto y no lleva «to»." },
+    { "n": 20, "topic": "word-formation", "band": "C1", "prompt": "Her explanation was so ___ that we were more confused than before.", "options": ["unclear", "disclear", "inclear", "clearless"], "answer": "A", "why": "El negativo de «clear» es «unclear». Cada adjetivo tiene su prefijo, y hay que aprenderlo con la palabra." },
+    { "n": 21, "topic": "collocations", "band": "C1", "prompt": "The council has finally ___ steps to reduce traffic outside the school.", "options": ["made", "done", "given", "taken"], "answer": "D", "why": "La combinación es «take steps»: tomar medidas." },
+    { "n": 22, "topic": "phrasal", "band": "C1", "prompt": "He's a decent enough boss, but he sometimes ___ as rather cold.", "options": ["comes across", "turns out", "takes after", "gets by"], "answer": "A", "why": "«Come across as» + adjetivo es dar una impresión: «da la sensación de ser bastante frío»." },
+    { "n": 23, "topic": "confusiones", "band": "C1", "prompt": "We looked at half a dozen flats and, ___, took the very first one we'd seen.", "options": ["at the end", "at least", "in the end", "lastly"], "answer": "C", "why": "«In the end» es «al final», como resultado de todo lo anterior. «At the end» señala el momento en que algo termina («at the end of the film») y «lastly» presenta el último punto de una lista." },
+    { "n": 24, "topic": "collocations", "band": "C1", "prompt": "It's a ___ conclusion that she'll get the job: nobody else has applied.", "options": ["foregone", "closed", "predicted", "sure"], "answer": "A", "why": "«A foregone conclusion» es una expresión fija: algo que se sabe de antemano." }
+  ],
+  "reading": {
+    "title": "The spare key",
+    "text": [
+      "For eleven years I have kept the spare keys of four of my neighbours in a biscuit tin on top of the fridge. Nobody ever asked whether I would mind. The first set was handed over by the couple opposite on their way to the airport, with a vague request about tomato plants, and the others followed, as though some notice had gone up in the hall. I was, I suppose, the only person in the building who was reliably in.",
+      "I used to grumble about it. There is nothing flattering in being chosen because you never go anywhere, and I have missed more than one good film on account of somebody else's washing machine. Yet when the family on the second floor changed their lock last spring and said nothing about a new key, I was surprised to find that I minded a good deal. I caught myself wondering what I had done.",
+      "They had simply forgotten, it turned out, and I now have the new one. But those few weeks taught me something. We talk about trust as if it were an opinion we hold about people. It seems to me it is much more like a habit, and one that is kept up by small inconveniences. The neighbours I know best are not those I have had to dinner. They are the ones whose burst pipes I have mopped up."
+    ],
+    "questions": [
+      { "n": 25, "band": "B2", "stem": "Why does the writer think the neighbours began to leave keys with them?", "options": ["They were known to be good with plants.", "They could be counted on to be at home.", "They had put up a notice offering to help.", "They were close friends of the couple opposite."], "answer": "B", "why": "«The only person in the building who was reliably in»: era quien estaba siempre en casa. El cartel es una comparación («as though») y las plantas, solo el primer favor." },
+      { "n": 26, "band": "C1", "stem": "How did the writer feel about the arrangement at first?", "options": ["proud to have been chosen", "worried about the responsibility", "slightly irritated by it", "amused by people's requests"], "answer": "C", "why": "«I used to grumble about it»: solía refunfuñar. Y añade que no tiene nada de halagador que te elijan porque nunca sales." },
+      { "n": 27, "band": "C1", "stem": "The incident with the lock made the writer realise that", "options": ["the task mattered more to them than they had thought.", "they had offended the family without intending to.", "the neighbours no longer needed their help.", "it was time to refuse any more keys."], "answer": "A", "why": "«I was surprised to find that I minded a good deal»: le dolió más de lo que esperaba. Se preguntó si había hecho algo mal, pero la familia solo se había olvidado." },
+      { "n": 28, "band": "C1", "stem": "What point does the writer make about trust in the final paragraph?", "options": ["It depends on knowing people's opinions.", "It is easily lost through carelessness.", "It is best shown by inviting people home.", "It grows out of doing people practical favours."], "answer": "D", "why": "Dice que la confianza se parece a un hábito que se mantiene con pequeñas molestias, y que conoce mejor a quienes ha ayudado con una avería que a quienes ha invitado a cenar." }
+    ]
+  },
+  "listening": [
+    {
+      "audio": "nivel-1",
+      "context": "You hear a woman telling a friend about a pottery class.",
+      "speakers": { "A": { "name": "Friend", "voice": "p254" }, "B": { "name": "Woman", "voice": "p257" } },
+      "script": [
+        { "s": "A", "t": "So, come on, how was the pottery? You were dreading it." },
+        { "s": "B", "t": "I was! I only went because my sister had paid for it and then hurt her wrist. And I was hopeless, honestly. My first bowl collapsed, and the second one looked like a hat!", "mood": "divertido" },
+        { "s": "A", "t": "Oh no. So that's that, then?" },
+        { "s": "B", "t": "Well, no, that's the funny thing. For two hours I didn't look at my phone once. I didn't think about work, I didn't think about the kitchen. I came out feeling as if I'd had a week off!", "mood": "alegre" },
+        { "s": "A", "t": "And were the others any good?" },
+        { "s": "B", "t": "Some of them were brilliant. I thought that would put me off, but they just got on with it, and so did I. The teacher's a bit stern, mind you. Anyway, I've put my name down for the whole term." },
+        { "s": "A", "t": "Have you? What about your sister?" },
+        { "s": "B", "t": "Oh, she's furious. She says I've stolen her hobby!", "mood": "divertido" }
+      ],
+      "questions": [
+        { "n": 29, "band": "B2", "stem": "Why did the woman go to the class?", "options": ["She had been meaning to try pottery.", "She was taking someone else's place.", "A friend had persuaded her to go."], "answer": "B", "why": "Su hermana había pagado la clase y se hizo daño en la muñeca, así que fue ella en su lugar. No le apetecía nada." },
+        { "n": 30, "band": "C1", "stem": "What did she like most about it?", "options": ["being able to switch off completely", "finding she was better than she expected", "getting to know the other people there"], "answer": "A", "why": "Estuvo dos horas sin mirar el móvil ni pensar en el trabajo. Se le dio fatal, y de los demás solo dice que iban a lo suyo." }
+      ]
+    },
+    {
+      "audio": "nivel-2",
+      "context": "You hear two colleagues talking about their office moving to a new building.",
+      "speakers": { "A": { "name": "Woman", "voice": "p276" }, "B": { "name": "Man", "voice": "p243" } },
+      "script": [
+        { "s": "A", "t": "Have you been over to see the new building yet?" },
+        { "s": "B", "t": "Yesterday. It's very smart, I'll give them that. Huge windows, plants everywhere, and the coffee's actually drinkable." },
+        { "s": "A", "t": "I sense a but coming." },
+        { "s": "B", "t": "Well, there's nowhere to have a quiet word with anybody. It's all one enormous room. If I need to talk to somebody about their work, do I do it in front of sixty people?", "mood": "molesto" },
+        { "s": "A", "t": "There are those little glass boxes, aren't there?" },
+        { "s": "B", "t": "Two of them. For sixty people! And you have to book." },
+        { "s": "A", "t": "Hm. I can see that. For me it's the journey, to be honest. It adds twenty minutes each way. But I keep telling myself we all moaned about this place when we got here, and look at us now, we don't want to leave." },
+        { "s": "B", "t": "That's true. I moaned more than anyone." },
+        { "s": "A", "t": "You did! So give it till the summer before you write that email.", "mood": "divertido" }
+      ],
+      "questions": [
+        { "n": 31, "band": "B2", "stem": "What is the man's main complaint about the new building?", "options": ["It lacks privacy.", "It takes longer to get to.", "It has too few facilities for breaks."], "answer": "A", "why": "Le molesta que no haya dónde hablar a solas con alguien. El viaje más largo es la queja de ella, y el café le ha gustado." },
+        { "n": 32, "band": "C1", "stem": "What is the woman suggesting at the end?", "options": ["He should put his objections in writing.", "He may well change his mind in time.", "He ought to have complained earlier."], "answer": "B", "why": "Le recuerda que también se quejaron del edificio actual y ahora no quieren irse, y le pide que espere al verano antes de escribir. Es decir, puede que se acostumbre." }
+      ]
+    }
+  ]
+}

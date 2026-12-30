@@ -276,6 +276,17 @@ export const Speaking = z.object({
   phrases: z.array(z.object({ use: text, items: z.array(text).min(2) })).min(3),
 })
 
+// ----------------------------------------------------------- Prueba de nivel
+
+const quick = { n: z.number().int().positive(), band: z.enum(['B2', 'C1']), options: z.array(text).min(3).max(4), answer: letter, why: text }
+export const LevelTest = z.object({
+  /** `topic`: tema de gramática, o una de las listas (phrasal, collocations, confusiones). */
+  language: z.array(z.object({ ...quick, topic: id, prompt: text })).min(20),
+  reading: z.object({ title: text, text: z.array(text).min(2), questions: z.array(z.object({ ...quick, stem: text })).length(4) }),
+  listening: z.array(z.object({ ...track, context: text, questions: z.array(z.object({ ...quick, stem: text })).length(2) })).length(2),
+})
+
+export type LevelTest = z.infer<typeof LevelTest>
 export type Exercise = z.infer<typeof Exercise>
 export type ExerciseOf<P extends Exercise['part']> = Extract<Exercise, { part: P }>
 export type PartId = Exercise['part']

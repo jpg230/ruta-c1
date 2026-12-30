@@ -1,15 +1,16 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { useMemo, useRef, useState } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
-import { Check, Clock, Headphones, Keyboard, Pause, Play, Timer, Trash2 } from 'lucide-react'
+import { Check, Clock, Headphones, Keyboard, Timer, Trash2 } from 'lucide-react'
 import { useExercise } from '../lib/content.ts'
 import { saveAttempt } from '../lib/db.ts'
 import { useDraft, useTicker } from '../lib/draft.ts'
 import { partMax, PARTS, questionsOf, scoreExercise, total } from '../lib/scoring.ts'
 import type { Exercise } from '../content/schema.ts'
-import type { Attempt, Draft, Highlight } from '../lib/types.ts'
-import type { ExamCtx } from '../exam/ctx.ts'
+import type { Attempt, Draft } from '../lib/types.ts'
+import { audiosOf, useExamCtx, useExamKeys } from '../exam/session.ts'
+import { Sequence } from '../exam/sequence.tsx'
 import { ExamView } from '../exam/views.tsx'
-import { examSteps, HELP, LETTERS } from '../exam/info.ts'
+import { examSteps, HELP } from '../exam/info.ts'
 import { Bar, clock, Dialog, Ico, notify } from '../ui/base.tsx'
 import { Player, useAudio } from '../ui/audio.tsx'
 import { SelectionBar } from '../ui/words.tsx'
@@ -60,39 +61,9 @@ function Running({ ex, d, draft }: { ex: Exercise; d: ReturnType<typeof useDraft
     if (limit && s === limit) notify('Se ha acabado el tiempo del examen. Puedes terminar o seguir; quedará anotado.')
   })
 
-  const { patch, quiet } = d
-  const set = useCallback((n: number, value: string) => patch((x) => ({ answers: { ...x.answers, [n]: value } })), [patch])
-  const setCurrent = useCallback((n: number) => patch(() => ({ current: n })), [patch])
-  const discard = useCallback((n: number, l: string) => patch((x) => {
-    const now = x.discarded?.[n] ?? []
-    return { discarded: { ...x.discarded, [n]: now.includes(l) ? now.filter((y) => y !== l) : [...now, l] } }
-  }), [patch])
-  const c: ExamCtx = useMemo(() => ({
-    ex, answers: draft.answers, set, current: draft.current ?? 1, setCurrent, discarded: draft.discarded ?? {}, discard,
-    highlights: draft.highlights ?? [], unhighlight: (h: Highlight) => patch((x) => ({ highlights: x.highlights?.filter((y) => y !== h) })),
-    tab: draft.tab ?? 'texto', setTab: (tab) => patch(() => ({ tab })),
-    script: draft.mode === 'examen' ? undefined : { open: draft.script ?? [], toggle: (a) => patch((x) => { const now = x.script ?? []; return { script: now.includes(a) ? now.filter((y) => y !== a) : [...now, a], helped: true } }) },
-    scroll: { get: (k) => d.live.current?.scroll?.[k] ?? 0, set: (k, v) => quiet((x) => { x.scroll = { ...x.scroll, [k]: Math.round(v) } }) },
-  }), [ex, draft, set, setCurrent, discard, patch, quiet, d.live])
-
-  // Atajos de teclado
-  useEffect(() => {
-    const key = (e: KeyboardEvent) => {
-      if (e.ctrlKey || e.metaKey || e.altKey || document.querySelector('dialog[open]')) return
-      const t = e.target as Element
-      if (t.closest('input:not([type=range]), textarea, select')) return
-      const n = c.current, q = questionsOf(ex).find((x) => x.n === n) as { options?: string[] } | undefined
-      if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); return setCurrent(Math.min(count, Math.max(1, n + (e.key === 'ArrowDown' ? 1 : -1)))) }
-      const l = e.key.toUpperCase()
-      if (l.length !== 1 || !LETTERS.includes(l) || !q) return
-      const size = ex.part === 'rue6' || ex.part === 'rue8' ? ex.sections.length : q.options?.length ?? 0
-      if (LETTERS.indexOf(l) >= size) return
-      if (e.shiftKey && q.options) discard(n, l)
-      else { set(n, l); if (n < count) setCurrent(n + 1) }
-    }
-    addEventListener('keydown', key)
-    return () => removeEventListener('keydown', key)
-  }, [c, ex, count, set, setCurrent, discard])
+  const { patch } = d
+  const c = useExamCtx(ex, draft, d, draft.mode === 'examen' ? undefined : { open: draft.script ?? [], toggle: (a) => patch((x) => { const now = x.script ?? []; return { script: now.includes(a) ? now.filter((y) => y !== a) : [...now, a], helped: true } }) })
+  useExamKeys(c)
 
   async function finish() {
     if (busy.current) return
@@ -107,6 +78,7 @@ function Running({ ex, d, draft }: { ex: Exercise; d: ReturnType<typeof useDraft
   }
 
   const exam = listening && draft.mode === 'examen'
+  const steps = useMemo(() => examSteps(ex.part, audiosOf(ex)), [ex])
   const left = limit - seconds
   return (
     <div className="main runner">
@@ -115,7 +87,7 @@ function Running({ ex, d, draft }: { ex: Exercise; d: ReturnType<typeof useDraft
         <Ico label="Empezar de nuevo" onClick={() => setAsk('discard')}><Trash2 /></Ico>
         <button type="button" className="btn primary" onClick={() => (answered < count ? setAsk('finish') : void finish())}><Check />Corregir</button>
       </Bar>
-      {exam && <Sequence ex={ex} ctl={ctl} step={draft.step ?? 0} setStep={(s) => patch(() => ({ step: s }))} />}
+      {exam && <Sequence steps={steps} ctl={ctl} step={draft.step ?? 0} setStep={(s) => patch(() => ({ step: s }))} />}
       </div>
       <ExamView c={c} ctl={ctl} player={(audio) => (exam ? null : <Player ctl={ctl} audio={audio} script={c.script} />)} />
       <SelectionBar words={false} onHighlight={(h) => patch((x) => ({ highlights: [...(x.highlights ?? []), ...h] }))} />
@@ -127,49 +99,6 @@ function Running({ ex, d, draft }: { ex: Exercise; d: ReturnType<typeof useDraft
         <p>Se borran las respuestas y el tiempo de este ejercicio a medias.</p>
         <div className="row"><button type="button" className="btn danger" onClick={() => { ctl.pause(); void d.discard() }}>Borrar y empezar</button><button type="button" className="btn" onClick={() => setAsk(null)}>Seguir</button></div>
       </Dialog>
-    </div>
-  )
-}
-
-const audiosOf = (ex: Exercise) => (ex.part === 'lis1' ? ex.extracts.map((e) => e.audio) : 'audio' in ex ? [ex.audio] : [])
-const firstAudio = (ex: Exercise) => audiosOf(ex)[0]
-
-/** Modo examen: tiempo de lectura y dos escuchas seguidas, sin controles. */
-function Sequence({ ex, ctl, step, setStep }: { ex: Exercise; ctl: ReturnType<typeof useAudio>; step: number; setStep: (n: number) => void }) {
-  const steps = useMemo(() => examSteps(ex.part, audiosOf(ex)), [ex])
-  const [running, setRunning] = useState(false)
-  const [left, setLeft] = useState(0)
-  const now = steps[step]
-  const { el, play } = ctl
-
-  useEffect(() => {
-    if (!running || !now) return
-    if (now.type === 'wait') {
-      const end = Date.now() + now.seconds * 1000
-      setLeft(now.seconds)
-      const t = setInterval(() => {
-        const s = Math.ceil((end - Date.now()) / 1000)
-        setLeft(Math.max(0, s))
-        if (s <= 0) { clearInterval(t); setStep(step + 1) }
-      }, 250)
-      return () => clearInterval(t)
-    }
-    document.getElementById(`ex${now.extract}`)?.scrollIntoView({ block: 'start' })
-    const a = el.current!, ended = () => setStep(step + 1)
-    a.addEventListener('ended', ended)
-    void play(now.audio, 0)
-    return () => a.removeEventListener('ended', ended)
-  }, [running, step]) // eslint-disable-line
-
-  if (!now) return <div className="player"><strong>Audio terminado.</strong> <span className="soft">Cuando quieras, corrige.</span></div>
-  return (
-    <div className="player" style={{ marginBottom: '.5rem' }}>
-      {running ? (now.type === 'play' ? <Play /> : <Pause />) : null}
-      <span className="grow"><strong>{running ? now.label : step ? 'Escucha interrumpida' : 'Listo para empezar'}</strong>{ex.part === 'lis1' && now.type === 'play' && running && ` · extracto ${now.extract + 1}`}<br />
-        <span className="small soft num">{ctl.status === 'error' ? <span className="error">No se ha podido cargar el audio. Comprueba la conexión.</span> : running ? (now.type === 'wait' ? clock(left) : ctl.status === 'loading' ? 'Cargando…' : 'Sonando') : 'Los tiempos son los de la prueba y no se puede pausar.'}</span></span>
-      {(!running || ctl.status === 'error') && <button type="button" className="btn primary" onClick={async () => {
-        try { await ctl.unlock(now.type === 'play' ? now.audio : firstAudio(ex)); setRunning(false); setTimeout(() => setRunning(true)) } catch { /* se muestra el error */ }
-      }}><Play />{step ? 'Continuar' : 'Empezar'}</button>}
     </div>
   )
 }

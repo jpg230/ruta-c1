@@ -44,7 +44,7 @@ function ExamReview({ attempt }: { attempt: Attempt }) {
     <div className="main runner">
       <div>
         <Bar title={ex.title} sub={`Parte ${p.number} · ${day(attempt.finishedAt)} · ${clock(attempt.seconds)}`}>
-          <Link className="btn" to={`/ejercicio/${ex.id}`} replace><RotateCcw />Repetir</Link>
+          {!attempt.session && <Link className="btn" to={`/ejercicio/${ex.id}`} replace><RotateCcw />Repetir</Link>}
         </Bar>
         <details className="scoreline">
           <summary><span className="num">{attempt.score} de {attempt.max} puntos</span></summary>

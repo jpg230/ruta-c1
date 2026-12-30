@@ -21,15 +21,15 @@ export const SKILL_NAMES: Record<Skill, string> = { reading: 'Reading', uoe: 'Us
 export const LETTERS = 'ABCDEFGH'
 
 /** Pasos del modo examen de Listening, con los tiempos de la prueba real. */
-export type Step = { type: 'wait'; seconds: number; label: string } | { type: 'play'; audio: string; label: string; extract: number }
+export type Step = { type: 'wait'; seconds: number; label: string } | { type: 'play'; audio: string; label: string; extract: number; /** cuántos extractos tiene la parte */ of: number }
 export function examSteps(part: PartId, audios: string[]): Step[] {
   const read = { lis1: 15, lis2: 45, lis3: 70, lis4: 45 }[part as 'lis1']
   const between = part === 'lis1' ? 5 : 10
   const steps: Step[] = audios.flatMap((audio, i): Step[] => [
     { type: 'wait', seconds: read, label: part === 'lis1' ? `Lee las preguntas del extracto ${i + 1}` : 'Lee las preguntas' },
-    { type: 'play', audio, label: 'Primera escucha', extract: i },
+    { type: 'play', audio, label: 'Primera escucha', extract: i, of: audios.length },
     { type: 'wait', seconds: between, label: 'Pausa antes de la segunda escucha' },
-    { type: 'play', audio, label: 'Segunda escucha', extract: i },
+    { type: 'play', audio, label: 'Segunda escucha', extract: i, of: audios.length },
   ])
   return [...steps, { type: 'wait', seconds: part === 'lis2' ? 60 : 30, label: 'Repasa tus respuestas' }]
 }

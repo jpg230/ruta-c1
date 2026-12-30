@@ -35,6 +35,18 @@ export async function saveAttempt(attempt: Attempt, failures: string[]) {
   })
 }
 
+/** Cierra un simulacro: su resumen, un intento por parte y los fallos al repaso, todo o nada. */
+export async function saveMock(attempts: Attempt[]) {
+  await db.transaction('rw', db.attempts, db.drafts, db.cards, async () => {
+    await db.attempts.bulkAdd(attempts)
+    await db.drafts.delete(attempts[0].ref)
+    for (const a of attempts.slice(1)) for (const m of a.marks) if (m.points < m.max) {
+      const id = `q:${a.ref}:${m.n}`
+      await db.cards.put(registerFailure(await db.cards.get(id), id, a.finishedAt))
+    }
+  })
+}
+
 export async function toggleCard(id: string, word?: Card['word']) {
   const now = Date.now()
   const card = await db.cards.get(id)
