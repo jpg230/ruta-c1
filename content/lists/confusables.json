@@ -1,0 +1,2407 @@
+[
+ {
+  "id": "actually-currently",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "actually",
+    "es": "en realidad, de hecho",
+    "example": "I thought it was closed, but it's **actually** open till nine."
+   },
+   {
+    "en": "currently",
+    "es": "actualmente",
+    "example": "She's **currently** working in Leeds."
+   }
+  ]
+ },
+ {
+  "id": "eventually-possibly",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "eventually",
+    "es": "al final, con el tiempo",
+    "example": "After three attempts, he **eventually** passed."
+   },
+   {
+    "en": "possibly",
+    "es": "eventualmente, quizá",
+    "example": "We could **possibly** need more chairs."
+   }
+  ]
+ },
+ {
+  "id": "assist-attend-look-after",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "assist",
+    "es": "ayudar",
+    "example": "Two nurses **assisted** the surgeon."
+   },
+   {
+    "en": "attend",
+    "es": "asistir a",
+    "example": "About fifty people **attended** the talk."
+   },
+   {
+    "en": "look after",
+    "es": "atender, cuidar",
+    "example": "Who **looks after** the garden when you're away?"
+   }
+  ]
+ },
+ {
+  "id": "sensible-sensitive",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "sensible",
+    "es": "sensato",
+    "example": "It's **sensible** to take a map."
+   },
+   {
+    "en": "sensitive",
+    "es": "sensible",
+    "example": "He's very **sensitive** to criticism."
+   }
+  ]
+ },
+ {
+  "id": "sympathetic-nice",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "sympathetic",
+    "es": "comprensivo",
+    "example": "My boss was very **sympathetic** when my father died."
+   },
+   {
+    "en": "nice",
+    "es": "simpático",
+    "example": "Your cousin is really **nice**."
+   }
+  ]
+ },
+ {
+  "id": "carpet-folder",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "carpet",
+    "es": "alfombra, moqueta",
+    "example": "We've had a new **carpet** fitted in the hall."
+   },
+   {
+    "en": "folder",
+    "es": "carpeta",
+    "example": "The invoices are in the blue **folder**."
+   }
+  ]
+ },
+ {
+  "id": "library-bookshop",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "library",
+    "es": "biblioteca",
+    "example": "I borrowed it from the **library**."
+   },
+   {
+    "en": "bookshop",
+    "es": "librería",
+    "example": "There's a lovely second-hand **bookshop** on the corner."
+   }
+  ]
+ },
+ {
+  "id": "lecture-reading",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "lecture",
+    "es": "conferencia, clase magistral",
+    "example": "The **lecture** on Roman law was packed."
+   },
+   {
+    "en": "reading",
+    "es": "lectura",
+    "example": "**Reading** helps me fall asleep."
+   }
+  ]
+ },
+ {
+  "id": "realise-carry-out",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "realise",
+    "es": "darse cuenta",
+    "example": "I didn't **realise** how late it was."
+   },
+   {
+    "en": "carry out",
+    "es": "realizar, llevar a cabo",
+    "example": "Engineers are **carrying out** tests on the bridge."
+   }
+  ]
+ },
+ {
+  "id": "pretend-intend",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "pretend",
+    "es": "fingir",
+    "example": "The children **pretended** to be asleep."
+   },
+   {
+    "en": "intend",
+    "es": "pretender, tener intención de",
+    "example": "We **intend** to move before winter."
+   }
+  ]
+ },
+ {
+  "id": "support-stand",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "support",
+    "es": "apoyar; sostener",
+    "example": "My parents **supported** me in everything."
+   },
+   {
+    "en": "stand",
+    "es": "soportar",
+    "example": "I can't **stand** the smell of paint."
+   }
+  ],
+  "note": "*Support* no significa aguantar algo molesto."
+ },
+ {
+  "id": "success-event-exit",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "success",
+    "es": "éxito",
+    "example": "The book was an instant **success**."
+   },
+   {
+    "en": "event",
+    "es": "suceso",
+    "example": "The **events** of that night changed his life."
+   },
+   {
+    "en": "exit",
+    "es": "salida",
+    "example": "We left by the nearest **exit**."
+   }
+  ]
+ },
+ {
+  "id": "argument-plot-discussion",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "argument",
+    "es": "discusión; argumento",
+    "example": "They had an **argument** about money."
+   },
+   {
+    "en": "plot",
+    "es": "argumento de una historia",
+    "example": "The **plot** is full of surprises."
+   },
+   {
+    "en": "discussion",
+    "es": "debate, conversación",
+    "example": "We had a useful **discussion** about the timetable."
+   }
+  ]
+ },
+ {
+  "id": "advertisement-warning",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "advertisement",
+    "es": "anuncio",
+    "example": "I saw the **advertisement** in the local paper."
+   },
+   {
+    "en": "warning",
+    "es": "advertencia",
+    "example": "He ignored the **warning** and swam out."
+   }
+  ]
+ },
+ {
+  "id": "announce-advertise",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "announce",
+    "es": "anunciar (comunicar)",
+    "example": "They **announced** the winner at midnight."
+   },
+   {
+    "en": "advertise",
+    "es": "anunciar (publicidad)",
+    "example": "The firm **advertises** on buses."
+   }
+  ]
+ },
+ {
+  "id": "assume-take-on",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "assume",
+    "es": "suponer",
+    "example": "I **assume** you've already eaten."
+   },
+   {
+    "en": "take on",
+    "es": "asumir (una tarea)",
+    "example": "She has **taken on** too much work."
+   }
+  ]
+ },
+ {
+  "id": "constipated-have-a-cold",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "constipated",
+    "es": "estreñido",
+    "example": "Eat more fibre if you're **constipated**."
+   },
+   {
+    "en": "have a cold",
+    "es": "estar constipado",
+    "example": "I can't smell anything because I **have a cold**."
+   }
+  ]
+ },
+ {
+  "id": "embarrassed-pregnant",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "embarrassed",
+    "es": "avergonzado",
+    "example": "I was so **embarrassed** when my phone rang."
+   },
+   {
+    "en": "pregnant",
+    "es": "embarazada",
+    "example": "She's six months **pregnant**."
+   }
+  ]
+ },
+ {
+  "id": "disgust-annoyance",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "disgust",
+    "es": "repugnancia, asco",
+    "example": "She looked at the plate with **disgust**."
+   },
+   {
+    "en": "annoyance",
+    "es": "disgusto, fastidio",
+    "example": "To my **annoyance**, the train had left."
+   }
+  ]
+ },
+ {
+  "id": "casual-coincidental",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "casual",
+    "es": "informal, despreocupado",
+    "example": "You can wear **casual** clothes to the office."
+   },
+   {
+    "en": "coincidental",
+    "es": "casual",
+    "example": "Any resemblance is purely **coincidental**."
+   }
+  ]
+ },
+ {
+  "id": "fabric-factory",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "fabric",
+    "es": "tela",
+    "example": "The curtains are made of a heavy **fabric**."
+   },
+   {
+    "en": "factory",
+    "es": "fábrica",
+    "example": "The **factory** makes biscuits."
+   }
+  ]
+ },
+ {
+  "id": "facilities-ease",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "facilities",
+    "es": "instalaciones",
+    "example": "The campsite has excellent **facilities**."
+   },
+   {
+    "en": "ease",
+    "es": "facilidad",
+    "example": "She solved the puzzle with **ease**."
+   }
+  ]
+ },
+ {
+  "id": "idiom-language",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "idiom",
+    "es": "modismo",
+    "example": "'Kick the bucket' is an **idiom**."
+   },
+   {
+    "en": "language",
+    "es": "idioma",
+    "example": "Welsh is a beautiful **language**."
+   }
+  ]
+ },
+ {
+  "id": "large-long",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "large",
+    "es": "grande",
+    "example": "They live in a **large** house by the river."
+   },
+   {
+    "en": "long",
+    "es": "largo",
+    "example": "It's a **long** walk to the station."
+   }
+  ]
+ },
+ {
+  "id": "parents-relatives",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "parents",
+    "es": "padres",
+    "example": "My **parents** met at a dance."
+   },
+   {
+    "en": "relatives",
+    "es": "parientes",
+    "example": "We invited all our **relatives** to the wedding."
+   }
+  ]
+ },
+ {
+  "id": "physician-physicist",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "physician",
+    "es": "médico",
+    "example": "Ask your **physician** before taking the tablets."
+   },
+   {
+    "en": "physicist",
+    "es": "físico",
+    "example": "The **physicist** explained how black holes form."
+   }
+  ]
+ },
+ {
+  "id": "policy-politics",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "policy",
+    "es": "política (medida), póliza",
+    "example": "The school has a strict **policy** on phones."
+   },
+   {
+    "en": "politics",
+    "es": "política (actividad)",
+    "example": "She went into **politics** at thirty."
+   }
+  ],
+  "note": "*Police* es la policía y lleva verbo en plural: *the police are…*"
+ },
+ {
+  "id": "preservative-condom",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "preservative",
+    "es": "conservante",
+    "example": "This jam contains no **preservatives**."
+   },
+   {
+    "en": "condom",
+    "es": "preservativo",
+    "example": "The clinic gives out free **condoms**."
+   }
+  ]
+ },
+ {
+  "id": "preoccupied-worried",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "preoccupied",
+    "es": "absorto, con la cabeza en otra cosa",
+    "example": "He was too **preoccupied** to notice me."
+   },
+   {
+    "en": "worried",
+    "es": "preocupado",
+    "example": "I'm **worried** about her results."
+   }
+  ]
+ },
+ {
+  "id": "professor-teacher",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "professor",
+    "es": "catedrático",
+    "example": "She's a **professor** of history at Leeds."
+   },
+   {
+    "en": "teacher",
+    "es": "profesor",
+    "example": "My first English **teacher** was from Cork."
+   }
+  ]
+ },
+ {
+  "id": "quiet-still",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "quiet",
+    "es": "silencioso, tranquilo",
+    "example": "It's a **quiet** street."
+   },
+   {
+    "en": "still",
+    "es": "quieto",
+    "example": "Keep **still** while I take the photo."
+   }
+  ]
+ },
+ {
+  "id": "quit-remove",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "quit",
+    "es": "dejar, abandonar",
+    "example": "He **quit** his job last week."
+   },
+   {
+    "en": "remove",
+    "es": "quitar",
+    "example": "Please **remove** your shoes at the door."
+   }
+  ]
+ },
+ {
+  "id": "record-remember-remind",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "record",
+    "es": "grabar, registrar",
+    "example": "They **recorded** the album in a barn."
+   },
+   {
+    "en": "remember",
+    "es": "recordar",
+    "example": "I can't **remember** her surname."
+   },
+   {
+    "en": "remind",
+    "es": "recordar algo a alguien",
+    "example": "**Remind** me to buy stamps."
+   }
+  ]
+ },
+ {
+  "id": "resume-summarise",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "resume",
+    "es": "reanudar",
+    "example": "Talks will **resume** on Monday."
+   },
+   {
+    "en": "summarise",
+    "es": "resumir",
+    "example": "Can you **summarise** the report in a page?"
+   }
+  ]
+ },
+ {
+  "id": "resume-summary",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "résumé",
+    "es": "currículum (inglés americano)",
+    "example": "She emailed her **résumé** to ten companies."
+   },
+   {
+    "en": "summary",
+    "es": "resumen",
+    "example": "Write a short **summary** of the text."
+   }
+  ],
+  "note": "En inglés británico, currículum es *CV*."
+ },
+ {
+  "id": "rope-clothes",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "rope",
+    "es": "cuerda",
+    "example": "They tied the boat up with a **rope**."
+   },
+   {
+    "en": "clothes",
+    "es": "ropa",
+    "example": "I need some new **clothes** for work."
+   }
+  ]
+ },
+ {
+  "id": "sane-healthy",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "sane",
+    "es": "cuerdo",
+    "example": "No **sane** person would drive in this fog."
+   },
+   {
+    "en": "healthy",
+    "es": "sano",
+    "example": "Porridge is a **healthy** breakfast."
+   }
+  ]
+ },
+ {
+  "id": "target-card",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "target",
+    "es": "objetivo, blanco",
+    "example": "We reached our sales **target** in May."
+   },
+   {
+    "en": "card",
+    "es": "tarjeta",
+    "example": "Can I pay by **card**?"
+   }
+  ]
+ },
+ {
+  "id": "ultimately-lately",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "ultimately",
+    "es": "en última instancia, al final",
+    "example": "**Ultimately**, the choice is yours."
+   },
+   {
+    "en": "lately",
+    "es": "últimamente",
+    "example": "I haven't been sleeping well **lately**."
+   }
+  ]
+ },
+ {
+  "id": "vicious-addictive",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "vicious",
+    "es": "cruel, despiadado",
+    "example": "It was a **vicious** attack on her character."
+   },
+   {
+    "en": "addictive",
+    "es": "que crea vicio",
+    "example": "That game is really **addictive**."
+   }
+  ]
+ },
+ {
+  "id": "comprehensive-understanding",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "comprehensive",
+    "es": "completo, exhaustivo",
+    "example": "We offer a **comprehensive** range of courses."
+   },
+   {
+    "en": "understanding",
+    "es": "comprensivo",
+    "example": "Thank you for being so **understanding**."
+   }
+  ]
+ },
+ {
+  "id": "compromise-commitment",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "compromise",
+    "es": "acuerdo con cesiones por ambas partes",
+    "example": "After hours of talks, they reached a **compromise**."
+   },
+   {
+    "en": "commitment",
+    "es": "compromiso",
+    "example": "I admire her **commitment** to the club."
+   }
+  ]
+ },
+ {
+  "id": "conductor-driver",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "conductor",
+    "es": "director de orquesta; revisor",
+    "example": "The **conductor** raised his baton."
+   },
+   {
+    "en": "driver",
+    "es": "conductor",
+    "example": "The bus **driver** waited for us."
+   }
+  ]
+ },
+ {
+  "id": "contest-answer",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "contest",
+    "es": "concurso; impugnar",
+    "example": "She won a poetry **contest**."
+   },
+   {
+    "en": "answer",
+    "es": "contestar",
+    "example": "Nobody **answered** the door."
+   }
+  ]
+ },
+ {
+  "id": "deception-disappointment",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "deception",
+    "es": "engaño",
+    "example": "He obtained the money by **deception**."
+   },
+   {
+    "en": "disappointment",
+    "es": "decepción",
+    "example": "The final was a huge **disappointment**."
+   }
+  ]
+ },
+ {
+  "id": "demand-sue",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "demand",
+    "es": "exigir",
+    "example": "The customers **demanded** a refund."
+   },
+   {
+    "en": "sue",
+    "es": "demandar",
+    "example": "She's going to **sue** the clinic."
+   }
+  ]
+ },
+ {
+  "id": "discuss-argue",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "discuss",
+    "es": "hablar de, tratar",
+    "example": "We need to **discuss** the budget."
+   },
+   {
+    "en": "argue",
+    "es": "discutir",
+    "example": "The neighbours **argue** every night."
+   }
+  ],
+  "note": "*Discuss* no lleva preposición: *discuss the plan*, no *discuss about the plan*."
+ },
+ {
+  "id": "effective-in-cash",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "effective",
+    "es": "eficaz",
+    "example": "Salt is an **effective** way to melt ice."
+   },
+   {
+    "en": "in cash",
+    "es": "en efectivo",
+    "example": "I'd rather pay **in cash**."
+   }
+  ]
+ },
+ {
+  "id": "emotional-excited",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "emotional",
+    "es": "emotivo, que muestra emociones",
+    "example": "It was an **emotional** farewell."
+   },
+   {
+    "en": "excited",
+    "es": "emocionado, ilusionado",
+    "example": "The kids are **excited** about the trip."
+   }
+  ],
+  "note": "*Excited* no tiene por sí solo sentido sexual; ese es *aroused*."
+ },
+ {
+  "id": "introduce-insert",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "introduce",
+    "es": "presentar",
+    "example": "Let me **introduce** you to my wife."
+   },
+   {
+    "en": "insert",
+    "es": "introducir",
+    "example": "**Insert** the key and turn it to the left."
+   }
+  ]
+ },
+ {
+  "id": "molest-bother",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "molest",
+    "es": "abusar sexualmente de",
+    "example": "He was jailed for **molesting** a child."
+   },
+   {
+    "en": "bother",
+    "es": "molestar",
+    "example": "I'm sorry to **bother** you, but is this seat free?"
+   }
+  ]
+ },
+ {
+  "id": "mundane-worldly",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "mundane",
+    "es": "rutinario, anodino",
+    "example": "I spend my mornings on **mundane** office tasks."
+   },
+   {
+    "en": "worldly",
+    "es": "mundano",
+    "example": "He'd given up all his **worldly** possessions."
+   }
+  ]
+ },
+ {
+  "id": "notorious-well-known",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "notorious",
+    "es": "tristemente célebre",
+    "example": "The street is **notorious** for pickpockets."
+   },
+   {
+    "en": "well-known",
+    "es": "conocido",
+    "example": "She's a **well-known** cellist."
+   }
+  ]
+ },
+ {
+  "id": "occurrence-bright-idea",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "occurrence",
+    "es": "suceso, caso",
+    "example": "Floods are a common **occurrence** here."
+   },
+   {
+    "en": "bright idea",
+    "es": "ocurrencia",
+    "example": "Whose **bright idea** was it to walk?"
+   }
+  ]
+ },
+ {
+  "id": "petrol-oil",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "petrol",
+    "es": "gasolina",
+    "example": "We ran out of **petrol** near Bath."
+   },
+   {
+    "en": "oil",
+    "es": "petróleo, aceite",
+    "example": "The price of **oil** has doubled."
+   }
+  ]
+ },
+ {
+  "id": "punctual-one-off",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "punctual",
+    "es": "puntual (que llega a su hora)",
+    "example": "Please be **punctual**; we start at nine sharp."
+   },
+   {
+    "en": "one-off",
+    "es": "puntual (que ocurre una vez)",
+    "example": "It was a **one-off** payment."
+   }
+  ]
+ },
+ {
+  "id": "reunion-meeting",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "reunion",
+    "es": "reencuentro",
+    "example": "We're having a school **reunion** in June."
+   },
+   {
+    "en": "meeting",
+    "es": "reunión",
+    "example": "The **meeting** lasted three hours."
+   }
+  ]
+ },
+ {
+  "id": "suburb-slum",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "suburb",
+    "es": "barrio residencial de las afueras",
+    "example": "They live in a leafy **suburb** of Bristol."
+   },
+   {
+    "en": "slum",
+    "es": "suburbio pobre",
+    "example": "He grew up in a **slum** without running water."
+   }
+  ]
+ },
+ {
+  "id": "topic-cliche",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "topic",
+    "es": "tema",
+    "example": "The **topic** of today's talk is sleep."
+   },
+   {
+    "en": "cliché",
+    "es": "tópico",
+    "example": "The film is full of **clichés** about Spain."
+   }
+  ]
+ },
+ {
+  "id": "particular-private",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "particular",
+    "es": "concreto; exigente",
+    "example": "Is there any **particular** colour you'd like?"
+   },
+   {
+    "en": "private",
+    "es": "particular, privado",
+    "example": "She gives **private** piano lessons."
+   }
+  ]
+ },
+ {
+  "id": "costume-custom",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "costume",
+    "es": "disfraz, traje",
+    "example": "He wore a pirate **costume** to the party."
+   },
+   {
+    "en": "custom",
+    "es": "costumbre",
+    "example": "It's a local **custom** to eat twelve grapes."
+   }
+  ]
+ },
+ {
+  "id": "inhabited-uninhabited",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "inhabited",
+    "es": "habitado",
+    "example": "The island is **inhabited** by fifty people."
+   },
+   {
+    "en": "uninhabited",
+    "es": "deshabitado",
+    "example": "The island next to it is **uninhabited**."
+   }
+  ],
+  "note": "El prefijo *in-* de *inhabited* no es negativo."
+ },
+ {
+  "id": "invaluable-worthless",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "invaluable",
+    "es": "inestimable",
+    "example": "Her help was **invaluable** to us."
+   },
+   {
+    "en": "worthless",
+    "es": "sin valor",
+    "example": "The painting turned out to be **worthless**."
+   }
+  ]
+ },
+ {
+  "id": "approve-pass",
+  "kind": "Falsos amigos",
+  "items": [
+   {
+    "en": "approve",
+    "es": "aprobar (dar el visto bueno)",
+    "example": "The council **approved** the plan."
+   },
+   {
+    "en": "pass",
+    "es": "aprobar (un examen)",
+    "example": "I **passed** my driving test first time."
+   }
+  ]
+ },
+ {
+  "id": "affect-effect",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "affect",
+    "es": "afectar",
+    "example": "The strike will **affect** thousands of passengers."
+   },
+   {
+    "en": "effect",
+    "es": "efecto",
+    "example": "The medicine had no **effect** on me."
+   }
+  ],
+  "note": "*Affect* es verbo y *effect*, sustantivo. Como verbo formal, *effect* significa llevar a cabo: *effect a change*."
+ },
+ {
+  "id": "rise-raise-arise",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "rise",
+    "es": "subir (sin objeto)",
+    "example": "Prices **rose** by five per cent."
+   },
+   {
+    "en": "raise",
+    "es": "subir, levantar (con objeto)",
+    "example": "The landlord has **raised** the rent."
+   },
+   {
+    "en": "arise",
+    "es": "surgir",
+    "example": "A problem has **arisen** with your order."
+   }
+  ]
+ },
+ {
+  "id": "lie-lay",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "lie",
+    "es": "estar tumbado",
+    "example": "The dog was **lying** on my bed."
+   },
+   {
+    "en": "lay",
+    "es": "poner, tender",
+    "example": "She **laid** the baby in the cot."
+   }
+  ],
+  "note": "*Lie, lay, lain*; *lay, laid, laid*. Mentir es *lie, lied, lied*."
+ },
+ {
+  "id": "borrow-lend",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "borrow",
+    "es": "tomar prestado",
+    "example": "Can I **borrow** your umbrella?"
+   },
+   {
+    "en": "lend",
+    "es": "prestar",
+    "example": "Could you **lend** me your umbrella?"
+   }
+  ]
+ },
+ {
+  "id": "bring-take-fetch",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "bring",
+    "es": "traer",
+    "example": "**Bring** a bottle when you come to mine."
+   },
+   {
+    "en": "take",
+    "es": "llevar a otro sitio",
+    "example": "**Take** a jumper with you; it's cold there."
+   },
+   {
+    "en": "fetch",
+    "es": "ir a buscar y traer",
+    "example": "Could you **fetch** my glasses from upstairs?"
+   }
+  ]
+ },
+ {
+  "id": "rob-steal",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "rob",
+    "es": "atracar (un sitio, a alguien)",
+    "example": "Two men **robbed** the post office."
+   },
+   {
+    "en": "steal",
+    "es": "robar (una cosa)",
+    "example": "Somebody has **stolen** my bike."
+   }
+  ]
+ },
+ {
+  "id": "say-tell",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "say",
+    "es": "decir (algo)",
+    "example": "She **said** that she was tired."
+   },
+   {
+    "en": "tell",
+    "es": "decir (a alguien), contar",
+    "example": "She **told** me that she was tired."
+   }
+  ]
+ },
+ {
+  "id": "hear-listen",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "hear",
+    "es": "oír",
+    "example": "Did you **hear** that noise?"
+   },
+   {
+    "en": "listen",
+    "es": "escuchar",
+    "example": "I love **listening** to the rain."
+   }
+  ]
+ },
+ {
+  "id": "look-see-watch",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "look",
+    "es": "mirar",
+    "example": "**Look** at that enormous spider!"
+   },
+   {
+    "en": "see",
+    "es": "ver",
+    "example": "I can't **see** the board from here."
+   },
+   {
+    "en": "watch",
+    "es": "mirar con atención algo que se mueve",
+    "example": "We **watched** the boats come in."
+   }
+  ]
+ },
+ {
+  "id": "job-work",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "job",
+    "es": "puesto de trabajo",
+    "example": "He's applied for a **job** in a bakery."
+   },
+   {
+    "en": "work",
+    "es": "trabajo",
+    "example": "I've got a lot of **work** to do."
+   }
+  ],
+  "note": "*Work* es incontable: no se dice *a work* para un empleo."
+ },
+ {
+  "id": "travel-journey-trip-voyage",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "travel",
+    "es": "viajar; los viajes en general",
+    "example": "**Travel** broadens the mind."
+   },
+   {
+    "en": "journey",
+    "es": "trayecto",
+    "example": "The **journey** takes four hours."
+   },
+   {
+    "en": "trip",
+    "es": "viaje de ida y vuelta",
+    "example": "We went on a **trip** to the lakes."
+   },
+   {
+    "en": "voyage",
+    "es": "viaje largo por mar o por el espacio",
+    "example": "The ship sank on its first **voyage**."
+   }
+  ]
+ },
+ {
+  "id": "win-beat-earn",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "win",
+    "es": "ganar (un partido, un premio)",
+    "example": "They **won** the cup in 1998."
+   },
+   {
+    "en": "beat",
+    "es": "ganar a (un rival)",
+    "example": "We **beat** them three-nil."
+   },
+   {
+    "en": "earn",
+    "es": "ganar (dinero trabajando)",
+    "example": "She **earns** more than her boss."
+   }
+  ]
+ },
+ {
+  "id": "economic-economical",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "economic",
+    "es": "económico, de la economía",
+    "example": "The country faces an **economic** crisis."
+   },
+   {
+    "en": "economical",
+    "es": "que gasta poco",
+    "example": "It's more **economical** to buy in bulk."
+   }
+  ]
+ },
+ {
+  "id": "historic-historical",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "historic",
+    "es": "histórico, trascendental",
+    "example": "It was a **historic** victory."
+   },
+   {
+    "en": "historical",
+    "es": "histórico, de la historia",
+    "example": "She writes **historical** novels."
+   }
+  ]
+ },
+ {
+  "id": "classic-classical",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "classic",
+    "es": "clásico, de referencia",
+    "example": "It's a **classic** example of bad planning."
+   },
+   {
+    "en": "classical",
+    "es": "clásico (música, Antigüedad)",
+    "example": "He only listens to **classical** music."
+   }
+  ]
+ },
+ {
+  "id": "continual-continuous",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "continual",
+    "es": "repetido, constante",
+    "example": "I'm sick of his **continual** complaints."
+   },
+   {
+    "en": "continuous",
+    "es": "continuo, sin interrupción",
+    "example": "There was a **continuous** line of cars."
+   }
+  ]
+ },
+ {
+  "id": "principal-principle",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "principal",
+    "es": "principal; director",
+    "example": "Rice is the **principal** crop."
+   },
+   {
+    "en": "principle",
+    "es": "principio (moral o teórico)",
+    "example": "It's against my **principles** to lie."
+   }
+  ]
+ },
+ {
+  "id": "stationary-stationery",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "stationary",
+    "es": "parado",
+    "example": "The lorry hit a **stationary** car."
+   },
+   {
+    "en": "stationery",
+    "es": "artículos de papelería",
+    "example": "We need to order more **stationery**."
+   }
+  ]
+ },
+ {
+  "id": "complement-compliment",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "complement",
+    "es": "complementar",
+    "example": "The sauce **complements** the fish perfectly."
+   },
+   {
+    "en": "compliment",
+    "es": "hacer un cumplido a",
+    "example": "He **complimented** her on her accent."
+   }
+  ]
+ },
+ {
+  "id": "loose-lose",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "loose",
+    "es": "suelto, flojo",
+    "example": "One of my buttons is **loose**."
+   },
+   {
+    "en": "lose",
+    "es": "perder",
+    "example": "Don't **lose** your ticket."
+   }
+  ]
+ },
+ {
+  "id": "quite-quiet",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "quite",
+    "es": "bastante; del todo",
+    "example": "The film was **quite** good."
+   },
+   {
+    "en": "quiet",
+    "es": "silencioso",
+    "example": "The house was **quiet** at last."
+   }
+  ]
+ },
+ {
+  "id": "desert-dessert",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "desert",
+    "es": "desierto",
+    "example": "Camels are perfect for the **desert**."
+   },
+   {
+    "en": "dessert",
+    "es": "postre",
+    "example": "What's for **dessert**?"
+   }
+  ],
+  "note": "Se pronuncian distinto: /ˈdezət/ y /dɪˈzɜːt/."
+ },
+ {
+  "id": "beside-besides",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "beside",
+    "es": "al lado de",
+    "example": "She sat **beside** me on the bus."
+   },
+   {
+    "en": "besides",
+    "es": "además (de)",
+    "example": "**Besides** English, she speaks Polish."
+   }
+  ]
+ },
+ {
+  "id": "everyday-every-day",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "everyday",
+    "es": "cotidiano",
+    "example": "It's an ordinary, **everyday** problem."
+   },
+   {
+    "en": "every day",
+    "es": "todos los días",
+    "example": "I walk to work **every day**."
+   }
+  ]
+ },
+ {
+  "id": "maybe-may-be",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "maybe",
+    "es": "quizá",
+    "example": "**Maybe** she missed the bus."
+   },
+   {
+    "en": "may be",
+    "es": "puede que sea o esté",
+    "example": "She **may be** on the next one."
+   }
+  ]
+ },
+ {
+  "id": "sometime-sometimes-some-time",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "sometime",
+    "es": "en algún momento",
+    "example": "Let's meet **sometime** next week."
+   },
+   {
+    "en": "sometimes",
+    "es": "a veces",
+    "example": "I **sometimes** work at home."
+   },
+   {
+    "en": "some time",
+    "es": "algo de tiempo",
+    "example": "It'll take **some time** to get used to it."
+   }
+  ]
+ },
+ {
+  "id": "altogether-all-together",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "altogether",
+    "es": "en total; del todo",
+    "example": "That's forty pounds **altogether**."
+   },
+   {
+    "en": "all together",
+    "es": "todos juntos",
+    "example": "The family was **all together** at last."
+   }
+  ]
+ },
+ {
+  "id": "already-all-ready",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "already",
+    "es": "ya",
+    "example": "I've **already** seen it."
+   },
+   {
+    "en": "all ready",
+    "es": "todos listos",
+    "example": "Are you **all ready** to go?"
+   }
+  ]
+ },
+ {
+  "id": "later-latter",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "later",
+    "es": "más tarde",
+    "example": "I'll call you **later**."
+   },
+   {
+    "en": "latter",
+    "es": "el segundo de dos",
+    "example": "Of tea and coffee, I prefer the **latter**."
+   }
+  ]
+ },
+ {
+  "id": "amount-number",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "amount",
+    "es": "cantidad (incontables)",
+    "example": "A huge **amount** of food is wasted."
+   },
+   {
+    "en": "number",
+    "es": "cantidad, número (contables)",
+    "example": "A large **number** of people complained."
+   }
+  ]
+ },
+ {
+  "id": "fewer-less",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "fewer",
+    "es": "menos (contables)",
+    "example": "There are **fewer** cars on Sundays."
+   },
+   {
+    "en": "less",
+    "es": "menos (incontables)",
+    "example": "Try to eat **less** sugar."
+   }
+  ]
+ },
+ {
+  "id": "among-between",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "among",
+    "es": "entre (varios)",
+    "example": "She was hidden **among** the trees."
+   },
+   {
+    "en": "between",
+    "es": "entre (dos o elementos concretos)",
+    "example": "Sit **between** Tom and me."
+   }
+  ]
+ },
+ {
+  "id": "until-by",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "until",
+    "es": "hasta (algo continúa)",
+    "example": "I'll wait here **until** six."
+   },
+   {
+    "en": "by",
+    "es": "antes de, como muy tarde",
+    "example": "Hand it in **by** Friday."
+   }
+  ]
+ },
+ {
+  "id": "during-for",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "during",
+    "es": "durante (cuándo)",
+    "example": "I fell asleep **during** the film."
+   },
+   {
+    "en": "for",
+    "es": "durante (cuánto tiempo)",
+    "example": "I slept **for** ten hours."
+   }
+  ]
+ },
+ {
+  "id": "avoid-prevent",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "avoid",
+    "es": "evitar",
+    "example": "I try to **avoid** the rush hour."
+   },
+   {
+    "en": "prevent",
+    "es": "impedir",
+    "example": "A fence **prevents** the sheep from escaping."
+   }
+  ]
+ },
+ {
+  "id": "damage-harm-injury",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "damage",
+    "es": "daños (en cosas)",
+    "example": "The storm caused a lot of **damage**."
+   },
+   {
+    "en": "harm",
+    "es": "daño, perjuicio",
+    "example": "It wouldn't do any **harm** to ask."
+   },
+   {
+    "en": "injury",
+    "es": "lesión",
+    "example": "She missed the final because of an **injury**."
+   }
+  ],
+  "note": "*Damage* es incontable; *damages* son la indemnización que fija un juez."
+ },
+ {
+  "id": "hurt-injure-wound",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "hurt",
+    "es": "hacer daño; doler",
+    "example": "I fell and **hurt** my knee."
+   },
+   {
+    "en": "injure",
+    "es": "lesionar (en un accidente)",
+    "example": "Two cyclists were **injured** in the crash."
+   },
+   {
+    "en": "wound",
+    "es": "herir (con un arma)",
+    "example": "Three soldiers were **wounded**."
+   }
+  ]
+ },
+ {
+  "id": "alone-lonely",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "alone",
+    "es": "solo, sin compañía",
+    "example": "I like living **alone**."
+   },
+   {
+    "en": "lonely",
+    "es": "solo, que se siente solo",
+    "example": "He felt **lonely** after the move."
+   }
+  ]
+ },
+ {
+  "id": "ashamed-embarrassed",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "ashamed",
+    "es": "avergonzado (por algo mal hecho)",
+    "example": "I'm **ashamed** of how I spoke to her."
+   },
+   {
+    "en": "embarrassed",
+    "es": "cohibido, con vergüenza",
+    "example": "He was **embarrassed** by his tiny flat."
+   }
+  ]
+ },
+ {
+  "id": "clothes-cloth",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "clothes",
+    "es": "ropa",
+    "example": "These **clothes** are wet."
+   },
+   {
+    "en": "cloth",
+    "es": "tela, trapo",
+    "example": "Wipe the table with a damp **cloth**."
+   }
+  ]
+ },
+ {
+  "id": "cook-cooker-cuisine",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "cook",
+    "es": "cocinero",
+    "example": "My brother is a brilliant **cook**."
+   },
+   {
+    "en": "cooker",
+    "es": "cocina (aparato)",
+    "example": "We need a new gas **cooker**."
+   },
+   {
+    "en": "cuisine",
+    "es": "cocina (gastronomía)",
+    "example": "Lyon is famous for its **cuisine**."
+   }
+  ]
+ },
+ {
+  "id": "customer-client-guest",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "customer",
+    "es": "cliente (de una tienda)",
+    "example": "The shop was full of **customers**."
+   },
+   {
+    "en": "client",
+    "es": "cliente (de un profesional)",
+    "example": "The lawyer is meeting a **client**."
+   },
+   {
+    "en": "guest",
+    "es": "huésped, invitado",
+    "example": "The hotel has room for ninety **guests**."
+   }
+  ]
+ },
+ {
+  "id": "deny-refuse-reject",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "deny",
+    "es": "negar (que algo sea cierto)",
+    "example": "He **denied** taking the money."
+   },
+   {
+    "en": "refuse",
+    "es": "negarse a, rechazar",
+    "example": "She **refused** to answer."
+   },
+   {
+    "en": "reject",
+    "es": "rechazar (una propuesta, un trabajo)",
+    "example": "They **rejected** our offer."
+   }
+  ]
+ },
+ {
+  "id": "expect-hope-wait",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "expect",
+    "es": "esperar (creer que pasará)",
+    "example": "I **expect** it'll rain."
+   },
+   {
+    "en": "hope",
+    "es": "esperar (desear)",
+    "example": "I **hope** it doesn't rain."
+   },
+   {
+    "en": "wait",
+    "es": "esperar (a que llegue)",
+    "example": "We **waited** an hour for a taxi."
+   }
+  ]
+ },
+ {
+  "id": "fit-suit-match",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "fit",
+    "es": "quedar bien de talla",
+    "example": "These jeans don't **fit** me any more."
+   },
+   {
+    "en": "suit",
+    "es": "favorecer; convenir",
+    "example": "That colour really **suits** you."
+   },
+   {
+    "en": "match",
+    "es": "hacer juego con",
+    "example": "Your socks don't **match** your shirt."
+   }
+  ]
+ },
+ {
+  "id": "forget-leave",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "forget",
+    "es": "olvidar",
+    "example": "I **forgot** my keys this morning."
+   },
+   {
+    "en": "leave",
+    "es": "dejarse (en un sitio)",
+    "example": "I **left** my keys on the kitchen table."
+   }
+  ]
+ },
+ {
+  "id": "high-tall",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "high",
+    "es": "alto (montañas, precios, muros)",
+    "example": "The wall is three metres **high**."
+   },
+   {
+    "en": "tall",
+    "es": "alto (personas, árboles, edificios)",
+    "example": "My son is very **tall** for his age."
+   }
+  ]
+ },
+ {
+  "id": "illness-disease",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "illness",
+    "es": "enfermedad (en general)",
+    "example": "He died after a long **illness**."
+   },
+   {
+    "en": "disease",
+    "es": "enfermedad (concreta)",
+    "example": "Measles is an infectious **disease**."
+   }
+  ]
+ },
+ {
+  "id": "imaginary-imaginative",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "imaginary",
+    "es": "imaginario",
+    "example": "The equator is an **imaginary** line."
+   },
+   {
+    "en": "imaginative",
+    "es": "imaginativo",
+    "example": "It was an **imaginative** use of space."
+   }
+  ]
+ },
+ {
+  "id": "intense-intensive",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "intense",
+    "es": "intenso",
+    "example": "The heat was **intense**."
+   },
+   {
+    "en": "intensive",
+    "es": "intensivo",
+    "example": "I did an **intensive** course in Greek."
+   }
+  ]
+ },
+ {
+  "id": "learn-teach-study",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "learn",
+    "es": "aprender",
+    "example": "I'd like to **learn** to juggle."
+   },
+   {
+    "en": "teach",
+    "es": "enseñar",
+    "example": "My aunt **taught** me to knit."
+   },
+   {
+    "en": "study",
+    "es": "estudiar",
+    "example": "She's **studying** for her finals."
+   }
+  ]
+ },
+ {
+  "id": "opportunity-possibility-chance",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "opportunity",
+    "es": "oportunidad",
+    "example": "It's a great **opportunity** to travel."
+   },
+   {
+    "en": "possibility",
+    "es": "posibilidad de que algo ocurra",
+    "example": "There's a **possibility** of snow."
+   },
+   {
+    "en": "chance",
+    "es": "probabilidad; ocasión",
+    "example": "What are my **chances** of getting in?"
+   }
+  ],
+  "note": "No se dice *have the possibility to*: es *have the opportunity to* o *be able to*."
+ },
+ {
+  "id": "own-proper",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "own",
+    "es": "propio",
+    "example": "She has her **own** studio."
+   },
+   {
+    "en": "proper",
+    "es": "adecuado, como es debido",
+    "example": "You need **proper** boots for that walk."
+   }
+  ]
+ },
+ {
+  "id": "personal-personnel",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "personal",
+    "es": "personal",
+    "example": "That's a **personal** question."
+   },
+   {
+    "en": "personnel",
+    "es": "personal, plantilla",
+    "example": "All **personnel** must wear a badge."
+   }
+  ]
+ },
+ {
+  "id": "price-prize",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "price",
+    "es": "precio",
+    "example": "The **price** of bread has gone up."
+   },
+   {
+    "en": "prize",
+    "es": "premio",
+    "example": "He won first **prize** in a raffle."
+   }
+  ]
+ },
+ {
+  "id": "receipt-recipe-prescription",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "receipt",
+    "es": "recibo",
+    "example": "Keep the **receipt** in case you want to return it."
+   },
+   {
+    "en": "recipe",
+    "es": "receta de cocina",
+    "example": "It's my grandmother's **recipe**."
+   },
+   {
+    "en": "prescription",
+    "es": "receta médica",
+    "example": "The doctor gave me a **prescription** for the cough."
+   }
+  ]
+ },
+ {
+  "id": "respectable-respectful-respective",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "respectable",
+    "es": "respetable, decente",
+    "example": "They're a **respectable** family."
+   },
+   {
+    "en": "respectful",
+    "es": "respetuoso",
+    "example": "Be **respectful** to your elders."
+   },
+   {
+    "en": "respective",
+    "es": "respectivo",
+    "example": "They went back to their **respective** homes."
+   }
+  ]
+ },
+ {
+  "id": "shade-shadow",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "shade",
+    "es": "sombra (lugar sin sol)",
+    "example": "Let's sit in the **shade**."
+   },
+   {
+    "en": "shadow",
+    "es": "sombra (silueta)",
+    "example": "Her **shadow** fell across the page."
+   }
+  ]
+ },
+ {
+  "id": "sight-view-landscape",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "sight",
+    "es": "vista; imagen que se ve",
+    "example": "He lost his **sight** in an accident."
+   },
+   {
+    "en": "view",
+    "es": "vistas; opinión",
+    "example": "The room has a **view** of the harbour."
+   },
+   {
+    "en": "landscape",
+    "es": "paisaje",
+    "example": "The **landscape** is dotted with windmills."
+   }
+  ]
+ },
+ {
+  "id": "specially-especially",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "specially",
+    "es": "expresamente",
+    "example": "The cake was made **specially** for her."
+   },
+   {
+    "en": "especially",
+    "es": "sobre todo",
+    "example": "I love fruit, **especially** cherries."
+   }
+  ]
+ },
+ {
+  "id": "used-to-be-used-to",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "used to",
+    "es": "solía",
+    "example": "I **used to** live in Cork."
+   },
+   {
+    "en": "be used to",
+    "es": "estar acostumbrado a",
+    "example": "I'm **used to** getting up early."
+   }
+  ],
+  "note": "*Used to* lleva infinitivo; *be used to*, sustantivo o gerundio."
+ },
+ {
+  "id": "wonder-wander",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "wonder",
+    "es": "preguntarse",
+    "example": "I **wonder** where she is."
+   },
+   {
+    "en": "wander",
+    "es": "deambular",
+    "example": "We **wandered** through the old town."
+   }
+  ]
+ },
+ {
+  "id": "adapt-adopt",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "adapt",
+    "es": "adaptar(se)",
+    "example": "He **adapted** quickly to the heat."
+   },
+   {
+    "en": "adopt",
+    "es": "adoptar",
+    "example": "The school has **adopted** a new method."
+   }
+  ]
+ },
+ {
+  "id": "accept-except",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "accept",
+    "es": "aceptar",
+    "example": "Please **accept** my apologies."
+   },
+   {
+    "en": "except",
+    "es": "excepto",
+    "example": "Everyone came **except** Luke."
+   }
+  ]
+ },
+ {
+  "id": "advise-advice",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "advise",
+    "es": "aconsejar",
+    "example": "I **advise** you to book early."
+   },
+   {
+    "en": "advice",
+    "es": "consejos",
+    "example": "That's good **advice**."
+   }
+  ]
+ },
+ {
+  "id": "ensure-insure-assure",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "ensure",
+    "es": "asegurar, garantizar que",
+    "example": "Please **ensure** that the gate is shut."
+   },
+   {
+    "en": "insure",
+    "es": "asegurar (con una póliza)",
+    "example": "The ring is **insured** for a thousand pounds."
+   },
+   {
+    "en": "assure",
+    "es": "asegurar a alguien (decirle)",
+    "example": "I can **assure** you that it's safe."
+   }
+  ]
+ },
+ {
+  "id": "considerable-considerate",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "considerable",
+    "es": "considerable",
+    "example": "It took a **considerable** amount of time."
+   },
+   {
+    "en": "considerate",
+    "es": "considerado, atento",
+    "example": "It was **considerate** of you to ring."
+   }
+  ]
+ },
+ {
+  "id": "childish-childlike",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "childish",
+    "es": "infantil, inmaduro",
+    "example": "Stop being so **childish**!"
+   },
+   {
+    "en": "childlike",
+    "es": "como de niño, inocente",
+    "example": "She has a **childlike** sense of wonder."
+   }
+  ]
+ },
+ {
+  "id": "discreet-discrete",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "discreet",
+    "es": "discreto",
+    "example": "Be **discreet**: nobody else knows."
+   },
+   {
+    "en": "discrete",
+    "es": "separado, independiente",
+    "example": "The process has four **discrete** stages."
+   }
+  ]
+ },
+ {
+  "id": "distinct-distinctive",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "distinct",
+    "es": "distinto, claro",
+    "example": "There's a **distinct** smell of gas."
+   },
+   {
+    "en": "distinctive",
+    "es": "característico",
+    "example": "The bird has a **distinctive** call."
+   }
+  ]
+ },
+ {
+  "id": "end-ending",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "end",
+    "es": "final",
+    "example": "The **end** of the film made me cry."
+   },
+   {
+    "en": "ending",
+    "es": "desenlace",
+    "example": "I love stories with a happy **ending**."
+   }
+  ]
+ },
+ {
+  "id": "human-humane",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "human",
+    "es": "humano",
+    "example": "To err is **human**."
+   },
+   {
+    "en": "humane",
+    "es": "compasivo, humanitario",
+    "example": "Animals must be kept in **humane** conditions."
+   }
+  ]
+ },
+ {
+  "id": "moral-morale",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "moral",
+    "es": "moraleja; moral",
+    "example": "The **moral** of the story is to be patient."
+   },
+   {
+    "en": "morale",
+    "es": "ánimo, moral",
+    "example": "**Morale** in the office is low."
+   }
+  ]
+ },
+ {
+  "id": "precede-proceed",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "precede",
+    "es": "preceder",
+    "example": "A short speech **preceded** the meal."
+   },
+   {
+    "en": "proceed",
+    "es": "proceder, seguir adelante",
+    "example": "Please **proceed** to gate nine."
+   }
+  ]
+ },
+ {
+  "id": "sew-sow",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "sew",
+    "es": "coser",
+    "example": "Can you **sew** this button on?"
+   },
+   {
+    "en": "sow",
+    "es": "sembrar",
+    "example": "**Sow** the seeds in early spring."
+   }
+  ]
+ },
+ {
+  "id": "underneath-below",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "underneath",
+    "es": "debajo de",
+    "example": "The cat's **underneath** the sofa."
+   },
+   {
+    "en": "below",
+    "es": "por debajo de (nivel)",
+    "example": "The temperature fell **below** zero."
+   }
+  ]
+ },
+ {
+  "id": "wake-awake",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "wake",
+    "es": "despertar(se)",
+    "example": "I **woke** at five this morning."
+   },
+   {
+    "en": "awake",
+    "es": "despierto",
+    "example": "Are you still **awake**?"
+   }
+  ]
+ },
+ {
+  "id": "worth-worthy",
+  "kind": "Palabras que se confunden",
+  "items": [
+   {
+    "en": "worth",
+    "es": "que vale (la pena)",
+    "example": "The museum is well **worth** a visit."
+   },
+   {
+    "en": "worthy",
+    "es": "digno",
+    "example": "He's a **worthy** winner."
+   }
+  ]
+ }
+]

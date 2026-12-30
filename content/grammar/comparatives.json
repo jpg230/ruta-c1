@@ -1,0 +1,883 @@
+{
+  "id": "comparatives",
+  "order": 13,
+  "title": "Comparativas avanzadas, «so», «such», «too» y «enough»",
+  "summary": "Matizar comparaciones, «the more… the more», «like» y «as», «so / such… that», «too» y «enough».",
+  "keywords": [
+    "comparatives",
+    "superlatives",
+    "comparativos",
+    "superlativos",
+    "as… as",
+    "far better",
+    "nowhere near",
+    "by far",
+    "twice as",
+    "the more the better",
+    "like / as",
+    "the same as",
+    "rather than",
+    "prefer",
+    "not so much as",
+    "so… that",
+    "such… that",
+    "too",
+    "enough",
+    "demasiado"
+  ],
+  "sections": [
+    {
+      "title": "Comparativo y superlativo",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Adjetivo",
+            "Comparativo",
+            "Superlativo"
+          ],
+          "rows": [
+            [
+              "Una sílaba: cheap",
+              "cheap**er** than",
+              "**the** cheap**est**"
+            ],
+            [
+              "Acaba en -y: noisy",
+              "nois**ier** than",
+              "**the** nois**iest**"
+            ],
+            [
+              "Dos o más: reliable",
+              "**more** reliable than",
+              "**the most** reliable"
+            ],
+            [
+              "Inferioridad",
+              "**less** reliable than",
+              "**the least** reliable"
+            ],
+            [
+              "good / well",
+              "**better**",
+              "**the best**"
+            ],
+            [
+              "bad / badly",
+              "**worse**",
+              "**the worst**"
+            ],
+            [
+              "far",
+              "**further / farther**",
+              "**the furthest / farthest**"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Algunos de dos sílabas admiten las dos formas: *cleverer / more clever*, *quieter / more quiet*, *simpler*, *narrower*, *commoner*. Los adverbios en «-ly» van con «more»: *more slowly*. *Hard, fast, early, late* y *soon* añaden «-er»."
+        },
+        {
+          "type": "p",
+          "text": "**Superlativo + present perfect.** Donde el español usa el presente perfecto o el indefinido, el inglés pide present perfect, y past perfect si todo está en pasado."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "It's **the best** curry I**'ve ever had**.",
+              "es": "El mejor que he comido nunca."
+            },
+            {
+              "en": "It was **the best** curry I **had ever had**.",
+              "es": "Hasta ese momento."
+            },
+            {
+              "en": "This is **the first time** I**'ve flown** alone.",
+              "es": "Con «the first time» pasa lo mismo."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "El lugar va con «in», no con «of»: *the oldest pub* **in** *the country*. Con un grupo se usa «of»: *the youngest* **of** *the three*. Con ordinales: *the* **second largest** *city*."
+        },
+        {
+          "type": "note",
+          "text": "Si comparas solo dos, en registro cuidado se usa «the + comparativo»: *the* **younger** *of the two sisters*, *the* **lesser** *of two evils* (el mal menor)."
+        }
+      ]
+    },
+    {
+      "title": "Cuánto más: modificadores",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "«Very» no acompaña a un comparativo. Lo que lo refuerza es esto:"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Matiz",
+            "Modificadores",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "Mucho",
+              "far, much, a lot, considerably, significantly",
+              "**far** cheaper"
+            ],
+            [
+              "Mucho, informal",
+              "way, loads",
+              "**way** better"
+            ],
+            [
+              "Un poco",
+              "slightly, a bit, a little, marginally",
+              "**slightly** longer"
+            ],
+            [
+              "Aún",
+              "even, still",
+              "**even** worse"
+            ],
+            [
+              "Nada",
+              "no, not any",
+              "**no** better, **not any** better"
+            ],
+            [
+              "Superlativo",
+              "by far, easily",
+              "**by far** the best"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Con sustantivos, «mucho más» depende del tipo: **many** *more people*, *much more time*, y *far more* para los dos."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Matiz de «as… as»",
+            "Modificadores",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "Igual",
+              "just, every bit, exactly",
+              "**every bit as** good **as** mine"
+            ],
+            [
+              "Casi",
+              "almost, nearly, not quite",
+              "**not quite as** tall **as** you"
+            ],
+            [
+              "Ni de lejos",
+              "nowhere near, nothing like, not nearly",
+              "**nowhere near as** hard **as** I feared"
+            ],
+            [
+              "Veces",
+              "half, twice, three times",
+              "**twice as** expensive **as** mine"
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "«Dos veces más caro» es *twice* **as** *expensive* **as**. *Twice more expensive* no es natural. A partir de tres se oye también *three times more expensive*, pero «as… as» es más claro."
+        }
+      ]
+    },
+    {
+      "title": "Igualdad: «as… as», «the same», «like» y «as»",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Estructura",
+            "Con",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "as … as",
+              "adjetivo o adverbio",
+              "He's **as** stubborn **as** a mule."
+            ],
+            [
+              "not as / so … as",
+              "adjetivo o adverbio",
+              "It's **not as** far **as** it looks."
+            ],
+            [
+              "as much … as",
+              "incontable",
+              "I don't earn **as much** money **as** you."
+            ],
+            [
+              "as many … as",
+              "plural",
+              "Take **as many** leaflets **as** you like."
+            ],
+            [
+              "as + adj. + a … as",
+              "contable singular; formal",
+              "She's **as good a** cook **as** her father."
+            ],
+            [
+              "the same … as",
+              "sustantivo",
+              "He has **the same** coat **as** me."
+            ],
+            [
+              "different from",
+              "sustantivo u oración",
+              "It's **different from** the photo."
+            ],
+            [
+              "similar to",
+              "sustantivo",
+              "It tastes **similar to** veal."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "*Different* **to** también es normal en inglés británico, sobre todo al hablar, y *different* **than**, en el americano."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Palabra",
+            "Significado",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "like + sustantivo",
+              "Parecido a",
+              "He drives **like** a maniac."
+            ],
+            [
+              "as + sustantivo",
+              "En función de, en calidad de",
+              "I worked **as** a lifeguard."
+            ],
+            [
+              "as + oración",
+              "Como, tal como",
+              "**As** you know, we're moving."
+            ],
+            [
+              "such as / like",
+              "Por ejemplo",
+              "games **such as** chess"
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "*As a friend, I'm telling you the truth*: lo digo porque soy tu amigo. *Like a friend*: como lo haría un amigo, aunque no lo sea. *Like you know* o *like I said* son informales; en un texto cuidado se escribe *as*."
+        }
+      ]
+    },
+    {
+      "title": "«The more… the more» y «more and more»",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Para «cuanto más…, más…» se usan **dos** comparativos con «the», y cada mitad conserva el orden normal: sujeto + verbo."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "**The older** I get, **the less** I sleep.",
+              "es": "Cuanto mayor me hago, menos duermo."
+            },
+            {
+              "en": "**The more people** you invite, **the more** it'll cost.",
+              "es": "El sustantivo va pegado a «more». En la primera parte, presente."
+            },
+            {
+              "en": "**The more difficult** the climb, **the better** the view.",
+              "es": "El verbo «be» se puede omitir."
+            },
+            {
+              "en": "**The sooner, the better.**",
+              "es": "Cuanto antes, mejor."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "No separes «more» de su adjetivo: *the more* **tired** *you are*, no *the more you are tired*."
+        },
+        {
+          "type": "p",
+          "text": "**Cambio progresivo:** comparativo + and + comparativo."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "It's getting **colder and colder**.",
+              "es": "Cada vez más frío."
+            },
+            {
+              "en": "Flats are becoming **more and more expensive**.",
+              "es": "Con «more» se repite solo «more», y el adjetivo va al final."
+            },
+            {
+              "en": "**Fewer and fewer** people pay in cash.",
+              "es": "Cada vez menos gente."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Preferir y matizar",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Estructura",
+            "Significado",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "prefer A **to** B",
+              "Preferencia general",
+              "I prefer cycling **to** driving."
+            ],
+            [
+              "would prefer to … rather than …",
+              "Preferencia concreta",
+              "I'd prefer to walk **rather than** wait."
+            ],
+            [
+              "would rather … than …",
+              "Igual, sin «to»",
+              "I'd rather walk **than** wait."
+            ],
+            [
+              "rather than",
+              "En vez de",
+              "He texted me **rather than** calling."
+            ],
+            [
+              "not so much A as B",
+              "No tanto A como B",
+              "She's **not so much** shy **as** bored."
+            ],
+            [
+              "more A than B",
+              "Más bien A que B",
+              "I was **more** sad **than** angry."
+            ],
+            [
+              "no more than",
+              "Solo, nada más que",
+              "It's **no more than** a scratch."
+            ],
+            [
+              "no more … than",
+              "Tan poco … como",
+              "He's **no more** a chef **than** I am."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Para comparar dos cualidades de la misma cosa se usa siempre «more», aunque el adjetivo sea corto: *more* **sad** *than angry*, no *sadder than angry*."
+        },
+        {
+          "type": "p",
+          "text": "*No fewer than* y *no less than* subrayan que una cantidad es alta: *No fewer than fifty people applied*. *As many as* y *as much as* hacen lo mismo: *as many as 300 emails a day*."
+        },
+        {
+          "type": "note",
+          "text": "Hay comparativos que valen por un superlativo: *I* **couldn't agree more** (totalmente de acuerdo), *It* **couldn't be easier**, *There's* **nothing worse than** *wet socks*."
+        }
+      ]
+    },
+    {
+      "title": "«So» y «such»",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Estructura",
+            "Con",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "so",
+              "adjetivo o adverbio",
+              "It was **so dark** that I tripped."
+            ],
+            [
+              "so much / little",
+              "incontable",
+              "There was **so much noise** that I left."
+            ],
+            [
+              "so many / few",
+              "plural",
+              "**So few people** came that they cancelled it."
+            ],
+            [
+              "such a",
+              "contable singular",
+              "It was **such a dull film** that I dozed off."
+            ],
+            [
+              "such",
+              "incontable o plural",
+              "It was **such awful weather** that we stayed in."
+            ],
+            [
+              "such a / such",
+              "sin adjetivo",
+              "It was **such a mess**!"
+            ],
+            [
+              "so + adj. + a",
+              "contable singular; formal",
+              "I'd never had **so odd a** request."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "«That» se omite a menudo al hablar: *I was so tired I couldn't think*. Se dice *such* **a lot of** *people*, y no *such many people*."
+        },
+        {
+          "type": "p",
+          "text": "«So + adjetivo + a» tiene parientes que siguen el mismo orden: *too* **good an** *offer to miss*, *as* **good a** *place as any*, *how* **serious a** *problem is it?*"
+        },
+        {
+          "type": "p",
+          "text": "**So… as to + infinitivo** es formal: *Would you be* **so kind as to** *hold the door?*"
+        },
+        {
+          "type": "note",
+          "text": "En registro formal, «such» puede ir detrás de «be»: *The damage was* **such that** *the bridge had to close*. Al principio de la frase exige inversión: **Such was** *the damage that…* Se explica en el tema de inversión."
+        }
+      ]
+    },
+    {
+      "title": "«Too» y «enough»",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Estructura",
+            "Orden",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "too",
+              "+ adjetivo o adverbio",
+              "It's **too late** to complain."
+            ],
+            [
+              "too much / many",
+              "+ sustantivo",
+              "There's **too much salt** in this."
+            ],
+            [
+              "too + for + to",
+              "para que alguien…",
+              "It's **too heavy for me to lift**."
+            ],
+            [
+              "enough",
+              "adjetivo + enough",
+              "You're not **old enough** to vote."
+            ],
+            [
+              "enough",
+              "enough + sustantivo",
+              "We haven't got **enough chairs**."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**No repitas el objeto:** *This tea is too hot to drink*, sin «it» al final. Tras «too» y «enough» no se usa «that» ni «for that»."
+        },
+        {
+          "type": "p",
+          "text": "**Modificadores:** *far too expensive*, *much too long*, *a bit too sweet*; *not nearly enough time*, *more than enough food*, *barely enough money*. No se dice *too much expensive*."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "She's **too** young to drive.",
+              "es": "«Too» es un exceso: por eso no puede."
+            },
+            {
+              "en": "She's **very** young, but she can drive.",
+              "es": "«Very» solo intensifica."
+            },
+            {
+              "en": "The rent is low **enough for us to save** a little.",
+              "es": "Bastante bajo para que ahorremos algo."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "bad": "This route is more shorter than the other one.",
+      "good": "This route is shorter than the other one.",
+      "why": "No se juntan «more» y «-er». Para reforzar: «much shorter» o «far shorter»."
+    },
+    {
+      "bad": "It wasn't as far than I thought.",
+      "good": "It wasn't as far as I thought.",
+      "why": "«As» se completa con «as»; «than» solo va con comparativos."
+    },
+    {
+      "bad": "It's the best beach that I saw in my life.",
+      "good": "It's the best beach I've ever seen.",
+      "why": "Tras un superlativo se usa present perfect con «ever». «In my life» es posible, pero mucho menos natural."
+    },
+    {
+      "bad": "The more I practise, more confident I feel.",
+      "good": "The more I practise, the more confident I feel.",
+      "why": "Hacen falta los dos «the», aunque en español no haya artículo."
+    },
+    {
+      "bad": "It was a so boring talk that I left.",
+      "good": "It was such a boring talk that I left.",
+      "why": "Con adjetivo + sustantivo se usa «such a», no «a so»."
+    },
+    {
+      "bad": "This coffee is too hot to drink it.",
+      "good": "This coffee is too hot to drink.",
+      "why": "El sujeto ya es el objeto de «drink», y no se repite con «it»."
+    },
+    {
+      "bad": "My cousin works like a nurse in Leeds.",
+      "good": "My cousin works as a nurse in Leeds.",
+      "why": "Si es su profesión, «as». «Like a nurse» diría que trabaja como si lo fuera."
+    }
+  ],
+  "exam": [
+    "**Parte 4.** Muy frecuente. Practica *such a… that* por *so… that*, *so… that… not* por *too… to*, *I've never…* por *the best… I've ever*, y un comparativo por *not as… as* o *nowhere near as… as*.",
+    "**Parte 2.** Huecos típicos: *as*, *than*, *the*, *such*, *so*, *far*, *by* (en *by far*), *nowhere*, *nothing* (en *nothing like as*) y *more*. Si ves «that» más adelante, busca «so» o «such».",
+    "**Parte 1.** Puede preguntar qué modificador acompaña a un comparativo: *significantly higher*, *marginally better*, *by far the most*.",
+    "**Writing y Speaking.** En la parte 2 de Speaking tienes que comparar fotos: *This one looks far more relaxed than the other*, *They're nowhere near as busy*. En un informe: *considerably more popular than*."
+  ],
+  "exercises": [
+    {
+      "n": 1,
+      "type": "choice",
+      "prompt": "Renting a car turned out to be ___ cheaper than taking taxis everywhere.",
+      "options": [
+        "very",
+        "so",
+        "more",
+        "far"
+      ],
+      "answer": "D",
+      "why": "«Far» refuerza un comparativo: mucho más barato.",
+      "others": {
+        "A": "«Very» va con la forma básica, «very cheap», no con comparativos.",
+        "B": "«So» también pide la forma básica; se diría «so much cheaper».",
+        "C": "«Cheaper» ya es comparativo; «more» lo duplicaría."
+      }
+    },
+    {
+      "n": 2,
+      "type": "choice",
+      "prompt": "The documentary was good, but it was ___ as gripping as the book it's based on.",
+      "options": [
+        "anywhere near",
+        "no",
+        "nowhere near",
+        "much less"
+      ],
+      "answer": "C",
+      "why": "«Nowhere near as… as» significa que no lo es ni de lejos.",
+      "others": {
+        "A": "«Anywhere near» necesita una negación: «it wasn't anywhere near as gripping».",
+        "B": "«No» va con comparativos («no better»), no con «as… as».",
+        "D": "«Much less» iría con «than»: «much less gripping than»."
+      }
+    },
+    {
+      "n": 3,
+      "type": "choice",
+      "prompt": "___ I think about the job offer, the less I like it.",
+      "options": [
+        "The more",
+        "More",
+        "The most",
+        "As more"
+      ],
+      "answer": "A",
+      "why": "«Cuanto más…, menos…»: los dos comparativos llevan «the».",
+      "others": {
+        "B": "Falta «the», obligatorio también en la primera mitad.",
+        "C": "Es el superlativo; esta estructura usa comparativos.",
+        "D": "«As more» no existe con este sentido."
+      }
+    },
+    {
+      "n": 4,
+      "type": "choice",
+      "prompt": "He's not so much lazy ___ disorganised.",
+      "options": [
+        "than",
+        "as",
+        "like",
+        "that"
+      ],
+      "answer": "B",
+      "why": "«Not so much A as B» significa no tanto A como B.",
+      "others": {
+        "A": "«Than» exige un comparativo: «more disorganised than lazy».",
+        "C": "«Like» no completa esta estructura.",
+        "D": "«So… that» introduce una consecuencia con verbo, y aquí solo hay un adjetivo."
+      }
+    },
+    {
+      "n": 5,
+      "type": "choice",
+      "prompt": "While she was at university, she worked ___ a cleaner in the evenings to pay her rent.",
+      "options": [
+        "like",
+        "such as",
+        "as",
+        "as if"
+      ],
+      "answer": "C",
+      "why": "Era su trabajo real: «as + profesión».",
+      "others": {
+        "A": "«Like a cleaner» sería una comparación: trabajaba como si lo fuera.",
+        "B": "«Such as» introduce ejemplos.",
+        "D": "«As if» va seguido de una oración o de «to»."
+      }
+    },
+    {
+      "n": 6,
+      "type": "choice",
+      "prompt": "There was ___ traffic on the ring road that we missed the first act of the play.",
+      "options": [
+        "such a heavy",
+        "so heavy",
+        "too heavy",
+        "such heavy"
+      ],
+      "answer": "D",
+      "why": "«Traffic» es incontable: «such + adjetivo + sustantivo», sin «a».",
+      "others": {
+        "A": "«A» no puede acompañar a un incontable.",
+        "B": "«So» iría con el adjetivo solo: «the traffic was so heavy that…».",
+        "C": "«Too» no se combina con «that»."
+      }
+    },
+    {
+      "n": 7,
+      "type": "choice",
+      "prompt": "It's by far the most generous thing anyone ___ for me.",
+      "options": [
+        "has ever done",
+        "had ever done",
+        "does ever",
+        "is ever doing"
+      ],
+      "answer": "A",
+      "why": "Superlativo en presente («It's») + present perfect con «ever».",
+      "others": {
+        "B": "El past perfect iría con «It was».",
+        "C": "El presente simple no sirve para la experiencia acumulada, y el orden es incorrecto.",
+        "D": "El presente continuo no recoge toda una vida hasta hoy."
+      }
+    },
+    {
+      "n": 8,
+      "type": "choice",
+      "prompt": "The instructions weren't ___ for me to follow, so I watched a video instead.",
+      "options": [
+        "enough clear",
+        "clear enough",
+        "so clear",
+        "as clear"
+      ],
+      "answer": "B",
+      "why": "«Enough» va detrás del adjetivo, y «for me to» completa la idea.",
+      "others": {
+        "A": "«Enough» va delante de un sustantivo, pero detrás de un adjetivo.",
+        "C": "«So» se completa con «that», no con «for me to».",
+        "D": "«As clear» necesita un segundo «as»."
+      }
+    },
+    {
+      "n": 9,
+      "type": "gap",
+      "prompt": "My new phone cost twice as ___ as the old one, and it isn't even better.",
+      "answers": [
+        "much"
+      ],
+      "why": "«Cost twice as much as» significa costar el doble.",
+      "others": "«More» no cabe entre «as» y «as»."
+    },
+    {
+      "n": 10,
+      "type": "gap",
+      "prompt": "There wasn't nearly ___ food for everyone, so we ended up ordering pizzas.",
+      "answers": [
+        "enough"
+      ],
+      "why": "«Not nearly enough» significa que faltaba mucho. «Enough» va delante del sustantivo.",
+      "others": "«As much food» dejaría la comparación sin terminar."
+    },
+    {
+      "n": 11,
+      "type": "gap",
+      "prompt": "Neither plan is ideal, but cutting everyone's hours is the ___ of two evils.",
+      "answers": [
+        "lesser"
+      ],
+      "why": "«The lesser of two evils» es el mal menor. Como son dos, va en comparativo.",
+      "others": "«Least» se usaría con más de dos, y la expresión es fija."
+    },
+    {
+      "n": 12,
+      "type": "gap",
+      "prompt": "The news came as ___ a shock that I had to sit down.",
+      "hint": "La segunda parte de la frase es la consecuencia.",
+      "answers": [
+        "such"
+      ],
+      "why": "«Such a + sustantivo + that» presenta la causa y su consecuencia.",
+      "others": "«So» necesitaría un adjetivo antes de «a»: «so great a shock that»."
+    },
+    {
+      "n": 13,
+      "type": "gap",
+      "prompt": "A lot of people would rather enjoy their job ___ earn a huge salary.",
+      "answers": [
+        "than"
+      ],
+      "why": "«Would rather + infinitivo + than + infinitivo», los dos sin «to».",
+      "others": "«To» se usa con «prefer»: «prefer enjoying your job to earning a lot»."
+    },
+    {
+      "n": 14,
+      "type": "rewrite",
+      "lead": "I've never stayed in a noisier hotel.",
+      "key": "NOISIEST",
+      "before": "This is",
+      "after": "stayed in.",
+      "answers": [
+        "the noisiest hotel I have ever",
+        "the noisiest hotel I've ever",
+        "the noisiest hotel I have"
+      ],
+      "why": "«Never + comparativo» equivale a «superlativo + present perfect + ever».",
+      "others": "No sirve «that I have ever», porque sumaría siete palabras."
+    },
+    {
+      "n": 15,
+      "type": "rewrite",
+      "lead": "The wardrobe was so heavy that I couldn't move it.",
+      "key": "TOO",
+      "before": "The wardrobe",
+      "after": "move.",
+      "answers": [
+        "was too heavy for me to"
+      ],
+      "why": "«So… that… not» pasa a «too… for me to». El «it» final desaparece.",
+      "others": "«Too heavy to» sin «for me» pierde quién no podía moverlo."
+    },
+    {
+      "n": 16,
+      "type": "rewrite",
+      "lead": "Cycling to the office is much quicker than driving.",
+      "key": "NOWHERE",
+      "before": "Driving to the office is",
+      "after": "cycling.",
+      "answers": [
+        "nowhere near as quick as",
+        "nowhere near so quick as",
+        "nowhere near as fast as",
+        "nowhere near so fast as"
+      ],
+      "why": "Al invertir los términos, el comparativo pasa a «nowhere near as… as», que conserva el matiz de «much».",
+      "others": "«Nowhere near quicker than» mezcla dos estructuras."
+    },
+    {
+      "n": 17,
+      "type": "rewrite",
+      "lead": "My brother's bread is just as good as the baker's.",
+      "key": "BIT",
+      "before": "My brother's bread is",
+      "after": "as the baker's.",
+      "answers": [
+        "every bit as good"
+      ],
+      "why": "«Every bit as… as» subraya que no hay diferencia, igual que «just as… as».",
+      "others": "«A bit as good» no existe, y «a bit better» cambiaría el sentido."
+    },
+    {
+      "n": 18,
+      "type": "rewrite",
+      "lead": "If you book later, the tickets will be dearer.",
+      "key": "MORE",
+      "before": "The later you book,",
+      "after": "the tickets will be.",
+      "answers": [
+        "the more expensive",
+        "the more costly"
+      ],
+      "why": "«Cuanto más tarde…, más caras»: «the more» va pegado al adjetivo.",
+      "others": "«The more the tickets will be expensive» separa «more» de su adjetivo."
+    },
+    {
+      "n": 19,
+      "type": "fix",
+      "prompt": "She isn't as patient than her sister.",
+      "answers": [
+        "She isn't as patient as her sister",
+        "She isn't so patient as her sister",
+        "She is less patient than her sister",
+        "She's less patient than her sister",
+        "She isn't as patient as her sister is"
+      ],
+      "why": "«As… as» para la igualdad, «than» para el comparativo. No se mezclan."
+    },
+    {
+      "n": 20,
+      "type": "fix",
+      "prompt": "It was a so long journey that we stopped twice.",
+      "answers": [
+        "It was such a long journey that we stopped twice",
+        "It was such a long journey we stopped twice",
+        "The journey was so long that we stopped twice",
+        "The journey was so long we stopped twice",
+        "It was so long a journey that we stopped twice"
+      ],
+      "why": "Con adjetivo + sustantivo contable singular se usa «such a». «So long a journey» también es correcto, pero muy formal."
+    }
+  ]
+}

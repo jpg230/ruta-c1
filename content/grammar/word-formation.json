@@ -1,0 +1,1570 @@
+{
+  "id": "word-formation",
+  "order": 19,
+  "title": "Formación de palabras",
+  "summary": "Método para la parte 3: prefijos, sufijos, cambios internos, familias, compuestos y ortografía.",
+  "keywords": [
+    "word formation",
+    "formación de palabras",
+    "parte 3",
+    "prefixes",
+    "prefijos",
+    "suffixes",
+    "sufijos",
+    "word families",
+    "familias de palabras",
+    "compounds",
+    "compuestos",
+    "length",
+    "strength",
+    "depth",
+    "height",
+    "un-",
+    "dis-",
+    "mis-",
+    "ortografía",
+    "spelling"
+  ],
+  "sections": [
+    {
+      "title": "Método paso a paso para la parte 3",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Tienes un texto con ocho huecos y una palabra en mayúsculas para cada uno. Hay que transformarla para que encaje. Para no dejarte nada, sigue siempre el mismo orden:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**1. Lee la frase entera**, no solo el hueco. Mejor aún, el texto completo antes de empezar.",
+            "**2. Decide la categoría** que falta: sustantivo, adjetivo, adverbio o verbo. Mira la tabla de abajo.",
+            "**3. Comprueba el sentido.** ¿La frase pide lo contrario? Entonces necesitas un prefijo o un sufijo negativo.",
+            "**4. Ajusta la forma.** Si es sustantivo, ¿singular o plural? Si es verbo, ¿qué tiempo y persona? Si es adjetivo, ¿comparativo?",
+            "**5. Revisa la ortografía.** Una letra mal y el hueco no puntúa. Vale la grafía británica o la americana."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Qué categoría pide el hueco",
+          "head": [
+            "Alrededor del hueco",
+            "Falta un…",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "a / the / his ___ of",
+              "sustantivo",
+              "the **importance** of sleep"
+            ],
+            [
+              "adjetivo + ___",
+              "sustantivo",
+              "a strange **coincidence**"
+            ],
+            [
+              "preposición + ___",
+              "sustantivo (o -ing)",
+              "with great **enthusiasm**"
+            ],
+            [
+              "a / the ___ + sustantivo",
+              "adjetivo",
+              "a **costly** mistake"
+            ],
+            [
+              "be, seem, become ___",
+              "adjetivo",
+              "It seems **pointless**."
+            ],
+            [
+              "___ + adjetivo",
+              "adverbio",
+              "**surprisingly** easy"
+            ],
+            [
+              "verbo + objeto + ___",
+              "adverbio",
+              "She answered it **honestly**."
+            ],
+            [
+              "hueco al principio, con coma",
+              "adverbio",
+              "**Unfortunately**, it rained."
+            ],
+            [
+              "to, will, can… ___",
+              "verbo",
+              "to **widen** the road"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Pistas de negativo y de plural",
+          "head": [
+            "Pista",
+            "Qué indica",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "but, although, despite",
+              "posible contraste",
+              "He's kind but **unreliable**."
+            ],
+            [
+              "so, because, as a result",
+              "la consecuencia revela el sentido",
+              "It was **illegible**, so I threw it away."
+            ],
+            [
+              "no, without, hardly",
+              "la frase ya es negativa",
+              "without **success**"
+            ],
+            [
+              "several, many, these, a series of",
+              "plural",
+              "several **arguments**"
+            ],
+            [
+              "verbo en plural detrás",
+              "plural",
+              "The **findings** were clear."
+            ],
+            [
+              "sin artículo y contable",
+              "plural",
+              "They made **improvements**."
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "La respuesta es siempre **una sola palabra**, y a menudo hacen falta varios cambios a la vez: *EXPECT* → *unexpectedly* (prefijo, participio y adverbio)."
+        }
+      ]
+    },
+    {
+      "title": "Prefijos",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Negativos",
+          "head": [
+            "Prefijo",
+            "Cuándo",
+            "Ejemplos"
+          ],
+          "rows": [
+            [
+              "un-",
+              "el más frecuente",
+              "unaware, unlikely, unreliable, unwilling"
+            ],
+            [
+              "in-",
+              "origen latino",
+              "inadequate, incapable, inexperienced, insufficient"
+            ],
+            [
+              "im-",
+              "ante m, p",
+              "immature, impatient, impractical, improbable"
+            ],
+            [
+              "il-",
+              "ante l",
+              "illegal, illegible, illiterate, illogical"
+            ],
+            [
+              "ir-",
+              "ante r",
+              "irrational, irregular, irrelevant, irresponsible"
+            ],
+            [
+              "dis-",
+              "adjetivos, verbos y sustantivos",
+              "dishonest, disapprove, disadvantage, disbelief"
+            ],
+            [
+              "non-",
+              "simple ausencia",
+              "non-existent, non-fiction, non-smoker"
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "No es automático: *unpopular, unpleasant, unlucky* y *unrealistic* llevan «un-» aunque empiecen por *p, l* o *r*."
+        },
+        {
+          "type": "table",
+          "caption": "Con otros significados",
+          "head": [
+            "Prefijo",
+            "Significado",
+            "Ejemplos"
+          ],
+          "rows": [
+            [
+              "mis-",
+              "mal, de forma errónea",
+              "misjudge, misleading, misbehave, misfortune"
+            ],
+            [
+              "over-",
+              "demasiado",
+              "overcrowded, overreact; overlook (pasar por alto)"
+            ],
+            [
+              "under-",
+              "demasiado poco; debajo",
+              "underestimate, underpaid, underlying"
+            ],
+            [
+              "out-",
+              "más que, superar",
+              "outnumber, outlive, outweigh, outstanding"
+            ],
+            [
+              "re-",
+              "otra vez",
+              "rebuild, rewrite, reconsider, reappear"
+            ],
+            [
+              "en-, em-",
+              "hacer, causar (forma verbos)",
+              "enable, enlarge, ensure, empower"
+            ],
+            [
+              "fore-",
+              "antes, delante",
+              "foresee, foreword, foremost, unforeseen"
+            ],
+            [
+              "inter-",
+              "entre",
+              "interact, international, interchangeable"
+            ],
+            [
+              "pre- / post-",
+              "antes / después",
+              "precaution, predict / postgraduate"
+            ],
+            [
+              "co-",
+              "juntos",
+              "co-author, coexist, cooperate"
+            ],
+            [
+              "counter-",
+              "contra; equivalente",
+              "counterproductive, counterpart"
+            ],
+            [
+              "sub-",
+              "debajo, por debajo",
+              "subconscious, subtitle, substandard"
+            ],
+            [
+              "super-, sur-",
+              "por encima",
+              "superhuman, surpass"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Misma familia, distinto prefijo",
+          "head": [
+            "Palabra",
+            "Contrario",
+            "Ejemplo o significado"
+          ],
+          "rows": [
+            [
+              "able",
+              "**un**able",
+              "**un**able to sleep"
+            ],
+            [
+              "ability",
+              "**in**ability",
+              "his **in**ability to listen"
+            ],
+            [
+              "equal",
+              "**un**equal",
+              "**un**equal treatment"
+            ],
+            [
+              "equality",
+              "**in**equality",
+              "social **in**equality"
+            ],
+            [
+              "stable",
+              "**un**stable",
+              "an **un**stable ladder"
+            ],
+            [
+              "stability",
+              "**in**stability",
+              "political **in**stability"
+            ],
+            [
+              "just",
+              "**un**just",
+              "an **un**just law"
+            ],
+            [
+              "justice",
+              "**in**justice",
+              "a great **in**justice"
+            ],
+            [
+              "interested",
+              "**un**interested / **dis**interested",
+              "sin interés / imparcial"
+            ],
+            [
+              "satisfied",
+              "**dis**satisfied",
+              "pero **un**satisfactory"
+            ],
+            [
+              "used",
+              "**dis**used / **mis**used / **un**used",
+              "abandonado / mal empleado / sin usar"
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "**Invaluable** no es lo contrario de *valuable*: significa «valiosísimo». «Sin valor» es *worthless*. Y *priceless* es «de valor incalculable»."
+        }
+      ]
+    },
+    {
+      "title": "Sufijos por categoría",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Sustantivos abstractos",
+          "head": [
+            "Sufijo",
+            "Parte de",
+            "Ejemplos"
+          ],
+          "rows": [
+            [
+              "-tion, -sion",
+              "verbos",
+              "reduction, explanation, decision, permission"
+            ],
+            [
+              "-ment",
+              "verbos",
+              "achievement, involvement, requirement"
+            ],
+            [
+              "-ance, -ence",
+              "verbos y adjetivos",
+              "appearance, reliance, existence, patience"
+            ],
+            [
+              "-al",
+              "verbos",
+              "refusal, approval, proposal, arrival"
+            ],
+            [
+              "-ure",
+              "verbos",
+              "failure, closure, exposure, pressure"
+            ],
+            [
+              "-y",
+              "verbos y adjetivos",
+              "discovery, recovery, honesty, difficulty"
+            ],
+            [
+              "-ness",
+              "adjetivos",
+              "awareness, weakness, willingness"
+            ],
+            [
+              "-ity",
+              "adjetivos",
+              "popularity, necessity, curiosity"
+            ],
+            [
+              "-cy",
+              "adjetivos y sustantivos",
+              "accuracy, efficiency, frequency"
+            ],
+            [
+              "-dom",
+              "adjetivos y sustantivos",
+              "freedom, boredom, wisdom"
+            ],
+            [
+              "-hood, -ship",
+              "sobre todo, sustantivos",
+              "childhood, likelihood, membership, hardship"
+            ],
+            [
+              "-th",
+              "adjetivos y verbos",
+              "warmth, truth, growth"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Personas",
+          "head": [
+            "Sufijo",
+            "Ejemplos"
+          ],
+          "rows": [
+            [
+              "-er, -or",
+              "researcher, employer, competitor, investigator"
+            ],
+            [
+              "-ist",
+              "scientist, specialist, environmentalist"
+            ],
+            [
+              "-ian",
+              "politician, electrician, historian"
+            ],
+            [
+              "-ant, -ent",
+              "applicant, participant, opponent, resident"
+            ],
+            [
+              "-ee (a menudo, quien recibe la acción)",
+              "employee, trainee, interviewee"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Adjetivos",
+          "head": [
+            "Sufijo",
+            "Matiz",
+            "Ejemplos"
+          ],
+          "rows": [
+            [
+              "-ful",
+              "con, lleno de",
+              "meaningful, harmful, fruitful"
+            ],
+            [
+              "-less",
+              "sin",
+              "harmless, pointless, countless"
+            ],
+            [
+              "-able, -ible",
+              "que se puede",
+              "reliable, unavoidable, accessible, edible"
+            ],
+            [
+              "-ive",
+              "que tiende a",
+              "persuasive, impressive, exhaustive"
+            ],
+            [
+              "-ous",
+              "con esa cualidad",
+              "ambitious, courageous, disastrous"
+            ],
+            [
+              "-al, -ical",
+              "relativo a",
+              "environmental, critical, theoretical"
+            ],
+            [
+              "-ic",
+              "relativo a",
+              "dramatic, energetic, sympathetic"
+            ],
+            [
+              "-y, -ly",
+              "con ese rasgo",
+              "wealthy, risky, costly, timely"
+            ],
+            [
+              "-ed / -ing",
+              "cómo te sientes / qué lo causa",
+              "exhausted / exhausting"
+            ],
+            [
+              "-worthy, -like, -proof",
+              "digno de / como / a prueba de",
+              "trustworthy, childlike, waterproof"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Verbos y adverbios",
+          "head": [
+            "Sufijo",
+            "Ejemplos"
+          ],
+          "rows": [
+            [
+              "-ise (o -ize)",
+              "modernise, emphasise, summarise, apologise"
+            ],
+            [
+              "-ify",
+              "simplify, clarify, justify, identify"
+            ],
+            [
+              "-en",
+              "widen, soften, threaten, worsen"
+            ],
+            [
+              "-ate",
+              "motivate, evaluate, originate"
+            ],
+            [
+              "-ly (adverbio)",
+              "considerably, financially, supposedly"
+            ],
+            [
+              "-wards",
+              "backwards, afterwards, upwards"
+            ],
+            [
+              "-wise",
+              "otherwise, likewise, clockwise"
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "No todo lo que acaba en «-ly» es adverbio: *friendly, lively, lonely, costly* y *likely* son adjetivos. Para decir «amablemente», *in a friendly way*."
+        }
+      ]
+    },
+    {
+      "title": "Cambios internos",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "En estas familias no basta con añadir un sufijo: cambia la raíz o la forma es irregular. Merece la pena sabérselas de memoria."
+        },
+        {
+          "type": "table",
+          "caption": "Medidas y cualidades",
+          "head": [
+            "Adjetivo",
+            "Sustantivo",
+            "Verbo"
+          ],
+          "rows": [
+            [
+              "long",
+              "length",
+              "lengthen"
+            ],
+            [
+              "strong",
+              "strength",
+              "strengthen"
+            ],
+            [
+              "deep",
+              "depth",
+              "deepen"
+            ],
+            [
+              "wide",
+              "width",
+              "widen"
+            ],
+            [
+              "broad",
+              "breadth",
+              "broaden"
+            ],
+            [
+              "high",
+              "height",
+              "heighten"
+            ],
+            [
+              "hot",
+              "heat",
+              "heat"
+            ],
+            [
+              "young",
+              "youth",
+              "rejuvenate"
+            ],
+            [
+              "proud",
+              "pride",
+              "pride oneself on"
+            ],
+            [
+              "poor",
+              "poverty",
+              "impoverish"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Verbos",
+          "head": [
+            "Verbo",
+            "Sustantivo",
+            "Adjetivo"
+          ],
+          "rows": [
+            [
+              "choose",
+              "choice",
+              "choosy"
+            ],
+            [
+              "prove",
+              "proof",
+              "proven, unproven"
+            ],
+            [
+              "sell",
+              "sale, seller",
+              "sold, saleable"
+            ],
+            [
+              "lose",
+              "loss",
+              "lost"
+            ],
+            [
+              "live",
+              "life",
+              "alive, live, lively, lifelong"
+            ],
+            [
+              "die",
+              "death",
+              "dead, deadly"
+            ],
+            [
+              "believe",
+              "belief",
+              "(un)believable"
+            ],
+            [
+              "speak",
+              "speech",
+              "spoken, speechless"
+            ],
+            [
+              "think",
+              "thought",
+              "thoughtful, unthinkable"
+            ],
+            [
+              "grow",
+              "growth",
+              "growing, grown"
+            ],
+            [
+              "fly",
+              "flight",
+              "flying"
+            ],
+            [
+              "weigh",
+              "weight",
+              "overweight, weightless"
+            ],
+            [
+              "give",
+              "gift",
+              "gifted (con talento)"
+            ],
+            [
+              "grieve",
+              "grief",
+              "grievous (formal)"
+            ],
+            [
+              "save",
+              "safety; savings (ahorros)",
+              "safe"
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "*Broad* y *wide* significan ancho, pero **breadth** se usa sobre todo en sentido figurado: *breadth of knowledge*. De *length* salen también *lengthy* (demasiado largo) y *at length* (con detenimiento)."
+        }
+      ]
+    },
+    {
+      "title": "Familias completas",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Cuando aprendas una palabra, apúntala con toda su familia, incluidos los contrarios. Estas dan mucho juego en el examen."
+        },
+        {
+          "type": "table",
+          "caption": "De la A a la H",
+          "head": [
+            "Verbo",
+            "Sustantivo",
+            "Adjetivo y adverbio"
+          ],
+          "rows": [
+            [
+              "act, react, activate",
+              "action, activity, reaction",
+              "(in)active, actively"
+            ],
+            [
+              "analyse",
+              "analysis (plural: analyses), analyst",
+              "analytical, analytically"
+            ],
+            [
+              "appear, disappear",
+              "appearance, disappearance",
+              "apparent, apparently"
+            ],
+            [
+              "apply",
+              "application, applicant",
+              "applicable, inapplicable"
+            ],
+            [
+              "assume",
+              "assumption",
+              "assumed, unassuming (modesto)"
+            ],
+            [
+              "attend",
+              "attendance, attention, attendant",
+              "attentive, inattentive"
+            ],
+            [
+              "behave, misbehave",
+              "behaviour, misbehaviour",
+              "well-behaved, behavioural"
+            ],
+            [
+              "compare",
+              "comparison",
+              "comparable, comparative, comparatively"
+            ],
+            [
+              "compete",
+              "competition, competitor, competitiveness",
+              "(un)competitive, competitively"
+            ],
+            [
+              "consider, reconsider",
+              "consideration",
+              "considerable, (in)considerate, considerably"
+            ],
+            [
+              "create, recreate",
+              "creation, creativity, creator",
+              "creative, creatively"
+            ],
+            [
+              "decide",
+              "decision, indecision",
+              "decisive, indecisive, undecided, decidedly"
+            ],
+            [
+              "depend",
+              "(in)dependence, dependant",
+              "(in)dependent, dependable"
+            ],
+            [
+              "economise",
+              "economy, economics, economist",
+              "economic, (un)economical, economically"
+            ],
+            [
+              "employ",
+              "(un)employment, employer, employee",
+              "(un)employed, unemployable"
+            ],
+            [
+              "explain",
+              "explanation",
+              "explanatory, inexplicable, inexplicably"
+            ],
+            [
+              "harm",
+              "harm",
+              "harmful, harmless, unharmed"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "De la I a la Z",
+          "head": [
+            "Verbo",
+            "Sustantivo",
+            "Adjetivo y adverbio"
+          ],
+          "rows": [
+            [
+              "inform, misinform",
+              "information, informant",
+              "(un)informative, (un)informed"
+            ],
+            [
+              "know",
+              "knowledge",
+              "knowledgeable, unknown, knowingly"
+            ],
+            [
+              "obey, disobey",
+              "obedience, disobedience",
+              "(dis)obedient, obediently"
+            ],
+            [
+              "perceive",
+              "perception",
+              "perceptive, (im)perceptible, imperceptibly"
+            ],
+            [
+              "persuade, dissuade",
+              "persuasion",
+              "persuasive, persuasively"
+            ],
+            [
+              "please, displease",
+              "pleasure, displeasure",
+              "(un)pleasant, pleased, pleasurable"
+            ],
+            [
+              "predict",
+              "prediction, predictability",
+              "(un)predictable, predictably"
+            ],
+            [
+              "produce, reproduce",
+              "product, production, productivity",
+              "(un)productive, productively"
+            ],
+            [
+              "receive",
+              "reception, receipt, recipient",
+              "receptive"
+            ],
+            [
+              "rely",
+              "reliance, reliability",
+              "(un)reliable, reliant, reliably"
+            ],
+            [
+              "resist",
+              "resistance",
+              "resistant, irresistible"
+            ],
+            [
+              "respond",
+              "response, responsibility, respondent",
+              "(ir)responsible, (un)responsive"
+            ],
+            [
+              "satisfy",
+              "satisfaction, dissatisfaction",
+              "satisfied, dissatisfied, (un)satisfactory"
+            ],
+            [
+              "sense",
+              "sense, sensitivity, sensation",
+              "sensible, (in)sensitive, senseless"
+            ],
+            [
+              "signify",
+              "significance, insignificance",
+              "(in)significant, significantly"
+            ],
+            [
+              "succeed",
+              "success, succession, successor",
+              "(un)successful, successive"
+            ],
+            [
+              "threaten",
+              "threat",
+              "threatening, threatened"
+            ],
+            [
+              "vary",
+              "variety, variation, variability",
+              "various, varied, variable, invariably"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Se parecen, pero no significan lo mismo",
+          "head": [
+            "Una",
+            "Otra"
+          ],
+          "rows": [
+            [
+              "**economic**: de la economía",
+              "**economical**: que gasta poco"
+            ],
+            [
+              "**historic**: que pasará a la historia",
+              "**historical**: de la historia"
+            ],
+            [
+              "**sensible**: sensato",
+              "**sensitive**: sensible"
+            ],
+            [
+              "**considerable**: grande",
+              "**considerate**: atento con los demás"
+            ],
+            [
+              "**imaginary**: que no existe",
+              "**imaginative**: con imaginación"
+            ],
+            [
+              "**classic**: típico, de referencia",
+              "**classical**: clásico (música, Antigüedad)"
+            ],
+            [
+              "**successful**: con éxito",
+              "**successive**: consecutivo"
+            ],
+            [
+              "**childish**: inmaduro",
+              "**childlike**: inocente, como de niño"
+            ],
+            [
+              "**hard**: duro; mucho",
+              "**hardly**: apenas"
+            ],
+            [
+              "**late**: tarde",
+              "**lately**: últimamente"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Compuestos",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Muchos sustantivos se forman con una partícula y un verbo. Si hay un phrasal verb parecido, ayuda, pero no siempre coincide la forma: algo *breaks out*, pero es *an outbreak*."
+        },
+        {
+          "type": "table",
+          "caption": "Sustantivos",
+          "head": [
+            "Compuesto",
+            "Significado",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "breakthrough",
+              "avance decisivo",
+              "a medical **breakthrough**"
+            ],
+            [
+              "breakdown",
+              "avería; fracaso; desglose",
+              "a **breakdown** in communication"
+            ],
+            [
+              "drawback",
+              "inconveniente",
+              "The main **drawback** is the noise."
+            ],
+            [
+              "feedback",
+              "comentarios, valoración",
+              "useful **feedback**"
+            ],
+            [
+              "income",
+              "ingresos",
+              "a steady **income**"
+            ],
+            [
+              "insight",
+              "visión, comprensión",
+              "an **insight** into prison life"
+            ],
+            [
+              "output",
+              "producción",
+              "industrial **output**"
+            ],
+            [
+              "outbreak",
+              "brote, estallido",
+              "the **outbreak** of war"
+            ],
+            [
+              "outcome",
+              "resultado",
+              "the **outcome** of the talks"
+            ],
+            [
+              "outlook",
+              "perspectiva",
+              "a positive **outlook**"
+            ],
+            [
+              "outskirts",
+              "afueras",
+              "on the **outskirts** of Bath"
+            ],
+            [
+              "setback",
+              "contratiempo",
+              "a serious **setback**"
+            ],
+            [
+              "shortcoming",
+              "defecto, carencia",
+              "It has its **shortcomings**."
+            ],
+            [
+              "turnout",
+              "asistencia, participación",
+              "a low **turnout**"
+            ],
+            [
+              "turnover",
+              "facturación; rotación",
+              "staff **turnover**"
+            ],
+            [
+              "upbringing",
+              "crianza, educación",
+              "a strict **upbringing**"
+            ],
+            [
+              "workforce",
+              "plantilla",
+              "a skilled **workforce**"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Adjetivos y otros",
+          "head": [
+            "Compuesto",
+            "Significado"
+          ],
+          "rows": [
+            [
+              "heartbreaking",
+              "desgarrador"
+            ],
+            [
+              "long-standing",
+              "que viene de lejos"
+            ],
+            [
+              "short-sighted",
+              "miope; con poca visión"
+            ],
+            [
+              "time-consuming",
+              "que lleva mucho tiempo"
+            ],
+            [
+              "widespread",
+              "extendido, generalizado"
+            ],
+            [
+              "nevertheless, nonetheless",
+              "no obstante"
+            ],
+            [
+              "throughout",
+              "durante todo; por todo"
+            ],
+            [
+              "whereabouts",
+              "paradero"
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "En la parte 3 pueden darte cualquiera de las dos mitades: *COME* → *outcome, income*; *BACK* → *drawback, setback*; *SPREAD* → *widespread*."
+        }
+      ]
+    },
+    {
+      "title": "Cambios ortográficos",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Reglas",
+          "head": [
+            "Regla",
+            "Ejemplos"
+          ],
+          "rows": [
+            [
+              "La -e muda cae ante vocal",
+              "create → creat**i**on, sense → sens**i**ble"
+            ],
+            [
+              "…pero se mantiene ante consonante",
+              "hope → hop**e**ful, care → car**e**less"
+            ],
+            [
+              "…y en -ce, -ge ante a, o",
+              "notic**e**able, manag**e**able, courag**e**ous"
+            ],
+            [
+              "Consonante + y pasa a i",
+              "rely → rel**i**able, happy → happ**i**ness"
+            ],
+            [
+              "Se dobla la consonante tras vocal corta tónica",
+              "regret → regre**tt**able, begin → begi**nn**er"
+            ],
+            [
+              "Adjetivo en -l + ly: dos eles",
+              "carefu**lly**, actua**lly**"
+            ],
+            [
+              "Adjetivo en -ic: -ally",
+              "dramatic**ally**, basic**ally** (pero public**ly**)"
+            ],
+            [
+              "Consonante + le: la e pasa a y",
+              "probab**ly**, comfortab**ly**"
+            ],
+            [
+              "El prefijo no quita letras",
+              "di**ss**atisfied, u**nn**ecessary, i**rr**egular, mi**ss**pell"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Irregulares que hay que recordar",
+          "head": [
+            "De",
+            "A"
+          ],
+          "rows": [
+            [
+              "true",
+              "truly"
+            ],
+            [
+              "argue",
+              "argument"
+            ],
+            [
+              "judge",
+              "judgement / judgment"
+            ],
+            [
+              "maintain",
+              "maintenance"
+            ],
+            [
+              "pronounce",
+              "pronunciation"
+            ],
+            [
+              "explain",
+              "explanation"
+            ],
+            [
+              "describe",
+              "description"
+            ],
+            [
+              "curious",
+              "curiosity"
+            ],
+            [
+              "generous",
+              "generosity"
+            ],
+            [
+              "repeat",
+              "repetition"
+            ],
+            [
+              "four",
+              "forty"
+            ],
+            [
+              "nine",
+              "ninth"
+            ],
+            [
+              "disaster",
+              "disastrous"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "El sufijo **-ful** lleva una sola ele: *successful, useful*. Y el español engaña con las consonantes dobles: *communication, immediate, appearance, accommodation, recommend*."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "bad": "His unability to delegate is a problem.",
+      "good": "His inability to delegate is a problem.",
+      "why": "«Unable» lleva «un-», pero el sustantivo es «inability». Ocurre lo mismo con «unequal» e «inequality»."
+    },
+    {
+      "bad": "The large of the room is six metres.",
+      "good": "The length of the room is six metres.",
+      "why": "«Large» es grande, no largo. El sustantivo de «long» es «length»."
+    },
+    {
+      "bad": "The lost of his job affected him deeply.",
+      "good": "The loss of his job affected him deeply.",
+      "why": "«Lost» es el participio de «lose». El sustantivo es «loss»."
+    },
+    {
+      "bad": "The receptionist smiled at us friendly.",
+      "good": "The receptionist smiled at us in a friendly way.",
+      "why": "«Friendly» es adjetivo aunque acabe en «-ly», y no tiene un adverbio de uso normal."
+    },
+    {
+      "bad": "The talk was so bored that half the audience left.",
+      "good": "The talk was so boring that half the audience left.",
+      "why": "«-ing» es para lo que causa la sensación y «-ed», para quien la siente."
+    },
+    {
+      "bad": "Contrary to popular believe, bats are not blind.",
+      "good": "Contrary to popular belief, bats are not blind.",
+      "why": "«Believe» es el verbo; el sustantivo termina en «-f». Pasa igual con «prove» y «proof»."
+    },
+    {
+      "bad": "I am truely sorry for the misunderstanding.",
+      "good": "I am truly sorry for the misunderstanding.",
+      "why": "«True» pierde la «e» al formar el adverbio."
+    }
+  ],
+  "exam": [
+    "**Parte 3 (word formation).** Son ocho huecos a un punto cada uno. Es habitual encontrar algún negativo, algún plural y algún cambio interno, así que, si terminas sin ninguno, repasa.",
+    "**Parte 4.** Muchas transformaciones obligan a cambiar de categoría: *We were relieved when she arrived* → *Her arrival was a relief to us*.",
+    "**Parte 2 y Listening parte 2.** También ahí hay que escribir la palabra exacta. Aprender familias con su ortografía sirve para las tres.",
+    "**Writing.** Cambiar de categoría evita repetir: si has escrito *important* en una frase, usa *the importance of* o *more importantly* en la siguiente."
+  ],
+  "exercises": [
+    {
+      "n": 1,
+      "type": "choice",
+      "prompt": "The witness gave a rather ___ account of the accident: she even got the colour of the car wrong.",
+      "options": [
+        "accurate",
+        "unaccurate",
+        "inaccurate",
+        "inaccuracy"
+      ],
+      "answer": "C",
+      "why": "Falta un adjetivo delante de «account» y el sentido es negativo, porque se equivocó hasta en el color.",
+      "others": {
+        "A": "La categoría es correcta, pero diría lo contrario.",
+        "B": "«Accurate» forma el contrario con «in-», no con «un-».",
+        "D": "Es un sustantivo, y entre «rather» y «account» va un adjetivo."
+      }
+    },
+    {
+      "n": 2,
+      "type": "choice",
+      "prompt": "Be careful how you word your comments, because he's extremely ___ to criticism.",
+      "options": [
+        "sensitive",
+        "sensible",
+        "senseless",
+        "sensational"
+      ],
+      "answer": "A",
+      "why": "«Sensitive to» es sensible a: las críticas le afectan mucho.",
+      "others": {
+        "B": "Es un falso amigo: «sensible» significa sensato.",
+        "C": "«Senseless» significa sin sentido.",
+        "D": "«Sensational» significa espectacular o sensacionalista."
+      }
+    },
+    {
+      "n": 3,
+      "type": "choice",
+      "prompt": "Everyone ___ how long the work would take, so in fact we finished three months early.",
+      "options": [
+        "underestimated",
+        "disestimated",
+        "outestimated",
+        "overestimated"
+      ],
+      "answer": "D",
+      "why": "Calcularon más tiempo del necesario, y por eso acabaron antes: «over-» significa demasiado.",
+      "others": {
+        "A": "«Under-» es demasiado poco: habrían terminado con retraso.",
+        "B": "«Estimate» no se combina con «dis-».",
+        "C": "Esa palabra no existe: «out-» significa superar, como en «outnumber»."
+      }
+    },
+    {
+      "n": 4,
+      "type": "choice",
+      "prompt": "Researchers have announced a major ___ in the treatment of asthma, which could change millions of lives for the better.",
+      "options": [
+        "breakdown",
+        "breakthrough",
+        "outbreak",
+        "break-in"
+      ],
+      "answer": "B",
+      "why": "«Breakthrough» es un avance decisivo, sobre todo científico.",
+      "others": {
+        "A": "«Breakdown» es una avería o un fracaso, y la noticia es buena.",
+        "C": "«Outbreak» es el brote de una enfermedad, no un avance en su tratamiento.",
+        "D": "«Break-in» es un robo con allanamiento."
+      }
+    },
+    {
+      "n": 5,
+      "type": "choice",
+      "prompt": "The gallery has become ___ popular with younger visitors over the past few years.",
+      "options": [
+        "increasingly",
+        "increasing",
+        "increased",
+        "increase"
+      ],
+      "answer": "A",
+      "why": "Delante de un adjetivo («popular») va un adverbio: cada vez más popular.",
+      "others": {
+        "B": "Es un adjetivo («increasing popularity») y no puede modificar a «popular».",
+        "C": "Es un participio o adjetivo («increased interest»).",
+        "D": "Es un verbo o un sustantivo."
+      }
+    },
+    {
+      "n": 6,
+      "type": "choice",
+      "prompt": "It was very ___ of you to turn the music down while the baby was asleep.",
+      "options": [
+        "considerable",
+        "considering",
+        "considered",
+        "considerate"
+      ],
+      "answer": "D",
+      "why": "«Considerate» describe a quien piensa en los demás: fue un detalle por tu parte.",
+      "others": {
+        "A": "«Considerable» significa grande, importante: «a considerable sum».",
+        "B": "«Considering» significa «teniendo en cuenta» o es una forma verbal.",
+        "C": "«Considered» es meditado: «a considered opinion». No describe la amabilidad de alguien."
+      }
+    },
+    {
+      "n": 7,
+      "type": "gap",
+      "prompt": "Before you order the wardrobe, check the ___ (HIGH) of your bedroom ceiling.",
+      "answers": [
+        "height"
+      ],
+      "why": "Entre «the» y «of» falta un sustantivo. El de «high» es «height», con cambio interno.",
+      "others": "«Highness» solo se usa en tratamientos como «Your Highness»."
+    },
+    {
+      "n": 8,
+      "type": "gap",
+      "prompt": "There is growing ___ (SATISFY) among commuters, hundreds of whom have signed a petition against the new timetable.",
+      "answers": [
+        "dissatisfaction"
+      ],
+      "why": "Tras «growing» va un sustantivo, y la petición en contra revela el sentido negativo.",
+      "others": "«Satisfaction» diría lo contrario. Fíjate en la doble «s»: «dis-» + «satisfaction»."
+    },
+    {
+      "n": 9,
+      "type": "gap",
+      "prompt": "The notebook had been left out in the rain, and the smudged ink made most of the pages completely ___ (READ).",
+      "answers": [
+        "unreadable"
+      ],
+      "why": "Falta un adjetivo que describa las páginas: «readable» (que se puede leer), con sentido negativo por la tinta corrida.",
+      "others": "«Unread» significa «sin leer», no «que no se puede leer»."
+    },
+    {
+      "n": 10,
+      "type": "gap",
+      "prompt": "The two architects had a series of ___ (AGREE) over the design and in the end stopped speaking to each other.",
+      "answers": [
+        "disagreements"
+      ],
+      "why": "Hacen falta tres cambios: sustantivo («-ment»), negativo («dis-») y plural, por «a series of».",
+      "others": "«Agreements» no explicaría que dejaran de hablarse, y el singular no encaja con «a series of»."
+    },
+    {
+      "n": 11,
+      "type": "gap",
+      "prompt": "The police are convinced he took the painting, but they have no ___ (PROVE).",
+      "answers": [
+        "proof"
+      ],
+      "why": "Tras «no» falta un sustantivo. El de «prove» es «proof», incontable en este sentido.",
+      "others": "«Prove» es el verbo: «They can't prove it»."
+    },
+    {
+      "n": 12,
+      "type": "gap",
+      "prompt": "The article is too long, so we'll have to ___ (SHORT) it by about two hundred words.",
+      "answers": [
+        "shorten"
+      ],
+      "why": "Tras «have to» va un verbo. «Short» lo forma con «-en», como «widen» o «soften».",
+      "others": "«Short» existe como verbo, pero en otros sentidos, como provocar un cortocircuito."
+    },
+    {
+      "n": 13,
+      "type": "gap",
+      "prompt": "She was ___ (SURPRISE) calm when they told her she had lost her job; I would have been furious.",
+      "answers": [
+        "surprisingly"
+      ],
+      "why": "Delante del adjetivo «calm» va un adverbio, formado sobre «surprising».",
+      "others": "«Unsurprisingly» diría que era de esperar, lo contrario de lo que sugiere el resto de la frase."
+    },
+    {
+      "n": 14,
+      "type": "gap",
+      "prompt": "The instructions were so badly written that several customers ___ (UNDERSTAND) them and assembled the shelves upside down.",
+      "answers": [
+        "misunderstood"
+      ],
+      "why": "Montaron mal los estantes: entendieron mal las instrucciones. Hacen falta el prefijo «mis-» y el pasado irregular «understood».",
+      "others": "«Didn't understand» tiene un sentido cercano, pero en la parte 3 solo cabe una palabra."
+    },
+    {
+      "n": 15,
+      "type": "gap",
+      "prompt": "Every plan has its ___ (DRAW), and the most obvious one here is the cost.",
+      "answers": [
+        "drawbacks"
+      ],
+      "why": "«Drawback» es inconveniente. Va en plural porque «the most obvious one» indica que hay varios.",
+      "others": "«Drawings» (dibujos) no tendría sentido en esta frase."
+    },
+    {
+      "n": 16,
+      "type": "rewrite",
+      "lead": "He can't make decisions, and that frustrates his team.",
+      "key": "INABILITY",
+      "before": "His",
+      "after": "frustrates his team.",
+      "answers": [
+        "inability to make decisions",
+        "inability to make a decision",
+        "inability to make any decisions",
+        "inability to take decisions",
+        "inability to take a decision",
+        "inability to take any decisions",
+        "inability to reach decisions",
+        "inability to reach a decision",
+        "inability to decide",
+        "inability to decide anything",
+        "inability to decide on anything"
+      ],
+      "why": "«Can't» se convierte en el sustantivo «inability», que lleva infinitivo con «to».",
+      "others": "El adjetivo es «unable», pero el sustantivo se forma con «in-». «Inability of making» es incorrecto."
+    },
+    {
+      "n": 17,
+      "type": "rewrite",
+      "lead": "Nobody knows exactly how deep the lake is.",
+      "key": "DEPTH",
+      "before": "Nobody knows",
+      "after": "the lake.",
+      "answers": [
+        "the exact depth of",
+        "the precise depth of",
+        "exactly the depth of",
+        "the depth of"
+      ],
+      "why": "«How deep» pasa a sustantivo: «the depth of». «Exactly» se convierte en el adjetivo «exact».",
+      "others": "«Deepness» existe, pero para una medida se usa «depth»."
+    },
+    {
+      "n": 18,
+      "type": "rewrite",
+      "lead": "I was surprised that the exhibition was so successful.",
+      "key": "SUCCESS",
+      "before": "The",
+      "after": "surprised me.",
+      "answers": [
+        "success of the exhibition",
+        "great success of the exhibition",
+        "huge success of the exhibition",
+        "enormous success of the exhibition",
+        "big success of the exhibition",
+        "extraordinary success of the exhibition"
+      ],
+      "why": "La oración «the exhibition was so successful» se condensa en un sustantivo: «the success of the exhibition».",
+      "others": "«Successful» es adjetivo y no puede ser el núcleo del sujeto."
+    },
+    {
+      "n": 19,
+      "type": "fix",
+      "prompt": "We were shocked by his unpolite reply.",
+      "answers": [
+        "We were shocked by his impolite reply",
+        "We were shocked by his rude reply"
+      ],
+      "why": "«Polite» forma el contrario con «im-», como «patient» o «possible».",
+      "others": "No es una regla segura para todas las que empiezan por «p»: se dice «unpopular» y «unpleasant»."
+    },
+    {
+      "n": 20,
+      "type": "fix",
+      "prompt": "She trained very hardly for months before the race.",
+      "answers": [
+        "She trained very hard for months before the race",
+        "She trained hard for months before the race",
+        "She had trained very hard for months before the race",
+        "She had trained hard for months before the race",
+        "For months before the race she trained very hard",
+        "She trained really hard for months before the race"
+      ],
+      "why": "El adverbio de «hard» es «hard». «Hardly» significa «apenas».",
+      "others": "Con «She hardly trained» dirías lo contrario: que apenas entrenó."
+    }
+  ]
+}

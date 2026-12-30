@@ -1,0 +1,1120 @@
+{
+  "id": "register",
+  "order": 18,
+  "title": "Concordancia, puntuación y registro",
+  "summary": "Sujeto y verbo, comas y apóstrofos, formal e informal, fórmulas de carta, «hedging» y nominalización.",
+  "keywords": [
+    "agreement",
+    "concordancia",
+    "punctuation",
+    "puntuación",
+    "comma splice",
+    "semicolon",
+    "punto y coma",
+    "apostrophe",
+    "apóstrofo",
+    "register",
+    "registro",
+    "formal",
+    "informal",
+    "hedging",
+    "tend to",
+    "nominalisation",
+    "nominalización",
+    "the number of",
+    "everyone they",
+    "letter",
+    "carta"
+  ],
+  "sections": [
+    {
+      "title": "Concordancia: ¿singular o plural?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Busca el **núcleo** del sujeto y olvida lo que hay en medio: *The* **quality** *of these photos* **is** *poor*."
+        },
+        {
+          "type": "table",
+          "caption": "Según la estructura",
+          "head": [
+            "Sujeto",
+            "Verbo",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "a number of + plural",
+              "plural",
+              "A number of seats **are** still free."
+            ],
+            [
+              "the number of + plural",
+              "singular",
+              "The number of visitors **has** doubled."
+            ],
+            [
+              "most, half, 20%, the rest of…",
+              "según el sustantivo",
+              "Half the cake **is** gone. Half the guests **are** here."
+            ],
+            [
+              "each, every, everyone, nobody",
+              "singular",
+              "Every room **has** a balcony."
+            ],
+            [
+              "one of + plural",
+              "singular",
+              "One of the lifts **is** broken."
+            ],
+            [
+              "more than one + singular",
+              "singular",
+              "More than one person **has** complained."
+            ],
+            [
+              "either / neither of + plural",
+              "singular; plural informal",
+              "Neither of the keys **works**."
+            ],
+            [
+              "none of + plural",
+              "singular o plural",
+              "None of us **was / were** ready."
+            ],
+            [
+              "either… or, neither… nor",
+              "según el más cercano",
+              "Neither Tom nor his sisters **drive**."
+            ],
+            [
+              "A as well as B, A along with B",
+              "según A",
+              "The singer, as well as her band, **was** delayed."
+            ],
+            [
+              "una acción en -ing",
+              "singular",
+              "Learning new skills **takes** time."
+            ],
+            [
+              "tiempo, dinero, distancia",
+              "singular (un total)",
+              "Six months **is** a long time."
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Según la palabra",
+          "head": [
+            "Palabras",
+            "Verbo",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "news, maths, politics, measles",
+              "singular",
+              "The news **is** good."
+            ],
+            [
+              "advice, information, furniture, luggage, research",
+              "singular, sin -s",
+              "The information **was** wrong."
+            ],
+            [
+              "the United States",
+              "singular",
+              "The United States **has** signed."
+            ],
+            [
+              "people, police, cattle",
+              "plural",
+              "The police **are** on their way."
+            ],
+            [
+              "the rich, the unemployed",
+              "plural",
+              "The unemployed **are** entitled to help."
+            ],
+            [
+              "trousers, scissors, glasses",
+              "plural",
+              "These scissors **are** blunt."
+            ],
+            [
+              "a pair of + plural",
+              "singular, casi siempre",
+              "A pair of glasses **was** found."
+            ],
+            [
+              "team, staff, government, family",
+              "singular o plural en inglés británico",
+              "The team **has / have** won."
+            ],
+            [
+              "criteria, phenomena",
+              "plural de *criterion*, *phenomenon*",
+              "The criteria **are** strict."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Everyone… they.** Con *everyone, somebody, nobody* o *a student*, el verbo va en singular, pero el pronombre que los retoma suele ser **they / them / their**: *Someone has left* **their** *umbrella*. Es correcto y habitual, también en el examen, y más ligero que *his or her*."
+        },
+        {
+          "type": "p",
+          "text": "**There is / are.** Concuerda con lo que viene detrás: *There* **are** *several reasons*. En una lista manda el primero: *There* **is** *a desk and two chairs*. Al hablar se oye mucho *There***'s** *two chairs*; en un texto, evítalo."
+        },
+        {
+          "type": "note",
+          "text": "Con los colectivos, elige una opción y mantenla: *The company* **has** *changed* **its** *logo* o *The company* **have** *changed* **their** *logo*, sin mezclarlas."
+        }
+      ]
+    },
+    {
+      "title": "La coma",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Se pone…",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "Tras una subordinada o una expresión inicial larga",
+              "When the film ended**,** nobody moved."
+            ],
+            [
+              "Tras un conector al principio",
+              "However**,** there is a problem."
+            ],
+            [
+              "Entre dos oraciones unidas por *but, so, and* (si son cortas, es opcional)",
+              "I called twice**,** but no one answered."
+            ],
+            [
+              "En las relativas explicativas",
+              "My boss**,** who is Danish**,** cycles to work."
+            ],
+            [
+              "Al dirigirte a alguien y en las *question tags*",
+              "Sit down**,** Ben. It's late**,** isn't it?"
+            ],
+            [
+              "Entre los elementos de una lista",
+              "We need eggs**,** milk**,** and flour."
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Si la subordinada va **detrás**, normalmente no hay coma: *Nobody moved when the film ended*.",
+            "La coma delante del último *and* de una lista es opcional en inglés británico.",
+            "Con números es al revés que en español: *1***,***500 people*, *2***.***5 km*."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**No se pone** entre el sujeto y el verbo, por largo que sea el sujeto, ni delante de *that*: *What surprised me most* **was** *the price*; *I think* **that** *he's right*."
+        },
+        {
+          "type": "p",
+          "text": "**Comma splice.** Es unir dos oraciones completas solo con una coma. En español se tolera a menudo; en inglés formal es un error. Para *It was late, we went home* hay cuatro soluciones:"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Solución",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "Punto",
+              "It was late**.** We went home."
+            ],
+            [
+              "Punto y coma",
+              "It was late**;** we went home."
+            ],
+            [
+              "Conjunción",
+              "It was late**, so** we went home."
+            ],
+            [
+              "Subordinada",
+              "**As** it was late, we went home."
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "*However, therefore* y *moreover* no son conjunciones y no pueden unir dos oraciones con una coma: *The hotel was full***; however,** *they found us a room*."
+        }
+      ]
+    },
+    {
+      "title": "Punto y coma, dos puntos, raya y apóstrofo",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Signo",
+            "Para qué",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "Punto y coma ;",
+              "Une dos oraciones completas con relación clara",
+              "Some agreed; others walked out."
+            ],
+            [
+              "Punto y coma ;",
+              "Separa elementos que ya llevan comas",
+              "Oslo, Norway; Turin, Italy"
+            ],
+            [
+              "Dos puntos :",
+              "Introduce una lista, una explicación o un ejemplo",
+              "He had one aim: to win."
+            ],
+            [
+              "Raya –",
+              "Añade un inciso o un remate; menos formal",
+              "She won – and she's only 16!"
+            ],
+            [
+              "Guion -",
+              "Une palabras delante de un sustantivo",
+              "a **well-known** actor, a **ten-year-old** boy"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Tras los dos puntos, en inglés británico se sigue en **minúscula**.",
+            "En un texto formal, delante de los dos puntos va una oración completa: *We visited three cities: York, Leeds and Hull*, no *We visited: York…*",
+            "Van en **mayúscula** los días, meses, idiomas, nacionalidades y asignaturas de idiomas: *a* **F***rench film on* **M***onday*.",
+            "En inglés británico, el diálogo y las citas suelen ir entre comillas simples: *'Come in,' she said.*"
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "El apóstrofo",
+          "head": [
+            "Uso",
+            "Forma",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "Un poseedor",
+              "'s",
+              "my sister**'s** car"
+            ],
+            [
+              "Varios, plural en -s",
+              "s'",
+              "my sister**s'** school"
+            ],
+            [
+              "Plural irregular",
+              "'s",
+              "the children**'s** coats"
+            ],
+            [
+              "Tiempo",
+              "'s / s'",
+              "a day**'s** work, two week**s'** notice"
+            ],
+            [
+              "Contracción",
+              "donde falta la letra",
+              "it**'s** (it is, it has), who**'s**, they**'re**"
+            ],
+            [
+              "Posesivos",
+              "sin apóstrofo",
+              "**its**, **whose**, **theirs**, **yours**"
+            ],
+            [
+              "Plurales y décadas",
+              "sin apóstrofo",
+              "two **CDs**, the **1990s**"
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "*It's* solo es *it is* o *it has*. Si no puedes desarrollarlo así, escribe *its*: *The cat hurt* **its** *paw*."
+        }
+      ]
+    },
+    {
+      "title": "Registro formal e informal",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "En el Writing se valora que el tono sea el adecuado para el lector **de principio a fin**. Un ensayo, un informe o una propuesta piden un registro formal o semiformal; una carta a un amigo, uno informal."
+        },
+        {
+          "type": "table",
+          "caption": "Rasgos",
+          "head": [
+            "Formal",
+            "Informal"
+          ],
+          "rows": [
+            [
+              "Sin contracciones: *we do not*",
+              "Contracciones: *we don't*"
+            ],
+            [
+              "Más pasiva e impersonales: *It has been decided*",
+              "Sujetos personales: *We've decided*"
+            ],
+            [
+              "Más sustantivos",
+              "Más verbos"
+            ],
+            [
+              "Preposición delante: *to whom I spoke*",
+              "Preposición al final: *who I spoke to*"
+            ],
+            [
+              "Preguntas indirectas: *Could you tell me whether…*",
+              "Preguntas directas: *Is…?*"
+            ],
+            [
+              "Sin exclamaciones ni elipsis",
+              "*Can't wait!*, *Sounds great!*"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Verbos",
+          "head": [
+            "Informal o neutro",
+            "Más formal"
+          ],
+          "rows": [
+            [
+              "ask for",
+              "request"
+            ],
+            [
+              "buy",
+              "purchase"
+            ],
+            [
+              "cut down on",
+              "reduce"
+            ],
+            [
+              "find out",
+              "discover, ascertain"
+            ],
+            [
+              "get",
+              "obtain, receive"
+            ],
+            [
+              "get in touch with",
+              "contact"
+            ],
+            [
+              "give",
+              "provide"
+            ],
+            [
+              "go up / go down",
+              "increase / decrease"
+            ],
+            [
+              "help",
+              "assist"
+            ],
+            [
+              "leave out",
+              "omit"
+            ],
+            [
+              "look into",
+              "investigate"
+            ],
+            [
+              "make up for",
+              "compensate for"
+            ],
+            [
+              "need",
+              "require"
+            ],
+            [
+              "put off",
+              "postpone"
+            ],
+            [
+              "put up with",
+              "tolerate"
+            ],
+            [
+              "say sorry",
+              "apologise"
+            ],
+            [
+              "speed up",
+              "accelerate"
+            ],
+            [
+              "start / end",
+              "commence / conclude"
+            ],
+            [
+              "talk about",
+              "discuss"
+            ],
+            [
+              "turn down",
+              "reject, decline"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Otras palabras",
+          "head": [
+            "Informal o neutro",
+            "Más formal"
+          ],
+          "rows": [
+            [
+              "a lot of, loads of",
+              "a great deal of, numerous"
+            ],
+            [
+              "really, so",
+              "extremely, highly"
+            ],
+            [
+              "kids",
+              "children"
+            ],
+            [
+              "bad",
+              "poor, unsatisfactory"
+            ],
+            [
+              "enough",
+              "sufficient"
+            ],
+            [
+              "about (cantidad)",
+              "approximately"
+            ],
+            [
+              "about (tema)",
+              "regarding, concerning"
+            ],
+            [
+              "but",
+              "however, nevertheless"
+            ],
+            [
+              "so",
+              "therefore, consequently"
+            ],
+            [
+              "also, plus",
+              "in addition, furthermore"
+            ],
+            [
+              "because of",
+              "owing to, due to"
+            ],
+            [
+              "maybe",
+              "perhaps"
+            ],
+            [
+              "if you need…",
+              "should you require…"
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "No todos los phrasal verbs son informales: *carry out*, *set up*, *bring about* y *account for* encajan en un informe. Y la palabra más larga no siempre es mejor: *commence* y *purchase* suenan pomposas fuera de un texto muy formal."
+        }
+      ]
+    },
+    {
+      "title": "Fórmulas de carta y correo",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Función",
+            "Formal",
+            "Informal"
+          ],
+          "rows": [
+            [
+              "Saludo",
+              "Dear Sir or Madam, / Dear Ms Patel,",
+              "Hi Leo, / Dear Leo,"
+            ],
+            [
+              "Motivo",
+              "I am writing to enquire about… / with regard to…",
+              "I thought I'd drop you a line to…"
+            ],
+            [
+              "Pedir",
+              "I would be grateful if you could…",
+              "Could you…? / Any chance you could…?"
+            ],
+            [
+              "Agradecer",
+              "I greatly appreciate your…",
+              "Thanks a million for…"
+            ],
+            [
+              "Disculparse",
+              "Please accept my apologies for…",
+              "Sorry about…"
+            ],
+            [
+              "Quejarse",
+              "I wish to express my dissatisfaction with…",
+              "I wasn't too happy with…"
+            ],
+            [
+              "Malas noticias",
+              "I regret to inform you that…",
+              "I'm afraid… / Bad news:…"
+            ],
+            [
+              "Sugerir",
+              "You may wish to consider…",
+              "Why don't you…? / How about…?"
+            ],
+            [
+              "Adjuntar",
+              "Please find attached…",
+              "Here's…"
+            ],
+            [
+              "Cierre",
+              "I look forward to hearing from you.",
+              "Can't wait to hear your news!"
+            ],
+            [
+              "Despedida",
+              "Yours faithfully, / Yours sincerely,",
+              "Best wishes, / All the best, / Love,"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Yours faithfully** si has empezado por *Dear Sir or Madam*; **Yours sincerely** si has usado el apellido. Es la norma británica. *Kind regards* sirve para casi todo lo intermedio.",
+            "*Mr, Mrs* y *Ms* van con el **apellido**, no con el nombre de pila: *Dear Ms Patel*, no *Dear Ms Anita*.",
+            "Tras el saludo se pone coma, no dos puntos, y la primera línea empieza en mayúscula."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "«Hedging»: afirmar con prudencia",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "En un texto académico o profesional conviene no presentar una opinión como un hecho. El inglés matiza mucho más que el español, y hacerlo bien es un rasgo claro de C1."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Recurso",
+            "Expresiones",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "Verbos",
+              "seem, appear, tend to, suggest",
+              "Prices **tend to** rise in summer."
+            ],
+            [
+              "Modales",
+              "may, might, could, may well",
+              "This **may well** explain the delay."
+            ],
+            [
+              "Adverbios",
+              "arguably, probably, presumably, largely",
+              "It is **arguably** her best novel."
+            ],
+            [
+              "Impersonales",
+              "it would appear / seem that",
+              "**It would appear that** the data were lost."
+            ],
+            [
+              "Probabilidad",
+              "be likely / unlikely to",
+              "Costs **are likely to** fall."
+            ],
+            [
+              "Atribuir",
+              "it is widely believed that",
+              "**It is widely believed that** tea is calming."
+            ],
+            [
+              "Limitar",
+              "to some extent, in many cases",
+              "The plan worked, **to some extent**."
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Working from home makes people happier.",
+              "es": "Demasiado tajante: ¿a todos, siempre?"
+            },
+            {
+              "en": "Working from home **tends to** make people happier, **at least to some extent**.",
+              "es": "Matizada: se puede defender."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Arguably** no es «discutiblemente», sino «se puede sostener que»: a favor de la idea.",
+            "**May well** significa «es muy posible que». No lo confundas con **may / might as well**: *We might as well walk* (ya puestos, vamos andando).",
+            "En negativo, lo más formal es *tend* **not to**; *don't tend to* también es correcto.",
+            "Con uno o dos matices por idea basta: *It might perhaps seem possible that…* ya no dice nada."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Nominalización",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Consiste en convertir un verbo o un adjetivo en **sustantivo**. Condensa la información, suena más objetivo y es la base de muchas transformaciones de la parte 4."
+        },
+        {
+          "type": "table",
+          "caption": "Antes y después",
+          "head": [
+            "Con verbo",
+            "Con sustantivo"
+          ],
+          "rows": [
+            [
+              "They **decided** to close the pool, and people **protested**.",
+              "The **decision** to close the pool led to **protests**."
+            ],
+            [
+              "Prices **rose** sharply, so fewer people **bought** homes.",
+              "A sharp **rise** in prices caused a fall in home **purchases**."
+            ],
+            [
+              "He **failed** to reply, which annoyed them.",
+              "His **failure** to reply annoyed them."
+            ],
+            [
+              "The team **analysed** the samples.",
+              "The team carried out an **analysis** of the samples."
+            ],
+            [
+              "She is very **patient**, and that impressed me.",
+              "Her **patience** impressed me."
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "El adverbio pasa a **adjetivo**: *rose* **sharply** → *a* **sharp** *rise*.",
+            "El sujeto suele pasar a posesivo o a un complemento con «of»: *they arrived* → *their arrival*; *the parcel arrived* → *the arrival of the parcel*.",
+            "Suele hacer falta un verbo de apoyo: *carry out an analysis*, *reach an agreement*, *make a decision*, *conduct research*.",
+            "Ojo con la preposición del sustantivo: *increase* **in**, *investigation* **into**, *effect* **on**."
+          ]
+        },
+        {
+          "type": "note",
+          "text": "No abuses: varios sustantivos abstractos seguidos hacen el texto pesado. En una carta a un amigo, usa verbos."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "bad": "The people is more careful with money now.",
+      "good": "People are more careful with money now.",
+      "why": "«People» es plural, y sin artículo cuando se habla de la gente en general."
+    },
+    {
+      "bad": "The news are better than we expected.",
+      "good": "The news is better than we expected.",
+      "why": "«News» termina en «-s», pero es singular e incontable: «some news», «a piece of news»."
+    },
+    {
+      "bad": "I like this café, it has a lovely terrace.",
+      "good": "I like this café; it has a lovely terrace.",
+      "why": "Son dos oraciones completas unidas solo por una coma. Vale el punto y coma, un punto o «because»."
+    },
+    {
+      "bad": "The 80% of the staff comes by car.",
+      "good": "80% of the staff come by car.",
+      "why": "Los porcentajes no llevan artículo como en español. Con «staff», en inglés británico el verbo puede ir en plural o en singular."
+    },
+    {
+      "bad": "We have a five-years-old daughter who speaks spanish.",
+      "good": "We have a five-year-old daughter who speaks Spanish.",
+      "why": "Como adjetivo compuesto, «year» va en singular y con guiones. Los idiomas se escriben con mayúscula."
+    },
+    {
+      "bad": "Is important to book in advance.",
+      "good": "It is important to book in advance.",
+      "why": "En inglés el sujeto no se omite: hace falta «it»."
+    },
+    {
+      "bad": "Dear Mr. Director: I write you because I want to complain.",
+      "good": "Dear Sir or Madam, I am writing to complain.",
+      "why": "«Mr» solo va con un apellido, tras el saludo se pone coma y el motivo se expresa con «I am writing to»."
+    }
+  ],
+  "exam": [
+    "**Writing.** El tono cuenta en uno de los cuatro criterios (*Communicative Achievement*), y la variedad y corrección, en otro (*Language*). Relee solo para comprobar tres cosas: contracciones, conectores y puntuación.",
+    "**Parte 2 (open cloze).** El hueco puede ser *has* o *have*, *is* o *are*: busca el núcleo del sujeto. También caen *number*, *neither*, *its* y *whose*.",
+    "**Parte 4.** La nominalización es un recurso constante: *They investigated…* → *They carried out an investigation* **into***…*; *because he couldn't…* → *because of his* **inability to***…*",
+    "**Reading, partes 5 y 6.** El «hedging» marca la postura del autor. Si el texto dice *may well* o *arguably*, una opción que lo presente como un hecho seguro es falsa."
+  ],
+  "exercises": [
+    {
+      "n": 1,
+      "type": "choice",
+      "prompt": "The number of people who work from home ___ sharply since the survey began.",
+      "options": [
+        "have risen",
+        "has risen",
+        "are rising",
+        "rise"
+      ],
+      "answer": "B",
+      "why": "El núcleo es «the number», singular, y «since» pide present perfect: «has risen».",
+      "others": {
+        "A": "Concuerda con «people», pero el núcleo del sujeto es «the number». Sería correcto con «a number of» y otro sentido.",
+        "C": "Está en plural y, además, «since» pide present perfect.",
+        "D": "Está en plural y el presente simple no encaja con «since»."
+      }
+    },
+    {
+      "n": 2,
+      "type": "choice",
+      "prompt": "The head teacher, as well as several parents, ___ firmly opposed to the closure.",
+      "options": [
+        "are",
+        "have been",
+        "were",
+        "is"
+      ],
+      "answer": "D",
+      "why": "«As well as» añade información, pero no cambia el sujeto: el verbo concuerda con «the head teacher».",
+      "others": {
+        "A": "Sería correcto con «and»: «The head teacher and several parents are…».",
+        "B": "Está en plural, y el sujeto es singular.",
+        "C": "«Were» es plural; con «the head teacher» sería «was»."
+      }
+    },
+    {
+      "n": 3,
+      "type": "choice",
+      "prompt": "Neither the manager nor her assistants ___ told about the inspection until yesterday.",
+      "options": [
+        "were",
+        "was",
+        "has been",
+        "is"
+      ],
+      "answer": "A",
+      "why": "Con «neither… nor» el verbo concuerda con el sujeto más cercano: «her assistants», plural.",
+      "others": {
+        "B": "Concordaría si «the manager» fuera lo último: «Neither her assistants nor the manager was told».",
+        "C": "Está en singular y «until yesterday» pide pasado simple.",
+        "D": "Está en singular y en presente, y la acción es pasada."
+      }
+    },
+    {
+      "n": 4,
+      "type": "gap",
+      "prompt": "If anyone calls while I'm out, please ask ___ to leave a message.",
+      "hint": "Una palabra que no indique si es hombre o mujer.",
+      "answers": [
+        "them"
+      ],
+      "why": "«Anyone» lleva el verbo en singular («calls»), pero se retoma con «them», que no indica el sexo de la persona.",
+      "others": "«Him or her» también es correcto, pero ocupa tres palabras."
+    },
+    {
+      "n": 5,
+      "type": "gap",
+      "prompt": "Twenty miles ___ (be) a long way to cycle with a toddler on the back.",
+      "hint": "Usa «be» en presente simple.",
+      "answers": [
+        "is"
+      ],
+      "why": "La distancia se ve como un total, así que el verbo va en singular.",
+      "others": "«Are» concuerda con «miles», pero no se habla de cada milla por separado."
+    },
+    {
+      "n": 6,
+      "type": "choice",
+      "prompt": "¿Qué frase está bien puntuada en un texto formal?",
+      "options": [
+        "The flat was tiny, however, we loved it.",
+        "The flat, was tiny; however, we loved it.",
+        "The flat was tiny; however, we loved it.",
+        "The flat was tiny however, we loved it."
+      ],
+      "answer": "C",
+      "why": "Son dos oraciones completas: punto y coma (o punto) delante de «however» y coma detrás.",
+      "others": {
+        "A": "Es un «comma splice»: «however» no puede unir dos oraciones con una coma.",
+        "B": "Hay una coma entre el sujeto («The flat») y el verbo («was»).",
+        "D": "Falta el punto o el punto y coma que separa las dos oraciones."
+      }
+    },
+    {
+      "n": 7,
+      "type": "choice",
+      "prompt": "After fifteen ___ service, she was given a gold watch and a very long speech.",
+      "options": [
+        "years'",
+        "year's",
+        "years",
+        "years's"
+      ],
+      "answer": "A",
+      "why": "«Years» es un plural acabado en «-s»: el posesivo solo añade el apóstrofo. Equivale a «fifteen years of service».",
+      "others": {
+        "B": "Es la forma del singular: «a year's service».",
+        "C": "Sin apóstrofo faltaría «of»: «fifteen years of service».",
+        "D": "Tras un plural en «-s» no se añade otra «s»."
+      }
+    },
+    {
+      "n": 8,
+      "type": "fix",
+      "prompt": "The company has lost it's best designer to a competitor.",
+      "answers": [
+        "The company has lost its best designer to a competitor",
+        "The company have lost their best designer to a competitor",
+        "The company has lost their best designer to a competitor"
+      ],
+      "why": "El posesivo es «its», sin apóstrofo. «It's» solo significa «it is» o «it has».",
+      "others": "En inglés británico también se puede tratar «company» como plural: «have lost their»."
+    },
+    {
+      "n": 9,
+      "type": "choice",
+      "prompt": "¿Qué frase encaja en un informe para la dirección de la empresa?",
+      "options": [
+        "Loads of people moaned about the canteen.",
+        "The canteen got some pretty bad comments, to be honest.",
+        "Folks here aren't too keen on the canteen.",
+        "A number of employees expressed dissatisfaction with the canteen."
+      ],
+      "answer": "D",
+      "why": "Es formal: «a number of», «employees» y la nominalización «expressed dissatisfaction».",
+      "others": {
+        "A": "«Loads of» y «moan» son informales.",
+        "B": "«Pretty bad» y «to be honest» son propios de una conversación.",
+        "C": "«Folks», la contracción y «not too keen on» son informales."
+      }
+    },
+    {
+      "n": 10,
+      "type": "gap",
+      "prompt": "Dear Sir or Madam, I am writing to enquire about the course advertised on your website. […] Yours ___, Nuria Vidal",
+      "hint": "Fórmula británica.",
+      "answers": [
+        "faithfully"
+      ],
+      "why": "Si no sabes el nombre del destinatario y empiezas por «Dear Sir or Madam», la despedida británica es «Yours faithfully».",
+      "others": "«Yours sincerely» va con el apellido: «Dear Mr Hall». En inglés americano sí se usa «Sincerely» en ambos casos."
+    },
+    {
+      "n": 11,
+      "type": "rewrite",
+      "lead": "I want you to send me a copy of the contract.",
+      "key": "GRATEFUL",
+      "before": "I would",
+      "after": "me a copy of the contract.",
+      "answers": [
+        "be grateful if you could send",
+        "be grateful if you would send",
+        "be grateful if you sent"
+      ],
+      "why": "Fórmula de petición formal: «I would be grateful if you could / would + infinitivo».",
+      "others": "Con «will» o «can» se rompe la combinación con «would be grateful», propia de este registro."
+    },
+    {
+      "n": 12,
+      "type": "choice",
+      "prompt": "The findings ___ that sleep patterns change with age, although further research is needed.",
+      "options": [
+        "tend",
+        "suggest",
+        "appear",
+        "prove"
+      ],
+      "answer": "B",
+      "why": "«Suggest that» presenta una conclusión con prudencia, acorde con «further research is needed».",
+      "others": {
+        "A": "«Tend» lleva infinitivo: «tend to show». No va con «that».",
+        "C": "«Appear that» solo se usa con «it»: «It appears that…». Con «the findings» sería «appear to show».",
+        "D": "«Prove» es una certeza y contradice «further research is needed»."
+      }
+    },
+    {
+      "n": 13,
+      "type": "gap",
+      "prompt": "It would ___ that the parcel was delivered to the wrong address.",
+      "hint": "El verbo indica que es una impresión, no un hecho seguro.",
+      "answers": [
+        "appear",
+        "seem"
+      ],
+      "why": "«It would appear / seem that» presenta algo como probable sin afirmarlo del todo.",
+      "others": "«Look» no admite esta estructura: se diría «It looks as if»."
+    },
+    {
+      "n": 14,
+      "type": "gap",
+      "prompt": "The strike may ___ go on into next week, so allow extra time for your journey.",
+      "hint": "Una palabra: con «may» significa «es muy posible que».",
+      "answers": [
+        "well"
+      ],
+      "why": "«May well» significa «es muy posible que» y refuerza la probabilidad.",
+      "others": "«May as well» sería otra cosa: «ya puestos»."
+    },
+    {
+      "n": 15,
+      "type": "rewrite",
+      "lead": "The public probably won't accept the new parking charges.",
+      "key": "UNLIKELY",
+      "before": "The new parking charges",
+      "after": "by the public.",
+      "answers": [
+        "are unlikely to be accepted"
+      ],
+      "why": "«Be unlikely to» expresa poca probabilidad. Como el sujeto pasa a ser «the charges», hace falta la pasiva: «to be accepted».",
+      "others": "«Are unlikely to accept» diría que son las tarifas las que aceptan algo."
+    },
+    {
+      "n": 16,
+      "type": "choice",
+      "prompt": "The sudden ___ of the factory left four hundred people without work.",
+      "options": [
+        "closeness",
+        "close",
+        "closure",
+        "enclosure"
+      ],
+      "answer": "C",
+      "why": "«Closure» es el sustantivo de «close» para el cierre definitivo de una empresa o un centro.",
+      "others": {
+        "A": "«Closeness» es cercanía.",
+        "B": "Como sustantivo, «close» es el final de un periodo («the close of the day»), no el cierre de una fábrica.",
+        "D": "«Enclosure» es un recinto o un documento adjunto."
+      }
+    },
+    {
+      "n": 17,
+      "type": "rewrite",
+      "lead": "The police investigated the complaint thoroughly.",
+      "key": "INVESTIGATION",
+      "before": "The police",
+      "after": "the complaint.",
+      "answers": [
+        "carried out a thorough investigation into",
+        "carried out a thorough investigation of",
+        "conducted a thorough investigation into",
+        "conducted a thorough investigation of",
+        "made a thorough investigation into",
+        "made a thorough investigation of",
+        "undertook a thorough investigation into",
+        "undertook a thorough investigation of",
+        "did a thorough investigation into",
+        "did a thorough investigation of",
+        "held a thorough investigation into",
+        "held a thorough investigation of",
+        "performed a thorough investigation into",
+        "performed a thorough investigation of"
+      ],
+      "why": "El verbo pasa a sustantivo con un verbo de apoyo, y el adverbio «thoroughly», a adjetivo: «a thorough investigation into».",
+      "others": "«Carry out» y «conduct» son las combinaciones más naturales. La preposición más habitual es «into»."
+    },
+    {
+      "n": 18,
+      "type": "rewrite",
+      "lead": "The company closed because it did not attract new investors.",
+      "key": "FAILURE",
+      "before": "The company closed because of",
+      "after": "new investors.",
+      "answers": [
+        "its failure to attract",
+        "their failure to attract",
+        "the failure to attract",
+        "a failure to attract"
+      ],
+      "why": "«Fail to do» se convierte en «failure to do», con el sujeto como posesivo: «its failure».",
+      "others": "«Its failure of attracting» es incorrecto: «failure» lleva infinitivo con «to»."
+    },
+    {
+      "n": 19,
+      "type": "fix",
+      "prompt": "The police has closed the road because of an accident.",
+      "answers": [
+        "The police have closed the road because of an accident",
+        "The police closed the road because of an accident",
+        "The police had closed the road because of an accident",
+        "The road has been closed by the police because of an accident",
+        "The police have closed the road due to an accident"
+      ],
+      "why": "«Police» es siempre plural: «the police have». Para uno solo se dice «a police officer».",
+      "others": "En pasado simple no se nota la diferencia, y por eso «closed» también corrige la frase."
+    },
+    {
+      "n": 20,
+      "type": "fix",
+      "prompt": "One of my colleagues speak fluent Finnish.",
+      "answers": [
+        "One of my colleagues speaks fluent Finnish",
+        "One of my colleagues can speak fluent Finnish",
+        "One colleague of mine speaks fluent Finnish",
+        "A colleague of mine speaks fluent Finnish",
+        "Some of my colleagues speak fluent Finnish"
+      ],
+      "why": "El sujeto es «one», no «colleagues»: el verbo va en singular."
+    }
+  ]
+}

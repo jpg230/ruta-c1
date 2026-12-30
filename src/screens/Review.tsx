@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Play, Trash2, Volume2 } from 'lucide-react'
 import { db, gradeCard, toggleCard } from '../lib/db.ts'
-import { exerciseInfo, index, loadExercise, loadGrammar, loadPhrasals, loadVerbs, topicInfo } from '../lib/content.ts'
+import { exerciseInfo, index, loadExercise, familyForms, loadConfusables, loadFamilies, loadGrammar, loadPhrasals, loadTerms, loadVerbs, TERM_LISTS, topicInfo, type TermList } from '../lib/content.ts'
 import { canSpeak, speak } from '../lib/audio.ts'
 import { interval, preview, type Grade } from '../lib/srs.ts'
 import { matches, PARTS, scoreExercise, scoreGrammar } from '../lib/scoring.ts'
@@ -24,7 +24,11 @@ export function useDue(): number {
 type Face =
   | { type: 'question'; d: Described; label: string; link: string; ex?: Exercise; check: (a: string) => boolean }
   | { type: 'verb'; v: Verb } | { type: 'phrasal'; p: Phrasal } | { type: 'word' } | { type: 'gone' }
+  /** Entrada de las demás listas: se completa la frase de ejemplo. */
+  | { type: 'gap'; title: string; sub: string; prompt: string; en?: boolean; help?: string; example: string; answers: string[]; full: string; note?: string }
 
+const bold = (s: string) => [...s.matchAll(/\*\*([^*]+)\*\*/g)].map((m) => m[1]).join(' ')
+const blank = (s: string) => s.replace(/\*\*[^*]+\*\*/g, '_____')
 async function faceOf(id: string): Promise<Face> {
   const [kind, ref, n] = id.split(':')
   if (kind === 'q' && exerciseInfo.has(ref)) {
@@ -37,6 +41,13 @@ async function faceOf(id: string): Promise<Face> {
   }
   if (kind === 'iv') { const v = (await loadVerbs()).find((x) => x.id === ref); if (v) return { type: 'verb', v } }
   if (kind === 'pv') { const p = (await loadPhrasals()).find((x) => x.id === ref); if (p) return { type: 'phrasal', p } }
+  const list = (Object.keys(TERM_LISTS) as TermList[]).find((l) => TERM_LISTS[l].card === kind)
+  if (list) { const t = (await loadTerms(list)).find((x) => x.id === ref); if (t) return { type: 'gap', title: t.en, sub: t.es, prompt: t.es, example: t.example, answers: [t.en, bold(t.example)], full: t.en, note: t.note } }
+  if (kind === 'wf') { const w = (await loadFamilies()).find((x) => x.id === ref); if (w) return { type: 'gap', title: w.base, sub: w.es, prompt: w.base.toUpperCase(), en: true, help: 'Completa la frase con una palabra de esta familia.', example: w.example, answers: [bold(w.example)], full: familyForms(w).join(', '), note: w.note } }
+  if (kind === 'cf') {
+    const c = (await loadConfusables()).find((x) => x.id === ref)
+    if (c) { const i = c.items[Math.floor(Math.random() * c.items.length)], names = c.items.map((x) => x.en).join(' / '); return { type: 'gap', title: names, sub: c.kind, prompt: names, en: true, help: 'Completa la frase con la adecuada, en la forma que corresponda.', example: i.example, answers: [bold(i.example)], full: `${i.en}: ${i.es}`, note: c.note } }
+  }
   return { type: kind === 'w' ? 'word' : 'gone' }
 }
 const faces = new Map<string, Promise<Face>>()
@@ -59,7 +70,7 @@ export function ReviewHome() {
 }
 function CardRow({ card }: { card: Card }) {
   const f = use(face(card.id))
-  const [title, sub] = f.type === 'question' ? [f.d.question.split('\n')[0], f.label] : f.type === 'verb' ? [f.v.base, f.v.es] : f.type === 'phrasal' ? [`${f.p.verb} ${f.p.particle}`, f.p.es] : f.type === 'word' ? [card.word?.text ?? '', card.word?.note ?? ''] : ['Contenido retirado', '']
+  const [title, sub] = f.type === 'question' ? [f.d.question.split('\n')[0], f.label] : f.type === 'verb' ? [f.v.base, f.v.es] : f.type === 'phrasal' ? [`${f.p.verb} ${f.p.particle}`, f.p.es] : f.type === 'gap' ? [f.title, f.sub] : f.type === 'word' ? [card.word?.text ?? '', card.word?.note ?? ''] : ['Contenido retirado', '']
   const wait = card.memory.due - Date.now()
   return <li className="entry" style={{ paddingRight: '.25rem' }}><span className="grow"><strong>{title}</strong><br /><span className="soft small">{sub}{sub && ' · '}{wait <= 0 ? 'pendiente' : `en ${interval(wait)}`}</span></span><Ico label="Quitar del repaso" onClick={() => void toggleCard(card.id)}><Trash2 /></Ico></li>
 }
@@ -92,8 +103,8 @@ function CardFace({ card, onGrade, onGone }: { card: Card; onGrade: (g: Grade) =
   const times = preview(card, Date.now())
   useEffect(() => { if (f.type === 'gone') onGone() }, [f]) // eslint-disable-line
   if (f.type === 'gone') return null
-  const say = f.type === 'verb' ? `${f.v.base}, ${f.v.past[0]}, ${f.v.participle[0]}` : f.type === 'phrasal' ? `${f.p.verb} ${f.p.particle}` : f.type === 'word' ? card.word!.text : ''
-  const right = f.type === 'question' ? f.check(value) : f.type === 'verb' ? matches(value, f.v.past) && matches(second, f.v.participle) : f.type === 'phrasal' ? matches(value, [`${f.p.verb} ${f.p.particle}`]) : false
+  const say = f.type === 'verb' ? `${f.v.base}, ${f.v.past[0]}, ${f.v.participle[0]}` : f.type === 'phrasal' ? `${f.p.verb} ${f.p.particle}` : f.type === 'gap' ? f.example.replace(/\*/g, '') : f.type === 'word' ? card.word!.text : ''
+  const right = f.type === 'question' ? f.check(value) : f.type === 'verb' ? matches(value, f.v.past) && matches(second, f.v.participle) : f.type === 'phrasal' ? matches(value, [`${f.p.verb} ${f.p.particle}`]) : f.type === 'gap' ? matches(value, f.answers) : false
   const clip = f.type === 'question' && f.ex?.part.startsWith('lis') ? clipOf(f.ex, f.d) : null
   const field = (label: string, v: string, set: (s: string) => void, focus = true) => <input className={`field ${seen && v ? (right ? 'good-in' : 'wrong-in') : ''}`} aria-label={label} placeholder={label} lang="en" autoComplete="off" autoCapitalize="none" autoCorrect="off" spellCheck={false} autoFocus={focus && matchMedia('(pointer: fine)').matches} readOnly={seen} value={v} onChange={(e) => set(e.target.value)} />
   return (
@@ -116,7 +127,8 @@ function CardFace({ card, onGrade, onGone }: { card: Card; onGrade: (g: Grade) =
           </div>}
         </>}
         {f.type === 'verb' && <><p><strong lang="en" style={{ fontSize: '1.4rem' }}>{f.v.base}</strong> <span className="soft">{f.v.es}</span></p>{field('Pasado', value, setValue)}{field('Participio', second, setSecond, false)}{seen && <><p lang="en"><strong>{f.v.past.join(' / ')} · {f.v.participle.join(' / ')}</strong></p><p className="en" lang="en"><Md>{f.v.example}</Md></p></>}</>}
-        {f.type === 'phrasal' && <><p style={{ fontSize: '1.15rem', fontWeight: 650 }}>{f.p.es}</p><p className="soft" lang="en">{f.p.def}</p><p className="en" lang="en"><Md>{seen ? f.p.example : f.p.example.replace(/\*\*[^*]+\*\*/g, '_____')}</Md></p>{field('Phrasal verb', value, setValue)}{seen && <p><strong lang="en" style={{ fontSize: '1.2rem' }}>{f.p.verb} {f.p.particle}</strong>{f.p.note && <><br /><Md>{f.p.note}</Md></>}</p>}</>}
+        {f.type === 'phrasal' && <><p style={{ fontSize: '1.15rem', fontWeight: 650 }}>{f.p.es}</p><p className="soft" lang="en">{f.p.def}</p><p className="en" lang="en"><Md>{seen ? f.p.example : blank(f.p.example)}</Md></p>{field('Phrasal verb', value, setValue)}{seen && <p><strong lang="en" style={{ fontSize: '1.2rem' }}>{f.p.verb} {f.p.particle}</strong>{f.p.note && <><br /><Md>{f.p.note}</Md></>}</p>}</>}
+        {f.type === 'gap' && <><p lang={f.en ? 'en' : undefined} style={{ fontSize: '1.15rem', fontWeight: 650 }}>{f.prompt}</p>{f.help && <p className="soft small">{f.help}</p>}<p className="en" lang="en"><Md>{seen ? f.example : blank(f.example)}</Md></p>{field('Tu respuesta', value, setValue)}{seen && <p><strong lang="en">{f.full}</strong>{f.note && <><br /><Md>{f.note}</Md></>}</p>}</>}
         {f.type === 'word' && <><p lang="en" style={{ fontSize: '1.4rem', fontWeight: 700 }}>{card.word!.text}</p>{card.word!.context && <p className="en soft" lang="en">{card.word!.context}</p>}{seen && <p>{card.word!.note || 'No escribiste ninguna nota.'}</p>}</>}
         {say && seen && canSpeak && <button type="button" className="btn quiet" style={{ justifySelf: 'start' }} onClick={() => speak(say)}><Volume2 />Escuchar</button>}
       </div>

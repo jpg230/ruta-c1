@@ -1,0 +1,2190 @@
+{
+  "id": "prepositions",
+  "order": 16,
+  "title": "Preposiciones",
+  "summary": "Qué preposición llevan verbos, adjetivos y sustantivos, expresiones fijas, tiempo y lugar.",
+  "keywords": [
+    "prepositions",
+    "preposiciones",
+    "dependent prepositions",
+    "depend on",
+    "married to",
+    "good at",
+    "reason for",
+    "increase in",
+    "on behalf of",
+    "in terms of",
+    "by means of",
+    "in time",
+    "on time",
+    "at the end",
+    "in the end",
+    "by",
+    "until",
+    "régimen preposicional",
+    "expresiones fijas",
+    "look forward to"
+  ],
+  "sections": [
+    {
+      "title": "Las que no coinciden con el español",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "La preposición depende de la palabra que la acompaña, no de la traducción. Apréndela siempre en bloque: no *depend*, sino *depend* **on**. Empieza por estas, que son las que más se fallan."
+        },
+        {
+          "type": "table",
+          "caption": "Preposición distinta",
+          "head": [
+            "Español",
+            "Inglés",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "depender de",
+              "depend **on**",
+              "It **depends on** the price."
+            ],
+            [
+              "consistir en, constar de",
+              "consist **of**",
+              "The jury **consists of** twelve people."
+            ],
+            [
+              "casado con",
+              "married **to**",
+              "He's **married to** a vet."
+            ],
+            [
+              "soñar con",
+              "dream **of / about**",
+              "I **dreamt about** my old school."
+            ],
+            [
+              "pensar en",
+              "think **about / of**",
+              "What are you **thinking about**?"
+            ],
+            [
+              "enamorarse de",
+              "fall in love **with**",
+              "She **fell in love with** Lisbon."
+            ],
+            [
+              "reírse de",
+              "laugh **at**",
+              "Don't **laugh at** him."
+            ],
+            [
+              "oler a, saber a",
+              "smell / taste **of**",
+              "The car **smells of** petrol."
+            ],
+            [
+              "insistir en",
+              "insist **on**",
+              "He **insisted on** paying."
+            ],
+            [
+              "felicitar por",
+              "congratulate **on**",
+              "We **congratulated her on** her promotion."
+            ],
+            [
+              "bueno en",
+              "good **at**",
+              "I'm not **good at** chess."
+            ],
+            [
+              "responsable de",
+              "responsible **for**",
+              "Who's **responsible for** security?"
+            ],
+            [
+              "amable con",
+              "kind **to**",
+              "They were very **kind to** us."
+            ],
+            [
+              "harto de",
+              "fed up **with**",
+              "I'm **fed up with** the traffic."
+            ],
+            [
+              "la razón de",
+              "the reason **for**",
+              "What was the **reason for** the delay?"
+            ],
+            [
+              "un aumento de (algo)",
+              "an increase **in**",
+              "an **increase in** rents"
+            ],
+            [
+              "un aumento del 5 %",
+              "an increase **of**",
+              "an **increase of** 5%"
+            ],
+            [
+              "a los 30 años",
+              "**at** the age of 30",
+              "She retired **at the age of** 50."
+            ],
+            [
+              "en la foto",
+              "**in** the photo",
+              "Who's that **in the photo**?"
+            ],
+            [
+              "por teléfono",
+              "**on** the phone, **by** phone",
+              "He's **on the phone**."
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "En inglés llevan preposición y en español no",
+          "head": [
+            "Verbo",
+            "Significado",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "ask for",
+              "pedir algo",
+              "We **asked for** the bill."
+            ],
+            [
+              "listen to",
+              "escuchar",
+              "**Listen to** this song."
+            ],
+            [
+              "look at / for",
+              "mirar / buscar",
+              "I'm **looking for** my keys."
+            ],
+            [
+              "pay for",
+              "pagar algo",
+              "Who **paid for** dinner?"
+            ],
+            [
+              "wait for",
+              "esperar",
+              "**Wait for** me!"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "En español llevan preposición y en inglés no",
+          "head": [
+            "Verbo",
+            "Significado",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "answer",
+              "responder a",
+              "He didn't **answer my question**."
+            ],
+            [
+              "approach",
+              "acercarse a",
+              "A man **approached us**."
+            ],
+            [
+              "attend",
+              "asistir a",
+              "Forty people **attended the talk**."
+            ],
+            [
+              "discuss",
+              "hablar de",
+              "We **discussed the plan**."
+            ],
+            [
+              "enter",
+              "entrar en",
+              "She **entered the lift**."
+            ],
+            [
+              "lack",
+              "carecer de",
+              "The team **lacks experience**."
+            ],
+            [
+              "marry",
+              "casarse con",
+              "He **married a dentist**."
+            ],
+            [
+              "reach",
+              "llegar a",
+              "We **reached the summit**."
+            ],
+            [
+              "resemble",
+              "parecerse a",
+              "He **resembles his uncle**."
+            ],
+            [
+              "trust",
+              "fiarse de",
+              "I don't **trust them**."
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Como sustantivos, algunos sí la llevan: *an answer* **to** *my question*, *a discussion* **about** *the plan*, *a lack* **of** *experience*. «Enter **into**» solo se usa en sentido figurado: *enter into an agreement*."
+        }
+      ]
+    },
+    {
+      "title": "Verbos con preposición",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Están agrupados por preposición para que los consultes. *Sb* es una persona (somebody) y *sth*, una cosa (something)."
+        },
+        {
+          "type": "table",
+          "caption": "Con «about» y «against»",
+          "head": [
+            "Verbo",
+            "Significado",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "boast about",
+              "presumir de",
+              "He's always **boasting about** his car."
+            ],
+            [
+              "care about",
+              "importarle a uno",
+              "She **cares about** her pupils."
+            ],
+            [
+              "complain about sth to sb",
+              "quejarse de algo a alguien",
+              "I **complained to** the manager **about** the noise."
+            ],
+            [
+              "worry about",
+              "preocuparse por",
+              "Don't **worry about** it."
+            ],
+            [
+              "advise against",
+              "desaconsejar",
+              "The doctor **advised against** flying."
+            ],
+            [
+              "discriminate against",
+              "discriminar a",
+              "The rule **discriminates against** part-timers."
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Con «at» y «for»",
+          "head": [
+            "Verbo",
+            "Significado",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "aim sth at sb",
+              "dirigir algo a",
+              "The ad **is aimed at** teenagers."
+            ],
+            [
+              "hint at",
+              "insinuar",
+              "She **hinted at** a pay rise."
+            ],
+            [
+              "stare at",
+              "mirar fijamente",
+              "Stop **staring at** them."
+            ],
+            [
+              "account for",
+              "explicar, suponer",
+              "Exports **account for** half of our sales."
+            ],
+            [
+              "apologise to sb for sth",
+              "disculparse",
+              "He **apologised for** being late."
+            ],
+            [
+              "apply for",
+              "solicitar",
+              "I've **applied for** a grant."
+            ],
+            [
+              "blame sb for sth",
+              "culpar a alguien de algo",
+              "They **blamed me for** the mistake."
+            ],
+            [
+              "compensate for",
+              "compensar",
+              "Nothing can **compensate for** lost time."
+            ],
+            [
+              "opt for",
+              "optar por",
+              "We **opted for** the cheaper one."
+            ],
+            [
+              "vouch for",
+              "responder por",
+              "I can **vouch for** her honesty."
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Con «from»",
+          "head": [
+            "Verbo",
+            "Significado",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "benefit from",
+              "beneficiarse de",
+              "Everyone will **benefit from** the new line."
+            ],
+            [
+              "differ from",
+              "diferir de",
+              "How does it **differ from** the old one?"
+            ],
+            [
+              "prevent sb from -ing",
+              "impedir que",
+              "Noise **prevented me from** sleeping."
+            ],
+            [
+              "recover from",
+              "recuperarse de",
+              "He's **recovering from** surgery."
+            ],
+            [
+              "refrain from",
+              "abstenerse de",
+              "Please **refrain from** smoking."
+            ],
+            [
+              "stem from",
+              "derivar de, deberse a",
+              "Her fear **stems from** an accident."
+            ],
+            [
+              "suffer from",
+              "sufrir, padecer",
+              "He **suffers from** migraines."
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Con «in» e «into»",
+          "head": [
+            "Verbo",
+            "Significado",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "believe in",
+              "creer en",
+              "I don't **believe in** luck."
+            ],
+            [
+              "confide in",
+              "confiarse a",
+              "She **confided in** her sister."
+            ],
+            [
+              "invest in",
+              "invertir en",
+              "They **invested in** solar panels."
+            ],
+            [
+              "result in",
+              "dar como resultado",
+              "The error **resulted in** long delays."
+            ],
+            [
+              "specialise in",
+              "especializarse en",
+              "The clinic **specialises in** sports injuries."
+            ],
+            [
+              "succeed in -ing",
+              "lograr",
+              "We **succeeded in** changing the date."
+            ],
+            [
+              "divide into",
+              "dividir en",
+              "**Divide** the dough **into** four."
+            ],
+            [
+              "look into",
+              "investigar",
+              "We'll **look into** the matter."
+            ],
+            [
+              "translate into",
+              "traducir a",
+              "It's been **translated into** Greek."
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Con «of»",
+          "head": [
+            "Verbo",
+            "Significado",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "accuse sb of",
+              "acusar de",
+              "He was **accused of** fraud."
+            ],
+            [
+              "approve of",
+              "aprobar, ver con buenos ojos",
+              "They don't **approve of** gambling."
+            ],
+            [
+              "convince sb of",
+              "convencer de",
+              "I'm **convinced of** his talent."
+            ],
+            [
+              "deprive sb of",
+              "privar de",
+              "Stress **deprives us of** sleep."
+            ],
+            [
+              "dispose of",
+              "deshacerse de",
+              "**Dispose of** batteries safely."
+            ],
+            [
+              "remind sb of",
+              "recordar a (parecido)",
+              "You **remind me of** my cousin."
+            ],
+            [
+              "rob sb of",
+              "robar, privar de",
+              "They **robbed him of** his watch."
+            ],
+            [
+              "suspect sb of",
+              "sospechar que",
+              "She's **suspected of** lying."
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Con «on»",
+          "head": [
+            "Verbo",
+            "Significado",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "base sth on",
+              "basar en",
+              "The film is **based on** a true story."
+            ],
+            [
+              "blame sth on sb",
+              "echar la culpa a",
+              "Don't **blame it on** the weather."
+            ],
+            [
+              "comment on",
+              "comentar",
+              "He refused to **comment on** the case."
+            ],
+            [
+              "concentrate / focus on",
+              "concentrarse en",
+              "I can't **concentrate on** my work."
+            ],
+            [
+              "elaborate on",
+              "dar más detalles de",
+              "Could you **elaborate on** that?"
+            ],
+            [
+              "embark on",
+              "emprender",
+              "She **embarked on** a new career."
+            ],
+            [
+              "impose sth on sb",
+              "imponer a",
+              "They **imposed** a fine **on** the club."
+            ],
+            [
+              "rely / count on",
+              "contar con, fiarse de",
+              "You can **rely on** me."
+            ],
+            [
+              "spend sth on",
+              "gastar en",
+              "He **spends** a fortune **on** shoes."
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Con «to»",
+          "head": [
+            "Verbo",
+            "Significado",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "adapt / adjust to",
+              "adaptarse a",
+              "It takes time to **adjust to** the heat."
+            ],
+            [
+              "amount to",
+              "equivaler a, ascender a",
+              "It **amounts to** blackmail."
+            ],
+            [
+              "appeal to",
+              "atraer a",
+              "The idea **appeals to** me."
+            ],
+            [
+              "attribute sth to",
+              "atribuir a",
+              "He **attributes** his success **to** luck."
+            ],
+            [
+              "contribute to",
+              "contribuir a",
+              "Diet **contributes to** good health."
+            ],
+            [
+              "lead to",
+              "llevar a, causar",
+              "This could **lead to** problems."
+            ],
+            [
+              "object to",
+              "oponerse a",
+              "Residents **objected to** the plan."
+            ],
+            [
+              "prefer sth to sth",
+              "preferir algo a algo",
+              "I **prefer** tea **to** coffee."
+            ],
+            [
+              "resort to",
+              "recurrir a",
+              "They **resorted to** threats."
+            ],
+            [
+              "see to",
+              "encargarse de",
+              "I'll **see to** the tickets."
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Con «with»",
+          "head": [
+            "Verbo",
+            "Significado",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "associate with",
+              "asociar con",
+              "I **associate** that smell **with** summer."
+            ],
+            [
+              "charge sb with",
+              "acusar formalmente de",
+              "He was **charged with** theft."
+            ],
+            [
+              "coincide with",
+              "coincidir con",
+              "It **coincides with** my birthday."
+            ],
+            [
+              "comply with",
+              "cumplir",
+              "Toys must **comply with** the regulations."
+            ],
+            [
+              "cope with",
+              "sobrellevar",
+              "How do you **cope with** the pressure?"
+            ],
+            [
+              "provide / supply sb with sth",
+              "proporcionar algo a alguien",
+              "They **provided us with** blankets."
+            ],
+            [
+              "tamper with",
+              "manipular",
+              "Someone **tampered with** the lock."
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Cambia la preposición y cambia el sentido",
+          "head": [
+            "Verbo",
+            "Una",
+            "Otra"
+          ],
+          "rows": [
+            [
+              "agree",
+              "**with** sb: I **agree with** you.",
+              "**on** sth: We **agreed on** a price. / **to** a proposal: He **agreed to** our terms."
+            ],
+            [
+              "apply",
+              "**to** a company",
+              "**for** a job"
+            ],
+            [
+              "ask",
+              "**for** help (pedir)",
+              "**about** prices (preguntar por)"
+            ],
+            [
+              "care",
+              "**about** (importar)",
+              "**for** (cuidar; en frases negativas, gustar)"
+            ],
+            [
+              "hear",
+              "**from** sb (tener noticias)",
+              "**of / about** sth (saber de algo)"
+            ],
+            [
+              "result",
+              "**in** + efecto",
+              "**from** + causa"
+            ],
+            [
+              "shout",
+              "**at** sb (con enfado)",
+              "**to** sb (para que te oiga)"
+            ],
+            [
+              "throw",
+              "**at** sb (para darle)",
+              "**to** sb (para que lo coja)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Adjetivos con preposición",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Con «about»",
+          "head": [
+            "Adjetivo",
+            "Significado"
+          ],
+          "rows": [
+            [
+              "anxious, worried, concerned about",
+              "preocupado por"
+            ],
+            [
+              "enthusiastic, excited about",
+              "entusiasmado, ilusionado con"
+            ],
+            [
+              "passionate about",
+              "apasionado de"
+            ],
+            [
+              "sceptical about",
+              "escéptico respecto a"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Con «at», «in» y «on»",
+          "head": [
+            "Adjetivo",
+            "Significado"
+          ],
+          "rows": [
+            [
+              "good, bad, hopeless at",
+              "bueno, malo, negado para"
+            ],
+            [
+              "surprised, shocked at (o by)",
+              "sorprendido, conmocionado por"
+            ],
+            [
+              "experienced in",
+              "con experiencia en"
+            ],
+            [
+              "fluent in",
+              "con dominio de (un idioma)"
+            ],
+            [
+              "involved in",
+              "implicado en"
+            ],
+            [
+              "lacking in",
+              "falto de"
+            ],
+            [
+              "dependent on",
+              "dependiente de"
+            ],
+            [
+              "intent on",
+              "empeñado en"
+            ],
+            [
+              "keen on",
+              "aficionado a"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Con «for» y «from»",
+          "head": [
+            "Adjetivo",
+            "Significado"
+          ],
+          "rows": [
+            [
+              "eligible for",
+              "con derecho a (ayuda, plaza)"
+            ],
+            [
+              "famous, well known for",
+              "famoso, conocido por"
+            ],
+            [
+              "responsible for",
+              "responsable de"
+            ],
+            [
+              "suitable for",
+              "adecuado para"
+            ],
+            [
+              "absent from",
+              "ausente de"
+            ],
+            [
+              "different from (o to)",
+              "diferente de"
+            ],
+            [
+              "exempt from",
+              "exento de"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Con «of»",
+          "head": [
+            "Adjetivo",
+            "Significado"
+          ],
+          "rows": [
+            [
+              "ashamed of",
+              "avergonzado de"
+            ],
+            [
+              "aware, conscious of",
+              "consciente de"
+            ],
+            [
+              "capable of",
+              "capaz de"
+            ],
+            [
+              "critical of",
+              "crítico con"
+            ],
+            [
+              "devoid of",
+              "desprovisto de"
+            ],
+            [
+              "fond of",
+              "aficionado a, encariñado con"
+            ],
+            [
+              "independent of",
+              "independiente de"
+            ],
+            [
+              "jealous, envious of",
+              "celoso, envidioso de"
+            ],
+            [
+              "reminiscent of",
+              "que recuerda a"
+            ],
+            [
+              "short of",
+              "escaso de"
+            ],
+            [
+              "typical of",
+              "típico de"
+            ],
+            [
+              "wary of",
+              "receloso de"
+            ],
+            [
+              "worthy of",
+              "digno de"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Con «to»",
+          "head": [
+            "Adjetivo",
+            "Significado"
+          ],
+          "rows": [
+            [
+              "accustomed, used to",
+              "acostumbrado a"
+            ],
+            [
+              "addicted to",
+              "adicto a"
+            ],
+            [
+              "allergic to",
+              "alérgico a"
+            ],
+            [
+              "committed to",
+              "comprometido con"
+            ],
+            [
+              "devoted to",
+              "entregado a"
+            ],
+            [
+              "essential, vital to (o for)",
+              "esencial para"
+            ],
+            [
+              "immune to",
+              "inmune a"
+            ],
+            [
+              "indifferent to",
+              "indiferente a"
+            ],
+            [
+              "married, engaged to",
+              "casado, prometido con"
+            ],
+            [
+              "opposed to",
+              "contrario a"
+            ],
+            [
+              "prone to",
+              "propenso a"
+            ],
+            [
+              "relevant to",
+              "pertinente para"
+            ],
+            [
+              "sensitive to",
+              "sensible a"
+            ],
+            [
+              "similar, identical to",
+              "similar, idéntico a"
+            ],
+            [
+              "subject to",
+              "sujeto a"
+            ],
+            [
+              "superior, inferior to",
+              "superior, inferior a"
+            ],
+            [
+              "vulnerable to",
+              "vulnerable a"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Con «with»",
+          "head": [
+            "Adjetivo",
+            "Significado"
+          ],
+          "rows": [
+            [
+              "angry, annoyed with sb",
+              "enfadado con"
+            ],
+            [
+              "bored with",
+              "aburrido de"
+            ],
+            [
+              "compatible with",
+              "compatible con"
+            ],
+            [
+              "consistent with",
+              "coherente con"
+            ],
+            [
+              "disappointed with (o by, in)",
+              "decepcionado con"
+            ],
+            [
+              "familiar with",
+              "que conoce, familiarizado con"
+            ],
+            [
+              "fed up with",
+              "harto de"
+            ],
+            [
+              "obsessed with",
+              "obsesionado con"
+            ],
+            [
+              "popular with",
+              "que gusta a"
+            ],
+            [
+              "satisfied, pleased with",
+              "satisfecho, contento con"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Personas y cosas.** *Angry* **with** *my boss* **about** *the rota*; *grateful* **to** *you* **for** *your help*; *sorry* **for** *Tom* (me da pena), *sorry* **about** *the mess* (lo siento).",
+            "**«Familiar».** *I'm familiar* **with** *the area* (la conozco), pero *The area is familiar* **to** *me* (me resulta conocida).",
+            "**Variantes.** *Different* **to** es normal en inglés británico y *different* **than**, en americano. *Bored* **of** se oye mucho, pero en un texto formal es mejor *with*."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Sustantivos con preposición",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A menudo no coinciden con el verbo o el adjetivo de su familia: *They* **demand** *change*, pero *a demand* **for** *change*; *He's* **proud of** *it*, pero *He takes* **pride in** *it*."
+        },
+        {
+          "type": "table",
+          "caption": "Con «for»",
+          "head": [
+            "Sustantivo",
+            "Significado"
+          ],
+          "rows": [
+            [
+              "admiration, respect for",
+              "admiración, respeto por"
+            ],
+            [
+              "cure for",
+              "cura de"
+            ],
+            [
+              "demand, need for",
+              "demanda, necesidad de"
+            ],
+            [
+              "preference for",
+              "preferencia por"
+            ],
+            [
+              "reason, excuse for",
+              "razón, excusa de"
+            ],
+            [
+              "reputation for",
+              "fama de"
+            ],
+            [
+              "responsibility for",
+              "responsabilidad de"
+            ],
+            [
+              "room for",
+              "espacio para, margen de"
+            ],
+            [
+              "substitute for",
+              "sustituto de"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Con «in»",
+          "head": [
+            "Sustantivo",
+            "Significado"
+          ],
+          "rows": [
+            [
+              "belief, faith, confidence in",
+              "creencia, fe, confianza en"
+            ],
+            [
+              "change, improvement in",
+              "cambio, mejora en"
+            ],
+            [
+              "delay in",
+              "retraso en"
+            ],
+            [
+              "difficulty in -ing (o sin «in»)",
+              "dificultad para"
+            ],
+            [
+              "interest in",
+              "interés por"
+            ],
+            [
+              "rise, increase in",
+              "subida, aumento de"
+            ],
+            [
+              "fall, drop, decline in",
+              "caída, descenso de"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Con «of»",
+          "head": [
+            "Sustantivo",
+            "Significado"
+          ],
+          "rows": [
+            [
+              "advantage, benefit of",
+              "ventaja, beneficio de"
+            ],
+            [
+              "cause of",
+              "causa de"
+            ],
+            [
+              "knowledge, understanding of",
+              "conocimiento, comprensión de"
+            ],
+            [
+              "lack, shortage of",
+              "falta, escasez de"
+            ],
+            [
+              "risk, danger of",
+              "riesgo, peligro de"
+            ],
+            [
+              "way, means of",
+              "manera, medio de"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Con «on»",
+          "head": [
+            "Sustantivo",
+            "Significado"
+          ],
+          "rows": [
+            [
+              "advice, information on (o about)",
+              "consejos, información sobre"
+            ],
+            [
+              "ban, restriction on",
+              "prohibición, restricción de"
+            ],
+            [
+              "effect, impact, influence on",
+              "efecto, impacto, influencia en"
+            ],
+            [
+              "emphasis on",
+              "énfasis en"
+            ],
+            [
+              "expert on (o in)",
+              "experto en"
+            ],
+            [
+              "tax on",
+              "impuesto sobre"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Con «to»",
+          "head": [
+            "Sustantivo",
+            "Significado"
+          ],
+          "rows": [
+            [
+              "access to",
+              "acceso a"
+            ],
+            [
+              "alternative to",
+              "alternativa a"
+            ],
+            [
+              "approach to",
+              "enfoque de"
+            ],
+            [
+              "attitude to (o towards)",
+              "actitud ante"
+            ],
+            [
+              "damage to",
+              "daños en"
+            ],
+            [
+              "exception to",
+              "excepción a"
+            ],
+            [
+              "key to",
+              "clave de"
+            ],
+            [
+              "objection, resistance to",
+              "objeción, resistencia a"
+            ],
+            [
+              "right to",
+              "derecho a"
+            ],
+            [
+              "solution, answer to",
+              "solución, respuesta a"
+            ],
+            [
+              "threat to",
+              "amenaza para"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Con otras",
+          "head": [
+            "Sustantivo",
+            "Significado"
+          ],
+          "rows": [
+            [
+              "difference, gap between",
+              "diferencia, brecha entre"
+            ],
+            [
+              "relationship between A and B",
+              "relación entre A y B"
+            ],
+            [
+              "relationship with",
+              "relación con"
+            ],
+            [
+              "insight, research, inquiry into",
+              "visión, investigación sobre"
+            ],
+            [
+              "control, power over",
+              "control, poder sobre"
+            ],
+            [
+              "advantage over sb",
+              "ventaja sobre alguien"
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "«In» y «of» con las cantidades: *a rise* **in** *unemployment* (lo que sube), *a rise* **of** *3%* (cuánto). Con el verbo se usa «by»: *Unemployment rose* **by** *3%*."
+        }
+      ]
+    },
+    {
+      "title": "Expresiones fijas",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Con «at» y «by»",
+          "head": [
+            "Expresión",
+            "Significado"
+          ],
+          "rows": [
+            [
+              "at all costs",
+              "a toda costa"
+            ],
+            [
+              "at first sight",
+              "a primera vista"
+            ],
+            [
+              "at risk, at stake",
+              "en peligro, en juego"
+            ],
+            [
+              "at short notice",
+              "con poca antelación"
+            ],
+            [
+              "at the expense of",
+              "a costa de"
+            ],
+            [
+              "by accident, by chance",
+              "sin querer, por casualidad"
+            ],
+            [
+              "by all means",
+              "por supuesto"
+            ],
+            [
+              "by means of",
+              "por medio de"
+            ],
+            [
+              "by no means",
+              "en absoluto"
+            ],
+            [
+              "by virtue of",
+              "en virtud de"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Con «in»",
+          "head": [
+            "Expresión",
+            "Significado"
+          ],
+          "rows": [
+            [
+              "in accordance with",
+              "de acuerdo con (una norma)"
+            ],
+            [
+              "in advance",
+              "por adelantado"
+            ],
+            [
+              "in charge of",
+              "a cargo de"
+            ],
+            [
+              "in favour of",
+              "a favor de"
+            ],
+            [
+              "in (the) light of",
+              "a la vista de"
+            ],
+            [
+              "in need of",
+              "necesitado de"
+            ],
+            [
+              "in terms of",
+              "en lo que se refiere a"
+            ],
+            [
+              "in the long / short run",
+              "a la larga / a corto plazo"
+            ],
+            [
+              "in the meantime",
+              "mientras tanto"
+            ],
+            [
+              "in vain",
+              "en vano"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Con «on»",
+          "head": [
+            "Expresión",
+            "Significado"
+          ],
+          "rows": [
+            [
+              "on account of",
+              "a causa de"
+            ],
+            [
+              "on average",
+              "de media"
+            ],
+            [
+              "on behalf of",
+              "en nombre de"
+            ],
+            [
+              "on condition that",
+              "con la condición de que"
+            ],
+            [
+              "on purpose",
+              "a propósito"
+            ],
+            [
+              "on second thoughts",
+              "pensándolo bien"
+            ],
+            [
+              "on the grounds that / of",
+              "alegando que, por motivos de"
+            ],
+            [
+              "on the verge of",
+              "al borde de, a punto de"
+            ],
+            [
+              "on the whole",
+              "en general"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Con «out of», «under» y «beyond»",
+          "head": [
+            "Expresión",
+            "Significado"
+          ],
+          "rows": [
+            [
+              "out of date",
+              "anticuado, caducado"
+            ],
+            [
+              "out of the question",
+              "impensable"
+            ],
+            [
+              "out of reach",
+              "fuera del alcance"
+            ],
+            [
+              "out of work",
+              "sin trabajo"
+            ],
+            [
+              "under control",
+              "bajo control"
+            ],
+            [
+              "under pressure",
+              "bajo presión"
+            ],
+            [
+              "under the impression that",
+              "con la idea de que"
+            ],
+            [
+              "under way",
+              "en marcha"
+            ],
+            [
+              "beyond belief",
+              "increíble"
+            ],
+            [
+              "beyond doubt",
+              "fuera de toda duda"
+            ],
+            [
+              "beyond repair",
+              "sin arreglo posible"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Con otras",
+          "head": [
+            "Expresión",
+            "Significado"
+          ],
+          "rows": [
+            [
+              "for the sake of",
+              "por el bien de"
+            ],
+            [
+              "for the time being",
+              "por ahora"
+            ],
+            [
+              "from scratch",
+              "desde cero"
+            ],
+            [
+              "to some extent",
+              "hasta cierto punto"
+            ],
+            [
+              "with a view to -ing",
+              "con vistas a"
+            ],
+            [
+              "with regard to",
+              "con respecto a"
+            ],
+            [
+              "within reason",
+              "dentro de lo razonable"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "She got the job **on the grounds of** experience, not age.",
+              "es": "Por su experiencia, no por su edad."
+            },
+            {
+              "en": "He was **under the impression that** lunch was free.",
+              "es": "Tenía entendido que la comida era gratis."
+            },
+            {
+              "en": "**In terms of** price, there's little between them.",
+              "es": "En cuanto al precio, apenas hay diferencia."
+            },
+            {
+              "en": "A move abroad is **out of the question** this year.",
+              "es": "Mudarse al extranjero este año es impensable."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Tiempo y lugar: casos difíciles",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Tiempo",
+          "head": [
+            "Contraste",
+            "Diferencia",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "in time / on time",
+              "con tiempo / puntual",
+              "We got there **in time** for a coffee. The train left **on time**."
+            ],
+            [
+              "in the end / at the end",
+              "al final, tras varias cosas / en la parte final",
+              "**In the end** we stayed. She cries **at the end of** the film."
+            ],
+            [
+              "by / until",
+              "como límite, antes de / hasta",
+              "Reply **by** Friday. I'm away **until** Friday."
+            ],
+            [
+              "for / during",
+              "cuánto dura / cuándo ocurre",
+              "It rained **for** an hour **during** the match."
+            ],
+            [
+              "in / within",
+              "al cabo de / en menos de",
+              "I'll be back **in** an hour. Reply **within** 48 hours."
+            ],
+            [
+              "in / on + parte del día",
+              "en general / de un día concreto",
+              "**in** the morning, **on** Monday morning, **on** a cold morning"
+            ],
+            [
+              "at / on Christmas",
+              "esos días / el día 25",
+              "**at** Christmas, **on** Christmas Day"
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Sin preposición con *last, next, this* y *every*: *I saw her* **last Friday**. *At the weekend* es británico; *on the weekend*, americano."
+        },
+        {
+          "type": "table",
+          "caption": "Lugar",
+          "head": [
+            "Contraste",
+            "Diferencia",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "arrive in / at",
+              "ciudad o país / sitio concreto",
+              "**arrive in** Rome, **arrive at** the station"
+            ],
+            [
+              "on / in + transporte",
+              "puedes ir de pie / no puedes",
+              "**on** the bus, train, plane; **in** the car, a taxi"
+            ],
+            [
+              "in the way / on the way",
+              "estorbando / de camino",
+              "You're **in the way**. I'll buy it **on the way**."
+            ],
+            [
+              "in the corner / on the corner",
+              "rincón / esquina",
+              "a lamp **in the corner**, a shop **on the corner**"
+            ],
+            [
+              "in hospital / at the hospital",
+              "ingresado / en el edificio",
+              "He's **in hospital**. I work **at the hospital**."
+            ],
+            [
+              "in front of / opposite",
+              "delante / enfrente, cara a cara",
+              "The bank is **opposite** the park, across the road."
+            ],
+            [
+              "between / among",
+              "entre elementos separados / dentro de un grupo",
+              "**between** the two houses, **among** friends"
+            ],
+            [
+              "above / over",
+              "más arriba / encima, cubriendo o cruzando",
+              "the flat **above**, a bridge **over** the river"
+            ],
+            [
+              "beside / besides",
+              "al lado de / además de",
+              "Sit **beside** me. Who came **besides** Ana?"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "*on the first floor*, *on page 12*, *on the left*, *on the coast*, *on an island*, *on the outskirts*",
+            "*in the street*, *in the queue*, *in the north*, *in the middle*, *in the distance*",
+            "*at the top / bottom of the page*, *at the back of the room*, *at a party*, *at sea*"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Preposición + «-ing»",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Detrás de una preposición, el verbo va siempre en **-ing**, aunque en español usemos infinitivo."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "**Instead of complaining**, do something about it.",
+              "es": "En lugar de quejarte…"
+            },
+            {
+              "en": "You can save money **by booking** early.",
+              "es": "Reservando pronto. «By» indica el modo."
+            },
+            {
+              "en": "**On hearing** the news, she burst into tears.",
+              "es": "Al oír la noticia… (formal)"
+            },
+            {
+              "en": "He left **without being seen**.",
+              "es": "Sin que lo vieran."
+            },
+            {
+              "en": "Do you mind? I object **to people using** their phones here.",
+              "es": "Con otro sujeto: persona + -ing."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "El problema es **to**, que a veces es preposición. Haz la prueba: si detrás cabe un sustantivo o *it*, es preposición y pide **-ing**. *I look forward to* **it** → *I look forward to* **meeting** *you*."
+        },
+        {
+          "type": "table",
+          "caption": "«To» preposición: seguido de «-ing»",
+          "head": [
+            "Expresión",
+            "Significado"
+          ],
+          "rows": [
+            [
+              "be / get used to",
+              "estar acostumbrado, acostumbrarse a"
+            ],
+            [
+              "be committed / dedicated to",
+              "estar comprometido con, dedicado a"
+            ],
+            [
+              "be opposed to, object to",
+              "oponerse a"
+            ],
+            [
+              "come close to",
+              "estar a punto de"
+            ],
+            [
+              "devote time to",
+              "dedicar tiempo a"
+            ],
+            [
+              "get round to",
+              "encontrar el momento de"
+            ],
+            [
+              "look forward to",
+              "tener ganas de"
+            ],
+            [
+              "when it comes to",
+              "cuando se trata de"
+            ],
+            [
+              "with a view to",
+              "con vistas a"
+            ],
+            [
+              "in addition to",
+              "además de"
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "*I* **used to live** *alone* (antes vivía solo) no es lo mismo que *I'm* **used to living** *alone* (estoy acostumbrado). Y tras *but* y *except* con el sentido de «salvo» suele ir infinitivo sin «to»: *He did nothing* **but complain**."
+        },
+        {
+          "type": "p",
+          "text": "Una preposición tampoco puede ir seguida de «that». Hay que cambiar la estructura: *in spite of* **the fact that** *it rained*, *It depends on* **whether** *they agree*."
+        }
+      ]
+    },
+    {
+      "title": "Preposición al final",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "En inglés la preposición suele quedarse detrás del verbo o el adjetivo del que depende, aunque su complemento esté al principio. No es un error ni resulta descuidado."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Dónde ocurre",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "Preguntas",
+              "What are you afraid **of**?"
+            ],
+            [
+              "Preguntas indirectas",
+              "I wonder who this belongs **to**."
+            ],
+            [
+              "Oraciones de relativo",
+              "That's the woman I told you **about**."
+            ],
+            [
+              "Pasiva",
+              "The children are being looked **after**."
+            ],
+            [
+              "Infinitivo",
+              "I need someone to talk **to**."
+            ],
+            [
+              "Con «worth»",
+              "It isn't worth arguing **about**."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "En registro formal se puede adelantar delante de *whom* o *which*, pero no de *that* ni, en un texto cuidado, de *who*: *the firm* **for which** *she works*, *the person* **to whom** *I spoke*."
+        },
+        {
+          "type": "note",
+          "text": "No la muevas si forma parte de un phrasal verb: se dice *the noise we* **put up with**, no *the noise with which we put up*."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "bad": "It depends of the time we finish.",
+      "good": "It depends on the time we finish.",
+      "why": "«Depender de» es «depend on». Lo mismo con «dependent on», aunque «independent» lleva «of»."
+    },
+    {
+      "bad": "Thank you for invite me to the opening.",
+      "good": "Thank you for inviting me to the opening.",
+      "why": "Detrás de una preposición, el verbo va en «-ing»."
+    },
+    {
+      "bad": "When we entered in the restaurant, it was empty.",
+      "good": "When we entered the restaurant, it was empty.",
+      "why": "«Enter» lleva el lugar directamente, sin «in»."
+    },
+    {
+      "bad": "I look forward to hear from you.",
+      "good": "I look forward to hearing from you.",
+      "why": "En «look forward to», «to» es preposición, no la marca del infinitivo."
+    },
+    {
+      "bad": "The reason of my call is simple.",
+      "good": "The reason for my call is simple.",
+      "why": "«Reason» lleva «for», también con «-ing»: «my reason for calling»."
+    },
+    {
+      "bad": "We arrived to the airport at six.",
+      "good": "We arrived at the airport at six.",
+      "why": "«Arrive» no lleva «to»: «at» con sitios e «in» con ciudades y países. Con «get» sí: «We got to the airport»."
+    },
+    {
+      "bad": "My sister works in the marketing since ten years.",
+      "good": "My sister has worked in marketing for ten years.",
+      "why": "«Since» marca el punto de partida («since 2015») y «for», la duración. Además, hace falta el present perfect."
+    }
+  ],
+  "exam": [
+    "**Parte 2 (open cloze).** Las preposiciones son de los huecos más habituales. Antes de decidir, busca la palabra que la rige, que puede estar lejos o detrás: *What we all agreed* **on** *was…*",
+    "**Parte 1.** Las cuatro opciones suelen significar algo parecido y la preposición de detrás descarta varias: *capable* pide **of**, *able* pide **to** + infinitivo y *likely*, también.",
+    "**Parte 4.** Muchas transformaciones cambian de categoría y, con ella, de preposición: *It affected us* → *It had an effect* **on** *us*; *They stopped him leaving* → *He was prevented* **from** *leaving*.",
+    "**Writing.** Expresiones como *in terms of*, *on the grounds that* o *with a view to* dan precisión a un informe o una propuesta. Úsalas solo si sabes qué forma llevan detrás."
+  ],
+  "exercises": [
+    {
+      "n": 1,
+      "type": "choice",
+      "prompt": "Many of the club's financial problems stem ___ a decision taken twenty years ago.",
+      "options": [
+        "in",
+        "of",
+        "from",
+        "on"
+      ],
+      "answer": "C",
+      "why": "«Stem from» significa derivar de, tener su origen en.",
+      "others": {
+        "A": "«In» iría con «result» para el efecto («result in»), no con «stem».",
+        "B": "«Of» es un calco de «derivan de»; «stem» solo admite «from».",
+        "D": "«On» va con verbos como «depend» o «rely», no con «stem»."
+      }
+    },
+    {
+      "n": 2,
+      "type": "choice",
+      "prompt": "Last year saw a sharp increase ___ the number of people cycling to work.",
+      "options": [
+        "in",
+        "of",
+        "on",
+        "at"
+      ],
+      "answer": "A",
+      "why": "«An increase in» introduce lo que aumenta: aquí, el número de personas.",
+      "others": {
+        "B": "«An increase of» indica la cuantía: «an increase of 20%».",
+        "C": "«On» va con «effect» o «impact», no con «increase».",
+        "D": "«At» no se combina con «increase» para decir qué aumenta."
+      }
+    },
+    {
+      "n": 3,
+      "type": "choice",
+      "prompt": "Small firms are particularly ___ to sudden changes in energy prices.",
+      "options": [
+        "aware",
+        "dependent",
+        "capable",
+        "vulnerable"
+      ],
+      "answer": "D",
+      "why": "«Vulnerable to»: es la única de las cuatro que lleva «to».",
+      "others": {
+        "A": "«Aware» lleva «of»: «aware of the changes».",
+        "B": "«Dependent» lleva «on»: «dependent on energy prices».",
+        "C": "«Capable» lleva «of»: «capable of adapting»."
+      }
+    },
+    {
+      "n": 4,
+      "type": "choice",
+      "prompt": "The piano had been damaged ___ repair, so we had to throw it away.",
+      "options": [
+        "above",
+        "beyond",
+        "under",
+        "without"
+      ],
+      "answer": "B",
+      "why": "«Beyond repair» significa sin arreglo posible, y por eso lo tiraron.",
+      "others": {
+        "A": "«Above repair» no existe como expresión.",
+        "C": "«Under repair» significa «en reparación», no el grado del daño.",
+        "D": "«Without repair» sería un calco de «sin arreglo»."
+      }
+    },
+    {
+      "n": 5,
+      "type": "choice",
+      "prompt": "I need your comments ___ Thursday at the latest, because the brochure goes to print on Friday.",
+      "options": [
+        "until",
+        "within",
+        "by",
+        "since"
+      ],
+      "answer": "C",
+      "why": "«By» marca el límite: el jueves o antes. «At the latest» lo confirma.",
+      "others": {
+        "A": "«Until» indica que algo continúa hasta ese momento, y aquí se trata de una entrega.",
+        "B": "«Within» va con una duración: «within three days».",
+        "D": "«Since» indica el punto de partida de algo que empezó en el pasado."
+      }
+    },
+    {
+      "n": 6,
+      "type": "choice",
+      "prompt": "We argued for weeks about where to go, but ___ we just stayed at home.",
+      "options": [
+        "at the end",
+        "in the end",
+        "by the end",
+        "to the end"
+      ],
+      "answer": "B",
+      "why": "«In the end» significa finalmente, después de todo lo anterior.",
+      "others": {
+        "A": "«At the end» señala la parte final de algo y necesita «of»: «at the end of the month».",
+        "C": "«By the end» indica un límite temporal («by the end, everyone was asleep»), no el desenlace.",
+        "D": "«To the end» significa «hasta el final»: «We stayed to the end»."
+      }
+    },
+    {
+      "n": 7,
+      "type": "choice",
+      "prompt": "She has devoted most of her career ___ the causes of dementia.",
+      "options": [
+        "to studying",
+        "to study",
+        "studying",
+        "for studying"
+      ],
+      "answer": "A",
+      "why": "En «devote something to», «to» es preposición, así que el verbo va en «-ing».",
+      "others": {
+        "B": "Trata «to» como marca de infinitivo, pero es preposición: «devoted her career to it».",
+        "C": "Falta la preposición «to» que exige «devote». Sin ella sí se diría «spent her career studying».",
+        "D": "«Devote» se construye con «to», no con «for»."
+      }
+    },
+    {
+      "n": 8,
+      "type": "gap",
+      "prompt": "___ behalf of the whole department, I'd like to wish you a very happy retirement.",
+      "answers": [
+        "On"
+      ],
+      "why": "«On behalf of» significa en nombre de.",
+      "others": "No es «in», aunque en español digamos «en nombre de»."
+    },
+    {
+      "n": 9,
+      "type": "gap",
+      "prompt": "A former employee has been accused ___ passing confidential documents to the press.",
+      "answers": [
+        "of"
+      ],
+      "why": "«Accuse somebody of + -ing». La pasiva mantiene la preposición.",
+      "others": "«With» va con «charge»: «He was charged with theft»."
+    },
+    {
+      "n": 10,
+      "type": "gap",
+      "prompt": "There's no point complaining to me about the rent. It's the landlord you need to take it up ___.",
+      "answers": [
+        "with"
+      ],
+      "why": "«Take something up with somebody» es plantearle un asunto a alguien. La persona («the landlord») se ha adelantado y la preposición queda al final.",
+      "others": "Sin «with» no se sabría qué relación tiene el casero con el verbo."
+    },
+    {
+      "n": 11,
+      "type": "gap",
+      "prompt": "I'm hopeless ___ remembering names, so forgive me if I get yours wrong.",
+      "answers": [
+        "at"
+      ],
+      "why": "«Hopeless at», como «good at» y «bad at», indica la capacidad para algo.",
+      "others": "«In» es el error típico, por influencia de «malo en»."
+    },
+    {
+      "n": 12,
+      "type": "gap",
+      "prompt": "We bought the paint in March, but we never got round to ___ (do) the spare room.",
+      "hint": "Usa la forma correcta de «do».",
+      "answers": [
+        "doing"
+      ],
+      "why": "«Get round to» (encontrar el momento de) lleva «to» preposición: el verbo va en «-ing».",
+      "others": "«Do» trataría «to» como marca de infinitivo."
+    },
+    {
+      "n": 13,
+      "type": "gap",
+      "prompt": "Could you move your suitcase, please? It's ___ the way and nobody can get past.",
+      "hint": "Una preposición.",
+      "answers": [
+        "in"
+      ],
+      "why": "«In the way» significa estorbando el paso.",
+      "others": "«On the way» significa «de camino»."
+    },
+    {
+      "n": 14,
+      "type": "rewrite",
+      "lead": "The match could not go ahead because of the heavy snow.",
+      "key": "PREVENTED",
+      "before": "The match",
+      "after": "ahead by the heavy snow.",
+      "answers": [
+        "was prevented from going"
+      ],
+      "why": "«Prevent something from + -ing», aquí en pasiva: «was prevented from going».",
+      "others": "«Was prevented to go» es un calco de «impedir»: «prevent» no lleva infinitivo."
+    },
+    {
+      "n": 15,
+      "type": "rewrite",
+      "lead": "It isn't my fault that the files were lost.",
+      "key": "RESPONSIBLE",
+      "before": "I",
+      "after": "the loss of the files.",
+      "answers": [
+        "am not responsible for",
+        "was not responsible for",
+        "cannot be held responsible for",
+        "can't be held responsible for",
+        "should not be held responsible for",
+        "am in no way responsible for",
+        "was in no way responsible for",
+        "am not the one responsible for",
+        "am not the person responsible for"
+      ],
+      "why": "«Responsible» lleva «for» delante de aquello que se ha causado.",
+      "others": "«Responsible of» calca el español «responsable de»."
+    },
+    {
+      "n": 16,
+      "type": "rewrite",
+      "lead": "They postponed the opening because there weren't enough staff.",
+      "key": "LACK",
+      "before": "The opening was postponed",
+      "after": "staff.",
+      "answers": [
+        "because of a lack of",
+        "because of lack of",
+        "because of the lack of",
+        "due to a lack of",
+        "due to lack of",
+        "due to the lack of",
+        "owing to a lack of",
+        "owing to lack of",
+        "owing to the lack of",
+        "on account of a lack of",
+        "on account of lack of",
+        "on account of the lack of",
+        "as a result of lack of",
+        "for lack of",
+        "for a lack of",
+        "through lack of",
+        "through a lack of",
+        "given the lack of",
+        "given a lack of",
+        "thanks to a lack of",
+        "thanks to the lack of",
+        "thanks to lack of",
+        "by a lack of",
+        "by the lack of",
+        "because there was a lack of",
+        "as there was a lack of",
+        "since there was a lack of"
+      ],
+      "why": "El sustantivo «lack» lleva «of». Delante hace falta una expresión de causa, como «because of» o «due to».",
+      "others": "El verbo «lack», en cambio, no lleva preposición: «They lacked staff»."
+    },
+    {
+      "n": 17,
+      "type": "rewrite",
+      "lead": "The airline cut its costs, but passenger comfort suffered as a result.",
+      "key": "EXPENSE",
+      "before": "The airline cut its costs",
+      "after": "passenger comfort.",
+      "answers": [
+        "at the expense of",
+        "but at the expense of"
+      ],
+      "why": "«At the expense of» significa a costa de: una cosa mejora y otra sale perjudicada.",
+      "others": "La expresión lleva artículo y «of»; «on the expense of» no es correcto."
+    },
+    {
+      "n": 18,
+      "type": "fix",
+      "prompt": "We discussed about the new timetable for over an hour.",
+      "answers": [
+        "We discussed the new timetable for over an hour",
+        "We talked about the new timetable for over an hour",
+        "We spoke about the new timetable for over an hour",
+        "We had a discussion about the new timetable for over an hour",
+        "We were discussing the new timetable for over an hour",
+        "We were talking about the new timetable for over an hour"
+      ],
+      "why": "«Discuss» lleva complemento directo, sin «about». También se corrige con «talk about».",
+      "others": "La confusión viene de «talk about» y del sustantivo, que sí lleva preposición: «a discussion about»."
+    },
+    {
+      "n": 19,
+      "type": "fix",
+      "prompt": "Her brother is married with a Norwegian architect.",
+      "answers": [
+        "Her brother is married to a Norwegian architect",
+        "Her brother married a Norwegian architect",
+        "Her brother got married to a Norwegian architect"
+      ],
+      "why": "«Married» lleva «to». El verbo «marry», en cambio, no lleva preposición.",
+      "others": "«Married with» solo se usa en expresiones como «married with two children» (casado y con dos hijos)."
+    },
+    {
+      "n": 20,
+      "type": "fix",
+      "prompt": "That's the flat which I used to live when I was a student.",
+      "answers": [
+        "That's the flat which I used to live in when I was a student",
+        "That's the flat that I used to live in when I was a student",
+        "That's the flat I used to live in when I was a student",
+        "That's the flat in which I used to live when I was a student",
+        "That's the flat where I used to live when I was a student",
+        "That's the flat which I lived in when I was a student",
+        "That's the flat that I lived in when I was a student",
+        "That's the flat I lived in when I was a student",
+        "That's the flat in which I lived when I was a student",
+        "That's the flat where I lived when I was a student"
+      ],
+      "why": "«Live» necesita «in»: al final con «which», «that» o sin relativo, o delante de «which» en registro formal. «Where» ya incluye la idea de lugar y no la lleva.",
+      "others": "«The flat where I used to live in» repite el lugar dos veces."
+    }
+  ]
+}

@@ -19,6 +19,9 @@ const Topic = lazy(() => g().then((m) => ({ default: m.Topic })))
 const Verbs = lazy(() => g().then((m) => ({ default: m.Verbs })))
 const VerbTest = lazy(() => g().then((m) => ({ default: m.VerbTest })))
 const Phrasals = lazy(() => g().then((m) => ({ default: m.Phrasals })))
+const Terms = lazy(() => g().then((m) => ({ default: m.Terms })))
+const Families = lazy(() => g().then((m) => ({ default: m.Families })))
+const Confusables = lazy(() => g().then((m) => ({ default: m.Confusables })))
 const x = () => import('./screens/Expression.tsx')
 const ExpressionHome = lazy(() => x().then((m) => ({ default: m.ExpressionHome })))
 const WritingScreen = lazy(() => x().then((m) => ({ default: m.WritingScreen })))
@@ -88,6 +91,11 @@ export default function App() {
             <Route path="/gramatica/verbos" element={<Verbs />} />
             <Route path="/gramatica/verbos/prueba" element={<VerbTest />} />
             <Route path="/gramatica/phrasal" element={<Phrasals />} />
+            <Route path="/gramatica/familias" element={<Families />} />
+            <Route path="/gramatica/confusiones" element={<Confusables />} />
+            <Route path="/gramatica/collocations" element={<Terms key="co" list="collocations" />} />
+            <Route path="/gramatica/vocabulario" element={<Terms key="vo" list="vocabulary" />} />
+            <Route path="/gramatica/conectores" element={<Terms key="cn" list="connectors" />} />
             <Route path="/examen" element={<ExamHome />} />
             <Route path="/examen/:paper" element={<Exam />} />
             <Route path="/ejercicio/:id" element={<Runner key={pathname} />} />

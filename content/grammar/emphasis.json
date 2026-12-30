@@ -1,0 +1,840 @@
+{
+  "id": "emphasis",
+  "order": 10,
+  "title": "Énfasis y oraciones escindidas",
+  "summary": "Poner el foco donde quieres: «It was Ana who…», «What I need is…», «I do like it», «Strange as it may seem…».",
+  "keywords": [
+    "cleft sentences",
+    "oración escindida",
+    "it was … who",
+    "it is … that",
+    "what I need is",
+    "all I want is",
+    "the reason why",
+    "the thing is",
+    "emphatic do",
+    "do enfático",
+    "fronting",
+    "anteposición",
+    "strange as it may seem",
+    "the very",
+    "own",
+    "myself",
+    "on earth",
+    "whatsoever",
+    "at all",
+    "énfasis"
+  ],
+  "sections": [
+    {
+      "title": "Escindidas con «it»",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Una oración escindida (*cleft sentence*) parte la frase en dos para destacar un elemento. Lo que sigue a «it is / it was» es lo importante; el resto se da por sabido. Equivale a «fue Ana quien…», pero en inglés el «it» es obligatorio."
+        },
+        {
+          "type": "p",
+          "text": "Frase de partida: *Ana spotted the leak on Monday because of the smell.*"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Foco",
+            "Enlace",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "Persona",
+              "who / that",
+              "**It was Ana who** spotted the leak."
+            ],
+            [
+              "Cosa",
+              "that (a veces, which)",
+              "**It was the leak that** she spotted, not the crack."
+            ],
+            [
+              "Momento o lugar",
+              "that",
+              "**It was on Monday that** she spotted it."
+            ],
+            [
+              "Causa",
+              "that",
+              "**It was because of the smell that** she noticed it."
+            ],
+            [
+              "«Not until»",
+              "that",
+              "**It wasn't until Monday that** anyone spotted it."
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "**El verbo «be»** se adapta: *It* **must have been** *Tom who rang*; **Is it** *the battery that's causing the problem?*",
+            "**«It» siempre va en singular**, pero el segundo verbo concuerda con el foco: *It* **was** *the neighbours who* **were** *shouting.*",
+            "**Pronombres:** lo normal es *It was* **me** *who told her*. *It was* **I** *who told her* es muy formal.",
+            "**«That» y «who» se pueden omitir** al hablar si no son el sujeto: *It was Ana (that) I spoke to.*",
+            "**«When» y «where»** se oyen en lugar de «that» tras un momento o un lugar, pero en el examen usa «that»."
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Detrás de *It was not until…* **no hay inversión**: *It wasn't until Monday that* **we found out**. La inversión solo aparece si «not until» abre la frase: *Not until Monday* **did we find out** (tema Inversión)."
+        },
+        {
+          "type": "p",
+          "text": "Para matizar una razón: **It's not that** *I don't like him,* **it's just that** *we have nothing in common* («no es que…, es que…»)."
+        }
+      ]
+    },
+    {
+      "title": "Escindidas con «what» y «all»",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "«What» significa aquí «lo que». La información importante queda al final, detrás de «be»."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Qué destacas",
+            "Frase neutra",
+            "Con «what»"
+          ],
+          "rows": [
+            [
+              "Una cosa",
+              "I need a holiday.",
+              "**What I need is** a holiday."
+            ],
+            [
+              "El sujeto",
+              "The noise annoyed us.",
+              "**What annoyed us was** the noise."
+            ],
+            [
+              "Una acción",
+              "She called a lawyer.",
+              "**What she did was (to) call** a lawyer."
+            ],
+            [
+              "Una acción en curso",
+              "He's avoiding you.",
+              "**What he's doing is avoiding** you."
+            ],
+            [
+              "Un hecho entero",
+              "The printer jammed.",
+              "**What happened was that** the printer jammed."
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "**All = lo único que.** **All I want is** *a straight answer.* **All he did was** *(to) shrug.* Se dice «all» o «all that», nunca «all what».",
+            "**Orden inverso:** *A holiday is* **what I need**.",
+            "**Verbo:** «be» suele ir en singular. Si lo que sigue es plural, también se admite el plural: *What we need* **is / are** *more volunteers.*"
+          ]
+        },
+        {
+          "type": "note",
+          "text": "«What» no sirve para personas: *The person who helped us was the porter*, no *What helped us was the porter*."
+        }
+      ]
+    },
+    {
+      "title": "«The thing», «the reason», «the place»…",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Con sustantivos generales se consigue el mismo efecto, también para personas, lugares y momentos."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Inicio",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "the (only / main) thing (that)",
+              "**The thing I miss most is** the sea."
+            ],
+            [
+              "the reason (why / that)",
+              "**The reason I'm calling is that** your order has arrived."
+            ],
+            [
+              "the place (where)",
+              "**The place where we met was** a launderette."
+            ],
+            [
+              "the day / time (when)",
+              "**The day it all changed was** 3 March."
+            ],
+            [
+              "the person / the one who",
+              "**The one who paid was** my uncle."
+            ],
+            [
+              "the way (that / in which)",
+              "**The way they do it here is** much simpler."
+            ],
+            [
+              "the last thing",
+              "**The last thing I want is to** upset her. (lo que menos quiero)"
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "*The reason … is* **because** es muy corriente al hablar, pero mucha gente lo considera descuidado. En el Writing pon *The reason … is* **that**."
+        },
+        {
+          "type": "p",
+          "text": "Al hablar, **The thing is**, … («lo que pasa es que…») sirve para introducir una pega: **The thing is***, I've already said yes.*"
+        }
+      ]
+    },
+    {
+      "title": "«Do» enfático",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "En una afirmación en presente o pasado simple, **do / does / did + infinitivo** refuerza el verbo. Al hablar, el acento recae en «do»."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Para qué",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "Contradecir",
+              "'You never listen.' 'I **do listen**!'"
+            ],
+            [
+              "Contrastar",
+              "It's a small flat, but it **does have** a terrace."
+            ],
+            [
+              "Confirmar lo esperado",
+              "She said she'd win, and she **did win**."
+            ],
+            [
+              "Insistir con amabilidad",
+              "**Do come** in. **Do be** careful."
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Si ya hay otro auxiliar, no se añade «do»: se acentúa el que hay y no se contrae. *I* **am** *listening. We* **have** *paid.* Con «be», «do» solo aparece en imperativo (*Do be quiet!*)."
+        }
+      ]
+    },
+    {
+      "title": "Anteposición («fronting»)",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Consiste en llevar al principio algo que suele ir detrás, para enlazar con lo anterior o contrastar. El sujeto y el verbo **mantienen su orden normal** y el elemento no se repite con un pronombre."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Qué se antepone",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "Objeto",
+              "The lamp we can sell, but **this clock I'm keeping**."
+            ],
+            [
+              "Complemento",
+              "**A genius he may be**, but he can't boil an egg."
+            ],
+            [
+              "Oración interrogativa",
+              "**Why she left** I'll never know."
+            ],
+            [
+              "Verbo",
+              "He promised to finish it, and **finish it he did**."
+            ],
+            [
+              "Adjetivo o adverbio + as / though",
+              "**Tired though she was**, she kept going."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "La última estructura es la más rentable en el examen. Equivale a una oración con «although»:"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "**Strange as it may seem**, I enjoy ironing.",
+              "es": "Por raro que parezca. (= Although it may seem strange)"
+            },
+            {
+              "en": "**Hard as we tried**, we couldn't persuade him.",
+              "es": "Por mucho que lo intentamos."
+            },
+            {
+              "en": "**Try as I might**, I can't remember her name.",
+              "es": "Por más que lo intento."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "text": "En esta estructura valen «as» y «though», no «although». En inglés americano es habitual *As strange as it may seem*."
+        },
+        {
+          "type": "p",
+          "text": "Con «be» y un sujeto largo, un participio o un comparativo al principio sí provoca que el sujeto pase al final: **Even more surprising was** *her reaction*; **Included in the price is** *a three-course dinner*. Si lo que abre la frase es negativo o restrictivo (*never, only then…*), consulta el tema Inversión."
+        }
+      ]
+    },
+    {
+      "title": "Reforzar el sustantivo: «the very», «own», «herself»",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Recurso",
+            "Valor",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "the very + sustantivo",
+              "justo ese, el mismísimo",
+              "They met in **this very room**."
+            ],
+            [
+              "the very idea / thought of",
+              "solo de pensar en",
+              "**The very thought of** flying makes me ill."
+            ],
+            [
+              "posesivo + (very) own",
+              "propio",
+              "At last she had **her very own** office."
+            ],
+            [
+              "a … of my own",
+              "uno propio",
+              "I'd love **a studio of my own**."
+            ],
+            [
+              "reflexivo tras el nombre",
+              "en persona, el propio",
+              "**The minister herself** replied."
+            ],
+            [
+              "reflexivo al final",
+              "sin que lo haga otro",
+              "I built the shelves **myself**."
+            ],
+            [
+              "sheer / utter / mere",
+              "puro, absoluto, simple",
+              "It was **sheer luck**."
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "«Own» necesita siempre un posesivo: *my own car* o *a car of my own*, nunca *an own car*. Y *on my own* significa «solo» o «sin ayuda»."
+        }
+      ]
+    },
+    {
+      "title": "Negaciones y preguntas con más fuerza",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Expresión",
+            "Dónde va",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "at all",
+              "negaciones, preguntas y «if»",
+              "I don't mind **at all**."
+            ],
+            [
+              "whatsoever",
+              "tras «no / any» + sustantivo",
+              "There's **no doubt whatsoever**."
+            ],
+            [
+              "in the least / in the slightest",
+              "tras una negación",
+              "I wasn't **in the slightest** worried."
+            ],
+            [
+              "by no means / far from",
+              "ante el adjetivo",
+              "The result is **far from** certain."
+            ],
+            [
+              "on earth / in the world",
+              "tras la palabra interrogativa",
+              "**Why on earth** did you sell it?"
+            ],
+            [
+              "whatever, whoever, however…",
+              "al principio de la pregunta",
+              "**Whatever** is that noise?"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "*What on earth* y *Whatever…?* expresan sorpresa o enfado, como «¿qué demonios…?». Son informales, pero no groseros. *Whatever* como pregunta también se escribe en dos palabras: *What ever is that noise?*"
+        },
+        {
+          "type": "note",
+          "text": "«Whatsoever» va **detrás** del sustantivo o de «none» y «nothing»: *no reason whatsoever*, *none whatsoever*."
+        }
+      ]
+    },
+    {
+      "title": "Adverbios que intensifican",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Uso",
+            "Adverbios",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "Adjetivos con grados",
+              "very, extremely, highly, deeply",
+              "It's **extremely** cold."
+            ],
+            [
+              "Adjetivos extremos",
+              "absolutely, utterly, completely",
+              "It's **absolutely** freezing."
+            ],
+            [
+              "Comparativos",
+              "much, far, a great deal",
+              "It's **far** colder than last year."
+            ],
+            [
+              "Superlativos",
+              "by far, easily",
+              "It's **by far** the coldest month."
+            ],
+            [
+              "Toda la frase",
+              "certainly, simply, honestly, frankly",
+              "I **simply** can't believe it."
+            ],
+            [
+              "Un elemento concreto",
+              "even, only, especially",
+              "**Even** my dad cried."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "La posición cambia el sentido de «really»:"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I **really don't** like it.",
+              "es": "No me gusta nada: «really» refuerza la negación."
+            },
+            {
+              "en": "I **don't really** like it.",
+              "es": "No me gusta mucho: la negación afecta a «really» y suaviza."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Con *absolutely*, piensa en adjetivos que ya son un extremo: *absolutely furious*, *absolutely essential*. *Absolutely angry* suena mal."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "bad": "Was Ana who told me.",
+      "good": "It was Ana who told me.",
+      "why": "En español basta con «fue Ana»; en inglés no se puede omitir «it»."
+    },
+    {
+      "bad": "They were the neighbours who complained, not us.",
+      "good": "It was the neighbours who complained, not us.",
+      "why": "«Fueron los vecinos quienes…» lleva plural en español. En una escindida inglesa se empieza con «it was», también con un foco plural."
+    },
+    {
+      "bad": "All what I need is a chance.",
+      "good": "All I need is a chance.",
+      "why": "«Todo lo que» es «all» o «all that». «All what» no existe en este uso."
+    },
+    {
+      "bad": "What I like it is the atmosphere.",
+      "good": "What I like is the atmosphere.",
+      "why": "«What» ya es el objeto de «like»: el pronombre «it» sobra."
+    },
+    {
+      "bad": "This book I read it last summer.",
+      "good": "This book I read last summer.",
+      "why": "El español repite el objeto («este libro lo leí»); el inglés no."
+    },
+    {
+      "bad": "Although strange it may seem, I like it.",
+      "good": "Strange as it may seem, I like it.",
+      "why": "Al anteponer el adjetivo, el enlace es «as» o «though» y va detrás."
+    },
+    {
+      "bad": "My daughter wants an own room.",
+      "good": "My daughter wants her own room.",
+      "why": "«Own» exige un posesivo. También vale «a room of her own»."
+    }
+  ],
+  "exam": [
+    "**Parte 4.** Practica cuatro cambios: *I only want → All I want is*; *although it may seem → … as it may seem*; *the heat annoyed me → What annoyed me was the heat*; *not … until → It was not until … that*.",
+    "**Parte 2.** Se dejan en blanco palabras pequeñas: *It*, *that*, *What*, *All*, *did*, *as*, *own*, *very*. Si una frase afirmativa tiene un hueco justo antes de un infinitivo, piensa en *do / does / did*.",
+    "**Writing.** *What concerns residents most is…* o *It is this lack of transport that…* dirigen la atención a tu argumento principal. Con una o dos por texto basta.",
+    "**Speaking y Listening.** *The thing is…*, *What I'd do is…* y el «do» enfático son habituales al hablar, y lo que va acentuado suele ser la clave de la respuesta."
+  ],
+  "exercises": [
+    {
+      "n": 1,
+      "type": "choice",
+      "prompt": "It wasn't until we reached the airport ___ that Leo's passport had expired.",
+      "options": [
+        "did we realise",
+        "that we realised",
+        "that did we realise",
+        "which we realised"
+      ],
+      "answer": "B",
+      "why": "En la escindida «It wasn't until … that», detrás de «that» va el orden normal: sujeto y verbo.",
+      "others": {
+        "A": "La inversión sería correcta si la frase empezara por «Not until»; con «It wasn't until» hace falta «that».",
+        "C": "Mezcla las dos estructuras: tras «that» no se invierte.",
+        "D": "El enlace con una expresión de tiempo es «that», no «which»."
+      }
+    },
+    {
+      "n": 2,
+      "type": "choice",
+      "prompt": "After twelve hours on the road we were ___ exhausted.",
+      "options": [
+        "highly",
+        "heavily",
+        "absolutely",
+        "strongly"
+      ],
+      "answer": "C",
+      "why": "«Exhausted» ya es un extremo (agotado) y se refuerza con «absolutely», «completely» o «utterly».",
+      "others": {
+        "A": "«Highly» acompaña a adjetivos como «successful», «likely» o «recommended».",
+        "B": "«Heavily» indica gran cantidad: «heavily armed», «heavily indebted».",
+        "D": "«Strongly» va con opiniones e influencias: «strongly opposed»."
+      }
+    },
+    {
+      "n": 3,
+      "type": "choice",
+      "prompt": "I've no complaints: ___ I'd asked for was a quiet room, and that's exactly what we got.",
+      "options": [
+        "all what",
+        "that",
+        "everything what",
+        "all"
+      ],
+      "answer": "D",
+      "why": "«All I'd asked for was…» significa que lo único que había pedido era una habitación tranquila.",
+      "others": {
+        "A": "Es el calco de «todo lo que»: se dice «all» o «all that».",
+        "B": "«That» no puede abrir la frase con el sentido de «lo que»: haría falta «what».",
+        "C": "«Everything» tampoco se combina con «what»."
+      }
+    },
+    {
+      "n": 4,
+      "type": "choice",
+      "prompt": "The hotel was a bit shabby, but I must admit the staff ___ everything they could to help.",
+      "options": [
+        "did do",
+        "did did",
+        "were do",
+        "do did"
+      ],
+      "answer": "A",
+      "why": "«Did» enfático más el infinitivo «do»: el personal sí que hizo todo lo posible. Marca el contraste con «shabby».",
+      "others": {
+        "B": "Tras «did» el verbo va en infinitivo: «do».",
+        "C": "«Were» no se combina con un infinitivo sin «to».",
+        "D": "El orden es auxiliar en pasado («did») e infinitivo («do»)."
+      }
+    },
+    {
+      "n": 5,
+      "type": "choice",
+      "prompt": "Surprising ___ it may sound, I've never learnt to ride a bike.",
+      "options": [
+        "although",
+        "as",
+        "despite",
+        "how"
+      ],
+      "answer": "B",
+      "why": "«Adjetivo + as + sujeto + may + verbo» equivale a «although it may sound surprising».",
+      "others": {
+        "A": "«Although» iría al principio y con el orden normal: «Although it may sound surprising».",
+        "C": "«Despite» exige un sustantivo o «-ing», no una oración.",
+        "D": "«How» no une esta estructura."
+      }
+    },
+    {
+      "n": 6,
+      "type": "choice",
+      "prompt": "The engineers checked every pipe and found no evidence ___ of a gas leak.",
+      "options": [
+        "whichever",
+        "whenever",
+        "whoever",
+        "whatsoever"
+      ],
+      "answer": "D",
+      "why": "«No + sustantivo + whatsoever» refuerza la negación: ni la más mínima prueba.",
+      "others": {
+        "A": "«Whichever» significa «cualquiera que» y no intensifica una negación.",
+        "B": "«Whenever» significa «siempre que».",
+        "C": "«Whoever» se refiere a personas y necesita un verbo detrás."
+      }
+    },
+    {
+      "n": 7,
+      "type": "choice",
+      "prompt": "___ made you think I'd enjoy a week at a silent retreat?",
+      "options": [
+        "Whatever",
+        "However",
+        "Whenever",
+        "Wherever"
+      ],
+      "answer": "A",
+      "why": "«Whatever» es un «what» con sorpresa: ¿qué demonios te hizo pensar…? Es además el sujeto de «made».",
+      "others": {
+        "B": "«However» preguntaría por el modo, y a «made» le faltaría el sujeto.",
+        "C": "«Whenever» preguntaría por el momento y faltaría el sujeto.",
+        "D": "«Wherever» preguntaría por el lugar y faltaría el sujeto."
+      }
+    },
+    {
+      "n": 8,
+      "type": "choice",
+      "prompt": "By pure chance, we were given the ___ room my grandparents had stayed in on their honeymoon.",
+      "options": [
+        "own",
+        "self",
+        "very",
+        "even"
+      ],
+      "answer": "C",
+      "why": "«The very room» significa justo esa habitación, la mismísima.",
+      "others": {
+        "A": "«Own» va detrás de un posesivo, no de «the».",
+        "B": "«Self» no se usa como adjetivo.",
+        "D": "«Even» no puede ir entre el artículo y el sustantivo."
+      }
+    },
+    {
+      "n": 9,
+      "type": "gap",
+      "prompt": "He had promised to pay me back before Christmas, and pay me back he ___, on 24 December.",
+      "answers": [
+        "did"
+      ],
+      "why": "Se antepone el verbo («pay me back») para confirmar que lo cumplió, y queda «did» al final, porque es pasado simple.",
+      "others": "«Had» exigiría un participio: «paid me back»."
+    },
+    {
+      "n": 10,
+      "type": "gap",
+      "hint": "Una palabra: «Por más que lo intentaba…»",
+      "prompt": "___ as I might, I couldn't get the lid off the jar.",
+      "answers": [
+        "Try",
+        "Struggle",
+        "Strive"
+      ],
+      "why": "«Try as I might» es una expresión fija: por más que lo intentaba.",
+      "others": "Va el infinitivo sin «to»: ni «Trying» ni «Tried»."
+    },
+    {
+      "n": 11,
+      "type": "gap",
+      "prompt": "I'm tired of pots on a balcony; I'd love to have a garden of my ___.",
+      "answers": [
+        "own"
+      ],
+      "why": "«A garden of my own» es un jardín propio.",
+      "others": "«Mine» no va detrás de «my»."
+    },
+    {
+      "n": 12,
+      "type": "gap",
+      "prompt": "It was only when I saw the photos ___ I understood how ill he had been.",
+      "answers": [
+        "that"
+      ],
+      "why": "Oración escindida con foco en el tiempo: «It was only when … that».",
+      "others": "Sin «it was» habría inversión: «Only when I saw the photos did I understand…»."
+    },
+    {
+      "n": 13,
+      "type": "gap",
+      "prompt": "The ___ I'm calling is that there's been a problem with your booking.",
+      "answers": [
+        "reason"
+      ],
+      "why": "«The reason (why) … is that…» destaca el motivo de la llamada.",
+      "others": "«Cause» no se usa para explicar por qué haces algo."
+    },
+    {
+      "n": 14,
+      "type": "rewrite",
+      "lead": "At the moment I only want a bit of peace and quiet.",
+      "key": "ALL",
+      "before": "At the moment",
+      "after": "a bit of peace and quiet.",
+      "answers": [
+        "all I want is",
+        "all that I want is",
+        "all I really want is",
+        "all I would like is",
+        "all I am asking for is",
+        "all I want is to have",
+        "all I want is to get"
+      ],
+      "why": "«Only» se convierte en «All I want is»: lo único que quiero es.",
+      "others": "«All what I want» es un calco del español."
+    },
+    {
+      "n": 15,
+      "type": "rewrite",
+      "lead": "Although he may be famous, he's very easy to talk to.",
+      "key": "AS",
+      "before": "Famous",
+      "after": ", he's very easy to talk to.",
+      "answers": [
+        "as he may be",
+        "as he might be",
+        "as he may well be",
+        "as he is"
+      ],
+      "why": "Con el adjetivo al principio, «although» se sustituye por «as» y el resto conserva el orden normal.",
+      "others": "«Famous as may he be» invierte sin motivo."
+    },
+    {
+      "n": 16,
+      "type": "rewrite",
+      "lead": "On that trip, the heat bothered me more than anything else.",
+      "key": "WHAT",
+      "before": "On that trip,",
+      "after": "the heat.",
+      "answers": [
+        "what bothered me most was",
+        "what bothered me the most was",
+        "what most bothered me was",
+        "what bothered me above all was"
+      ],
+      "why": "«What» es el sujeto de «bothered», y «more than anything else» pasa a «most».",
+      "others": "«What it bothered me» repite el sujeto."
+    },
+    {
+      "n": 17,
+      "type": "rewrite",
+      "lead": "He wasn't even slightly embarrassed.",
+      "key": "LEAST",
+      "before": "He",
+      "after": "embarrassed.",
+      "answers": [
+        "was not in the least",
+        "was not in the least bit",
+        "was not the least bit",
+        "was not the least"
+      ],
+      "why": "«Not in the least» significa en absoluto, ni lo más mínimo.",
+      "others": "«At least» (al menos) es otra expresión."
+    },
+    {
+      "n": 18,
+      "type": "fix",
+      "prompt": "What I need it's a few days off.",
+      "answers": [
+        "What I need is a few days off",
+        "What I need are a few days off",
+        "A few days off is what I need",
+        "A few days off are what I need",
+        "I need a few days off",
+        "What I need is to have a few days off"
+      ],
+      "why": "«What I need» es ya el sujeto de «is»: el «it» sobra.",
+      "others": "Como lo que sigue es plural, también se admite «are»."
+    },
+    {
+      "n": 19,
+      "type": "fix",
+      "prompt": "That documentary I've already seen it twice.",
+      "answers": [
+        "That documentary I've already seen twice",
+        "That documentary I've seen twice already",
+        "That documentary I already have seen twice",
+        "I've already seen that documentary twice",
+        "I've seen that documentary twice already",
+        "I've seen that documentary twice"
+      ],
+      "why": "El objeto antepuesto no se repite con un pronombre, a diferencia del español («ese documental ya lo he visto»)."
+    },
+    {
+      "n": 20,
+      "type": "fix",
+      "prompt": "Was my sister who lent us the car.",
+      "answers": [
+        "It was my sister who lent us the car",
+        "It was my sister that lent us the car",
+        "It's my sister who lent us the car",
+        "My sister was the one who lent us the car",
+        "My sister was the person who lent us the car",
+        "The one who lent us the car was my sister",
+        "The person who lent us the car was my sister",
+        "My sister lent us the car",
+        "It was my sister who lent the car to us",
+        "It was my sister that lent the car to us"
+      ],
+      "why": "La escindida necesita «it»: «It was … who». En español «fue mi hermana quien» no lleva sujeto, en inglés sí."
+    }
+  ]
+}

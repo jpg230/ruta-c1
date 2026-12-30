@@ -1,0 +1,867 @@
+{
+  "id": "ellipsis",
+  "order": 17,
+  "title": "Elipsis, sustitución y referencia",
+  "summary": "Decir lo justo sin repetir: «so do I», «do so», «the red one», «I'd love to», «I hope not», «the latter».",
+  "keywords": [
+    "ellipsis",
+    "substitution",
+    "elipsis",
+    "sustitución",
+    "so do I",
+    "neither do I",
+    "nor",
+    "do so",
+    "one",
+    "ones",
+    "that of",
+    "those",
+    "I hope so",
+    "I'm afraid not",
+    "if so",
+    "the former",
+    "the latter",
+    "question tags",
+    "short answers",
+    "respuestas cortas"
+  ],
+  "sections": [
+    {
+      "title": "El auxiliar solo",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "El inglés evita repetir el predicado: deja el **auxiliar** y omite el resto. Si la primera parte no tiene auxiliar, se usa **do / does / did**. En español solemos poner «sí», «no», «también» o repetir el verbo."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Caso",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "Mismo auxiliar",
+              "I can't drive, but my sister **can**."
+            ],
+            [
+              "Presente o pasado simple",
+              "She earns more than I **do**."
+            ],
+            [
+              "Cambia el tiempo o el modal",
+              "I haven't replied yet, but I **will**."
+            ],
+            [
+              "Dos auxiliares",
+              "I'd have helped if I **could have**."
+            ],
+            [
+              "Suposición sobre el pasado",
+              "'Has he paid?' 'He **must have**.'"
+            ],
+            [
+              "Con «be»",
+              "'Is she at home?' 'She **should be**.'"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "**«Be» no se omite tras un modal:** *He isn't ready, but he soon* **will be**.",
+            "**«Have» tampoco**, si hablas del pasado: *He must* **have**, no *He must*.",
+            "**Británico:** se puede añadir «done» o «do»: *He may have* **done***. I might* **do**. Es opcional."
+          ]
+        },
+        {
+          "type": "note",
+          "text": "El auxiliar final en afirmativa no se contrae: *Yes, I* **am**, no *Yes, I'm*. En negativa sí: *No, I***'m not**."
+        },
+        {
+          "type": "p",
+          "text": "Si el verbo es el mismo pero cambian los participantes, puede desaparecer entero: *Ana ordered the fish and Leo, the lamb.*"
+        }
+      ]
+    },
+    {
+      "title": "«So», «neither», «nor» y respuestas cortas",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Intención",
+            "Estructura",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "Yo también",
+              "so + auxiliar + sujeto",
+              "'I'm exhausted.' '**So am I**.'"
+            ],
+            [
+              "Yo tampoco",
+              "neither / nor + auxiliar + sujeto",
+              "'I don't eat meat.' '**Nor do I**.'"
+            ],
+            [
+              "Yo sí / yo no",
+              "sujeto + auxiliar",
+              "'I didn't like it.' 'I **did**.'"
+            ],
+            [
+              "Es verdad",
+              "so + sujeto + auxiliar",
+              "'It's snowing!' '**So it is!**'"
+            ],
+            [
+              "Mostrar interés",
+              "auxiliar + pronombre",
+              "'I've resigned.' '**Have you?**'"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Con «too» y «either»**, el orden es el normal: *I am* **too***. I don't* **either**.",
+            "**Informal:** *Me too* (yo también) y *Me neither* (yo tampoco).",
+            "**El tiempo lo marca la primera frase:** *'I went.' 'So* **did** *I.'*"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "La inversión con «nor» y «neither» se trata a fondo en el tema Inversión."
+        }
+      ]
+    },
+    {
+      "title": "«Question tags»",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Se forman con el **auxiliar de la frase + pronombre**. Frase afirmativa, coletilla negativa, y al revés."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Frase",
+            "Coletilla",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "I am",
+              "aren't I?",
+              "I'm next, **aren't I?**"
+            ],
+            [
+              "Let's",
+              "shall we?",
+              "Let's go, **shall we?**"
+            ],
+            [
+              "Imperativo",
+              "will you? / would you? / can you?",
+              "Hold this, **will you?**"
+            ],
+            [
+              "nobody, everyone, someone",
+              "they",
+              "Everyone's here, **aren't they?**"
+            ],
+            [
+              "nothing",
+              "it, en afirmativa",
+              "Nothing's broken, **is it?**"
+            ],
+            [
+              "never, hardly, seldom",
+              "afirmativa",
+              "She never eats here, **does she?**"
+            ],
+            [
+              "'d better / 'd rather",
+              "hadn't / wouldn't",
+              "We'd better go, **hadn't we?**"
+            ],
+            [
+              "have to / used to",
+              "do / did",
+              "You have to pay, **don't you?**"
+            ],
+            [
+              "I don't think + oración",
+              "la de la segunda oración",
+              "I don't think he knows, **does he?**"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Entonación:** si baja, buscas que te den la razón; si sube, preguntas de verdad.",
+            "**Afirmativa + afirmativa** expresa interés, sorpresa o ironía: *So you're a poet now,* **are you?**"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "«So» y «not» en lugar de una oración",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Con algunos verbos, «so» y «not» sustituyen a toda una oración con «that». Son el «que sí» y el «que no» del español."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Verbo",
+            "Que sí",
+            "Que no"
+          ],
+          "rows": [
+            [
+              "hope",
+              "I hope so",
+              "I hope **not**"
+            ],
+            [
+              "be afraid",
+              "I'm afraid so",
+              "I'm afraid **not**"
+            ],
+            [
+              "guess",
+              "I guess so",
+              "I guess **not**"
+            ],
+            [
+              "think",
+              "I think so",
+              "I **don't** think so"
+            ],
+            [
+              "suppose",
+              "I suppose so",
+              "I suppose not / I don't suppose so"
+            ],
+            [
+              "expect",
+              "I expect so",
+              "I expect not / I don't expect so"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "**I think not** existe, pero es formal o tajante.",
+            "**Say y tell:** *She said* **so***. I told you* **so**!",
+            "**Know y doubt no llevan «so»** en estas respuestas: *Yes, I know. I doubt it.*",
+            "**If so / if not:** *Are you over 60?* **If so***, you travel free.* **If not***, you pay half.*"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "«Do so» y el «to» solo",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Forma",
+            "Uso",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "do so",
+              "formal; repite la misma acción",
+              "If you wish to appeal, please **do so** in writing."
+            ],
+            [
+              "do it / do that",
+              "neutro; una acción concreta",
+              "He said he'd ring, but he didn't **do it**."
+            ],
+            [
+              "do the same",
+              "otra persona hace algo igual",
+              "She resigned, and I **did the same**."
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "«Do so» sustituye a **acciones**, no a estados: *I believe him and my wife* **does** *too*, no *does so too*."
+        },
+        {
+          "type": "p",
+          "text": "**El infinitivo reducido.** Para no repetir un infinitivo se deja solo **to**:"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "'Are you coming?' 'I**'d love to**.'",
+              "es": "Me encantaría."
+            },
+            {
+              "en": "I didn't call because you told me **not to**.",
+              "es": "Porque me dijiste que no."
+            },
+            {
+              "en": "We don't go out as much as we **used to**.",
+              "es": "Como antes."
+            },
+            {
+              "en": "I haven't booked yet, but I**'m going to**.",
+              "es": "Pero lo voy a hacer."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "**«To be» se mantiene:** *She isn't as shy as she used* **to be**.",
+            "**«To» se puede omitir** tras *try*, *ask*, *agree* o *promise*, y es habitual hacerlo con *want* y *like* detrás de *if*, *when* o *whatever*: *I'll* **try***. Come* **if you like**.",
+            "**Sin «to»**, los verbos que no lo llevan: *I wanted to pay, but he wouldn't* **let me**."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "«One», «ones», «that» y «those»",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Forma",
+            "Sustituye a…",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "one",
+              "a / an + nombre: uno cualquiera",
+              "I need a pen. Have you got **one**?"
+            ],
+            [
+              "it",
+              "the / my + nombre: ese en concreto",
+              "I've lost my pen. Have you seen **it**?"
+            ],
+            [
+              "adjetivo + one(s)",
+              "nombre contable",
+              "the red **one**, the cheaper **ones**"
+            ],
+            [
+              "some / any",
+              "plural o incontable",
+              "We're out of milk. I'll get **some**."
+            ],
+            [
+              "that of / those of",
+              "the + nombre + of; formal",
+              "Its climate is like **that of** Wales."
+            ],
+            [
+              "those who",
+              "las personas que",
+              "**Those who** arrive late will have to wait."
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Un adjetivo no va solo** si sustituye a un nombre contable: «el azul» es *the blue* **one**.",
+            "**Con incontables no hay «one»:** *I prefer brown rice to* **white**.",
+            "**Posesivos:** *mine*, *yours*, *Ana's*. *My one* se oye al hablar, pero evítalo en el Writing. Con adjetivo es correcto: *my old* **one**.",
+            "**Tras un número**, solo con adjetivo: *I'll take* **two**, pero *two large* **ones**."
+          ]
+        },
+        {
+          "type": "note",
+          "text": "En una comparación, **that** y **those** concuerdan con el nombre al que sustituyen: *Her* **results** *were better than* **those** *of her classmates*. Al hablar es más normal el genitivo: *better than her classmates'*."
+        }
+      ]
+    },
+    {
+      "title": "Referirse a una idea: «this», «that», «it», «such»…",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Forma",
+            "Uso",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "this",
+              "una idea recién dicha que vas a desarrollar",
+              "Rents have doubled. **This** has driven families out."
+            ],
+            [
+              "that",
+              "una idea ajena o que cierras",
+              "'They've split up.' '**That's** a shame.'"
+            ],
+            [
+              "it",
+              "algo ya identificado, sin destacarlo",
+              "I read the report. **It** was dull."
+            ],
+            [
+              ", which",
+              "comenta toda la oración anterior",
+              "He apologised, **which** surprised us."
+            ],
+            [
+              "such + nombre",
+              "de ese tipo, semejante",
+              "Some staff shout. **Such behaviour** is unacceptable."
+            ],
+            [
+              "as such",
+              "como tal, en sí",
+              "He's a guest and should be treated **as such**."
+            ],
+            [
+              "the former / the latter",
+              "el primero / el segundo de dos",
+              "Of tea and coffee, I prefer **the latter**."
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "**This + nombre que resume** da mucha cohesión a un texto: *this trend*, *this approach*, *this setback*.",
+            "**Such + a / an** con contables en singular: *such* **a** *decision*, pero *such decisions* y *such advice*.",
+            "**The former y the latter** son formales y solo sirven para dos elementos. Con más de dos, *the first*, *the last* o repetir el nombre. Pueden llevar nombre: *the latter option*."
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Para comentar la oración anterior, «lo que» es **which**, no «what»: *He apologised,* **which** *surprised us*."
+        }
+      ]
+    },
+    {
+      "title": "Omitir el principio de la frase",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Al hablar y en mensajes informales se omiten palabras al principio de la frase si el contexto las deja claras. Es una elección de registro: queda bien en un correo a un amigo, no en un ensayo."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Se omite…",
+            "Ejemplo",
+            "Completo"
+          ],
+          "rows": [
+            [
+              "I",
+              "**Hope** you're well.",
+              "I hope you're well."
+            ],
+            [
+              "it / that",
+              "**Sounds** great!",
+              "That sounds great!"
+            ],
+            [
+              "auxiliar y sujeto",
+              "**Seen** my keys?",
+              "Have you seen my keys?"
+            ],
+            [
+              "sujeto y «be»",
+              "**Nice** to hear from you.",
+              "It was nice to hear from you."
+            ],
+            [
+              "artículo",
+              "**Trouble is**, I'm broke.",
+              "The trouble is, I'm broke."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "En **cualquier registro** se puede omitir:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "el sujeto repetido tras *and*, *but* u *or*: *She closed the door and (she) sat down.*",
+            "sujeto y «be» en ciertas subordinadas: **if necessary**, **when asked**, **once finished**, **while waiting**, **as expected**, **than expected**."
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Fuera de estos casos, el sujeto es obligatorio: *We stayed in because* **it** *was raining*. O se omiten el sujeto y «be» a la vez (*if possible*) o ninguno (*if it is possible*)."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "bad": "'Is it going to rain?' 'I hope that no.'",
+      "good": "'Is it going to rain?' 'I hope not.'",
+      "why": "«Que no» es «not» y «que sí» es «so»: «I hope so», «I hope not»."
+    },
+    {
+      "bad": "'Would you like to come?' 'Yes, I'd like.'",
+      "good": "'Would you like to come?' 'Yes, I'd like to.'",
+      "why": "El «to» representa el infinitivo omitido y no se puede quitar aquí."
+    },
+    {
+      "bad": "The climate here is milder than the of Burgos.",
+      "good": "The climate here is milder than that of Burgos.",
+      "why": "«El de» no es «the of», sino «that of», o «those of» en plural."
+    },
+    {
+      "bad": "The green coat is nice, but I prefer the blue.",
+      "good": "The green coat is nice, but I prefer the blue one.",
+      "why": "El adjetivo necesita «one» cuando sustituye a un nombre contable."
+    },
+    {
+      "bad": "'I love this song.' 'I also.'",
+      "good": "'I love this song.' 'So do I.'",
+      "why": "«Also» no funciona solo con un pronombre. Se dice «So do I», «I do too» o, al hablar, «Me too»."
+    },
+    {
+      "bad": "Your sister lives in Hull, isn't it?",
+      "good": "Your sister lives in Hull, doesn't she?",
+      "why": "No hay una coletilla única como «¿verdad?»: cambia con el auxiliar y el sujeto. En algunas variedades se usa «isn't it» para todo, pero no es estándar."
+    },
+    {
+      "bad": "Call me if is necessary.",
+      "good": "Call me if necessary.",
+      "why": "O se omiten el sujeto y «is», o no se omite ninguno: «if it is necessary»."
+    }
+  ],
+  "exam": [
+    "**Parte 2.** Muchos huecos son palabras de este tema: *so*, *one*, *those*, *that*, *do*, *did*, *to*, *such*, *nor*. Busca a qué se refieren unas líneas antes.",
+    "**Parte 4.** Aparecen *nor / neither + auxiliar*, *that of / those of* y expresiones reducidas como *than expected* o *if necessary*.",
+    "**Parte 7.** *This decision*, *such claims*, *the latter* o *doing so* al comienzo de un párrafo tienen que apuntar a algo del párrafo anterior. Son las mejores pistas para encajarlo.",
+    "**Speaking.** Reacciona con *So do I*, *I hope not*, *Does it?* o *I'd love to* en vez de un simple «yes». En la conversación con tu compañero muestra que le escuchas."
+  ],
+  "exercises": [
+    {
+      "n": 1,
+      "type": "choice",
+      "prompt": "'Did Tom lock the back door?' 'He ___. He's usually very careful.'",
+      "options": [
+        "must",
+        "must have",
+        "must do",
+        "must had"
+      ],
+      "answer": "B",
+      "why": "Es una deducción sobre el pasado: «He must have (locked it)». Se omite el participio, pero no «have».",
+      "others": {
+        "A": "«He must» sería una obligación o una deducción sobre el presente.",
+        "C": "«Must do» habla del presente; para el pasado se diría «must have done».",
+        "D": "Tras un modal va el infinitivo «have», nunca «had»."
+      }
+    },
+    {
+      "n": 2,
+      "type": "choice",
+      "prompt": "'I've never been able to whistle.' '___'",
+      "options": [
+        "Neither do I.",
+        "So have I.",
+        "I haven't too.",
+        "Nor have I."
+      ],
+      "answer": "D",
+      "why": "Yo tampoco: «nor / neither + auxiliar + sujeto», y el auxiliar de la primera frase es «have».",
+      "others": {
+        "A": "El auxiliar no coincide: la frase está en present perfect, no en presente simple.",
+        "B": "«So» responde a una afirmación, y «never» hace negativa la frase.",
+        "C": "En negativa se usa «either»: «I haven't either»."
+      }
+    },
+    {
+      "n": 3,
+      "type": "choice",
+      "prompt": "Nobody's told Grandma yet, ___?",
+      "options": [
+        "have they",
+        "haven't they",
+        "isn't it",
+        "didn't they"
+      ],
+      "answer": "A",
+      "why": "«Nobody's told» es «nobody has told». Al ser negativo, la coletilla va en afirmativa, y «nobody» se retoma con «they».",
+      "others": {
+        "B": "«Nobody» ya es negativo, así que la coletilla no puede serlo.",
+        "C": "«’s» es aquí «has», no «is», y el sujeto es una persona.",
+        "D": "El auxiliar es «has», no «did», y la coletilla debe ser afirmativa."
+      }
+    },
+    {
+      "n": 4,
+      "type": "choice",
+      "prompt": "'Will there be a long queue?' '___. I've only got half an hour.'",
+      "options": [
+        "I don't hope so",
+        "I hope no",
+        "I hope not",
+        "I don't hope"
+      ],
+      "answer": "C",
+      "why": "«I hope not» equivale a «espero que no». Con «hope», la negación se expresa con «not» detrás.",
+      "others": {
+        "A": "«Hope» no sigue el modelo de «I don't think so».",
+        "B": "«No» no puede sustituir a una oración detrás de «hope».",
+        "D": "Significaría «no tengo esperanza» y además está incompleta."
+      }
+    },
+    {
+      "n": 5,
+      "type": "choice",
+      "prompt": "The acoustics of the new hall are far better than ___ the old one.",
+      "options": [
+        "that of",
+        "those of",
+        "the of",
+        "these of"
+      ],
+      "answer": "B",
+      "why": "«Those of» retoma «the acoustics», que aquí es plural («are»).",
+      "others": {
+        "A": "«That» es singular y no concuerda con «acoustics … are».",
+        "C": "Es el calco de «la de» o «las de»: un artículo no va solo.",
+        "D": "En esta estructura se usa «those», no «these»."
+      }
+    },
+    {
+      "n": 6,
+      "type": "choice",
+      "prompt": "We looked at a boat and a caravan, and chose the ___ because neither of us can swim.",
+      "options": [
+        "former",
+        "later",
+        "latter"
+      ],
+      "answer": "C",
+      "why": "«The latter» es el segundo de los dos mencionados: la caravana, la opción lógica si no sabes nadar.",
+      "others": {
+        "A": "«The former» es el primero, el barco, y no encaja con la razón que se da.",
+        "B": "«Later», con una sola «t», significa «más tarde» o «posterior»."
+      }
+    },
+    {
+      "n": 7,
+      "type": "choice",
+      "prompt": "I was going to repaint the kitchen, but I've decided ___.",
+      "options": [
+        "not to",
+        "to not do",
+        "don't",
+        "not doing"
+      ],
+      "answer": "A",
+      "why": "Se omite «repaint the kitchen» y queda «not to»: he decidido no hacerlo.",
+      "others": {
+        "B": "«Do» necesitaría un objeto: «not to do it».",
+        "C": "Tras «decide» no va un auxiliar, sino un infinitivo.",
+        "D": "«Decide» se construye con infinitivo, no con «-ing»."
+      }
+    },
+    {
+      "n": 8,
+      "type": "choice",
+      "prompt": "She's a volunteer and, ___, doesn't receive a salary.",
+      "options": [
+        "such as",
+        "so such",
+        "as so",
+        "as such"
+      ],
+      "answer": "D",
+      "why": "«As such» significa «como tal»: por ser voluntaria.",
+      "others": {
+        "A": "«Such as» introduce ejemplos.",
+        "B": "«So» y «such» no se combinan de esta manera.",
+        "C": "«As so» no existe como expresión: el pronombre es «such»."
+      }
+    },
+    {
+      "n": 9,
+      "type": "gap",
+      "hint": "Registro formal.",
+      "prompt": "Anyone who wishes to leave the room during the exam may do ___, provided they are accompanied.",
+      "answers": [
+        "so"
+      ],
+      "why": "«Do so» retoma «leave the room» y es la opción propia de un texto formal.",
+      "others": "«Do it» es más propio de una tarea u objeto concreto y suena raro en unas normas como estas."
+    },
+    {
+      "n": 10,
+      "type": "gap",
+      "hint": "No repitas el sustantivo.",
+      "prompt": "These gloves are too small for me. Have you got any bigger ___?",
+      "answers": [
+        "ones"
+      ],
+      "why": "«Ones» sustituye a un nombre contable en plural: «gloves».",
+      "others": "«One» sería singular, y sin nada detrás de «bigger» la frase quedaría incompleta."
+    },
+    {
+      "n": 11,
+      "type": "gap",
+      "prompt": "Are you using the car tonight? If ___, could I borrow it?",
+      "answers": [
+        "not",
+        "you aren't",
+        "you're not"
+      ],
+      "why": "«If not» resume «if you aren't using it»: si no.",
+      "others": "«If so» tendría el sentido contrario: solo puede pedirlo prestado si está libre."
+    },
+    {
+      "n": 12,
+      "type": "gap",
+      "prompt": "He doesn't come to rehearsals as often as he used ___.",
+      "answers": [
+        "to"
+      ],
+      "why": "«To» representa el infinitivo omitido: «as he used to (come)».",
+      "others": "Sin «to» la frase queda incompleta."
+    },
+    {
+      "n": 13,
+      "type": "gap",
+      "prompt": "I would have given you a lift if I ___ have, but the car was at the garage.",
+      "answers": [
+        "could"
+      ],
+      "why": "«If I could have (given you a lift)»: si hubiera podido. Se omite el participio.",
+      "others": "«Would» no va detrás de «if» con este sentido, y «can» no expresa una situación irreal pasada."
+    },
+    {
+      "n": 14,
+      "type": "gap",
+      "prompt": "Let's not mention this to Dad, ___ we?",
+      "answers": [
+        "shall"
+      ],
+      "why": "La coletilla de «let's» y «let's not» es «shall we?».",
+      "others": "«Will we?» y «do we?» no se usan con «let's»."
+    },
+    {
+      "n": 15,
+      "type": "rewrite",
+      "lead": "Marta didn't enjoy the wedding, and I didn't enjoy it either.",
+      "key": "NEITHER",
+      "before": "Marta didn't enjoy the wedding, and",
+      "after": ".",
+      "answers": [
+        "neither did I"
+      ],
+      "why": "«Neither + auxiliar + sujeto». El pasado simple exige «did».",
+      "others": "«Neither I did» no invierte el orden; «me neither» solo se usa como respuesta suelta."
+    },
+    {
+      "n": 16,
+      "type": "rewrite",
+      "lead": "The rooms on the top floor are quieter than the rooms on the first floor.",
+      "key": "THOSE",
+      "before": "The rooms on the top floor are quieter",
+      "after": "the first floor.",
+      "answers": [
+        "than those on",
+        "than are those on",
+        "than those located on",
+        "than those that are on",
+        "than those which are on"
+      ],
+      "why": "«Those» sustituye a «the rooms» y evita repetir el nombre.",
+      "others": "«Than the on» es un calco de «que las de»."
+    },
+    {
+      "n": 17,
+      "type": "rewrite",
+      "lead": "'Can I pay by card?' 'No, I'm sorry, you can't.'",
+      "key": "AFRAID",
+      "before": "'Can I pay by card?'",
+      "after": "",
+      "answers": [
+        "I am afraid not",
+        "No, I am afraid not",
+        "I am afraid you cannot",
+        "I am afraid that you cannot",
+        "No, I am afraid you cannot",
+        "You cannot, I am afraid",
+        "No, you cannot, I am afraid"
+      ],
+      "why": "«I'm afraid not» suaviza una negativa: lo siento, pero no. «Not» sustituye a toda la oración.",
+      "others": "«I'm not afraid» significaría «no tengo miedo»."
+    },
+    {
+      "n": 18,
+      "type": "rewrite",
+      "lead": "The repair cost less than we had thought it would.",
+      "key": "EXPECTED",
+      "before": "The repair was",
+      "after": ".",
+      "answers": [
+        "cheaper than expected",
+        "cheaper than we expected",
+        "cheaper than we had expected",
+        "less expensive than expected",
+        "less expensive than we expected",
+        "less expensive than we had expected",
+        "less costly than expected",
+        "less costly than we expected",
+        "less costly than we had expected",
+        "not as expensive as expected",
+        "not as expensive as we expected",
+        "not so expensive as expected"
+      ],
+      "why": "Tras «than» se pueden omitir el sujeto y el auxiliar: «cheaper than (we had) expected».",
+      "others": "«Cheaper than it was expected» conserva solo una parte y no es correcto."
+    },
+    {
+      "n": 19,
+      "type": "fix",
+      "prompt": "She asked me to stay, but I didn't want.",
+      "answers": [
+        "She asked me to stay, but I didn't want to",
+        "She asked me to stay, but I didn't want to stay"
+      ],
+      "why": "«Want» en negativa necesita al menos «to» en lugar del infinitivo omitido.",
+      "others": "Solo tras «if», «when» o «whatever» es normal dejar «want» sin «to»: «Stay if you want»."
+    },
+    {
+      "n": 20,
+      "type": "fix",
+      "prompt": "If is necessary, we can meet on Sunday.",
+      "answers": [
+        "If necessary, we can meet on Sunday",
+        "If it is necessary, we can meet on Sunday",
+        "If it's necessary, we can meet on Sunday",
+        "If need be, we can meet on Sunday",
+        "We can meet on Sunday if necessary",
+        "We can meet on Sunday if it is necessary",
+        "We can meet on Sunday if need be",
+        "We can, if necessary, meet on Sunday"
+      ],
+      "why": "O se omiten el sujeto y «be» («if necessary») o se ponen los dos («if it is necessary»).",
+      "others": "El español no necesita sujeto («si es necesario»); el inglés, sí."
+    }
+  ]
+}

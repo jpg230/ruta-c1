@@ -1,0 +1,795 @@
+{
+  "id": "modals",
+  "order": 2,
+  "title": "Verbos modales",
+  "summary": "Deducir, obligar, permitir, aconsejar y reprochar, en presente y en pasado.",
+  "keywords": [
+    "must",
+    "can't have",
+    "should have",
+    "needn't have",
+    "didn't need to",
+    "might have",
+    "could have",
+    "be bound to",
+    "be likely to",
+    "be supposed to",
+    "be able to",
+    "be allowed to",
+    "had better",
+    "ought to",
+    "dare",
+    "may as well",
+    "may well",
+    "verbos modales",
+    "deducción",
+    "reproche"
+  ],
+  "sections": [
+    {
+      "title": "Forma y visión general",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Los modales (*can, could, may, might, must, shall, should, will, would*) no llevan «-s», ni «do», ni «to» detrás. Solo cambia lo que los sigue:"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Referencia",
+            "Forma",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "Presente o futuro",
+              "modal + infinitivo",
+              "She **might know**."
+            ],
+            [
+              "En este momento",
+              "modal + be + -ing",
+              "She **might be sleeping**."
+            ],
+            [
+              "Pasado",
+              "modal + have + participio",
+              "She **might have forgotten**."
+            ],
+            [
+              "Pasado con duración",
+              "modal + have been + -ing",
+              "She **might have been waiting** for hours."
+            ],
+            [
+              "Pasiva",
+              "modal + (have) be(en) + participio",
+              "It **must be signed**. / It **must have been stolen**."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Los modales no tienen infinitivo, participio ni combinaciones entre sí. Para eso están las **alternativas**: *We might **have to** cancel*, *I've never **been able to** whistle*, *You'll **be allowed to** leave*."
+        }
+      ]
+    },
+    {
+      "title": "Deducir y especular",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Seguridad",
+            "Presente",
+            "Pasado"
+          ],
+          "rows": [
+            [
+              "Casi seguro que sí",
+              "He **must be** tired.",
+              "He **must have been** tired."
+            ],
+            [
+              "Quizá",
+              "He **may / might / could be** lost.",
+              "He **may / might / could have got** lost."
+            ],
+            [
+              "Quizá no",
+              "He **may / might not know**.",
+              "He **may / might not have known**."
+            ],
+            [
+              "Casi seguro que no",
+              "It **can't be** true.",
+              "It **can't / couldn't have been** true."
+            ],
+            [
+              "Lo esperable",
+              "They **should be** home by now.",
+              "They **should have arrived** by now."
+            ],
+            [
+              "Suposición firme",
+              "That**'ll be** the postman.",
+              "They**'ll have left** by now."
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Lo contrario de *It must be true* es *It **can't** be true*. *Must not (have)* como deducción negativa es normal en inglés americano, pero en el británico estándar se prefiere *can't (have)*."
+        },
+        {
+          "type": "p",
+          "text": "Ojo con las negativas: *He **might not have** seen it* = quizá no lo vio. *He **couldn't have** seen it* = es imposible que lo viera. Y *can have* solo es normal en preguntas y negativas: *Where **can** she **have** gone?*"
+        }
+      ]
+    },
+    {
+      "title": "Modales perfectos: reproches y oportunidades",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Forma",
+            "Significado",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "should / ought to have",
+              "Era lo correcto y no se hizo",
+              "You **should have warned** me."
+            ],
+            [
+              "shouldn't have",
+              "Se hizo y estuvo mal",
+              "I **shouldn't have shouted**."
+            ],
+            [
+              "could have",
+              "Era posible y no ocurrió",
+              "We **could have won**."
+            ],
+            [
+              "might / could have",
+              "Reproche: qué menos que…",
+              "You **might have asked** first!"
+            ],
+            [
+              "would have",
+              "No ocurrió, por algún motivo",
+              "I **would have rung**, but my phone died."
+            ],
+            [
+              "needn't have",
+              "Se hizo y no hacía falta",
+              "You **needn't have waited**."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "El reproche con *might* y *could* también funciona en presente: *You **might** at least say thank you!* (al menos podrías dar las gracias)."
+        },
+        {
+          "type": "p",
+          "text": "**«Needn't have» o «didn't need to»**. La diferencia está en si se hizo o no:"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I **needn't have cooked**: they'd already eaten.",
+              "es": "Cociné, y fue en balde."
+            },
+            {
+              "en": "I **didn't need to cook**: they'd already eaten.",
+              "es": "No hacía falta cocinar; lo normal es entender que no lo hice."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "text": "*Didn't need to* también puede usarse cuando sí se hizo; el contexto lo aclara. *Needn't have*, en cambio, siempre significa que se hizo."
+        }
+      ]
+    },
+    {
+      "title": "Obligación, prohibición y permiso",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Idea",
+            "Presente o futuro",
+            "Pasado"
+          ],
+          "rows": [
+            [
+              "Obligación",
+              "must / have to",
+              "had to"
+            ],
+            [
+              "No hace falta",
+              "don't have to / needn't",
+              "didn't have to / didn't need to"
+            ],
+            [
+              "Prohibición",
+              "mustn't / can't / be not allowed to",
+              "couldn't / wasn't allowed to"
+            ],
+            [
+              "Permiso general",
+              "can / may / be allowed to",
+              "could / was allowed to"
+            ],
+            [
+              "Permiso en una ocasión",
+              "can / be allowed to",
+              "was allowed to"
+            ],
+            [
+              "Lo previsto",
+              "be supposed to",
+              "was supposed to"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "*Must* suele expresar la autoridad de quien habla (*I **must** ring Mum*) y *have to*, una norma ajena (*I **have to** wear a badge*). La diferencia es de tendencia, no una regla fija."
+        },
+        {
+          "type": "p",
+          "text": "**Be supposed to** tiene tres usos frecuentes:"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "You**'re supposed to** take your shoes off.",
+              "es": "Norma o expectativa que a menudo no se cumple."
+            },
+            {
+              "en": "It **was supposed to** be a surprise!",
+              "es": "Era el plan, pero salió mal."
+            },
+            {
+              "en": "The new Thai place **is supposed to** be great.",
+              "es": "Dicen que es muy bueno."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "text": "*Mustn't* prohíbe; *don't have to* dice que no es necesario. En español las dos ideas se acercan («no tienes que»), y por eso se confunden."
+        }
+      ]
+    },
+    {
+      "title": "Consejo: «should», «ought to», «had better»",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Estructura",
+            "Matiz",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "should / ought to",
+              "Consejo o deber moral",
+              "You **ought to** see a lawyer."
+            ],
+            [
+              "had better + inf. sin «to»",
+              "Consejo urgente, con aviso de consecuencias",
+              "You**'d better** back up those files."
+            ],
+            [
+              "had better not",
+              "En negativo, «not» va detrás",
+              "We**'d better not** be late."
+            ],
+            [
+              "might / could",
+              "Sugerencia suave",
+              "You **could** try the smaller size."
+            ],
+            [
+              "might / may as well + inf.",
+              "No hay nada mejor que hacer, o ya da igual",
+              "It's closed. We **may as well** go home."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Aunque lleve *had*, **had better** se refiere al presente o al futuro. *Ought to* apenas se usa en preguntas y su negativa es *ought not to* (*oughtn't to*)."
+        }
+      ]
+    },
+    {
+      "title": "Capacidad: «can», «could», «be able to»",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Para una capacidad general en el pasado, **could**: *He **could** read at four*. Para algo que se **logró en una ocasión concreta**, *was able to*, *managed to* o *succeeded in + -ing*:"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "The road was blocked, but we **were able to** get through.",
+              "es": "Lo conseguimos esa vez. Aquí no se usa «could»."
+            },
+            {
+              "en": "We tried hard, but we **couldn't** get through.",
+              "es": "En negativo, «couldn't» vale siempre."
+            },
+            {
+              "en": "I **could hear** someone laughing.",
+              "es": "Con verbos de percepción sí se usa «could» para una vez concreta."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Probabilidad: «bound to», «likely to», «may well»",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Expresión",
+            "Seguridad",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "be bound / certain / sure to",
+              "Va a pasar",
+              "It**'s bound to** rain; we've just washed the car."
+            ],
+            [
+              "be (highly) likely to",
+              "Probable",
+              "Fares **are likely to** go up."
+            ],
+            [
+              "may / might / could well",
+              "Bastante probable",
+              "You **may well** be right."
+            ],
+            [
+              "be unlikely to",
+              "Poco probable",
+              "She**'s unlikely to** agree."
+            ],
+            [
+              "be liable to + inf.",
+              "Tiende a algo malo",
+              "The path **is liable to** flood."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Con *likely* hay dos construcciones: *He's **likely to** win* y *It's **likely that** he'll win*. No confundas **may well** (es probable) con **may as well** (ya puestos, por qué no)."
+        }
+      ]
+    },
+    {
+      "title": "«Dare», «need», «will» y «would»",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "**Need** y **dare** pueden comportarse como modales, sobre todo en preguntas y negativas, o como verbos normales:"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Como modal",
+            "Como verbo normal"
+          ],
+          "rows": [
+            [
+              "You **needn't** worry.",
+              "You **don't need to** worry."
+            ],
+            [
+              "I **daren't** look. (británico)",
+              "I **don't dare (to)** look."
+            ],
+            [
+              "**How dare** you!",
+              "He **dared to** disagree."
+            ],
+            [
+              "**I dare say** he's tired. (supongo que)",
+              "I **dare you to** jump! (a que no te atreves)"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Will** y **would** no siempre son futuro o condicional:"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "The drawer **won't** open. / The car **wouldn't** start.",
+              "es": "Se niega a funcionar. Con personas, negativa a hacer algo."
+            },
+            {
+              "en": "He **will** interrupt when I'm on the phone.",
+              "es": "Costumbre que irrita: «will» se pronuncia con énfasis."
+            },
+            {
+              "en": "You **would** say that!",
+              "es": "Típico de ti, muy propio."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "bad": "He must to pay the fine.",
+      "good": "He must pay the fine.",
+      "why": "Detrás de un modal va el infinitivo sin «to». «To» solo aparece en «ought to» y en alternativas como «have to»."
+    },
+    {
+      "bad": "It mustn't be easy to raise three children alone.",
+      "good": "It can't be easy to raise three children alone.",
+      "why": "«No debe de ser fácil» es una deducción negativa: en inglés británico estándar, «can't»."
+    },
+    {
+      "bad": "You don't must smoke here.",
+      "good": "You mustn't smoke here.",
+      "why": "Los modales forman la negativa con «not», sin «do». Y «you don't have to smoke here» diría que no es obligatorio."
+    },
+    {
+      "bad": "You should have tell me before.",
+      "good": "You should have told me before.",
+      "why": "«Haberme dicho» es «have + participio»: «told»."
+    },
+    {
+      "bad": "You'd better to take a taxi.",
+      "good": "You'd better take a taxi.",
+      "why": "«Had better» va con infinitivo sin «to»."
+    },
+    {
+      "bad": "It's likely that he comes late.",
+      "good": "He's likely to be late.",
+      "why": "«Es probable que venga» se construye con «be likely to» o con futuro: «It's likely that he'll be late»."
+    },
+    {
+      "bad": "He can be at the gym; I'm not sure.",
+      "good": "He might be at the gym; I'm not sure.",
+      "why": "«Can» expresa posibilidades generales («Winters can be harsh»), no una suposición sobre un caso concreto."
+    }
+  ],
+  "exam": [
+    "**Parte 4.** *I'm sure he didn't → can't have*, *it wasn't necessary, but you did → needn't have*, *it was wrong of you → shouldn't have*, *it's almost certain that → be bound to*, *there's no reason not to → might as well*.",
+    "**Parte 2.** Huecos típicos: *have* o *been* tras un modal, *well* tras *may*, *better* tras *had*, *supposed* o *bound* entre *be* y *to*, y *able* tras *be*.",
+    "**Speaking, parte 2.** Para especular sobre las fotos no repitas *maybe*: usa *They might be waiting for…*, *She must have just heard…*, *They could well be colleagues*.",
+    "**Writing.** *You might like to consider…* y *This may well discourage visitors* suavizan una opinión en cartas, propuestas e informes."
+  ],
+  "exercises": [
+    {
+      "n": 1,
+      "type": "choice",
+      "prompt": "Nobody's come to the door, although their car's here and the lights are on. They ___ the bell.",
+      "options": [
+        "shouldn't have heard",
+        "needn't have heard",
+        "can't have heard",
+        "oughtn't to have heard"
+      ],
+      "answer": "C",
+      "why": "Es una deducción negativa sobre el pasado: están en casa y no abren, así que seguro que no lo han oído.",
+      "others": {
+        "A": "Significaría que hicieron mal en oírlo.",
+        "B": "Diría que lo oyeron sin necesidad.",
+        "D": "Equivale a «shouldn't have»: un reproche, no una deducción."
+      }
+    },
+    {
+      "n": 2,
+      "type": "choice",
+      "prompt": "You ___ so many sandwiches: half the guests had already eaten, and we'll be living on leftovers all week.",
+      "options": [
+        "mustn't have made",
+        "can't have made",
+        "needn't make",
+        "needn't have made"
+      ],
+      "answer": "D",
+      "why": "Los hizo («we'll be living on leftovers») y no hacían falta: «needn't have + participio».",
+      "others": {
+        "A": "«Mustn't have» no expresa falta de necesidad; como mucho, y fuera del inglés británico estándar, una deducción.",
+        "B": "Diría que es imposible que los hiciera, pero han sobrado.",
+        "C": "Se refiere al presente o al futuro, y los bocadillos ya están hechos."
+      }
+    },
+    {
+      "n": 3,
+      "type": "choice",
+      "prompt": "The climbers were caught in a violent storm, but in the end they ___ reach the hut before nightfall.",
+      "options": [
+        "could",
+        "were able to",
+        "might",
+        "were allowed to"
+      ],
+      "answer": "B",
+      "why": "Lo lograron en una ocasión concreta: «were able to» (o «managed to»).",
+      "others": {
+        "A": "«Could» expresa una capacidad general en el pasado, no algo conseguido una sola vez.",
+        "C": "Expresa posibilidad, y «but in the end» presenta un resultado seguro.",
+        "D": "Hablaría de permiso, y aquí el obstáculo era la tormenta."
+      }
+    },
+    {
+      "n": 4,
+      "type": "choice",
+      "prompt": "In my grandmother's day, married women ___ open a bank account without their husband's permission.",
+      "options": [
+        "weren't allowed to",
+        "mustn't",
+        "didn't have to",
+        "needn't"
+      ],
+      "answer": "A",
+      "why": "Es una prohibición en el pasado: «weren't allowed to» (también valdría «couldn't»).",
+      "others": {
+        "B": "«Mustn't» prohíbe en el presente o el futuro; no sirve para una norma pasada.",
+        "C": "Significa que no era obligatorio, no que estuviera prohibido.",
+        "D": "Expresa falta de necesidad y se refiere al presente."
+      }
+    },
+    {
+      "n": 5,
+      "type": "choice",
+      "prompt": "With her experience and those references, she's ___ to get the job. I'd be amazed if she didn't.",
+      "options": [
+        "obliged",
+        "bound",
+        "due",
+        "liable"
+      ],
+      "answer": "B",
+      "why": "«Be bound to» expresa casi total seguridad, como confirma «I'd be amazed if she didn't».",
+      "others": {
+        "A": "Significa que tiene la obligación de hacerlo.",
+        "C": "«Be due to» habla de algo programado para un momento, no de una predicción.",
+        "D": "«Be liable to» se usa para tendencias negativas: «liable to break»."
+      }
+    },
+    {
+      "n": 6,
+      "type": "choice",
+      "prompt": "You ___ me you were bringing six friends! I've only got two pizzas.",
+      "options": [
+        "might have told",
+        "must have told",
+        "needn't have told",
+        "can have told"
+      ],
+      "answer": "A",
+      "why": "«Might have + participio», con exclamación, es un reproche: me lo podrías haber dicho.",
+      "others": {
+        "B": "Sería una deducción: seguro que me lo dijiste.",
+        "C": "Significaría que me avisaste sin necesidad, y la queja es que no avisaste.",
+        "D": "«Can have» solo es normal en preguntas y negativas."
+      }
+    },
+    {
+      "n": 7,
+      "type": "choice",
+      "prompt": "The parcel ___ here on Tuesday, and there's still no sign of it.",
+      "options": [
+        "must have been",
+        "was able to be",
+        "had better be",
+        "was supposed to be"
+      ],
+      "answer": "D",
+      "why": "«Was supposed to» expresa un plan o una expectativa que no se ha cumplido.",
+      "others": {
+        "A": "Deduce que sí estuvo aquí el martes, lo que contradice la segunda parte.",
+        "B": "Hablaría de una capacidad del paquete, que no tiene sentido.",
+        "C": "Es una advertencia sobre el futuro, y el martes ya ha pasado."
+      }
+    },
+    {
+      "n": 8,
+      "type": "choice",
+      "prompt": "He ___ leave wet towels on the bed, however many times I ask him not to. It drives me up the wall!",
+      "options": [
+        "shall",
+        "should",
+        "will",
+        "ought"
+      ],
+      "answer": "C",
+      "why": "«Will», pronunciado con énfasis, describe una costumbre ajena que irrita.",
+      "others": {
+        "A": "«Shall» en tercera persona se limita a normas y contratos.",
+        "B": "Diría que conviene que lo haga, justo lo contrario de la queja.",
+        "D": "Necesita «to»: «ought to». Además, expresaría un consejo."
+      }
+    },
+    {
+      "n": 9,
+      "type": "gap",
+      "prompt": "Take a jumper: it could ___ be chilly by the time we come out of the theatre.",
+      "hint": "Una palabra que indica que es bastante probable.",
+      "answers": [
+        "well",
+        "easily"
+      ],
+      "why": "«Could well», como «may well» y «might well», expresa que algo es bastante probable.",
+      "others": "«Could as well be» significa otra cosa: que también podría serlo."
+    },
+    {
+      "n": 10,
+      "type": "gap",
+      "prompt": "How ___ you speak to my mother like that! Apologise at once.",
+      "hint": "¿Cómo te atreves…?",
+      "answers": [
+        "dare"
+      ],
+      "why": "«How dare you…!» es una expresión fija de indignación. «Dare» funciona como modal, sin «do» ni «to».",
+      "others": "«How could you…!» también existe, pero expresa más decepción que indignación y no responde a la pista."
+    },
+    {
+      "n": 11,
+      "type": "gap",
+      "prompt": "You'd ___ not mention the money tonight, or she'll walk out.",
+      "hint": "Una palabra. Es un aviso: si no, habrá consecuencias.",
+      "answers": [
+        "better",
+        "best"
+      ],
+      "why": "«Had better not + infinitivo» es un consejo con advertencia. «You'd best not» es una variante coloquial.",
+      "others": "«You'd rather not» hablaría de lo que tú prefieres, no de lo que te conviene."
+    },
+    {
+      "n": 12,
+      "type": "gap",
+      "prompt": "We checked online and saw there were plenty of tables, so we ___ (not / need / book) and simply turned up.",
+      "hint": "Usa las tres palabras en la forma correcta.",
+      "answers": [
+        "did not need to book"
+      ],
+      "why": "No hacía falta y no reservaron: «didn't need to».",
+      "others": "«Needn't have booked» diría que sí reservaron, y «simply turned up» lo desmiente."
+    },
+    {
+      "n": 13,
+      "type": "rewrite",
+      "lead": "It was wrong of you to read her messages.",
+      "key": "HAVE",
+      "before": "You",
+      "after": "her messages.",
+      "answers": [
+        "should not have read",
+        "ought not to have read",
+        "should never have read",
+        "ought never to have read",
+        "should not have been reading",
+        "should not have looked at",
+        "should not have been looking at",
+        "were wrong to have read"
+      ],
+      "why": "Se critica algo que sí ocurrió: «shouldn't have + participio».",
+      "others": "«Mustn't have read» no expresa crítica, y «shouldn't read» hablaría del presente."
+    },
+    {
+      "n": 14,
+      "type": "rewrite",
+      "lead": "I'm sure somebody broke this window on purpose.",
+      "key": "BEEN",
+      "before": "This window",
+      "after": "on purpose.",
+      "answers": [
+        "must have been broken",
+        "must surely have been broken",
+        "must have been smashed",
+        "must have been broken by somebody",
+        "must have been broken by someone"
+      ],
+      "why": "Deducción segura sobre el pasado, y en pasiva porque el sujeto es la ventana: «must have been + participio».",
+      "others": "«Must be broken» sería una deducción sobre el estado actual, no sobre lo que pasó."
+    },
+    {
+      "n": 15,
+      "type": "rewrite",
+      "lead": "There's a good chance that the match will be cancelled.",
+      "key": "LIKELY",
+      "before": "The match",
+      "after": "cancelled.",
+      "answers": [
+        "is likely to be",
+        "is very likely to be",
+        "is quite likely to be",
+        "is highly likely to be",
+        "is most likely to be",
+        "is likely to get",
+        "will likely be",
+        "will very likely be",
+        "will quite likely be",
+        "will most likely be"
+      ],
+      "why": "«Be likely to + infinitivo», en pasiva. El sujeto pasa a ser «the match».",
+      "others": "«Will likely be» es más propio del inglés americano, aunque cada vez se ve más en el británico. «Is likely that will be» mezcla dos construcciones: «that» necesita el sujeto «it»."
+    },
+    {
+      "n": 16,
+      "type": "rewrite",
+      "lead": "There's nothing on TV, so there's no reason not to go to bed.",
+      "key": "WELL",
+      "before": "There's nothing on TV, so we",
+      "after": "to bed.",
+      "answers": [
+        "might as well go",
+        "may as well go",
+        "could as well go",
+        "might just as well go",
+        "may just as well go",
+        "could just as well go",
+        "might as well just go",
+        "may as well just go"
+      ],
+      "why": "«Might / may as well + infinitivo» propone algo porque no hay una opción mejor.",
+      "others": "«May well go» solo diría que es probable que nos acostemos."
+    },
+    {
+      "n": 17,
+      "type": "fix",
+      "prompt": "We must leave the hotel at five yesterday morning because our flight was so early.",
+      "answers": [
+        "We had to leave the hotel at five yesterday morning because our flight was so early",
+        "We needed to leave the hotel at five yesterday morning because our flight was so early"
+      ],
+      "why": "«Must» no sirve para una obligación pasada: se usa «had to». «Must have left» sería una deducción."
+    },
+    {
+      "n": 18,
+      "type": "fix",
+      "prompt": "He can have missed the train; it isn't like him to be late.",
+      "answers": [
+        "He might have missed the train; it isn't like him to be late",
+        "He may have missed the train; it isn't like him to be late",
+        "He could have missed the train; it isn't like him to be late",
+        "He must have missed the train; it isn't like him to be late",
+        "He will have missed the train; it isn't like him to be late"
+      ],
+      "why": "«Can have» no se usa en afirmativa para especular. Según tu seguridad: «might / may / could have» o «must have»."
+    },
+    {
+      "n": 19,
+      "type": "fix",
+      "prompt": "You mustn't bring anything to the party if you don't want to; there'll be plenty of food.",
+      "answers": [
+        "You don't have to bring anything to the party if you don't want to; there'll be plenty of food",
+        "You don't need to bring anything to the party if you don't want to; there'll be plenty of food",
+        "You needn't bring anything to the party if you don't want to; there'll be plenty of food",
+        "You haven't got to bring anything to the party if you don't want to; there'll be plenty of food",
+        "You won't have to bring anything to the party if you don't want to; there'll be plenty of food",
+        "You won't need to bring anything to the party if you don't want to; there'll be plenty of food"
+      ],
+      "why": "No es una prohibición, sino algo que no hace falta: «don't have to», «don't need to» o «needn't»."
+    }
+  ]
+}

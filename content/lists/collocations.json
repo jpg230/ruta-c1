@@ -1,0 +1,2557 @@
+[
+ {
+  "id": "make-a-decision",
+  "en": "make a decision",
+  "es": "tomar una decisión",
+  "example": "We need to **make a decision** by Friday.",
+  "topic": "Con «make»",
+  "note": "También *take a decision* en inglés británico formal."
+ },
+ {
+  "id": "make-an-effort",
+  "en": "make an effort",
+  "es": "hacer un esfuerzo",
+  "example": "He **made** no **effort** to hide his boredom.",
+  "topic": "Con «make»"
+ },
+ {
+  "id": "make-progress",
+  "en": "make progress",
+  "es": "progresar, avanzar",
+  "example": "She's **making** steady **progress** with her Italian.",
+  "topic": "Con «make»",
+  "note": "*Progress* es incontable: nunca *a progress*."
+ },
+ {
+  "id": "make-a-living",
+  "en": "make a living",
+  "es": "ganarse la vida",
+  "example": "It's hard to **make a living** as a writer.",
+  "topic": "Con «make»"
+ },
+ {
+  "id": "make-a-difference",
+  "en": "make a difference",
+  "es": "marcar la diferencia, notarse",
+  "example": "A coat of paint **makes** all the **difference**.",
+  "topic": "Con «make»"
+ },
+ {
+  "id": "make-sense",
+  "en": "make sense",
+  "es": "tener sentido",
+  "example": "His explanation didn't **make sense** to me.",
+  "topic": "Con «make»",
+  "note": "Nunca *have sense* con este significado."
+ },
+ {
+  "id": "make-sure",
+  "en": "make sure",
+  "es": "asegurarse de",
+  "example": "**Make sure** you lock the back door.",
+  "topic": "Con «make»"
+ },
+ {
+  "id": "make-do-with",
+  "en": "make do with",
+  "es": "apañarse con",
+  "example": "There was no milk, so we **made do with** black coffee.",
+  "topic": "Con «make»"
+ },
+ {
+  "id": "make-the-most-of",
+  "en": "make the most of",
+  "es": "aprovechar al máximo",
+  "example": "**Make the most of** the sunshine while it lasts.",
+  "topic": "Con «make»"
+ },
+ {
+  "id": "make-a-point-of",
+  "en": "make a point of",
+  "es": "procurar siempre, poner empeño en",
+  "example": "She **makes a point of** learning everyone's name.",
+  "topic": "Con «make»"
+ },
+ {
+  "id": "make-allowances-for",
+  "en": "make allowances for",
+  "es": "ser comprensivo con",
+  "example": "You have to **make allowances for** his age.",
+  "topic": "Con «make»"
+ },
+ {
+  "id": "make-an-exception",
+  "en": "make an exception",
+  "es": "hacer una excepción",
+  "example": "We don't usually refund tickets, but I'll **make an exception**.",
+  "topic": "Con «make»"
+ },
+ {
+  "id": "make-an-impression-on",
+  "en": "make an impression on",
+  "es": "causar impresión en",
+  "example": "Her calmness **made an impression on** all of us.",
+  "topic": "Con «make»"
+ },
+ {
+  "id": "make-arrangements",
+  "en": "make arrangements",
+  "es": "hacer los preparativos",
+  "example": "They've already **made arrangements** for the funeral.",
+  "topic": "Con «make»"
+ },
+ {
+  "id": "make-a-fuss",
+  "en": "make a fuss",
+  "es": "armar un escándalo, montar un número",
+  "example": "He **made a fuss** about the size of his room.",
+  "topic": "Con «make»"
+ },
+ {
+  "id": "make-a-fool-of-yourself",
+  "en": "make a fool of yourself",
+  "es": "hacer el ridículo",
+  "example": "I **made a fool of myself** at the karaoke.",
+  "topic": "Con «make»"
+ },
+ {
+  "id": "make-a-fortune",
+  "en": "make a fortune",
+  "es": "hacerse rico, ganar una fortuna",
+  "example": "His aunt **made a fortune** selling sheds.",
+  "topic": "Con «make»"
+ },
+ {
+  "id": "make-amends",
+  "en": "make amends",
+  "es": "reparar el daño, compensar",
+  "example": "He sent flowers to **make amends** for his outburst.",
+  "topic": "Con «make»"
+ },
+ {
+  "id": "make-ends-meet",
+  "en": "make ends meet",
+  "es": "llegar a fin de mes",
+  "example": "With three children, they struggle to **make ends meet**.",
+  "topic": "Con «make»"
+ },
+ {
+  "id": "make-room-for",
+  "en": "make room for",
+  "es": "hacer sitio para",
+  "example": "We moved the sofa to **make room for** the piano.",
+  "topic": "Con «make»"
+ },
+ {
+  "id": "make-way-for",
+  "en": "make way for",
+  "es": "dejar paso a",
+  "example": "The old cinema was knocked down to **make way for** flats.",
+  "topic": "Con «make»"
+ },
+ {
+  "id": "make-up-your-mind",
+  "en": "make up your mind",
+  "es": "decidirse",
+  "example": "I can't **make up my mind** between the two jobs.",
+  "topic": "Con «make»"
+ },
+ {
+  "id": "make-headway",
+  "en": "make headway",
+  "es": "avanzar (con dificultad)",
+  "example": "The talks have **made** little **headway**.",
+  "topic": "Con «make»"
+ },
+ {
+  "id": "make-a-habit-of",
+  "en": "make a habit of",
+  "es": "convertir en costumbre",
+  "example": "I'll help you this once, but don't **make a habit of** it.",
+  "topic": "Con «make»"
+ },
+ {
+  "id": "make-use-of",
+  "en": "make use of",
+  "es": "hacer uso de",
+  "example": "Few residents **make use of** the gym.",
+  "topic": "Con «make»"
+ },
+ {
+  "id": "make-a-mess-of",
+  "en": "make a mess of",
+  "es": "hacer mal, estropear",
+  "example": "I **made a mess of** the interview.",
+  "topic": "Con «make»"
+ },
+ {
+  "id": "do-harm",
+  "en": "do harm",
+  "es": "hacer daño",
+  "example": "A little criticism won't **do** him any **harm**.",
+  "topic": "Con «do»"
+ },
+ {
+  "id": "do-your-best",
+  "en": "do your best",
+  "es": "hacer todo lo posible",
+  "example": "Don't worry about the result; just **do your best**.",
+  "topic": "Con «do»"
+ },
+ {
+  "id": "do-someone-a-favour",
+  "en": "do someone a favour",
+  "es": "hacer un favor a alguien",
+  "example": "Could you **do me a favour** and feed the cat?",
+  "topic": "Con «do»"
+ },
+ {
+  "id": "do-business-with",
+  "en": "do business with",
+  "es": "hacer negocios con",
+  "example": "We've been **doing business with** them for years.",
+  "topic": "Con «do»"
+ },
+ {
+  "id": "do-research",
+  "en": "do research",
+  "es": "investigar",
+  "example": "She's **doing research** into sleep disorders.",
+  "topic": "Con «do»",
+  "note": "*Research* es incontable."
+ },
+ {
+  "id": "do-justice-to",
+  "en": "do justice to",
+  "es": "hacer justicia a",
+  "example": "The photo doesn't **do justice to** the view.",
+  "topic": "Con «do»"
+ },
+ {
+  "id": "do-the-trick",
+  "en": "do the trick",
+  "es": "dar resultado, funcionar",
+  "example": "A drop of oil should **do the trick**.",
+  "topic": "Con «do»"
+ },
+ {
+  "id": "do-without",
+  "en": "do without",
+  "es": "arreglárselas sin",
+  "example": "We'll have to **do without** a car for a while.",
+  "topic": "Con «do»"
+ },
+ {
+  "id": "do-wonders-for",
+  "en": "do wonders for",
+  "es": "hacer maravillas por",
+  "example": "The sea air has **done wonders for** her cough.",
+  "topic": "Con «do»"
+ },
+ {
+  "id": "do-away-with",
+  "en": "do away with",
+  "es": "eliminar, suprimir",
+  "example": "The school has **done away with** uniforms.",
+  "topic": "Con «do»"
+ },
+ {
+  "id": "do-your-share",
+  "en": "do your share",
+  "es": "hacer la parte que te toca",
+  "example": "Everyone must **do their share** of the cleaning.",
+  "topic": "Con «do»"
+ },
+ {
+  "id": "do-someone-good",
+  "en": "do someone good",
+  "es": "sentar bien a alguien",
+  "example": "A week off would **do you good**.",
+  "topic": "Con «do»"
+ },
+ {
+  "id": "do-time",
+  "en": "do time",
+  "es": "cumplir condena",
+  "example": "His uncle **did time** for fraud.",
+  "topic": "Con «do»"
+ },
+ {
+  "id": "do-a-degree-in",
+  "en": "do a degree in",
+  "es": "estudiar la carrera de",
+  "example": "She **did a degree in** marine biology.",
+  "topic": "Con «do»"
+ },
+ {
+  "id": "take-advantage-of",
+  "en": "take advantage of",
+  "es": "aprovechar; aprovecharse de",
+  "example": "They **took advantage of** the sale to buy a fridge.",
+  "topic": "Con «take»"
+ },
+ {
+  "id": "take-into-account",
+  "en": "take into account",
+  "es": "tener en cuenta",
+  "example": "The plan doesn't **take into account** the cost of fuel.",
+  "topic": "Con «take»",
+  "note": "También *take into consideration* y, más formal, *take account of*."
+ },
+ {
+  "id": "take-for-granted",
+  "en": "take for granted",
+  "es": "dar por sentado; no valorar",
+  "example": "We **take** clean water **for granted**.",
+  "topic": "Con «take»"
+ },
+ {
+  "id": "take-part-in",
+  "en": "take part in",
+  "es": "participar en",
+  "example": "Over 2,000 people **took part in** the race.",
+  "topic": "Con «take»"
+ },
+ {
+  "id": "take-place",
+  "en": "take place",
+  "es": "tener lugar, celebrarse",
+  "example": "The meeting will **take place** online.",
+  "topic": "Con «take»"
+ },
+ {
+  "id": "take-pride-in",
+  "en": "take pride in",
+  "es": "enorgullecerse de",
+  "example": "He **takes pride in** his garden.",
+  "topic": "Con «take»"
+ },
+ {
+  "id": "take-turns",
+  "en": "take turns",
+  "es": "turnarse",
+  "example": "We **took turns** to drive.",
+  "topic": "Con «take»",
+  "note": "También *take it in turns*."
+ },
+ {
+  "id": "take-notice-of",
+  "en": "take notice of",
+  "es": "hacer caso a, fijarse en",
+  "example": "Nobody **took** any **notice of** the sign.",
+  "topic": "Con «take»"
+ },
+ {
+  "id": "take-offence-at",
+  "en": "take offence at",
+  "es": "ofenderse por",
+  "example": "She **took offence at** his remark.",
+  "topic": "Con «take»"
+ },
+ {
+  "id": "take-exception-to",
+  "en": "take exception to",
+  "es": "molestarse por, objetar a",
+  "example": "He **took exception to** being called a beginner.",
+  "topic": "Con «take»"
+ },
+ {
+  "id": "take-steps",
+  "en": "take steps",
+  "es": "tomar medidas",
+  "example": "The council has **taken steps** to reduce noise.",
+  "topic": "Con «take»"
+ },
+ {
+  "id": "take-action",
+  "en": "take action",
+  "es": "actuar, tomar medidas",
+  "example": "If nobody **takes action**, the river will die.",
+  "topic": "Con «take»"
+ },
+ {
+  "id": "take-charge-of",
+  "en": "take charge of",
+  "es": "hacerse cargo de",
+  "example": "Priya **took charge of** the project in May.",
+  "topic": "Con «take»"
+ },
+ {
+  "id": "take-the-blame-for",
+  "en": "take the blame for",
+  "es": "cargar con la culpa de",
+  "example": "I'm not **taking the blame for** your mistake.",
+  "topic": "Con «take»"
+ },
+ {
+  "id": "take-credit-for",
+  "en": "take credit for",
+  "es": "atribuirse el mérito de",
+  "example": "My boss **took credit for** my idea.",
+  "topic": "Con «take»"
+ },
+ {
+  "id": "take-the-trouble-to",
+  "en": "take the trouble to",
+  "es": "tomarse la molestia de",
+  "example": "He **took the trouble to** write to each of us.",
+  "topic": "Con «take»"
+ },
+ {
+  "id": "take-a-risk",
+  "en": "take a risk",
+  "es": "arriesgarse",
+  "example": "She **took a risk** and left her job.",
+  "topic": "Con «take»",
+  "note": "También *run a risk*, con el sentido de exponerse a algo."
+ },
+ {
+  "id": "take-a-dislike-to",
+  "en": "take a dislike to",
+  "es": "coger manía a",
+  "example": "The dog **took a dislike to** the postman.",
+  "topic": "Con «take»"
+ },
+ {
+  "id": "take-a-liking-to",
+  "en": "take a liking to",
+  "es": "coger simpatía a",
+  "example": "The twins **took a liking to** their new teacher.",
+  "topic": "Con «take»"
+ },
+ {
+  "id": "take-an-interest-in",
+  "en": "take an interest in",
+  "es": "interesarse por",
+  "example": "He never **took an interest in** football.",
+  "topic": "Con «take»"
+ },
+ {
+  "id": "take-comfort-in",
+  "en": "take comfort in",
+  "es": "consolarse con",
+  "example": "She **took comfort in** the letters he sent.",
+  "topic": "Con «take»"
+ },
+ {
+  "id": "take-its-toll-on",
+  "en": "take its toll on",
+  "es": "pasar factura a",
+  "example": "Years of night shifts have **taken their toll on** him.",
+  "topic": "Con «take»"
+ },
+ {
+  "id": "take-someone-by-surprise",
+  "en": "take someone by surprise",
+  "es": "pillar por sorpresa",
+  "example": "The storm **took us by surprise**.",
+  "topic": "Con «take»"
+ },
+ {
+  "id": "take-the-plunge",
+  "en": "take the plunge",
+  "es": "dar el paso, lanzarse",
+  "example": "They finally **took the plunge** and got married.",
+  "topic": "Con «take»"
+ },
+ {
+  "id": "take-root",
+  "en": "take root",
+  "es": "arraigar",
+  "example": "The idea soon **took root** among young voters.",
+  "topic": "Con «take»"
+ },
+ {
+  "id": "take-shape",
+  "en": "take shape",
+  "es": "tomar forma",
+  "example": "The new library is beginning to **take shape**.",
+  "topic": "Con «take»"
+ },
+ {
+  "id": "take-sides",
+  "en": "take sides",
+  "es": "tomar partido",
+  "example": "I love you both, so I refuse to **take sides**.",
+  "topic": "Con «take»"
+ },
+ {
+  "id": "take-your-time",
+  "en": "take your time",
+  "es": "tomarse el tiempo necesario",
+  "example": "There's no rush; **take your time**.",
+  "topic": "Con «take»"
+ },
+ {
+  "id": "have-a-go-at",
+  "en": "have a go at",
+  "es": "probar a hacer; meterse con",
+  "example": "I'd love to **have a go at** pottery.",
+  "topic": "Con «have» y «get»"
+ },
+ {
+  "id": "have-a-word-with",
+  "en": "have a word with",
+  "es": "hablar un momento con",
+  "example": "Can I **have a word with** you in private?",
+  "topic": "Con «have» y «get»",
+  "note": "*Have words with* es discutir."
+ },
+ {
+  "id": "have-an-effect-on",
+  "en": "have an effect on",
+  "es": "tener efecto en",
+  "example": "The strike **had** little **effect on** sales.",
+  "topic": "Con «have» y «get»"
+ },
+ {
+  "id": "have-difficulty-in",
+  "en": "have difficulty in",
+  "es": "tener dificultades para",
+  "example": "He **has difficulty in** remembering names.",
+  "topic": "Con «have» y «get»",
+  "note": "Le sigue un gerundio; *in* puede omitirse."
+ },
+ {
+  "id": "have-no-choice-but-to",
+  "en": "have no choice but to",
+  "es": "no tener más remedio que",
+  "example": "We **had no choice but to** walk home.",
+  "topic": "Con «have» y «get»"
+ },
+ {
+  "id": "have-no-idea",
+  "en": "have no idea",
+  "es": "no tener ni idea",
+  "example": "I **have no idea** where I left my glasses.",
+  "topic": "Con «have» y «get»"
+ },
+ {
+  "id": "have-a-say-in",
+  "en": "have a say in",
+  "es": "tener voz en, poder opinar sobre",
+  "example": "Tenants should **have a say in** how the block is run.",
+  "topic": "Con «have» y «get»"
+ },
+ {
+  "id": "have-second-thoughts",
+  "en": "have second thoughts",
+  "es": "empezar a dudar",
+  "example": "She's **having second thoughts** about the move.",
+  "topic": "Con «have» y «get»"
+ },
+ {
+  "id": "have-something-in-common",
+  "en": "have something in common",
+  "es": "tener algo en común",
+  "example": "My brother and I **have** very little **in common**.",
+  "topic": "Con «have» y «get»"
+ },
+ {
+  "id": "have-the-nerve-to",
+  "en": "have the nerve to",
+  "es": "tener la cara de",
+  "example": "He **had the nerve to** ask for a discount.",
+  "topic": "Con «have» y «get»"
+ },
+ {
+  "id": "have-a-bearing-on",
+  "en": "have a bearing on",
+  "es": "influir en, tener que ver con",
+  "example": "Your age **has** no **bearing on** our decision.",
+  "topic": "Con «have» y «get»"
+ },
+ {
+  "id": "have-in-mind",
+  "en": "have in mind",
+  "es": "tener pensado",
+  "example": "What sort of budget do you **have in mind**?",
+  "topic": "Con «have» y «get»"
+ },
+ {
+  "id": "have-access-to",
+  "en": "have access to",
+  "es": "tener acceso a",
+  "example": "Not every village **has access to** fast broadband.",
+  "topic": "Con «have» y «get»"
+ },
+ {
+  "id": "have-a-tendency-to",
+  "en": "have a tendency to",
+  "es": "tender a",
+  "example": "He **has a tendency to** exaggerate.",
+  "topic": "Con «have» y «get»"
+ },
+ {
+  "id": "get-the-hang-of",
+  "en": "get the hang of",
+  "es": "cogerle el truco a",
+  "example": "You'll soon **get the hang of** the new software.",
+  "topic": "Con «have» y «get»"
+ },
+ {
+  "id": "get-rid-of",
+  "en": "get rid of",
+  "es": "deshacerse de",
+  "example": "We must **get rid of** that old mattress.",
+  "topic": "Con «have» y «get»"
+ },
+ {
+  "id": "get-hold-of",
+  "en": "get hold of",
+  "es": "conseguir; localizar (a alguien)",
+  "example": "I've been trying to **get hold of** Marta all day.",
+  "topic": "Con «have» y «get»"
+ },
+ {
+  "id": "get-the-better-of",
+  "en": "get the better of",
+  "es": "poder con, vencer a",
+  "example": "Her curiosity **got the better of** her.",
+  "topic": "Con «have» y «get»"
+ },
+ {
+  "id": "get-to-grips-with",
+  "en": "get to grips with",
+  "es": "empezar a dominar, abordar en serio",
+  "example": "I'm still **getting to grips with** the new rules.",
+  "topic": "Con «have» y «get»"
+ },
+ {
+  "id": "get-on-someones-nerves",
+  "en": "get on someone's nerves",
+  "es": "poner de los nervios",
+  "example": "That tapping noise is **getting on my nerves**.",
+  "topic": "Con «have» y «get»"
+ },
+ {
+  "id": "get-out-of-hand",
+  "en": "get out of hand",
+  "es": "descontrolarse",
+  "example": "The party **got out of hand** after midnight.",
+  "topic": "Con «have» y «get»"
+ },
+ {
+  "id": "get-in-touch-with",
+  "en": "get in touch with",
+  "es": "ponerse en contacto con",
+  "example": "I'll **get in touch with** the landlord.",
+  "topic": "Con «have» y «get»"
+ },
+ {
+  "id": "get-your-own-way",
+  "en": "get your own way",
+  "es": "salirse con la tuya",
+  "example": "The youngest always **gets his own way**.",
+  "topic": "Con «have» y «get»"
+ },
+ {
+  "id": "get-to-the-bottom-of",
+  "en": "get to the bottom of",
+  "es": "llegar al fondo de",
+  "example": "The police want to **get to the bottom of** the affair.",
+  "topic": "Con «have» y «get»"
+ },
+ {
+  "id": "give-rise-to",
+  "en": "give rise to",
+  "es": "dar lugar a",
+  "example": "The changes **gave rise to** a wave of complaints.",
+  "topic": "Con «give», «pay», «keep» y «hold»"
+ },
+ {
+  "id": "give-someone-a-hand",
+  "en": "give someone a hand",
+  "es": "echar una mano a alguien",
+  "example": "Could you **give me a hand** with these boxes?",
+  "topic": "Con «give», «pay», «keep» y «hold»"
+ },
+ {
+  "id": "give-birth-to",
+  "en": "give birth to",
+  "es": "dar a luz a",
+  "example": "She **gave birth to** twins in April.",
+  "topic": "Con «give», «pay», «keep» y «hold»"
+ },
+ {
+  "id": "give-priority-to",
+  "en": "give priority to",
+  "es": "dar prioridad a",
+  "example": "Hospitals **give priority to** urgent cases.",
+  "topic": "Con «give», «pay», «keep» y «hold»"
+ },
+ {
+  "id": "give-the-impression-that",
+  "en": "give the impression that",
+  "es": "dar la impresión de que",
+  "example": "He **gave the impression that** he was bored.",
+  "topic": "Con «give», «pay», «keep» y «hold»"
+ },
+ {
+  "id": "give-way-to",
+  "en": "give way to",
+  "es": "ceder el paso a; dar paso a",
+  "example": "Anger soon **gave way to** relief.",
+  "topic": "Con «give», «pay», «keep» y «hold»"
+ },
+ {
+  "id": "give-some-thought-to",
+  "en": "give some thought to",
+  "es": "pensar en, dar una vuelta a",
+  "example": "Have you **given** any **thought to** retirement?",
+  "topic": "Con «give», «pay», «keep» y «hold»"
+ },
+ {
+  "id": "give-it-a-try",
+  "en": "give it a try",
+  "es": "probar, intentarlo",
+  "example": "I'd never surfed, but I decided to **give it a try**.",
+  "topic": "Con «give», «pay», «keep» y «hold»"
+ },
+ {
+  "id": "pay-attention-to",
+  "en": "pay attention to",
+  "es": "prestar atención a",
+  "example": "**Pay attention to** the last paragraph.",
+  "topic": "Con «give», «pay», «keep» y «hold»",
+  "note": "En español *prestar*; en inglés, *pay*, nunca *lend*."
+ },
+ {
+  "id": "pay-a-visit-to",
+  "en": "pay a visit to",
+  "es": "hacer una visita a",
+  "example": "We **paid a visit to** my old school.",
+  "topic": "Con «give», «pay», «keep» y «hold»"
+ },
+ {
+  "id": "pay-tribute-to",
+  "en": "pay tribute to",
+  "es": "rendir homenaje a",
+  "example": "Colleagues **paid tribute to** her courage.",
+  "topic": "Con «give», «pay», «keep» y «hold»"
+ },
+ {
+  "id": "pay-a-compliment",
+  "en": "pay a compliment",
+  "es": "hacer un cumplido",
+  "example": "He **paid** me a lovely **compliment** about my cooking.",
+  "topic": "Con «give», «pay», «keep» y «hold»"
+ },
+ {
+  "id": "pay-the-price-for",
+  "en": "pay the price for",
+  "es": "pagar las consecuencias de",
+  "example": "We're **paying the price for** years of neglect.",
+  "topic": "Con «give», «pay», «keep» y «hold»"
+ },
+ {
+  "id": "pay-dividends",
+  "en": "pay dividends",
+  "es": "dar fruto",
+  "example": "All that practice is starting to **pay dividends**.",
+  "topic": "Con «give», «pay», «keep» y «hold»"
+ },
+ {
+  "id": "keep-a-promise",
+  "en": "keep a promise",
+  "es": "cumplir una promesa",
+  "example": "He always **keeps** his **promises**.",
+  "topic": "Con «give», «pay», «keep» y «hold»",
+  "note": "Lo contrario es *break a promise*."
+ },
+ {
+  "id": "keep-an-eye-on",
+  "en": "keep an eye on",
+  "es": "vigilar, echar un ojo a",
+  "example": "Can you **keep an eye on** my suitcase?",
+  "topic": "Con «give», «pay», «keep» y «hold»"
+ },
+ {
+  "id": "keep-in-mind",
+  "en": "keep in mind",
+  "es": "tener presente",
+  "example": "**Keep in mind** that shops close early on Sundays.",
+  "topic": "Con «give», «pay», «keep» y «hold»"
+ },
+ {
+  "id": "keep-pace-with",
+  "en": "keep pace with",
+  "es": "seguir el ritmo de",
+  "example": "Wages haven't **kept pace with** prices.",
+  "topic": "Con «give», «pay», «keep» y «hold»"
+ },
+ {
+  "id": "keep-someone-company",
+  "en": "keep someone company",
+  "es": "hacer compañía a",
+  "example": "The radio **keeps me company** while I iron.",
+  "topic": "Con «give», «pay», «keep» y «hold»"
+ },
+ {
+  "id": "keep-a-straight-face",
+  "en": "keep a straight face",
+  "es": "aguantar la risa",
+  "example": "I couldn't **keep a straight face** during his speech.",
+  "topic": "Con «give», «pay», «keep» y «hold»"
+ },
+ {
+  "id": "keep-track-of",
+  "en": "keep track of",
+  "es": "llevar la cuenta de, seguir la pista a",
+  "example": "I've lost my diary, so I can't **keep track of** my appointments.",
+  "topic": "Con «give», «pay», «keep» y «hold»"
+ },
+ {
+  "id": "keep-a-low-profile",
+  "en": "keep a low profile",
+  "es": "no llamar la atención",
+  "example": "He's **kept a low profile** since the scandal.",
+  "topic": "Con «give», «pay», «keep» y «hold»"
+ },
+ {
+  "id": "keep-up-appearances",
+  "en": "keep up appearances",
+  "es": "guardar las apariencias",
+  "example": "They were broke but still **kept up appearances**.",
+  "topic": "Con «give», «pay», «keep» y «hold»"
+ },
+ {
+  "id": "hold-a-meeting",
+  "en": "hold a meeting",
+  "es": "celebrar una reunión",
+  "example": "They **held a meeting** to discuss the budget.",
+  "topic": "Con «give», «pay», «keep» y «hold»"
+ },
+ {
+  "id": "hold-the-view-that",
+  "en": "hold the view that",
+  "es": "opinar que",
+  "example": "She **holds the view that** homework is pointless.",
+  "topic": "Con «give», «pay», «keep» y «hold»"
+ },
+ {
+  "id": "hold-someone-responsible-for",
+  "en": "hold someone responsible for",
+  "es": "considerar responsable de",
+  "example": "The airline was **held responsible for** the delay.",
+  "topic": "Con «give», «pay», «keep» y «hold»"
+ },
+ {
+  "id": "hold-a-conversation",
+  "en": "hold a conversation",
+  "es": "mantener una conversación",
+  "example": "I can just about **hold a conversation** in German.",
+  "topic": "Con «give», «pay», «keep» y «hold»"
+ },
+ {
+  "id": "hold-your-breath",
+  "en": "hold your breath",
+  "es": "contener la respiración",
+  "example": "We all **held our breath** as he opened the envelope.",
+  "topic": "Con «give», «pay», «keep» y «hold»"
+ },
+ {
+  "id": "raise-awareness-of",
+  "en": "raise awareness of",
+  "es": "concienciar sobre",
+  "example": "The campaign **raised awareness of** food waste.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "raise-doubts-about",
+  "en": "raise doubts about",
+  "es": "suscitar dudas sobre",
+  "example": "The report **raises doubts about** the safety of the bridge.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "raise-money",
+  "en": "raise money",
+  "es": "recaudar dinero",
+  "example": "They ran a marathon to **raise money** for the hospice.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "set-an-example",
+  "en": "set an example",
+  "es": "dar ejemplo",
+  "example": "Parents should **set an example**.",
+  "topic": "Otros verbos con sustantivo",
+  "note": "Nunca *give example* con este sentido."
+ },
+ {
+  "id": "set-a-goal",
+  "en": "set a goal",
+  "es": "fijarse una meta",
+  "example": "I **set** myself **a goal** of one chapter a day.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "set-foot-in",
+  "en": "set foot in",
+  "es": "poner un pie en",
+  "example": "I'll never **set foot in** that shop again.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "set-in-motion",
+  "en": "set in motion",
+  "es": "poner en marcha",
+  "example": "Her letter **set in motion** a full inquiry.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "run-a-business",
+  "en": "run a business",
+  "es": "llevar un negocio",
+  "example": "My cousins **run a** small catering **business**.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "run-the-risk-of",
+  "en": "run the risk of",
+  "es": "correr el riesgo de",
+  "example": "If we wait, we **run the risk of** losing the flat.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "run-in-the-family",
+  "en": "run in the family",
+  "es": "venir de familia",
+  "example": "Red hair **runs in the family**.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "meet-a-deadline",
+  "en": "meet a deadline",
+  "es": "cumplir un plazo",
+  "example": "We worked all weekend to **meet the deadline**.",
+  "topic": "Otros verbos con sustantivo",
+  "note": "Lo contrario es *miss a deadline*."
+ },
+ {
+  "id": "meet-the-requirements",
+  "en": "meet the requirements",
+  "es": "cumplir los requisitos",
+  "example": "Only two candidates **met the requirements**.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "meet-someones-expectations",
+  "en": "meet someone's expectations",
+  "es": "estar a la altura de lo esperado",
+  "example": "The sequel failed to **meet our expectations**.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "reach-an-agreement",
+  "en": "reach an agreement",
+  "es": "llegar a un acuerdo",
+  "example": "The two sides **reached an agreement** at midnight.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "reach-a-conclusion",
+  "en": "reach a conclusion",
+  "es": "llegar a una conclusión",
+  "example": "I've **reached the conclusion** that he's lying.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "draw-a-conclusion",
+  "en": "draw a conclusion",
+  "es": "extraer una conclusión",
+  "example": "It's too early to **draw** any **conclusions**.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "draw-attention-to",
+  "en": "draw attention to",
+  "es": "llamar la atención sobre",
+  "example": "She **drew attention to** a mistake in the figures.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "draw-a-distinction-between",
+  "en": "draw a distinction between",
+  "es": "distinguir entre",
+  "example": "The law **draws a distinction between** theft and fraud.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "draw-inspiration-from",
+  "en": "draw inspiration from",
+  "es": "inspirarse en",
+  "example": "He **draws inspiration from** his childhood.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "play-a-role-in",
+  "en": "play a role in",
+  "es": "desempeñar un papel en",
+  "example": "Diet **plays a** key **role in** recovery.",
+  "topic": "Otros verbos con sustantivo",
+  "note": "También *play a part in*."
+ },
+ {
+  "id": "play-a-trick-on",
+  "en": "play a trick on",
+  "es": "gastar una broma a",
+  "example": "The children **played a trick on** their grandfather.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "bear-in-mind",
+  "en": "bear in mind",
+  "es": "tener en cuenta",
+  "example": "**Bear in mind** that the museum is closed on Mondays.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "bear-a-resemblance-to",
+  "en": "bear a resemblance to",
+  "es": "parecerse a",
+  "example": "He **bears a** striking **resemblance to** his uncle.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "bear-the-brunt-of",
+  "en": "bear the brunt of",
+  "es": "llevarse la peor parte de",
+  "example": "The coast **bore the brunt of** the storm.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "cast-doubt-on",
+  "en": "cast doubt on",
+  "es": "poner en duda",
+  "example": "New evidence has **cast doubt on** the verdict.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "come-to-terms-with",
+  "en": "come to terms with",
+  "es": "asumir, aceptar",
+  "example": "He's still **coming to terms with** the news.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "come-into-force",
+  "en": "come into force",
+  "es": "entrar en vigor",
+  "example": "The new law **comes into force** in January.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "come-to-light",
+  "en": "come to light",
+  "es": "salir a la luz",
+  "example": "The error **came to light** during an inspection.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "come-in-handy",
+  "en": "come in handy",
+  "es": "venir bien, ser útil",
+  "example": "Take a torch; it might **come in handy**.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "come-to-a-standstill",
+  "en": "come to a standstill",
+  "es": "paralizarse",
+  "example": "Traffic **came to a standstill** because of the snow.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "come-up-with-an-idea",
+  "en": "come up with an idea",
+  "es": "ocurrírsele una idea",
+  "example": "Nobody could **come up with** a better **idea**.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "come-true",
+  "en": "come true",
+  "es": "hacerse realidad",
+  "example": "Her dream of living by the sea has **come true**.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "go-to-great-lengths",
+  "en": "go to great lengths",
+  "es": "tomarse muchísimas molestias",
+  "example": "They **went to great lengths** to keep the wedding secret.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "go-bankrupt",
+  "en": "go bankrupt",
+  "es": "quebrar",
+  "example": "The firm **went bankrupt** in 2019.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "go-wrong",
+  "en": "go wrong",
+  "es": "salir mal",
+  "example": "Everything that could **go wrong** did.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "go-without-saying",
+  "en": "go without saying",
+  "es": "caer por su propio peso",
+  "example": "It **goes without saying** that you're all invited.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "lose-touch-with",
+  "en": "lose touch with",
+  "es": "perder el contacto con",
+  "example": "I've **lost touch with** most of my school friends.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "lose-your-temper",
+  "en": "lose your temper",
+  "es": "perder los estribos",
+  "example": "He rarely **loses his temper**.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "lose-track-of-time",
+  "en": "lose track of time",
+  "es": "perder la noción del tiempo",
+  "example": "I was reading and **lost track of time**.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "lose-sight-of",
+  "en": "lose sight of",
+  "es": "perder de vista",
+  "example": "We mustn't **lose sight of** our main aim.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "lose-heart",
+  "en": "lose heart",
+  "es": "desanimarse",
+  "example": "Don't **lose heart**; you nearly did it.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "catch-someones-eye",
+  "en": "catch someone's eye",
+  "es": "llamar la atención de alguien",
+  "example": "A small blue painting **caught my eye**.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "catch-a-glimpse-of",
+  "en": "catch a glimpse of",
+  "es": "vislumbrar",
+  "example": "We **caught a glimpse of** the singer through the window.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "break-the-news",
+  "en": "break the news",
+  "es": "dar una (mala) noticia",
+  "example": "Who's going to **break the news** to her parents?",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "break-a-record",
+  "en": "break a record",
+  "es": "batir un récord",
+  "example": "She **broke the** world **record** twice in a week.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "break-the-ice",
+  "en": "break the ice",
+  "es": "romper el hielo",
+  "example": "He told a joke to **break the ice**.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "strike-a-balance-between",
+  "en": "strike a balance between",
+  "es": "encontrar el equilibrio entre",
+  "example": "It's hard to **strike a balance between** work and family.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "strike-a-deal",
+  "en": "strike a deal",
+  "es": "cerrar un trato",
+  "example": "The two clubs have **struck a deal**.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "strike-up-a-conversation",
+  "en": "strike up a conversation",
+  "es": "entablar conversación",
+  "example": "He **struck up a conversation** with the woman beside him.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "pose-a-threat-to",
+  "en": "pose a threat to",
+  "es": "suponer una amenaza para",
+  "example": "Plastic **poses a** serious **threat to** seabirds.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "pose-a-problem",
+  "en": "pose a problem",
+  "es": "plantear un problema",
+  "example": "The stairs may **pose a problem** for older visitors.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "address-an-issue",
+  "en": "address an issue",
+  "es": "abordar un problema",
+  "example": "The council has failed to **address the issue**.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "tackle-a-problem",
+  "en": "tackle a problem",
+  "es": "afrontar un problema",
+  "example": "We need new ways to **tackle the problem** of loneliness.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "gain-access-to",
+  "en": "gain access to",
+  "es": "acceder a, lograr entrar en",
+  "example": "The thieves **gained access to** the building through the roof.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "gain-experience",
+  "en": "gain experience",
+  "es": "adquirir experiencia",
+  "example": "She worked for free to **gain experience**.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "gain-ground",
+  "en": "gain ground",
+  "es": "ganar terreno",
+  "example": "The idea of a four-day week is **gaining ground**.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "express-concern-about",
+  "en": "express concern about",
+  "es": "manifestar preocupación por",
+  "example": "Doctors have **expressed concern about** the plan.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "fulfil-a-dream",
+  "en": "fulfil a dream",
+  "es": "cumplir un sueño",
+  "example": "He **fulfilled a** lifelong **dream** by sailing to Iceland.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "exceed-expectations",
+  "en": "exceed expectations",
+  "es": "superar las expectativas",
+  "example": "Ticket sales have **exceeded** all **expectations**.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "arouse-suspicion",
+  "en": "arouse suspicion",
+  "es": "despertar sospechas",
+  "example": "His nervousness **aroused suspicion**.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "commit-a-crime",
+  "en": "commit a crime",
+  "es": "cometer un delito",
+  "example": "Most people never **commit a crime**.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "conduct-a-survey",
+  "en": "conduct a survey",
+  "es": "realizar una encuesta",
+  "example": "We **conducted a survey** of 500 commuters.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "seize-the-opportunity",
+  "en": "seize the opportunity",
+  "es": "aprovechar la ocasión",
+  "example": "She **seized the opportunity** to speak to the director.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "jump-to-conclusions",
+  "en": "jump to conclusions",
+  "es": "sacar conclusiones precipitadas",
+  "example": "Don't **jump to conclusions**; ask her first.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "leave-a-lot-to-be-desired",
+  "en": "leave a lot to be desired",
+  "es": "dejar mucho que desear",
+  "example": "The service **left a lot to be desired**.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "put-pressure-on",
+  "en": "put pressure on",
+  "es": "presionar a",
+  "example": "Don't let them **put pressure on** you to sign.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "put-someone-at-ease",
+  "en": "put someone at ease",
+  "es": "hacer que alguien se sienta cómodo",
+  "example": "Her smile **put everyone at ease**.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "shed-light-on",
+  "en": "shed light on",
+  "es": "arrojar luz sobre",
+  "example": "The letters **shed light on** his early years.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "stand-a-chance-of",
+  "en": "stand a chance of",
+  "es": "tener posibilidades de",
+  "example": "He doesn't **stand a chance of** winning.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "stand-to-reason",
+  "en": "stand to reason",
+  "es": "ser lógico",
+  "example": "It **stands to reason** that tired drivers have more accidents.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "tell-the-difference-between",
+  "en": "tell the difference between",
+  "es": "distinguir entre",
+  "example": "I can't **tell the difference between** the twins.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "tell-the-truth",
+  "en": "tell the truth",
+  "es": "decir la verdad",
+  "example": "I wish you'd **told** me **the truth**.",
+  "topic": "Otros verbos con sustantivo",
+  "note": "Con *truth* y *lie* se usa *tell*, no *say*."
+ },
+ {
+  "id": "turn-a-blind-eye-to",
+  "en": "turn a blind eye to",
+  "es": "hacer la vista gorda con",
+  "example": "The guards **turned a blind eye to** the noise.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "serve-a-purpose",
+  "en": "serve a purpose",
+  "es": "servir para algo",
+  "example": "These meetings no longer **serve** any **purpose**.",
+  "topic": "Otros verbos con sustantivo"
+ },
+ {
+  "id": "heavy-traffic",
+  "en": "heavy traffic",
+  "es": "tráfico denso",
+  "example": "We got stuck in **heavy traffic**.",
+  "topic": "Adjetivo y sustantivo"
+ },
+ {
+  "id": "heavy-rain",
+  "en": "heavy rain",
+  "es": "lluvia intensa",
+  "example": "**Heavy rain** is forecast for the weekend.",
+  "topic": "Adjetivo y sustantivo",
+  "note": "No se dice *strong rain*, pero sí *strong wind*."
+ },
+ {
+  "id": "heavy-smoker",
+  "en": "heavy smoker",
+  "es": "fumador empedernido",
+  "example": "My grandfather was a **heavy smoker**.",
+  "topic": "Adjetivo y sustantivo"
+ },
+ {
+  "id": "strong-coffee",
+  "en": "strong coffee",
+  "es": "café cargado",
+  "example": "I need a cup of **strong coffee**.",
+  "topic": "Adjetivo y sustantivo"
+ },
+ {
+  "id": "strong-feelings",
+  "en": "strong feelings",
+  "es": "opiniones firmes, sentimientos intensos",
+  "example": "She has **strong feelings** about animal testing.",
+  "topic": "Adjetivo y sustantivo"
+ },
+ {
+  "id": "high-standards",
+  "en": "high standards",
+  "es": "exigencia, nivel alto",
+  "example": "The kitchen maintains very **high standards**.",
+  "topic": "Adjetivo y sustantivo"
+ },
+ {
+  "id": "high-hopes",
+  "en": "high hopes",
+  "es": "grandes esperanzas",
+  "example": "We had **high hopes** for the new manager.",
+  "topic": "Adjetivo y sustantivo"
+ },
+ {
+  "id": "low-expectations",
+  "en": "low expectations",
+  "es": "pocas expectativas",
+  "example": "I went in with **low expectations** and loved it.",
+  "topic": "Adjetivo y sustantivo"
+ },
+ {
+  "id": "wide-range-of",
+  "en": "wide range of",
+  "es": "amplia gama de",
+  "example": "The shop sells a **wide range of** teas.",
+  "topic": "Adjetivo y sustantivo"
+ },
+ {
+  "id": "vast-majority-of",
+  "en": "vast majority of",
+  "es": "inmensa mayoría de",
+  "example": "The **vast majority of** users never read the terms.",
+  "topic": "Adjetivo y sustantivo"
+ },
+ {
+  "id": "close-friend",
+  "en": "close friend",
+  "es": "amigo íntimo",
+  "example": "He only told a few **close friends**.",
+  "topic": "Adjetivo y sustantivo"
+ },
+ {
+  "id": "close-relationship",
+  "en": "close relationship",
+  "es": "relación estrecha",
+  "example": "She has a **close relationship** with her aunt.",
+  "topic": "Adjetivo y sustantivo"
+ },
+ {
+  "id": "narrow-escape",
+  "en": "narrow escape",
+  "es": "escapada por los pelos",
+  "example": "We had a **narrow escape** when the tree fell.",
+  "topic": "Adjetivo y sustantivo"
+ },
+ {
+  "id": "narrow-minded-attitude",
+  "en": "narrow-minded attitude",
+  "es": "actitud estrecha de miras",
+  "example": "I was shocked by his **narrow-minded attitude**.",
+  "topic": "Adjetivo y sustantivo"
+ },
+ {
+  "id": "deep-sleep",
+  "en": "deep sleep",
+  "es": "sueño profundo",
+  "example": "The baby fell into a **deep sleep**.",
+  "topic": "Adjetivo y sustantivo"
+ },
+ {
+  "id": "sound-advice",
+  "en": "sound advice",
+  "es": "buen consejo",
+  "example": "My sister always gives **sound advice**.",
+  "topic": "Adjetivo y sustantivo",
+  "note": "*Advice* es incontable: *a piece of advice*."
+ },
+ {
+  "id": "sound-asleep",
+  "en": "sound asleep",
+  "es": "profundamente dormido",
+  "example": "The children were **sound asleep** by eight.",
+  "topic": "Adjetivo y sustantivo"
+ },
+ {
+  "id": "foregone-conclusion",
+  "en": "foregone conclusion",
+  "es": "resultado cantado",
+  "example": "The election was a **foregone conclusion**.",
+  "topic": "Adjetivo y sustantivo"
+ },
+ {
+  "id": "golden-opportunity",
+  "en": "golden opportunity",
+  "es": "oportunidad de oro",
+  "example": "The trip was a **golden opportunity** to practise.",
+  "topic": "Adjetivo y sustantivo"
+ },
+ {
+  "id": "common-sense",
+  "en": "common sense",
+  "es": "sentido común",
+  "example": "Use your **common sense**.",
+  "topic": "Adjetivo y sustantivo"
+ },
+ {
+  "id": "common-knowledge",
+  "en": "common knowledge",
+  "es": "algo sabido por todos",
+  "example": "It's **common knowledge** that they don't get on.",
+  "topic": "Adjetivo y sustantivo"
+ },
+ {
+  "id": "common-ground",
+  "en": "common ground",
+  "es": "puntos en común",
+  "example": "The two parties found some **common ground**.",
+  "topic": "Adjetivo y sustantivo"
+ },
+ {
+  "id": "mixed-feelings",
+  "en": "mixed feelings",
+  "es": "sentimientos encontrados",
+  "example": "I have **mixed feelings** about leaving.",
+  "topic": "Adjetivo y sustantivo"
+ },
+ {
+  "id": "vicious-circle",
+  "en": "vicious circle",
+  "es": "círculo vicioso",
+  "example": "Debt can become a **vicious circle**.",
+  "topic": "Adjetivo y sustantivo"
+ },
+ {
+  "id": "last-resort",
+  "en": "last resort",
+  "es": "último recurso",
+  "example": "Surgery should be a **last resort**.",
+  "topic": "Adjetivo y sustantivo"
+ },
+ {
+  "id": "key-factor",
+  "en": "key factor",
+  "es": "factor clave",
+  "example": "Price was the **key factor** in our decision.",
+  "topic": "Adjetivo y sustantivo"
+ },
+ {
+  "id": "major-setback",
+  "en": "major setback",
+  "es": "gran contratiempo",
+  "example": "The injury was a **major setback** for the team.",
+  "topic": "Adjetivo y sustantivo"
+ },
+ {
+  "id": "major-breakthrough",
+  "en": "major breakthrough",
+  "es": "gran avance",
+  "example": "Scientists have announced a **major breakthrough**.",
+  "topic": "Adjetivo y sustantivo"
+ },
+ {
+  "id": "raging-debate",
+  "en": "raging debate",
+  "es": "debate acalorado",
+  "example": "There's a **raging debate** about the new airport.",
+  "topic": "Adjetivo y sustantivo"
+ },
+ {
+  "id": "burning-question",
+  "en": "burning question",
+  "es": "pregunta candente",
+  "example": "The **burning question** is who will pay.",
+  "topic": "Adjetivo y sustantivo"
+ },
+ {
+  "id": "driving-force-behind",
+  "en": "driving force behind",
+  "es": "fuerza impulsora de",
+  "example": "She was the **driving force behind** the festival.",
+  "topic": "Adjetivo y sustantivo"
+ },
+ {
+  "id": "fair-share-of",
+  "en": "fair share of",
+  "es": "buena parte de, parte justa de",
+  "example": "I've made my **fair share of** mistakes.",
+  "topic": "Adjetivo y sustantivo"
+ },
+ {
+  "id": "rough-idea",
+  "en": "rough idea",
+  "es": "idea aproximada",
+  "example": "Can you give me a **rough idea** of the cost?",
+  "topic": "Adjetivo y sustantivo"
+ },
+ {
+  "id": "slim-chance",
+  "en": "slim chance",
+  "es": "pocas posibilidades",
+  "example": "There's a **slim chance** of snow tomorrow.",
+  "topic": "Adjetivo y sustantivo"
+ },
+ {
+  "id": "stark-contrast-to",
+  "en": "stark contrast to",
+  "es": "marcado contraste con",
+  "example": "His flat is in **stark contrast to** his office.",
+  "topic": "Adjetivo y sustantivo"
+ },
+ {
+  "id": "steep-learning-curve",
+  "en": "steep learning curve",
+  "es": "aprendizaje duro y rápido",
+  "example": "My first month was a **steep learning curve**.",
+  "topic": "Adjetivo y sustantivo"
+ },
+ {
+  "id": "striking-feature",
+  "en": "striking feature",
+  "es": "rasgo llamativo",
+  "example": "The most **striking feature** of the house is its staircase.",
+  "topic": "Adjetivo y sustantivo"
+ },
+ {
+  "id": "sheer-luck",
+  "en": "sheer luck",
+  "es": "pura suerte",
+  "example": "It was **sheer luck** that nobody was hurt.",
+  "topic": "Adjetivo y sustantivo"
+ },
+ {
+  "id": "utter-nonsense",
+  "en": "utter nonsense",
+  "es": "auténtica tontería",
+  "example": "What he says is **utter nonsense**.",
+  "topic": "Adjetivo y sustantivo"
+ },
+ {
+  "id": "sole-purpose",
+  "en": "sole purpose",
+  "es": "único propósito",
+  "example": "I came with the **sole purpose** of apologising.",
+  "topic": "Adjetivo y sustantivo"
+ },
+ {
+  "id": "growing-concern",
+  "en": "growing concern",
+  "es": "preocupación creciente",
+  "example": "There is **growing concern** about water supplies.",
+  "topic": "Adjetivo y sustantivo"
+ },
+ {
+  "id": "long-standing-tradition",
+  "en": "long-standing tradition",
+  "es": "tradición arraigada",
+  "example": "It's a **long-standing tradition** in our village.",
+  "topic": "Adjetivo y sustantivo"
+ },
+ {
+  "id": "far-reaching-consequences",
+  "en": "far-reaching consequences",
+  "es": "consecuencias de gran alcance",
+  "example": "The decision had **far-reaching consequences**.",
+  "topic": "Adjetivo y sustantivo"
+ },
+ {
+  "id": "first-hand-experience",
+  "en": "first-hand experience",
+  "es": "experiencia de primera mano",
+  "example": "She has **first-hand experience** of living abroad.",
+  "topic": "Adjetivo y sustantivo"
+ },
+ {
+  "id": "state-of-the-art-equipment",
+  "en": "state-of-the-art equipment",
+  "es": "equipamiento de última generación",
+  "example": "The lab has **state-of-the-art equipment**.",
+  "topic": "Adjetivo y sustantivo"
+ },
+ {
+  "id": "second-nature",
+  "en": "second nature",
+  "es": "algo que sale solo",
+  "example": "After a year, driving on the left was **second nature** to me.",
+  "topic": "Adjetivo y sustantivo"
+ },
+ {
+  "id": "short-notice",
+  "en": "short notice",
+  "es": "poca antelación",
+  "example": "Thanks for coming at such **short notice**.",
+  "topic": "Adjetivo y sustantivo",
+  "note": "Con la preposición *at*."
+ },
+ {
+  "id": "short-cut",
+  "en": "short cut",
+  "es": "atajo",
+  "example": "We took a **short cut** through the park.",
+  "topic": "Adjetivo y sustantivo"
+ },
+ {
+  "id": "tight-budget",
+  "en": "tight budget",
+  "es": "presupuesto ajustado",
+  "example": "We decorated the flat on a **tight budget**.",
+  "topic": "Adjetivo y sustantivo"
+ },
+ {
+  "id": "tight-schedule",
+  "en": "tight schedule",
+  "es": "calendario apretado",
+  "example": "The builders are working to a **tight schedule**.",
+  "topic": "Adjetivo y sustantivo"
+ },
+ {
+  "id": "whole-new-ball-game",
+  "en": "whole new ball game",
+  "es": "algo totalmente distinto",
+  "example": "Having two children is a **whole new ball game**.",
+  "topic": "Adjetivo y sustantivo"
+ },
+ {
+  "id": "wishful-thinking",
+  "en": "wishful thinking",
+  "es": "hacerse ilusiones",
+  "example": "His plan is just **wishful thinking**.",
+  "topic": "Adjetivo y sustantivo"
+ },
+ {
+  "id": "bitterly-disappointed",
+  "en": "bitterly disappointed",
+  "es": "muy decepcionado",
+  "example": "She was **bitterly disappointed** with her mark.",
+  "topic": "Con adverbio"
+ },
+ {
+  "id": "deeply-concerned-about",
+  "en": "deeply concerned about",
+  "es": "muy preocupado por",
+  "example": "We're **deeply concerned about** his health.",
+  "topic": "Con adverbio"
+ },
+ {
+  "id": "deeply-rooted-in",
+  "en": "deeply rooted in",
+  "es": "muy arraigado en",
+  "example": "The custom is **deeply rooted in** local history.",
+  "topic": "Con adverbio"
+ },
+ {
+  "id": "highly-unlikely",
+  "en": "highly unlikely",
+  "es": "muy improbable",
+  "example": "It's **highly unlikely** that they'll agree.",
+  "topic": "Con adverbio"
+ },
+ {
+  "id": "highly-recommended",
+  "en": "highly recommended",
+  "es": "muy recomendable",
+  "example": "The guided tour is **highly recommended**.",
+  "topic": "Con adverbio"
+ },
+ {
+  "id": "highly-regarded",
+  "en": "highly regarded",
+  "es": "muy bien considerado",
+  "example": "He's a **highly regarded** surgeon.",
+  "topic": "Con adverbio"
+ },
+ {
+  "id": "strongly-opposed-to",
+  "en": "strongly opposed to",
+  "es": "muy contrario a",
+  "example": "Most residents are **strongly opposed to** the plan.",
+  "topic": "Con adverbio"
+ },
+ {
+  "id": "strongly-recommend",
+  "en": "strongly recommend",
+  "es": "recomendar encarecidamente",
+  "example": "I **strongly recommend** booking in advance.",
+  "topic": "Con adverbio"
+ },
+ {
+  "id": "fully-aware-of",
+  "en": "fully aware of",
+  "es": "plenamente consciente de",
+  "example": "I'm **fully aware of** the risks.",
+  "topic": "Con adverbio"
+ },
+ {
+  "id": "painfully-slow",
+  "en": "painfully slow",
+  "es": "lentísimo",
+  "example": "Progress has been **painfully slow**.",
+  "topic": "Con adverbio"
+ },
+ {
+  "id": "perfectly-clear",
+  "en": "perfectly clear",
+  "es": "clarísimo",
+  "example": "She made it **perfectly clear** that she wasn't coming.",
+  "topic": "Con adverbio"
+ },
+ {
+  "id": "perfectly-capable-of",
+  "en": "perfectly capable of",
+  "es": "muy capaz de",
+  "example": "He's **perfectly capable of** cooking his own dinner.",
+  "topic": "Con adverbio"
+ },
+ {
+  "id": "readily-available",
+  "en": "readily available",
+  "es": "fácil de conseguir",
+  "example": "Fresh fish is **readily available** on the island.",
+  "topic": "Con adverbio"
+ },
+ {
+  "id": "ridiculously-cheap",
+  "en": "ridiculously cheap",
+  "es": "baratísimo",
+  "example": "The flights were **ridiculously cheap**.",
+  "topic": "Con adverbio"
+ },
+ {
+  "id": "seriously-injured",
+  "en": "seriously injured",
+  "es": "gravemente herido",
+  "example": "Nobody was **seriously injured** in the crash.",
+  "topic": "Con adverbio"
+ },
+ {
+  "id": "severely-damaged",
+  "en": "severely damaged",
+  "es": "muy dañado",
+  "example": "The roof was **severely damaged** by the storm.",
+  "topic": "Con adverbio"
+ },
+ {
+  "id": "sorely-missed",
+  "en": "sorely missed",
+  "es": "muy echado de menos",
+  "example": "Our old headteacher is **sorely missed**.",
+  "topic": "Con adverbio"
+ },
+ {
+  "id": "virtually-impossible",
+  "en": "virtually impossible",
+  "es": "prácticamente imposible",
+  "example": "It's **virtually impossible** to park here.",
+  "topic": "Con adverbio"
+ },
+ {
+  "id": "widely-available",
+  "en": "widely available",
+  "es": "disponible en todas partes",
+  "example": "The vaccine is now **widely available**.",
+  "topic": "Con adverbio"
+ },
+ {
+  "id": "widely-believed",
+  "en": "widely believed",
+  "es": "creído por la mayoría",
+  "example": "It is **widely believed** that the painting is a fake.",
+  "topic": "Con adverbio"
+ },
+ {
+  "id": "vaguely-remember",
+  "en": "vaguely remember",
+  "es": "recordar vagamente",
+  "example": "I **vaguely remember** meeting him once.",
+  "topic": "Con adverbio"
+ },
+ {
+  "id": "vividly-remember",
+  "en": "vividly remember",
+  "es": "recordar con viveza",
+  "example": "I **vividly remember** my first day at school.",
+  "topic": "Con adverbio"
+ },
+ {
+  "id": "sincerely-hope",
+  "en": "sincerely hope",
+  "es": "esperar de corazón",
+  "example": "I **sincerely hope** you'll reconsider.",
+  "topic": "Con adverbio"
+ },
+ {
+  "id": "thoroughly-enjoy",
+  "en": "thoroughly enjoy",
+  "es": "disfrutar muchísimo",
+  "example": "We **thoroughly enjoyed** the concert.",
+  "topic": "Con adverbio"
+ },
+ {
+  "id": "thoroughly-deserve",
+  "en": "thoroughly deserve",
+  "es": "merecer de sobra",
+  "example": "They **thoroughly deserved** to win.",
+  "topic": "Con adverbio"
+ },
+ {
+  "id": "fundamentally-different",
+  "en": "fundamentally different",
+  "es": "radicalmente distinto",
+  "example": "The two systems are **fundamentally different**.",
+  "topic": "Con adverbio"
+ },
+ {
+  "id": "blissfully-unaware-of",
+  "en": "blissfully unaware of",
+  "es": "felizmente ajeno a",
+  "example": "He was **blissfully unaware of** the trouble he'd caused.",
+  "topic": "Con adverbio"
+ },
+ {
+  "id": "closely-linked-to",
+  "en": "closely linked to",
+  "es": "muy relacionado con",
+  "example": "Poor sleep is **closely linked to** stress.",
+  "topic": "Con adverbio"
+ },
+ {
+  "id": "heavily-dependent-on",
+  "en": "heavily dependent on",
+  "es": "muy dependiente de",
+  "example": "The island is **heavily dependent on** tourism.",
+  "topic": "Con adverbio"
+ },
+ {
+  "id": "hugely-popular",
+  "en": "hugely popular",
+  "es": "popularísimo",
+  "example": "The series was **hugely popular** in Japan.",
+  "topic": "Con adverbio"
+ },
+ {
+  "id": "largely-responsible-for",
+  "en": "largely responsible for",
+  "es": "responsable en gran medida de",
+  "example": "She was **largely responsible for** the team's success.",
+  "topic": "Con adverbio"
+ },
+ {
+  "id": "wildly-exaggerated",
+  "en": "wildly exaggerated",
+  "es": "muy exagerado",
+  "example": "Reports of the damage were **wildly exaggerated**.",
+  "topic": "Con adverbio"
+ },
+ {
+  "id": "flatly-refuse",
+  "en": "flatly refuse",
+  "es": "negarse en redondo",
+  "example": "He **flatly refused** to apologise.",
+  "topic": "Con adverbio"
+ },
+ {
+  "id": "fiercely-competitive",
+  "en": "fiercely competitive",
+  "es": "ferozmente competitivo",
+  "example": "Advertising is a **fiercely competitive** business.",
+  "topic": "Con adverbio"
+ },
+ {
+  "id": "badly-in-need-of",
+  "en": "badly in need of",
+  "es": "muy necesitado de",
+  "example": "The kitchen is **badly in need of** repair.",
+  "topic": "Con adverbio"
+ },
+ {
+  "id": "at-all-costs",
+  "en": "at all costs",
+  "es": "a toda costa",
+  "example": "We must avoid delays **at all costs**.",
+  "topic": "Expresiones fijas con preposición"
+ },
+ {
+  "id": "at-first-sight",
+  "en": "at first sight",
+  "es": "a primera vista",
+  "example": "**At first sight**, the task looks easy.",
+  "topic": "Expresiones fijas con preposición"
+ },
+ {
+  "id": "at-random",
+  "en": "at random",
+  "es": "al azar",
+  "example": "The winners were chosen **at random**.",
+  "topic": "Expresiones fijas con preposición"
+ },
+ {
+  "id": "at-stake",
+  "en": "at stake",
+  "es": "en juego",
+  "example": "There's a lot of money **at stake**.",
+  "topic": "Expresiones fijas con preposición"
+ },
+ {
+  "id": "at-the-expense-of",
+  "en": "at the expense of",
+  "es": "a costa de",
+  "example": "He got rich **at the expense of** his workers.",
+  "topic": "Expresiones fijas con preposición"
+ },
+ {
+  "id": "at-your-own-risk",
+  "en": "at your own risk",
+  "es": "bajo tu responsabilidad",
+  "example": "You swim here **at your own risk**.",
+  "topic": "Expresiones fijas con preposición"
+ },
+ {
+  "id": "at-a-loss-for-words",
+  "en": "at a loss for words",
+  "es": "sin saber qué decir",
+  "example": "For once, she was **at a loss for words**.",
+  "topic": "Expresiones fijas con preposición"
+ },
+ {
+  "id": "beyond-doubt",
+  "en": "beyond doubt",
+  "es": "fuera de toda duda",
+  "example": "His talent is **beyond doubt**.",
+  "topic": "Expresiones fijas con preposición"
+ },
+ {
+  "id": "beyond-repair",
+  "en": "beyond repair",
+  "es": "sin arreglo posible",
+  "example": "The washing machine was **beyond repair**.",
+  "topic": "Expresiones fijas con preposición"
+ },
+ {
+  "id": "by-accident",
+  "en": "by accident",
+  "es": "sin querer, por casualidad",
+  "example": "I deleted the file **by accident**.",
+  "topic": "Expresiones fijas con preposición",
+  "note": "También *by mistake*; lo contrario es *on purpose*."
+ },
+ {
+  "id": "by-chance",
+  "en": "by chance",
+  "es": "por casualidad",
+  "example": "We met **by chance** on a train.",
+  "topic": "Expresiones fijas con preposición"
+ },
+ {
+  "id": "by-heart",
+  "en": "by heart",
+  "es": "de memoria",
+  "example": "He knows the poem **by heart**.",
+  "topic": "Expresiones fijas con preposición"
+ },
+ {
+  "id": "by-means-of",
+  "en": "by means of",
+  "es": "por medio de",
+  "example": "The stone was lifted **by means of** a rope.",
+  "topic": "Expresiones fijas con preposición"
+ },
+ {
+  "id": "by-virtue-of",
+  "en": "by virtue of",
+  "es": "en virtud de",
+  "example": "She got the seat **by virtue of** her experience.",
+  "topic": "Expresiones fijas con preposición"
+ },
+ {
+  "id": "by-no-means",
+  "en": "by no means",
+  "es": "en absoluto, ni mucho menos",
+  "example": "The matter is **by no means** settled.",
+  "topic": "Expresiones fijas con preposición"
+ },
+ {
+  "id": "by-word-of-mouth",
+  "en": "by word of mouth",
+  "es": "por el boca a boca",
+  "example": "The café became popular **by word of mouth**.",
+  "topic": "Expresiones fijas con preposición"
+ },
+ {
+  "id": "for-good",
+  "en": "for good",
+  "es": "para siempre",
+  "example": "He left the country **for good**.",
+  "topic": "Expresiones fijas con preposición"
+ },
+ {
+  "id": "for-the-sake-of",
+  "en": "for the sake of",
+  "es": "por el bien de",
+  "example": "They stayed together **for the sake of** the children.",
+  "topic": "Expresiones fijas con preposición"
+ },
+ {
+  "id": "for-the-time-being",
+  "en": "for the time being",
+  "es": "por ahora",
+  "example": "You can use my desk **for the time being**.",
+  "topic": "Expresiones fijas con preposición"
+ },
+ {
+  "id": "in-advance",
+  "en": "in advance",
+  "es": "con antelación",
+  "example": "Please pay **in advance**.",
+  "topic": "Expresiones fijas con preposición"
+ },
+ {
+  "id": "in-accordance-with",
+  "en": "in accordance with",
+  "es": "conforme a",
+  "example": "The work was done **in accordance with** the regulations.",
+  "topic": "Expresiones fijas con preposición"
+ },
+ {
+  "id": "in-charge-of",
+  "en": "in charge of",
+  "es": "a cargo de",
+  "example": "Who's **in charge of** the keys?",
+  "topic": "Expresiones fijas con preposición"
+ },
+ {
+  "id": "in-favour-of",
+  "en": "in favour of",
+  "es": "a favor de",
+  "example": "Most members voted **in favour of** the change.",
+  "topic": "Expresiones fijas con preposición"
+ },
+ {
+  "id": "in-keeping-with",
+  "en": "in keeping with",
+  "es": "acorde con",
+  "example": "The extension is **in keeping with** the old house.",
+  "topic": "Expresiones fijas con preposición"
+ },
+ {
+  "id": "in-light-of",
+  "en": "in light of",
+  "es": "a la luz de",
+  "example": "**In light of** the new evidence, the case was reopened.",
+  "topic": "Expresiones fijas con preposición",
+  "note": "En inglés británico, también *in the light of*."
+ },
+ {
+  "id": "in-need-of",
+  "en": "in need of",
+  "es": "necesitado de",
+  "example": "The garden is **in need of** attention.",
+  "topic": "Expresiones fijas con preposición"
+ },
+ {
+  "id": "in-terms-of",
+  "en": "in terms of",
+  "es": "en cuanto a",
+  "example": "**In terms of** price, the second hotel is better.",
+  "topic": "Expresiones fijas con preposición"
+ },
+ {
+  "id": "in-the-hope-of",
+  "en": "in the hope of",
+  "es": "con la esperanza de",
+  "example": "She called again **in the hope of** speaking to him.",
+  "topic": "Expresiones fijas con preposición"
+ },
+ {
+  "id": "in-the-long-run",
+  "en": "in the long run",
+  "es": "a la larga",
+  "example": "Good shoes are cheaper **in the long run**.",
+  "topic": "Expresiones fijas con preposición"
+ },
+ {
+  "id": "in-the-nick-of-time",
+  "en": "in the nick of time",
+  "es": "justo a tiempo",
+  "example": "The ambulance arrived **in the nick of time**.",
+  "topic": "Expresiones fijas con preposición"
+ },
+ {
+  "id": "in-vain",
+  "en": "in vain",
+  "es": "en vano",
+  "example": "They tried **in vain** to save the tree.",
+  "topic": "Expresiones fijas con preposición"
+ },
+ {
+  "id": "in-the-meantime",
+  "en": "in the meantime",
+  "es": "mientras tanto",
+  "example": "Dinner's at eight; **in the meantime**, have some olives.",
+  "topic": "Expresiones fijas con preposición"
+ },
+ {
+  "id": "on-a-regular-basis",
+  "en": "on a regular basis",
+  "es": "con regularidad",
+  "example": "We meet **on a regular basis**.",
+  "topic": "Expresiones fijas con preposición"
+ },
+ {
+  "id": "on-account-of",
+  "en": "on account of",
+  "es": "a causa de",
+  "example": "The match was cancelled **on account of** the fog.",
+  "topic": "Expresiones fijas con preposición"
+ },
+ {
+  "id": "on-behalf-of",
+  "en": "on behalf of",
+  "es": "en nombre de",
+  "example": "I'm writing **on behalf of** my mother.",
+  "topic": "Expresiones fijas con preposición"
+ },
+ {
+  "id": "on-purpose",
+  "en": "on purpose",
+  "es": "a propósito",
+  "example": "He broke it **on purpose**.",
+  "topic": "Expresiones fijas con preposición"
+ },
+ {
+  "id": "on-second-thoughts",
+  "en": "on second thoughts",
+  "es": "pensándolo mejor",
+  "example": "**On second thoughts**, I'll have the soup.",
+  "topic": "Expresiones fijas con preposición"
+ },
+ {
+  "id": "on-the-grounds-that",
+  "en": "on the grounds that",
+  "es": "con el argumento de que",
+  "example": "She was refused entry **on the grounds that** she was late.",
+  "topic": "Expresiones fijas con preposición"
+ },
+ {
+  "id": "on-the-verge-of",
+  "en": "on the verge of",
+  "es": "a punto de",
+  "example": "He was **on the verge of** tears.",
+  "topic": "Expresiones fijas con preposición"
+ },
+ {
+  "id": "on-the-whole",
+  "en": "on the whole",
+  "es": "en general",
+  "example": "**On the whole**, it was a good year.",
+  "topic": "Expresiones fijas con preposición"
+ },
+ {
+  "id": "on-the-spur-of-the-moment",
+  "en": "on the spur of the moment",
+  "es": "sin pensarlo, de improviso",
+  "example": "We booked the trip **on the spur of the moment**.",
+  "topic": "Expresiones fijas con preposición"
+ },
+ {
+  "id": "out-of-the-blue",
+  "en": "out of the blue",
+  "es": "de repente, sin previo aviso",
+  "example": "She rang me **out of the blue** after ten years.",
+  "topic": "Expresiones fijas con preposición"
+ },
+ {
+  "id": "out-of-the-question",
+  "en": "out of the question",
+  "es": "impensable",
+  "example": "A pay rise is **out of the question** this year.",
+  "topic": "Expresiones fijas con preposición"
+ },
+ {
+  "id": "out-of-date",
+  "en": "out of date",
+  "es": "anticuado; caducado",
+  "example": "This map is completely **out of date**.",
+  "topic": "Expresiones fijas con preposición"
+ },
+ {
+  "id": "to-a-certain-extent",
+  "en": "to a certain extent",
+  "es": "hasta cierto punto",
+  "example": "I agree with you **to a certain extent**.",
+  "topic": "Expresiones fijas con preposición"
+ },
+ {
+  "id": "to-no-avail",
+  "en": "to no avail",
+  "es": "en vano",
+  "example": "I complained several times, but **to no avail**.",
+  "topic": "Expresiones fijas con preposición"
+ },
+ {
+  "id": "under-no-obligation-to",
+  "en": "under no obligation to",
+  "es": "sin obligación de",
+  "example": "You're **under no obligation to** buy anything.",
+  "topic": "Expresiones fijas con preposición"
+ },
+ {
+  "id": "under-the-impression-that",
+  "en": "under the impression that",
+  "es": "con la impresión de que",
+  "example": "I was **under the impression that** lunch was included.",
+  "topic": "Expresiones fijas con preposición"
+ },
+ {
+  "id": "with-regard-to",
+  "en": "with regard to",
+  "es": "con respecto a",
+  "example": "I'm writing **with regard to** your advertisement.",
+  "topic": "Expresiones fijas con preposición"
+ },
+ {
+  "id": "without-fail",
+  "en": "without fail",
+  "es": "sin falta",
+  "example": "She phones her father every night **without fail**.",
+  "topic": "Expresiones fijas con preposición"
+ },
+ {
+  "id": "a-blessing-in-disguise",
+  "en": "a blessing in disguise",
+  "es": "no hay mal que por bien no venga",
+  "example": "Losing that job was **a blessing in disguise**.",
+  "topic": "Expresiones idiomáticas"
+ },
+ {
+  "id": "a-drop-in-the-ocean",
+  "en": "a drop in the ocean",
+  "es": "una gota en el mar",
+  "example": "Their donation is **a drop in the ocean**.",
+  "topic": "Expresiones idiomáticas"
+ },
+ {
+  "id": "a-far-cry-from",
+  "en": "a far cry from",
+  "es": "muy distinto de",
+  "example": "This hotel is **a far cry from** the tent we had last year.",
+  "topic": "Expresiones idiomáticas"
+ },
+ {
+  "id": "against-the-clock",
+  "en": "against the clock",
+  "es": "contrarreloj",
+  "example": "Rescuers are working **against the clock**.",
+  "topic": "Expresiones idiomáticas"
+ },
+ {
+  "id": "be-fed-up-with",
+  "en": "be fed up with",
+  "es": "estar harto de",
+  "example": "I'm **fed up with** all this rain.",
+  "topic": "Expresiones idiomáticas",
+  "register": "informal"
+ },
+ {
+  "id": "be-in-the-same-boat",
+  "en": "be in the same boat",
+  "es": "estar en la misma situación",
+  "example": "We're all **in the same boat**, so let's help each other.",
+  "topic": "Expresiones idiomáticas",
+  "register": "informal"
+ },
+ {
+  "id": "be-on-the-same-wavelength",
+  "en": "be on the same wavelength",
+  "es": "estar en sintonía",
+  "example": "My editor and I are **on the same wavelength**.",
+  "topic": "Expresiones idiomáticas"
+ },
+ {
+  "id": "be-under-the-weather",
+  "en": "be under the weather",
+  "es": "estar pachucho",
+  "example": "He's a bit **under the weather** today.",
+  "topic": "Expresiones idiomáticas"
+ },
+ {
+  "id": "beat-about-the-bush",
+  "en": "beat about the bush",
+  "es": "andarse con rodeos",
+  "example": "Stop **beating about the bush** and tell me.",
+  "topic": "Expresiones idiomáticas"
+ },
+ {
+  "id": "bite-off-more-than-you-can-chew",
+  "en": "bite off more than you can chew",
+  "es": "abarcar demasiado",
+  "example": "With two jobs and a baby, she's **bitten off more than she can chew**.",
+  "topic": "Expresiones idiomáticas"
+ },
+ {
+  "id": "cost-an-arm-and-a-leg",
+  "en": "cost an arm and a leg",
+  "es": "costar un ojo de la cara",
+  "example": "The repairs **cost an arm and a leg**.",
+  "topic": "Expresiones idiomáticas",
+  "register": "informal"
+ },
+ {
+  "id": "cross-that-bridge-when-you-come-to-it",
+  "en": "cross that bridge when you come to it",
+  "es": "ya nos ocuparemos cuando llegue el momento",
+  "example": "If they say no, we'll **cross that bridge when we come to it**.",
+  "topic": "Expresiones idiomáticas"
+ },
+ {
+  "id": "cut-corners",
+  "en": "cut corners",
+  "es": "escatimar, hacer las cosas a medias",
+  "example": "The builders **cut corners** to save money.",
+  "topic": "Expresiones idiomáticas"
+ },
+ {
+  "id": "get-cold-feet",
+  "en": "get cold feet",
+  "es": "echarse atrás por miedo",
+  "example": "He **got cold feet** the night before the wedding.",
+  "topic": "Expresiones idiomáticas",
+  "register": "informal"
+ },
+ {
+  "id": "hit-the-nail-on-the-head",
+  "en": "hit the nail on the head",
+  "es": "dar en el clavo",
+  "example": "You've **hit the nail on the head** with that comment.",
+  "topic": "Expresiones idiomáticas"
+ },
+ {
+  "id": "in-a-nutshell",
+  "en": "in a nutshell",
+  "es": "en pocas palabras",
+  "example": "**In a nutshell**, we've run out of money.",
+  "topic": "Expresiones idiomáticas",
+  "register": "informal"
+ },
+ {
+  "id": "in-full-swing",
+  "en": "in full swing",
+  "es": "en pleno apogeo",
+  "example": "By ten, the party was **in full swing**.",
+  "topic": "Expresiones idiomáticas"
+ },
+ {
+  "id": "keep-your-fingers-crossed",
+  "en": "keep your fingers crossed",
+  "es": "cruzar los dedos",
+  "example": "My exam's tomorrow, so **keep your fingers crossed**.",
+  "topic": "Expresiones idiomáticas"
+ },
+ {
+  "id": "let-the-cat-out-of-the-bag",
+  "en": "let the cat out of the bag",
+  "es": "irse de la lengua",
+  "example": "It was a secret until Dan **let the cat out of the bag**.",
+  "topic": "Expresiones idiomáticas",
+  "register": "informal"
+ },
+ {
+  "id": "once-in-a-blue-moon",
+  "en": "once in a blue moon",
+  "es": "de higos a brevas",
+  "example": "We eat out **once in a blue moon**.",
+  "topic": "Expresiones idiomáticas"
+ },
+ {
+  "id": "pull-someones-leg",
+  "en": "pull someone's leg",
+  "es": "tomar el pelo a alguien",
+  "example": "Don't worry, he's only **pulling your leg**.",
+  "topic": "Expresiones idiomáticas",
+  "register": "informal"
+ },
+ {
+  "id": "put-all-your-eggs-in-one-basket",
+  "en": "put all your eggs in one basket",
+  "es": "jugárselo todo a una carta",
+  "example": "Apply to several firms; don't **put all your eggs in one basket**.",
+  "topic": "Expresiones idiomáticas"
+ },
+ {
+  "id": "rule-of-thumb",
+  "en": "rule of thumb",
+  "es": "regla general",
+  "example": "As a **rule of thumb**, allow an hour per chapter.",
+  "topic": "Expresiones idiomáticas"
+ },
+ {
+  "id": "see-eye-to-eye-with",
+  "en": "see eye to eye with",
+  "es": "estar de acuerdo con",
+  "example": "I don't always **see eye to eye with** my father.",
+  "topic": "Expresiones idiomáticas"
+ },
+ {
+  "id": "sit-on-the-fence",
+  "en": "sit on the fence",
+  "es": "no mojarse",
+  "example": "You can't **sit on the fence** for ever; choose.",
+  "topic": "Expresiones idiomáticas"
+ },
+ {
+  "id": "take-something-with-a-pinch-of-salt",
+  "en": "take something with a pinch of salt",
+  "es": "no tomarse algo al pie de la letra",
+  "example": "I **take** everything he says **with a pinch of salt**.",
+  "topic": "Expresiones idiomáticas"
+ },
+ {
+  "id": "the-last-straw",
+  "en": "the last straw",
+  "es": "la gota que colma el vaso",
+  "example": "When the heating broke down, it was **the last straw**.",
+  "topic": "Expresiones idiomáticas"
+ },
+ {
+  "id": "the-tip-of-the-iceberg",
+  "en": "the tip of the iceberg",
+  "es": "la punta del iceberg",
+  "example": "These cases are only **the tip of the iceberg**.",
+  "topic": "Expresiones idiomáticas"
+ },
+ {
+  "id": "think-outside-the-box",
+  "en": "think outside the box",
+  "es": "pensar con originalidad",
+  "example": "We need people who can **think outside the box**.",
+  "topic": "Expresiones idiomáticas"
+ },
+ {
+  "id": "touch-and-go",
+  "en": "touch and go",
+  "es": "muy incierto, por los pelos",
+  "example": "It was **touch and go**, but we caught the train.",
+  "topic": "Expresiones idiomáticas",
+  "register": "informal"
+ }
+]

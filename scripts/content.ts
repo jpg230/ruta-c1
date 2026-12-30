@@ -5,7 +5,7 @@
 import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync } from 'node:fs'
 import { join, basename } from 'node:path'
 import { z } from 'zod'
-import { Exercise, Grammar, Verb, Phrasal, Writing, Speaking } from '../src/content/schema.ts'
+import { Exercise, Grammar, Verb, Phrasal, Term, Family, Confusable, Writing, Speaking } from '../src/content/schema.ts'
 import { countRunning, countWords, fullAnswers, scoreExercise, scoreGrammar, questionsOf, total, partMax, normalise } from '../src/lib/scoring.ts'
 
 const root = join(import.meta.dirname, '..')
@@ -41,12 +41,32 @@ const writing = load('writing', Writing)
 const speaking = load('speaking', Speaking)
 const verbs = loadList('irregular-verbs.json', Verb)
 const phrasals = loadList('phrasal-verbs.json', Phrasal)
+const terms = { collocations: loadList('collocations.json', Term), connectors: loadList('connectors.json', Term), vocabulary: loadList('vocabulary.json', Term) }
+const families = loadList('word-families.json', Family)
+const confusables = loadList('confusables.json', Confusable)
 
 // ------------------------------------------------------------- Comprobaciones
 
 const seen = new Set<string>()
 for (const x of [...exercises, ...grammar, ...writing, ...speaking]) { if (seen.has(x.id)) err(x.id, 'id repetido'); seen.add(x.id) }
-for (const list of [verbs, phrasals]) { const s = new Set<string>(); for (const x of list) { if (s.has(x.id)) err(x.id, 'id repetido'); s.add(x.id) } }
+for (const list of [verbs, phrasals, ...Object.values(terms), families, confusables]) { const s = new Set<string>(); for (const x of list) { if (s.has(x.id)) err(x.id, 'id repetido'); s.add(x.id) } }
+
+const bold = (s: string) => [...s.matchAll(/\*\*([^*]+)\*\*/g)].map((m) => m[1].toLowerCase())
+for (const [name, list] of Object.entries(terms)) {
+  const words = new Set<string>()
+  for (const x of list) {
+    if (!bold(x.example).length) err(`${name} ${x.id}`, 'el ejemplo no marca la expresión en negrita')
+    if (words.has(x.en.toLowerCase())) err(`${name} ${x.id}`, 'entrada repetida'); words.add(x.en.toLowerCase())
+  }
+}
+for (const x of families) {
+  const all = [x.noun, x.verb, x.adj, x.adv].flatMap((f) => f ?? []).map((w) => w.toLowerCase()), b = bold(x.example)
+  if (new Set(all).size < 2) err(x.id, 'familia con menos de dos formas')
+  if (b.length !== 1 || !all.some((w) => b[0].startsWith(w.slice(0, -1))))    // admite plurales y tiempos verbales
+    err(x.id, `la negrita del ejemplo («${b}») no es una forma de la familia`)
+  if (b[0] === x.base.toLowerCase()) err(x.id, 'el ejemplo usa la palabra de partida')
+}
+for (const x of confusables) for (const i of x.items) if (bold(i.example).length !== 1) err(x.id, `«${i.en}»: el ejemplo debe marcar una palabra en negrita`)
 
 /** Extensión admitida (palabras), a partir de las muestras oficiales. */
 const LENGTH: Record<string, [number, number]> = {
@@ -224,7 +244,7 @@ const index = {
   grammar: grammar.map((g) => ({ id: g.id, title: g.title, summary: g.summary, keywords: g.keywords, exercises: g.exercises.length })),
   writing: writing.map((w) => ({ id: w.id, part: w.part, type: w.type, title: w.title, model: !!w.model })),
   speaking: speaking.map((s) => ({ id: s.id, title: s.title })),
-  counts: { verbs: verbs.length, phrasals: phrasals.length },
+  counts: { verbs: verbs.length, phrasals: phrasals.length, collocations: terms.collocations.length, connectors: terms.connectors.length, vocabulary: terms.vocabulary.length, families: families.length, confusables: confusables.length },
   audio: manifest,
   phrasalTopics: [...new Set(phrasals.map((p) => p.topic))].sort(strings.compare),
 }
@@ -233,5 +253,5 @@ writeFileSync(join(root, 'src/generated/index.json'), JSON.stringify(index))
 
 for (const w of warnings) console.warn('aviso  ' + w)
 for (const e of errors) console.error('ERROR  ' + e)
-console.log(`${exercises.length} ejercicios de examen, ${grammar.length} temas de gramática (${grammar.reduce((n, g) => n + g.exercises.length, 0)} ejercicios), ${verbs.length} verbos, ${phrasals.length} phrasal verbs, ${writing.length} de Writing, ${speaking.length} de Speaking.`)
+console.log(`${exercises.length} ejercicios de examen, ${grammar.length} temas de gramática (${grammar.reduce((n, g) => n + g.exercises.length, 0)} ejercicios), ${verbs.length} verbos, ${phrasals.length} phrasal verbs, ${terms.collocations.length} collocations, ${families.length} familias, ${confusables.length} grupos de palabras confusas, ${terms.connectors.length} conectores, ${terms.vocabulary.length} de vocabulario, ${writing.length} de Writing, ${speaking.length} de Speaking.`)
 if (errors.length) { console.error(`${errors.length} errores.`); process.exit(1) }

@@ -1,0 +1,901 @@
+{
+  "id": "reported-speech",
+  "order": 7,
+  "title": "Estilo indirecto",
+  "summary": "Contar lo que dijo otro: tiempos, preguntas, órdenes y patrones de los verbos introductorios.",
+  "keywords": [
+    "reported speech",
+    "indirect speech",
+    "reporting verbs",
+    "say",
+    "tell",
+    "suggest",
+    "explain",
+    "deny",
+    "accuse",
+    "warn",
+    "insist",
+    "claim",
+    "whether",
+    "backshift",
+    "estilo indirecto",
+    "verbos introductorios",
+    "preguntas indirectas",
+    "órdenes"
+  ],
+  "sections": [
+    {
+      "title": "Los cambios de tiempo",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Si el verbo introductorio va en pasado (*said*, *told me*, *explained*), lo normal es que el verbo de la frase original **retroceda un tiempo**. Es muy parecido a lo que haces en español: *«Estoy cansado»* → *Dijo que* **estaba** *cansado*."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Original",
+            "Pasa a",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "presente simple",
+              "pasado simple",
+              "\"I **need** a break.\" → He said he **needed** a break."
+            ],
+            [
+              "presente continuo",
+              "pasado continuo",
+              "\"I**'m moving** out.\" → She said she **was moving** out."
+            ],
+            [
+              "present perfect",
+              "past perfect",
+              "\"I**'ve lost** it.\" → He said he **had lost** it."
+            ],
+            [
+              "pasado simple",
+              "past perfect (o no cambia)",
+              "\"I **paid** in cash.\" → She said she **had paid** / **paid** in cash."
+            ],
+            [
+              "pasado continuo",
+              "past perfect continuo (o no cambia)",
+              "\"I **was driving**.\" → He said he **had been driving** / **was driving**."
+            ],
+            [
+              "past perfect",
+              "no cambia",
+              "\"I**'d** already **eaten**.\" → She said she **had** already **eaten**."
+            ],
+            [
+              "will",
+              "would",
+              "\"It **will** be fine.\" → He said it **would** be fine."
+            ],
+            [
+              "am / is / are going to",
+              "was / were going to",
+              "\"I**'m going to** resign.\" → She said she **was going to** resign."
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "El pasado simple solo **tiene** que pasar a past perfect si puede haber confusión sobre el orden: *He said his wife* **had left** *him* (antes de decirlo). Si el orden está claro, se deja: *She said she* **was born** *in Leeds*."
+        }
+      ]
+    },
+    {
+      "title": "Cuándo no cambia el tiempo",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Caso",
+            "Qué ocurre",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "Verbo introductorio en presente, present perfect o futuro",
+              "No hay cambio",
+              "She **says** she**'s** too busy."
+            ],
+            [
+              "Lo dicho sigue siendo cierto o aún no ha pasado",
+              "El cambio es opcional",
+              "He told me he **has** / **had** two sisters."
+            ],
+            [
+              "Segunda y tercera condicional",
+              "No hay cambio",
+              "She said that if she **had** the money, she**'d buy** it."
+            ],
+            [
+              "Pasado irreal tras «wish», «would rather», «it's time»",
+              "No hay cambio",
+              "He said he wished he **lived** closer."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Cuando el cambio es opcional, mantener el presente indica que lo das por válido hoy. Cambiarlo es siempre correcto, y es obligatorio si te **distancias** de lo dicho o ya no es verdad."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "He said he **was** ill, but I saw him at the gym.",
+              "es": "No me lo creo: «is» no encajaría."
+            },
+            {
+              "en": "The minister said that taxes **will** / **would** go up next year.",
+              "es": "Aún no ha ocurrido: valen las dos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Los verbos modales",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Original",
+            "Pasa a",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "can",
+              "could",
+              "She said she **could** hear us."
+            ],
+            [
+              "may (posibilidad)",
+              "might",
+              "He said he **might** be late."
+            ],
+            [
+              "may (permiso)",
+              "could / be allowed to",
+              "They said we **could** leave our bags there."
+            ],
+            [
+              "must (obligación)",
+              "had to / must",
+              "She said I **had to** / **must** sign it."
+            ],
+            [
+              "must (deducción)",
+              "must",
+              "He said it **must** be a mistake."
+            ],
+            [
+              "shall I / we…? (propuesta)",
+              "should",
+              "She asked whether she **should** wait."
+            ],
+            [
+              "needn't",
+              "needn't / didn't have to",
+              "He said we **needn't** / **didn't have to** pay."
+            ],
+            [
+              "would, could, might, should, ought to",
+              "no cambian",
+              "She said I **should** see a dentist."
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Si la obligación era futura, «must» pasa también a **would have to**: *\"You must leave tomorrow.\" → She said I* **would have to** *leave the next day*. La prohibición «mustn't» se mantiene o se convierte en una orden: *He said we* **mustn't** *touch it* / *He told us* **not to touch** *it*."
+        }
+      ]
+    },
+    {
+      "title": "Pronombres y expresiones de tiempo y lugar",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Cambian según **quién** lo cuenta, **cuándo** y **dónde**. Si lo cuentas el mismo día y en el mismo sitio, *today* o *here* se quedan como están."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Original",
+            "Pasa a"
+          ],
+          "rows": [
+            [
+              "now",
+              "then, at that time"
+            ],
+            [
+              "today / tonight",
+              "that day / that night"
+            ],
+            [
+              "yesterday",
+              "the day before, the previous day"
+            ],
+            [
+              "tomorrow",
+              "the next day, the following day, the day after"
+            ],
+            [
+              "last week",
+              "the week before, the previous week"
+            ],
+            [
+              "next month",
+              "the following month, the month after"
+            ],
+            [
+              "two years ago",
+              "two years before, two years earlier"
+            ],
+            [
+              "here",
+              "there"
+            ],
+            [
+              "this / these",
+              "that / those, o «the»"
+            ],
+            [
+              "come / bring",
+              "go / take"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "\"I lost **my** phone **here yesterday**.\" → He said he had lost **his** phone **there the day before**."
+            },
+            {
+              "en": "\"**We**'ll sort it out **tomorrow**.\" → They promised **they** would sort it out **the next day**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Preguntas indirectas",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "La pregunta deja de serlo: **sujeto + verbo**, sin inversión, sin *do / does / did* y sin interrogación."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Tipo",
+            "Estructura",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "Con palabra interrogativa",
+              "ask (sb) + what / where… + sujeto + verbo",
+              "She asked me where I **had parked**."
+            ],
+            [
+              "De sí o no",
+              "ask (sb) + if / whether + sujeto + verbo",
+              "He asked **if** I **spoke** Dutch."
+            ],
+            [
+              "Pregunta por el sujeto",
+              "el orden ya es el normal",
+              "They asked who **had won**."
+            ],
+            [
+              "Con infinitivo",
+              "interrogativo / whether + to",
+              "I didn't know **what to say** or **whether to stay**."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Ocurre lo mismo detrás de *wonder*, *want to know*, *enquire*, *have no idea* y en las preguntas corteses: *Could you tell me what time it* **closes**?"
+        },
+        {
+          "type": "note",
+          "text": "«If» y «whether» suelen ser intercambiables, pero solo vale **whether** delante de un infinitivo (*whether to go*), detrás de una preposición (*the question of whether…*) y justo delante de «or not» (*whether or not he agrees*)."
+        }
+      ]
+    },
+    {
+      "title": "Órdenes, peticiones y consejos",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Estructura",
+            "Valor",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "tell / order sb (not) to",
+              "Orden",
+              "She **told us not to touch** anything."
+            ],
+            [
+              "ask / beg sb (not) to",
+              "Petición",
+              "He **asked me to turn** the music down."
+            ],
+            [
+              "ask to + infinitivo",
+              "Pides hacer algo tú",
+              "She **asked to speak** to the manager."
+            ],
+            [
+              "ask (sb) for + sustantivo",
+              "Pides una cosa",
+              "I **asked** the waiter **for** the bill."
+            ],
+            [
+              "ask that + infinitivo sin «to»",
+              "Petición, muy formal",
+              "They **asked that** the meeting **be** postponed."
+            ],
+            [
+              "was / were to",
+              "Instrucción recibida",
+              "We **were to wait** outside until called."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "La negación va **delante de «to»**: *not to touch*. «To not touch» se oye mucho al hablar, pero en el examen es más seguro el orden clásico."
+        }
+      ]
+    },
+    {
+      "title": "Verbos introductorios y sus patrones",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Es la parte que más puntos da: un buen verbo resume la intención (*admitió*, *amenazó*, *se quejó*), y **cada uno exige su construcción**."
+        },
+        {
+          "type": "table",
+          "caption": "Con infinitivo",
+          "head": [
+            "Patrón",
+            "Verbos",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "+ to + infinitivo",
+              "agree, demand, offer, promise, refuse, swear, threaten",
+              "They **threatened to call** the police."
+            ],
+            [
+              "+ persona + to + infinitivo",
+              "advise, encourage, forbid, instruct, invite, order, persuade, remind, urge, warn",
+              "She **urged him to reconsider**."
+            ],
+            [
+              "claim + to + infinitivo (o to have + participio, si es anterior)",
+              "claim",
+              "He **claims to have written** it himself."
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Con -ing",
+          "head": [
+            "Patrón",
+            "Verbos",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "+ -ing",
+              "admit, deny, mention, recommend, regret, suggest",
+              "He **denied taking** the money."
+            ],
+            [
+              "+ preposición + -ing",
+              "apologise for, boast about, complain about, confess to, insist on, object to",
+              "She **insisted on paying**."
+            ],
+            [
+              "+ persona + of + -ing",
+              "accuse, suspect",
+              "They **accused him of lying**."
+            ],
+            [
+              "+ persona + for + -ing",
+              "blame, criticise, praise, thank",
+              "He **blamed me for losing** the match."
+            ],
+            [
+              "+ persona + on + -ing",
+              "congratulate",
+              "We **congratulated her on winning**."
+            ],
+            [
+              "+ persona + against + -ing",
+              "advise, warn",
+              "He **warned us against going** there."
+            ],
+            [
+              "+ persona + from + -ing",
+              "discourage, dissuade",
+              "She **discouraged me from applying**."
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Con «that»",
+          "head": [
+            "Patrón",
+            "Verbos",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "+ that",
+              "admit, claim, complain, deny, explain, insist, point out, predict",
+              "She **pointed out that** it was closed."
+            ],
+            [
+              "+ persona + that (persona obligatoria)",
+              "assure, convince, inform, notify, remind, tell",
+              "They **assured us that** it was safe."
+            ],
+            [
+              "+ persona (opcional) + that",
+              "promise, warn",
+              "He **warned (us) that** it might snow."
+            ],
+            [
+              "+ that + (should) + infinitivo sin «to»",
+              "demand, insist, propose, recommend, request, suggest",
+              "They **demanded that** he **resign**."
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Para dejar claro que la acción fue anterior puedes usar **having + participio**: *He denied* **having taken** *the money*. Con estos verbos, la forma simple (*denied taking*) suele significar lo mismo."
+        },
+        {
+          "type": "p",
+          "text": "*Blame* admite dos órdenes: *blame somebody* **for** *something* y *blame something* **on** *somebody*. Con *insist* cambia el sentido: *insist on doing* (empeñarse), *insist that he* **was** *there* (asegurar) e *insist that he* **be** *there* (exigir)."
+        }
+      ]
+    },
+    {
+      "title": "Say, tell, explain y suggest",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Verbo",
+            "Construcción",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "say",
+              "say something (to sb)",
+              "He **said** (to me) that he was leaving."
+            ],
+            [
+              "tell",
+              "tell sb something",
+              "He **told me** that he was leaving."
+            ],
+            [
+              "explain",
+              "explain something to sb",
+              "She **explained** the rules **to us**."
+            ],
+            [
+              "suggest + -ing",
+              "Quien habla se suele incluir",
+              "I **suggested going** by train."
+            ],
+            [
+              "suggest (that) + sujeto + infinitivo sin «to»",
+              "Propones que lo haga otro",
+              "She **suggested (that) he see** a lawyer."
+            ],
+            [
+              "suggest (that) + sujeto + should",
+              "Igual, frecuente en británico",
+              "She **suggested that he should see** a lawyer."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "*Tell* no necesita persona en expresiones hechas: *tell the truth*, *tell a lie*, *tell a story*, *tell a joke*, *tell the difference*, *tell the time*."
+        },
+        {
+          "type": "note",
+          "text": "«Explain», «suggest», «describe», «mention» y «admit» no admiten la persona directamente detrás: siempre con **to**. *She explained* **to me** *why*, *He admitted* **to us** *that he had lied*. También se dice *She suggested that he* **saw** *a lawyer*, con pasado, sobre todo en inglés británico."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "bad": "He said me that the flight was delayed.",
+      "good": "He told me that the flight was delayed.",
+      "why": "«Say» no lleva la persona directamente detrás. Con persona, «tell»; también es posible «said to me»."
+    },
+    {
+      "bad": "She suggested me to look for another flat.",
+      "good": "She suggested that I look for another flat.",
+      "why": "«Suggest» no admite «persona + to». Usa «that + sujeto + infinitivo sin to» o «that I should look»."
+    },
+    {
+      "bad": "He asked me where did I work.",
+      "good": "He asked me where I worked.",
+      "why": "La pregunta indirecta lleva el orden normal, sin «did»."
+    },
+    {
+      "bad": "Can you explain me this clause?",
+      "good": "Can you explain this clause to me?",
+      "why": "En inglés se explica algo **a** alguien: el «to» es obligatorio."
+    },
+    {
+      "bad": "They accused the driver to be drunk.",
+      "good": "They accused the driver of being drunk.",
+      "why": "«Accuse sb of + -ing». En español la preposición es «de», lo que ayuda a recordarlo."
+    },
+    {
+      "bad": "My mother told me to don't worry.",
+      "good": "My mother told me not to worry.",
+      "why": "El infinitivo se niega con «not to», nunca con «don't»."
+    },
+    {
+      "bad": "He denied to know the victim.",
+      "good": "He denied knowing the victim.",
+      "why": "«Deny» va con «-ing» o con «that». Si alguien se niega **a** hacer algo, el verbo es «refuse to»."
+    }
+  ],
+  "exam": [
+    "**Parte 4.** Un clásico: te dan una frase entre comillas y un verbo introductorio como clave. Piensa primero en su patrón: *accused → of + -ing*, *apologised → for + -ing*, *warned → not to / against + -ing*. Acertarlo vale la mitad de los puntos.",
+    "**Parte 1.** Varias opciones significan casi lo mismo y solo una encaja con lo que sigue: *blame… for*, *accuse… of*, *charge… with*. Mira siempre la preposición de detrás del hueco.",
+    "**Parte 2.** Huecos típicos: *whether* delante de «to» o de «or not», *that* tras el verbo introductorio y las preposiciones *of*, *on*, *for* y *against*.",
+    "**Writing.** En informes y propuestas, evita repetir *said*: *Several members* **complained about**…, *Most of those interviewed* **claimed that**…, *Some* **suggested introducing**…"
+  ],
+  "exercises": [
+    {
+      "n": 1,
+      "type": "choice",
+      "prompt": "When I rang the surgery on Monday, I was told that Dr Patel ___ the week before.",
+      "options": [
+        "has retired",
+        "retires",
+        "had retired",
+        "would retire"
+      ],
+      "answer": "C",
+      "why": "Se jubiló antes de la llamada, y «the week before» sitúa la acción en ese pasado anterior: past perfect.",
+      "others": {
+        "A": "El present perfect no se combina con un momento cerrado como «the week before».",
+        "B": "El presente no puede referirse a la semana anterior.",
+        "D": "«Would retire» hablaría del futuro, y «the week before» es anterior a la llamada."
+      }
+    },
+    {
+      "n": 2,
+      "type": "choice",
+      "prompt": "I bumped into Elena last summer. She told me she had handed in her notice ___ and was already looking for a new job.",
+      "options": [
+        "yesterday",
+        "the last day",
+        "the next day",
+        "the day before"
+      ],
+      "answer": "D",
+      "why": "Lo cuentas meses después, así que el «yesterday» de Elena pasa a ser «the day before».",
+      "others": {
+        "A": "«Yesterday» sería ayer respecto a hoy, no respecto a aquel encuentro.",
+        "B": "«The last day» significa el último día, no el anterior.",
+        "C": "«Had handed in» indica algo ya ocurrido: no puede ser al día siguiente."
+      }
+    },
+    {
+      "n": 3,
+      "type": "gap",
+      "prompt": "\"If I were you, I'd wait a few days.\" → Marta said that if she ___ me, she'd wait a few days.",
+      "hint": "Una palabra.",
+      "answers": [
+        "were",
+        "was"
+      ],
+      "why": "La segunda condicional expresa algo irreal y no cambia de tiempo en estilo indirecto.",
+      "others": "«Had been» convertiría la condición en pasada y no encajaría con «she'd wait». «Were» es la forma más cuidada; «was» se oye al hablar."
+    },
+    {
+      "n": 4,
+      "type": "gap",
+      "prompt": "\"I may be a bit late.\" → Tom warned us that he ___ be a bit late, and he finally turned up at eleven.",
+      "hint": "Adapta el modal de la frase original.",
+      "answers": [
+        "might",
+        "could"
+      ],
+      "why": "«May» de posibilidad pasa a «might». «Could» también expresa esa posibilidad.",
+      "others": "«May» no encaja porque todo ha terminado ya: sabemos que llegó a las once. «Would» lo daría por seguro."
+    },
+    {
+      "n": 5,
+      "type": "choice",
+      "prompt": "The customs officer wanted to know ___ in my suitcase.",
+      "options": [
+        "what I had",
+        "what did I have",
+        "what had I",
+        "that I had"
+      ],
+      "answer": "A",
+      "why": "Es una pregunta indirecta: palabra interrogativa + sujeto + verbo.",
+      "others": {
+        "B": "No se usa «did» ni inversión en una pregunta indirecta.",
+        "C": "Invierte el sujeto y el verbo, como en una pregunta directa.",
+        "D": "Se pregunta por el contenido, así que hace falta «what»."
+      }
+    },
+    {
+      "n": 6,
+      "type": "choice",
+      "prompt": "We were still arguing about ___ to sell the house when my brother rang.",
+      "options": [
+        "if",
+        "whether",
+        "that",
+        "unless"
+      ],
+      "answer": "B",
+      "why": "Tras una preposición y delante de un infinitivo con «to» solo es posible «whether».",
+      "others": {
+        "A": "«If» no puede ir detrás de una preposición ni delante de «to + infinitivo».",
+        "C": "«That» no introduce una duda ni sigue a «about».",
+        "D": "«Unless» significa a menos que y necesita sujeto y verbo."
+      }
+    },
+    {
+      "n": 7,
+      "type": "gap",
+      "prompt": "The surgeon told my father ___ (not / drive) for six weeks after the operation.",
+      "hint": "Usa un infinitivo: tres palabras.",
+      "answers": [
+        "not to drive",
+        "to not drive"
+      ],
+      "why": "Orden negativa: «tell + persona + not to + infinitivo».",
+      "others": "«To don't drive» no existe. «To not drive» se oye al hablar, pero «not to drive» es la forma más segura."
+    },
+    {
+      "n": 8,
+      "type": "choice",
+      "prompt": "The finance director ___ having seen the figures before they were published.",
+      "options": [
+        "refused",
+        "claimed",
+        "denied",
+        "insisted"
+      ],
+      "answer": "C",
+      "why": "«Deny + -ing»: negó haber visto las cifras.",
+      "others": {
+        "A": "«Refuse» va con «to» y significa negarse a hacer algo.",
+        "B": "«Claim» va con infinitivo: «claimed to have seen».",
+        "D": "Haría falta la preposición «on» o una oración con «that»."
+      }
+    },
+    {
+      "n": 9,
+      "type": "gap",
+      "prompt": "Local residents have accused the council ___ ignoring their complaints for years.",
+      "hint": "Una preposición.",
+      "answers": [
+        "of"
+      ],
+      "why": "«Accuse somebody of + -ing»: acusar a alguien de hacer algo.",
+      "others": "«For» acompaña a «blame», «criticise» y «thank», pero no a «accuse». «With» va con «charge»: «charged with theft»."
+    },
+    {
+      "n": 10,
+      "type": "choice",
+      "prompt": "Our guide ___ us against swimming near the rocks, where the current is strongest.",
+      "options": [
+        "discouraged",
+        "forbade",
+        "prevented",
+        "warned"
+      ],
+      "answer": "D",
+      "why": "«Warn somebody against + -ing»: advertir a alguien de que no haga algo.",
+      "others": {
+        "A": "«Discourage» va con «from»: «discouraged us from swimming».",
+        "B": "«Forbid» va con infinitivo: «forbade us to swim».",
+        "C": "«Prevent» va con «from» y significa impedir."
+      }
+    },
+    {
+      "n": 11,
+      "type": "choice",
+      "prompt": "When I complained about the noise, the landlord suggested ___ to the neighbours myself.",
+      "options": [
+        "me to talk",
+        "I talk",
+        "to talk",
+        "me talk"
+      ],
+      "answer": "B",
+      "why": "«Suggest (that) + sujeto + infinitivo sin to». El «that» se puede omitir.",
+      "others": {
+        "A": "«Suggest» no admite «persona + to», aunque «advise» sí.",
+        "C": "«Suggest» nunca va seguido de infinitivo con «to».",
+        "D": "El sujeto de «talk» tiene que ser «I», no «me»."
+      }
+    },
+    {
+      "n": 12,
+      "type": "gap",
+      "prompt": "He was only supposed to pay for his own meal, but he insisted ___ paying for everybody.",
+      "hint": "Una preposición.",
+      "answers": [
+        "on",
+        "upon"
+      ],
+      "why": "«Insist on + -ing»: empeñarse en hacer algo. «Upon» es la variante formal.",
+      "others": "«In» es un calco del español «insistir en»."
+    },
+    {
+      "n": 13,
+      "type": "gap",
+      "prompt": "The suspect claims ___ (be) at home when the fire started, but his phone was in the city centre.",
+      "hint": "Usa un infinitivo: tres palabras.",
+      "answers": [
+        "to have been"
+      ],
+      "why": "«Claim + to have + participio», porque lo que afirma es anterior al momento en que lo dice.",
+      "others": "«To be» se referiría al presente. También se podría decir «claims (that) he was», pero se pide un infinitivo."
+    },
+    {
+      "n": 14,
+      "type": "choice",
+      "prompt": "The airline ___ us that our luggage would be delivered by the evening.",
+      "options": [
+        "explained",
+        "assured",
+        "announced",
+        "promised to"
+      ],
+      "answer": "B",
+      "why": "«Assure + persona + that»: la persona va directamente detrás del verbo.",
+      "others": {
+        "A": "«Explain» necesita «to»: «explained to us that».",
+        "C": "«Announce» también necesita «to» delante de la persona.",
+        "D": "«Promised us that» sería correcto, pero sin «to»."
+      }
+    },
+    {
+      "n": 15,
+      "type": "rewrite",
+      "lead": "\"I'm sorry I didn't reply sooner,\" Ben said.",
+      "key": "APOLOGISED",
+      "before": "Ben",
+      "after": "sooner.",
+      "answers": [
+        "apologised for not replying",
+        "apologised to me for not replying",
+        "apologised for not having replied",
+        "apologised that he had not replied",
+        "apologised because he had not replied"
+      ],
+      "why": "«Apologise for + -ing». La negación va delante del gerundio: «not replying».",
+      "others": "«Apologised for don't reply» y «apologised to not reply» no son posibles. Si añades a la persona, va con «to»: «apologised to me for»."
+    },
+    {
+      "n": 16,
+      "type": "rewrite",
+      "lead": "\"Well done on passing your driving test, Ruth!\" said Sam.",
+      "key": "CONGRATULATED",
+      "before": "Sam",
+      "after": "her driving test.",
+      "answers": [
+        "congratulated Ruth on passing",
+        "congratulated Ruth on having passed",
+        "congratulated Ruth upon passing",
+        "congratulated Ruth for passing",
+        "congratulated Ruth for having passed",
+        "congratulated Ruth upon having passed"
+      ],
+      "why": "«Congratulate somebody on + -ing». «On» es la preposición más habitual; «for» también existe.",
+      "others": "«Congratulated Ruth to pass» no es posible, y «by» es un calco de «felicitar por»."
+    },
+    {
+      "n": 17,
+      "type": "rewrite",
+      "lead": "\"Don't sign anything until you've read it,\" the solicitor said to us.",
+      "key": "WARNED",
+      "before": "The solicitor",
+      "after": "anything until we had read it.",
+      "answers": [
+        "warned us not to sign",
+        "warned us against signing",
+        "warned us to not sign",
+        "warned us never to sign",
+        "warned us we should not sign",
+        "warned us we must not sign"
+      ],
+      "why": "«Warn somebody not to do» y «warn somebody against doing» significan lo mismo.",
+      "others": "«Warned us to sign» diría lo contrario: la negación tiene que aparecer, o bien en «not to» o bien en «against»."
+    },
+    {
+      "n": 18,
+      "type": "rewrite",
+      "lead": "\"Why don't you ask for a second opinion?\" Nadia said to him.",
+      "key": "SUGGESTED",
+      "before": "Nadia",
+      "after": "for a second opinion.",
+      "answers": [
+        "suggested that he ask",
+        "suggested he ask",
+        "suggested that he should ask",
+        "suggested he should ask",
+        "suggested that he asked",
+        "suggested he asked",
+        "suggested to him that he ask"
+      ],
+      "why": "«Suggest (that) + sujeto + infinitivo sin to», con «should» o con pasado.",
+      "others": "«Suggested him to ask» es el error típico. «Suggested asking» no deja claro quién tiene que hacerlo."
+    },
+    {
+      "n": 19,
+      "type": "fix",
+      "prompt": "She asked me what time did the museum close.",
+      "answers": [
+        "She asked me what time the museum closed",
+        "She asked me what time the museum closes",
+        "She asked what time the museum closed",
+        "She asked me at what time the museum closed",
+        "She asked me when the museum closed",
+        "She asked me what time the museum would close",
+        "She asked at what time the museum closed",
+        "She asked when the museum closed",
+        "She asked what time the museum closes"
+      ],
+      "why": "En la pregunta indirecta desaparece «did» y el verbo recupera su tiempo: «the museum closed». «Closes» vale si el horario sigue siendo el mismo."
+    },
+    {
+      "n": 20,
+      "type": "fix",
+      "prompt": "He explained me how the heating worked.",
+      "answers": [
+        "He explained to me how the heating worked",
+        "He explained how the heating worked to me",
+        "He explained how the heating worked",
+        "He told me how the heating worked",
+        "He showed me how the heating worked"
+      ],
+      "why": "«Explain» necesita «to» delante de la persona: «explained to me how…». Con «tell» y «show», en cambio, la persona va directamente detrás."
+    }
+  ]
+}

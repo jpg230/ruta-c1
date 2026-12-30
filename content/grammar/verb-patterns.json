@@ -1,0 +1,868 @@
+{
+  "id": "verb-patterns",
+  "order": 8,
+  "title": "Gerundio, infinitivo y participio",
+  "summary": "Qué forma sigue a cada verbo, cambios de significado y oraciones de participio.",
+  "keywords": [
+    "gerund",
+    "infinitive",
+    "participle clauses",
+    "bare infinitive",
+    "-ing",
+    "to",
+    "remember",
+    "stop",
+    "regret",
+    "look forward to",
+    "be used to",
+    "having done",
+    "only to find",
+    "dangling participle",
+    "see somebody do",
+    "gerundio",
+    "infinitivo",
+    "participio"
+  ],
+  "sections": [
+    {
+      "title": "Verbos y expresiones con -ing",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "La forma en **-ing** funciona como un sustantivo: es sujeto (**Moving** *house is exhausting*), objeto de ciertos verbos y la forma que va **detrás de una preposición** (*without* **asking**)."
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Gustos y actitudes:** appreciate, dislike, enjoy, fancy, mind, miss, resent, can't stand, feel like.",
+            "**Pensar y decir:** admit, consider, contemplate, deny, imagine, mention, recall, recommend, suggest.",
+            "**Evitar, aplazar, seguir:** avoid, delay, finish, give up, keep, postpone, put off, quit, resist, risk.",
+            "**Otros:** involve, justify, practise, tolerate, can't help."
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "Expresión",
+            "Significado",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "it's no use / no good",
+              "no sirve de nada",
+              "It's no use **worrying** about it."
+            ],
+            [
+              "there's no point (in)",
+              "no tiene sentido",
+              "There's no point (in) **waiting**."
+            ],
+            [
+              "be worth",
+              "merecer la pena",
+              "The museum is worth **visiting**."
+            ],
+            [
+              "have trouble / difficulty (in)",
+              "tener dificultades para",
+              "I had trouble **finding** a parking space."
+            ],
+            [
+              "spend / waste time",
+              "pasar / perder el tiempo",
+              "He wasted an hour **looking** for his keys."
+            ],
+            [
+              "be busy",
+              "estar ocupado",
+              "She's busy **packing**."
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "**Can't help + -ing** significa no poder evitar: *I couldn't help* **laughing**. Existe también *can't help* **but laugh**, con el mismo sentido."
+        }
+      ]
+    },
+    {
+      "title": "Verbos con infinitivo",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "**Verbo + to:** afford, agree, appear, arrange, attempt, choose, decide, deserve, fail, happen, hesitate, hope, manage, offer, prepare, pretend, refuse, seem, tend, threaten.",
+            "**Verbo + persona + to:** allow, cause, enable, encourage, force, invite, order, persuade, remind, tell, urge, warn.",
+            "**Con o sin persona:** ask, expect, help, need, want, would like, would prefer.",
+            "**Verbo + for + persona + to:** arrange, long, wait. *I'm waiting* **for** *him* **to call**."
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "Sin «to»",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "let / make / have + persona",
+              "They **made us wait**. I'll **have him call** you."
+            ],
+            [
+              "help (con «to» o sin él)",
+              "She **helped me (to) move**."
+            ],
+            [
+              "had better, would rather",
+              "You**'d better leave** now."
+            ],
+            [
+              "why / why not",
+              "**Why not ask** her?"
+            ],
+            [
+              "do nothing but, rather than",
+              "He did **nothing but complain**."
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "En pasiva, «make» recupera el «to»: *We were* **made to wait**. «Let» no se usa así en pasiva: se dice *We were* **allowed to** *leave*."
+        },
+        {
+          "type": "p",
+          "text": "**Advise, allow, permit, forbid** y **recommend** llevan -ing si no hay persona e infinitivo si la hay: *They don't allow* **smoking** / *They don't allow* **us to smoke**. Con «recommend», lo más seguro es *recommend that we go*."
+        },
+        {
+          "type": "p",
+          "text": "**Begin, start, continue** admiten las dos formas sin cambio de sentido. **Like, love, hate** y **prefer** también, aunque con *would* se usa «to»: *I'd love* **to come**."
+        }
+      ]
+    },
+    {
+      "title": "Verbos que cambian de significado",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Verbo",
+            "+ -ing",
+            "+ to + infinitivo"
+          ],
+          "rows": [
+            [
+              "remember",
+              "Recuerdas algo que hiciste: I **remember paying**.",
+              "No olvidas hacerlo: **Remember to pay**."
+            ],
+            [
+              "forget",
+              "Olvidas un hecho vivido: I'll never **forget meeting** her.",
+              "No haces algo: I **forgot to call**."
+            ],
+            [
+              "regret",
+              "Te arrepientes: I **regret telling** him.",
+              "Lamentas comunicar: We **regret to inform** you…"
+            ],
+            [
+              "stop",
+              "Dejas de hacerlo: He **stopped talking**.",
+              "Paras para hacerlo: He **stopped to talk**."
+            ],
+            [
+              "try",
+              "Pruebas, a ver si funciona: **Try restarting** it.",
+              "Intentas algo difícil: I **tried to lift** it."
+            ],
+            [
+              "mean",
+              "Implica: It **means getting** up early.",
+              "Tienes intención: I **meant to ring** you."
+            ],
+            [
+              "go on",
+              "Continúas: She **went on talking**.",
+              "Pasas a otra cosa: She **went on to study** law."
+            ],
+            [
+              "need",
+              "Sentido pasivo: The car **needs washing**.",
+              "Tener que: I **need to wash** it."
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "La pista en casi todos: **-ing mira hacia atrás** o a lo que ya está en marcha; **to mira hacia delante**. «The car needs washing» equivale a «needs **to be washed**». «Want» y «require» también admiten ese -ing pasivo."
+        }
+      ]
+    },
+    {
+      "title": "«To» preposición + -ing",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "En estas expresiones, «to» no es parte del infinitivo, sino una **preposición**, y pide -ing. La prueba: si puedes poner detrás un sustantivo (*I'm used to* **the noise**), va -ing."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Expresión",
+            "Significado",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "look forward to",
+              "tener ganas de",
+              "I look forward to **hearing** from you."
+            ],
+            [
+              "be / get used to",
+              "estar acostumbrado / acostumbrarse a",
+              "She's used to **working** nights."
+            ],
+            [
+              "object to, be opposed to",
+              "oponerse a",
+              "They object to **paying** more."
+            ],
+            [
+              "be committed / dedicated / devoted to",
+              "comprometido con, dedicado a",
+              "We are committed to **improving** safety."
+            ],
+            [
+              "when it comes to",
+              "cuando se trata de",
+              "When it comes to **cooking**, I'm useless."
+            ],
+            [
+              "with a view to",
+              "con vistas a (formal)",
+              "He bought it with a view to **letting** it."
+            ],
+            [
+              "come close to",
+              "estar a punto de",
+              "She came close to **winning**."
+            ],
+            [
+              "admit to, confess to",
+              "reconocer",
+              "He admitted to **cheating**."
+            ],
+            [
+              "resort to",
+              "recurrir a",
+              "They resorted to **borrowing** money."
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "No confundas *I* **used to live** *there* (antes vivía) con *I***'m used to living** *there* (estoy acostumbrado) ni con *It* **is used to cut** *glass* (se usa para cortar)."
+        }
+      ]
+    },
+    {
+      "title": "Formas perfectas, pasivas y con sujeto propio",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Forma",
+            "Cuándo",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "to have done",
+              "Acción anterior",
+              "He seems **to have forgotten**."
+            ],
+            [
+              "to be doing",
+              "Acción en curso",
+              "She appears **to be waiting** for someone."
+            ],
+            [
+              "to be done",
+              "Pasiva",
+              "The work has **to be finished** today."
+            ],
+            [
+              "to have been done",
+              "Pasiva y anterior",
+              "The letter seems **to have been opened**."
+            ],
+            [
+              "having done",
+              "Acción anterior con -ing",
+              "He denied **having seen** it."
+            ],
+            [
+              "being done",
+              "Pasiva con -ing",
+              "I hate **being interrupted**."
+            ],
+            [
+              "having been done",
+              "Pasiva anterior con -ing",
+              "She resents **having been left** out."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Si quien hace la acción es otra persona**, se coloca delante del -ing: posesivo en registro formal (**his leaving**) o pronombre objeto en el habla normal (**him leaving**)."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "**His leaving** so suddenly surprised everyone.",
+              "es": "Que se fuera tan de repente. Como sujeto se prefiere el posesivo."
+            },
+            {
+              "en": "Do you mind **me / my opening** the window?",
+              "es": "¿Te importa que abra la ventana?"
+            },
+            {
+              "en": "It's unusual **for her to be** late.",
+              "es": "Con infinitivo, el sujeto va con «for»."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Usos del infinitivo",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Uso",
+            "Estructura",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "Finalidad",
+              "to, in order to, so as to",
+              "I left early **to avoid** the traffic."
+            ],
+            [
+              "Finalidad negativa",
+              "so as not to, in order not to",
+              "She whispered **so as not to wake** him."
+            ],
+            [
+              "Resultado inesperado",
+              "only to + infinitivo",
+              "He rushed to the station, **only to find** it closed."
+            ],
+            [
+              "Grado",
+              "too… to, enough to",
+              "It's **too** heavy **to lift**."
+            ],
+            [
+              "Tras adjetivos",
+              "easy, likely, bound, reluctant… to",
+              "She's **bound to notice**."
+            ],
+            [
+              "Valorar una conducta",
+              "it's + adjetivo + of + persona + to",
+              "It was kind **of you to help**."
+            ],
+            [
+              "Tras sustantivos",
+              "ability, attempt, decision, failure, tendency… to",
+              "His **failure to reply** annoyed me."
+            ],
+            [
+              "Tras ordinales y superlativos",
+              "the first / last / youngest… to",
+              "She was **the first to arrive**."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Para decir **para qué sirve** un objeto se usa *for + -ing* o infinitivo: *It's a tool* **for cutting** / **to cut** *tiles*. Para la intención de una persona, solo infinitivo: *I went out* **to buy** *bread*, no *for buying*."
+        },
+        {
+          "type": "note",
+          "text": "Con adjetivos como «easy», «hard» o «impossible», el sujeto ya es el objeto del verbo y no se repite: *This app is easy* **to use**, no *easy to use it*."
+        }
+      ]
+    },
+    {
+      "title": "Oraciones de participio",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Condensan una oración entera y son propias del inglés escrito. **El sujeto que no se dice es el mismo que el de la oración principal.**"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Forma",
+            "Valor",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "Presente: doing",
+              "Simultaneidad o causa",
+              "**Feeling** unwell, he went home."
+            ],
+            [
+              "Negativa: not doing",
+              "Causa",
+              "**Not wanting** to intrude, I left."
+            ],
+            [
+              "Pasado: done",
+              "Sentido pasivo",
+              "**Built** in 1890, the hotel has kept its charm."
+            ],
+            [
+              "Perfecto: having done",
+              "Acción anterior",
+              "**Having read** the report, she rang me."
+            ],
+            [
+              "Perfecto pasivo: having been done",
+              "Anterior y pasiva",
+              "**Having been warned**, they took a map."
+            ],
+            [
+              "Al final: (thus) doing",
+              "Resultado",
+              "The road flooded, **cutting off** the village."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Puede ir precedida de una conjunción o preposición: **While waiting***, I read the paper*; **If treated** *early, it is curable*; **On arriving***, she called us* (nada más llegar); **By working** *nights, he paid his fees*."
+        },
+        {
+          "type": "p",
+          "text": "**Con sujeto propio**, a menudo con «with»: **The meeting having ended***, we went for lunch* (formal); **With** *prices* **rising***, few can afford it*; *He sat there* **with** *his eyes* **closed**. También hay fórmulas hechas: **Weather permitting***, we'll eat outside*."
+        },
+        {
+          "type": "note",
+          "text": "**El participio colgante es un error de estilo**: *Walking home,* **the rain** *started* dice que era la lluvia quien caminaba. Corrige el sujeto (*Walking home,* **I got caught** *in the rain*) o usa una oración completa (**As I was walking** *home, the rain started*). Hay excepciones fijas: *generally speaking*, *considering*, *judging by*."
+        }
+      ]
+    },
+    {
+      "title": "Verbos de percepción",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Con *see, hear, watch, feel, notice* + persona o cosa, la forma indica si percibes la acción completa o solo una parte."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Forma",
+            "Qué indica",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "infinitivo sin «to»",
+              "Toda la acción, de principio a fin",
+              "I saw her **cross** the road."
+            ],
+            [
+              "-ing",
+              "La acción en marcha",
+              "I saw her **crossing** the road."
+            ],
+            [
+              "participio",
+              "Sentido pasivo",
+              "I heard my name **called**."
+            ],
+            [
+              "pasiva: + to o + -ing",
+              "La misma diferencia",
+              "He was seen **to enter** / **entering** the bank."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "*Catch, find, leave* y *keep* llevan solo -ing: *I caught him* **reading** *my messages*; *Sorry to keep you* **waiting**."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "bad": "I look forward to hear from you.",
+      "good": "I look forward to hearing from you.",
+      "why": "«To» es aquí una preposición, así que pide «-ing». Es un error muy visible al final de una carta."
+    },
+    {
+      "bad": "I'm not used to drive on the left.",
+      "good": "I'm not used to driving on the left.",
+      "why": "«Be used to + -ing» es estar acostumbrado. «Used to drive» significa que antes conducías."
+    },
+    {
+      "bad": "They want that I work on Saturdays.",
+      "good": "They want me to work on Saturdays.",
+      "why": "«Want» no lleva una oración con «that»: se usa «persona + to + infinitivo»."
+    },
+    {
+      "bad": "I went to the bank for asking for a loan.",
+      "good": "I went to the bank to ask for a loan.",
+      "why": "La intención de una persona se expresa con «to», no con «for + -ing»."
+    },
+    {
+      "bad": "He avoided to answer the question.",
+      "good": "He avoided answering the question.",
+      "why": "«Avoid» va con «-ing», aunque en español sea «evitar» + infinitivo."
+    },
+    {
+      "bad": "The teacher made us to repeat the test.",
+      "good": "The teacher made us repeat the test.",
+      "why": "«Make + persona» lleva infinitivo sin «to». Solo aparece en pasiva: «We were made to repeat it»."
+    },
+    {
+      "bad": "Opening the fridge, the milk fell out.",
+      "good": "When I opened the fridge, the milk fell out.",
+      "why": "La leche no abrió el frigorífico. El español lo tolera al hablar («abriendo la nevera, se cayó la leche»); en inglés escrito es un error."
+    }
+  ],
+  "exam": [
+    "**Parte 4.** Cambios frecuentes: *can't wait to → look forward to + -ing*, *made him do → was made to do*, *I wish I hadn't → regret + -ing*, *because he didn't want to → so as not to*.",
+    "**Parte 2.** Huecos típicos: *to*, *being*, *having*, *not*, *by* o *without* delante de «-ing», *only* delante de «to find» y *as* en «so as to».",
+    "**Parte 1.** A menudo la gramática descarta opciones con el mismo sentido: *manage* **to do**, *succeed* **in doing**, *be capable* **of doing**, *be able* **to do**.",
+    "**Writing.** Una o dos oraciones de participio dan nivel (**Having considered** *both options, I believe…*), pero comprueba que el sujeto coincide."
+  ],
+  "exercises": [
+    {
+      "n": 1,
+      "type": "choice",
+      "prompt": "I distinctly remember ___ the back door, but when we got home it was wide open.",
+      "options": [
+        "to lock",
+        "locking",
+        "lock",
+        "to have locked"
+      ],
+      "answer": "B",
+      "why": "Es el recuerdo de algo que ya hiciste: «remember + -ing».",
+      "others": {
+        "A": "«Remember to lock» sería acordarse de hacerlo, no recordar haberlo hecho.",
+        "C": "«Remember» no lleva infinitivo sin «to».",
+        "D": "Para un recuerdo se usa «-ing»: «remember locking» o «remember having locked»."
+      }
+    },
+    {
+      "n": 2,
+      "type": "choice",
+      "prompt": "He left school at sixteen without any qualifications and went on ___ one of the richest men in the country.",
+      "options": [
+        "becoming",
+        "become",
+        "having become",
+        "to become"
+      ],
+      "answer": "D",
+      "why": "«Go on to do» indica una etapa posterior: con el tiempo llegó a ser.",
+      "others": {
+        "A": "«Go on becoming» significaría que seguía convirtiéndose en ello, que no tiene sentido.",
+        "B": "Falta «to»: «go on» no lleva infinitivo sin «to».",
+        "C": "«Having become» indicaría que ya era rico antes."
+      }
+    },
+    {
+      "n": 3,
+      "type": "choice",
+      "prompt": "I'm quite practical, but when it comes to ___ flat-pack furniture, I'm hopeless.",
+      "options": [
+        "assembling",
+        "assemble",
+        "be assembling",
+        "have assembled"
+      ],
+      "answer": "A",
+      "why": "En «when it comes to», «to» es preposición y pide «-ing».",
+      "others": {
+        "B": "Trata «to» como parte de un infinitivo, pero aquí es una preposición.",
+        "C": "Tampoco cabe un infinitivo continuo detrás de una preposición.",
+        "D": "Tampoco cabe un infinitivo perfecto detrás de una preposición."
+      }
+    },
+    {
+      "n": 4,
+      "type": "gap",
+      "prompt": "These windows are filthy. They really need ___ (clean).",
+      "hint": "Usa el verbo «clean» en la forma adecuada.",
+      "answers": [
+        "cleaning",
+        "to be cleaned"
+      ],
+      "why": "«Need + -ing» tiene sentido pasivo y equivale a «need to be cleaned».",
+      "others": "«Need to clean» diría que las ventanas tienen que limpiar algo."
+    },
+    {
+      "n": 5,
+      "type": "choice",
+      "prompt": "The flooding ___ the organisers to call off the festival.",
+      "options": [
+        "made",
+        "let",
+        "forced",
+        "had"
+      ],
+      "answer": "C",
+      "why": "«Force somebody to do»: es la única que admite «to» detrás de la persona.",
+      "others": {
+        "A": "«Make» lleva infinitivo sin «to»: «made the organisers call off».",
+        "B": "«Let» también va sin «to», y además significa permitir.",
+        "D": "«Have somebody do» va sin «to» y significa encargar a alguien que haga algo."
+      }
+    },
+    {
+      "n": 6,
+      "type": "choice",
+      "prompt": "Nobody likes ___ what to do by someone half their age.",
+      "options": [
+        "telling",
+        "having told",
+        "to tell",
+        "being told"
+      ],
+      "answer": "D",
+      "why": "El sujeto recibe la acción («by someone…»), así que hace falta la pasiva: «being told».",
+      "others": {
+        "A": "Es activa: sería a quien le gusta dar órdenes, y no encaja con «by someone».",
+        "B": "Es activa y anterior; la pasiva sería «having been told».",
+        "C": "También es activa; la pasiva sería «to be told»."
+      }
+    },
+    {
+      "n": 7,
+      "type": "gap",
+      "prompt": "I know how busy you are, so I really appreciate ___ (you / take) the time to talk to me.",
+      "hint": "Usa una forma en -ing con su sujeto delante.",
+      "answers": [
+        "your taking",
+        "you taking",
+        "your having taken",
+        "you having taken"
+      ],
+      "why": "«Appreciate + -ing», con su propio sujeto delante: posesivo en registro formal, «you» en el habla normal.",
+      "others": "«Appreciate you to take» no existe: este verbo no lleva infinitivo."
+    },
+    {
+      "n": 8,
+      "type": "gap",
+      "prompt": "Jane seems ___ (forget) about our meeting; she should have been here half an hour ago.",
+      "answers": [
+        "to have forgotten"
+      ],
+      "why": "«Seem + to have + participio», porque el olvido es anterior al momento de hablar.",
+      "others": "«To forget» describiría algo habitual, no lo que ha pasado hoy."
+    },
+    {
+      "n": 9,
+      "type": "choice",
+      "prompt": "We drove for three hours to see the castle, only ___ that it was closed for repairs.",
+      "options": [
+        "found",
+        "to find",
+        "finding",
+        "have found"
+      ],
+      "answer": "B",
+      "why": "«Only to + infinitivo» expresa un resultado inesperado y decepcionante.",
+      "others": {
+        "A": "Detrás de «only» no cabe aquí un verbo conjugado sin conjunción.",
+        "C": "Con «only», este resultado se expresa con infinitivo, no con «-ing».",
+        "D": "No concuerda con el pasado de la frase ni con la estructura."
+      }
+    },
+    {
+      "n": 10,
+      "type": "gap",
+      "prompt": "Valentina Tereshkova was the first woman ___ (fly) in space.",
+      "hint": "Usa un infinitivo.",
+      "answers": [
+        "to fly",
+        "to have flown"
+      ],
+      "why": "Tras «the first», «the last» y los superlativos se usa el infinitivo con «to».",
+      "others": "«The first woman flying» no se usa para decir quién hizo algo primero. También valdría «who flew», pero se pide un infinitivo."
+    },
+    {
+      "n": 11,
+      "type": "gap",
+      "prompt": "___ (not / know) what to say, I just nodded and smiled.",
+      "hint": "Dos palabras: una oración de participio.",
+      "answers": [
+        "Not knowing"
+      ],
+      "why": "Participio en forma negativa con valor de causa: «As I didn't know what to say».",
+      "others": "«Not» va siempre delante del participio: «knowing not» suena arcaico y «don't knowing» no existe."
+    },
+    {
+      "n": 12,
+      "type": "choice",
+      "prompt": "¿Qué final es correcto en inglés cuidado? \"Having missed the last train, ___.\"",
+      "options": [
+        "a taxi was the only way home",
+        "there was no way of getting home",
+        "we had to take a taxi home",
+        "it was necessary to take a taxi"
+      ],
+      "answer": "C",
+      "why": "Quienes perdieron el tren somos nosotros, así que el sujeto de la oración principal tiene que ser «we».",
+      "others": {
+        "A": "Diría que fue el taxi quien perdió el tren.",
+        "B": "El sujeto es «there», que no pudo perder ningún tren.",
+        "D": "El sujeto es «it», que no se refiere a quienes perdieron el tren."
+      }
+    },
+    {
+      "n": 13,
+      "type": "gap",
+      "prompt": "The negotiations ___ (break) down, both sides agreed to call in a mediator.",
+      "hint": "Dos palabras: la acción es anterior.",
+      "answers": [
+        "having broken"
+      ],
+      "why": "Oración de participio con sujeto propio («the negotiations») y acción anterior: «having broken down».",
+      "others": "«Had broken» formaría otra oración completa, y no puedes unir dos solo con una coma."
+    },
+    {
+      "n": 14,
+      "type": "choice",
+      "prompt": "The suspect was seen ___ the building shortly after midnight.",
+      "options": [
+        "to enter",
+        "enter",
+        "entered",
+        "to entering"
+      ],
+      "answer": "A",
+      "why": "En pasiva, los verbos de percepción llevan «to + infinitivo» (o «-ing», para la acción en marcha).",
+      "others": {
+        "B": "El infinitivo sin «to» solo va en activa: «They saw him enter».",
+        "C": "Un pasado o un participio no puede seguir aquí a «seen».",
+        "D": "Mezcla las dos opciones posibles, «to enter» y «entering»."
+      }
+    },
+    {
+      "n": 15,
+      "type": "rewrite",
+      "lead": "\"I wish I had accepted their offer,\" said Paul.",
+      "key": "REGRETS",
+      "before": "Paul",
+      "after": "their offer.",
+      "answers": [
+        "regrets not accepting",
+        "regrets not having accepted",
+        "regrets that he did not accept",
+        "regrets he did not accept",
+        "regrets turning down",
+        "regrets having turned down",
+        "regrets having rejected",
+        "regrets having refused"
+      ],
+      "why": "«Regret + -ing» expresa arrepentimiento por algo pasado. No la aceptó, así que el gerundio va en negativo.",
+      "others": "«Regrets to not accept» confunde el patrón: «regret to» solo se usa para comunicar malas noticias."
+    },
+    {
+      "n": 16,
+      "type": "rewrite",
+      "lead": "The police made him empty his pockets.",
+      "key": "MADE",
+      "before": "He",
+      "after": "his pockets by the police.",
+      "answers": [
+        "was made to empty"
+      ],
+      "why": "En pasiva, «make» recupera el «to»: «was made to empty».",
+      "others": "«Was made empty» conserva por error el infinitivo sin «to» de la activa."
+    },
+    {
+      "n": 17,
+      "type": "rewrite",
+      "lead": "She can't wait to start her new job.",
+      "key": "FORWARD",
+      "before": "She is",
+      "after": "her new job.",
+      "answers": [
+        "looking forward to starting",
+        "really looking forward to starting",
+        "very much looking forward to starting",
+        "looking forward to beginning",
+        "so looking forward to starting"
+      ],
+      "why": "«Look forward to» lleva «-ing», porque «to» es una preposición.",
+      "others": "«Looking forward to start» es el error más repetido con esta expresión."
+    },
+    {
+      "n": 18,
+      "type": "rewrite",
+      "lead": "They left at dawn because they didn't want to get stuck in traffic.",
+      "key": "AVOID",
+      "before": "They left at dawn",
+      "after": "stuck in traffic.",
+      "answers": [
+        "to avoid getting",
+        "in order to avoid getting",
+        "so as to avoid getting",
+        "to avoid being",
+        "in order to avoid being",
+        "so as to avoid being"
+      ],
+      "why": "Dos patrones en uno: «to» para la finalidad y «avoid + -ing».",
+      "others": "«For avoiding» no expresa la intención de una persona, y «avoid to get» no existe."
+    },
+    {
+      "n": 19,
+      "type": "fix",
+      "prompt": "This problem is too difficult to solve it on your own.",
+      "answers": [
+        "This problem is too difficult to solve on your own",
+        "This problem is too difficult for you to solve on your own",
+        "It is too difficult to solve this problem on your own",
+        "This problem is too hard to solve on your own"
+      ],
+      "why": "«This problem» ya es el objeto de «solve», así que «it» sobra."
+    },
+    {
+      "n": 20,
+      "type": "fix",
+      "prompt": "Despite to have a broken wrist, he finished the race.",
+      "answers": [
+        "Despite having a broken wrist, he finished the race",
+        "Despite a broken wrist, he finished the race",
+        "Despite his broken wrist, he finished the race",
+        "In spite of having a broken wrist, he finished the race",
+        "Although he had a broken wrist, he finished the race",
+        "Even though he had a broken wrist, he finished the race",
+        "Though he had a broken wrist, he finished the race",
+        "Despite the fact that he had a broken wrist, he finished the race",
+        "In spite of a broken wrist, he finished the race",
+        "In spite of his broken wrist, he finished the race",
+        "He finished the race despite having a broken wrist"
+      ],
+      "why": "«Despite» funciona como una preposición: va con «-ing» o con un sustantivo, nunca con infinitivo."
+    }
+  ]
+}

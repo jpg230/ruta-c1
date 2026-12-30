@@ -1,0 +1,738 @@
+{
+  "id": "subjunctive",
+  "order": 5,
+  "title": "Subjuntivo y «should»",
+  "summary": "Peticiones, propuestas y valoraciones: «insist that he be told», «it's odd that she should…», «come what may».",
+  "keywords": [
+    "subjunctive",
+    "demand",
+    "suggest",
+    "recommend",
+    "insist",
+    "propose",
+    "essential",
+    "vital",
+    "should",
+    "lest",
+    "for fear that",
+    "come what may",
+    "be that as it may",
+    "if need be",
+    "so be it",
+    "subjuntivo",
+    "peticiones",
+    "expresiones fijas"
+  ],
+  "sections": [
+    {
+      "title": "Qué es y cómo se forma",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "El subjuntivo inglés es el **infinitivo sin «to»**, igual para todas las personas y también cuando el verbo principal está en pasado. Aparece detrás de «that» cuando alguien pide, propone o considera necesario que algo ocurra."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Forma",
+            "Estructura",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "Afirmativa",
+              "sujeto + infinitivo",
+              "They asked that she **attend**."
+            ],
+            [
+              "Negativa",
+              "sujeto + not + infinitivo",
+              "They asked that she **not attend**."
+            ],
+            [
+              "Pasiva",
+              "sujeto + be + participio",
+              "They asked that she **be invited**."
+            ],
+            [
+              "Pasiva negativa",
+              "sujeto + not be + participio",
+              "They asked that he **not be told**."
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "No lleva «-s», ni «do/does», ni cambia en pasado: *She insisted that he **leave** at once*. El subjuntivo de «be» es **be**; el otro, *were*, pertenece al pasado irreal (*if I were you*)."
+        }
+      ]
+    },
+    {
+      "title": "Subjuntivo, «should» o indicativo",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Las tres opciones conviven. Cambian el registro y la variedad de inglés, no el significado:"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Opción",
+            "Registro",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "Subjuntivo",
+              "Formal en el Reino Unido; el normal en EE. UU.",
+              "They insisted that he **resign**."
+            ],
+            [
+              "should + infinitivo",
+              "Muy británico, neutro",
+              "They insisted that he **should resign**."
+            ],
+            [
+              "Indicativo",
+              "Británico, menos formal",
+              "They insisted that he **resigned**."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "En el examen, las dos primeras son las más seguras. «That» se puede omitir al hablar tras los verbos más comunes: *I suggest (that) you wait*."
+        }
+      ]
+    },
+    {
+      "title": "Qué palabras lo introducen",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Tipo",
+            "Palabras",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "Verbos",
+              "ask, demand, insist, order, propose, recommend, request, require, suggest, urge",
+              "The judge **ordered that** he **pay** the costs."
+            ],
+            [
+              "Adjetivos",
+              "advisable, crucial, essential, imperative, important, vital",
+              "It is **vital that** nobody **touch** the wires."
+            ],
+            [
+              "Sustantivos",
+              "condition, demand, insistence, proposal, recommendation, request, suggestion",
+              "My **suggestion that** we **wait** was ignored."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Suggest** e **insist** tienen dos sentidos. Solo piden subjuntivo cuando se quiere que algo ocurra; si informan de un hecho, llevan el tiempo normal:"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Se quiere que ocurra",
+            "Se afirma un hecho"
+          ],
+          "rows": [
+            [
+              "She insisted that he **stay**. (que se quedara)",
+              "She insisted that he **was** innocent. (que era)"
+            ],
+            [
+              "I suggest that he **rest** more. (que descanse)",
+              "The data suggest that he **rests** very little. (indican que descansa)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Otras construcciones con esos verbos",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "No todos admiten las mismas estructuras. El error más común es poner *suggest* con persona e infinitivo."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Verbo",
+            "Sin «that»",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "suggest",
+              "+ -ing",
+              "He **suggested taking** the stairs."
+            ],
+            [
+              "recommend",
+              "+ -ing; + persona + to",
+              "I'd **recommend booking**. They **recommend** patients **to rest**."
+            ],
+            [
+              "propose",
+              "+ -ing (sugerir); + to (tener intención de)",
+              "She **proposed splitting** the bill. We **propose to appeal**."
+            ],
+            [
+              "insist",
+              "+ on (+ persona) + -ing",
+              "He **insisted on (us) paying**."
+            ],
+            [
+              "demand",
+              "+ to; + nombre + from",
+              "I **demand to see** the manager."
+            ],
+            [
+              "advise, urge, order, ask, require",
+              "+ persona + to",
+              "They **urged us to reconsider**."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Con *suggest*, la persona a la que se le dice algo lleva «to»: *I suggested **to her** that she apply*. Y con adjetivos, la alternativa sencilla es *for + persona + to*: *It's essential **for everyone to be** on time*."
+        },
+        {
+          "type": "note",
+          "text": "*Recommend somebody to do* es correcto en inglés británico, aunque menos frecuente que *recommend that somebody (should) do*."
+        }
+      ]
+    },
+    {
+      "title": "Expresiones fijas",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Expresión",
+            "Equivale a",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "be that as it may",
+              "sea como sea; aun así",
+              "**Be that as it may**, rules are rules."
+            ],
+            [
+              "come what may",
+              "pase lo que pase",
+              "I'll finish this, **come what may**."
+            ],
+            [
+              "so be it",
+              "que así sea; pues muy bien",
+              "If I lose my job, **so be it**."
+            ],
+            [
+              "if need be",
+              "si hace falta",
+              "I can stay late **if need be**."
+            ],
+            [
+              "God / Heaven forbid (that)",
+              "Dios no lo quiera",
+              "**God forbid** that he **find** out!"
+            ],
+            [
+              "far be it from me to",
+              "no seré yo quien",
+              "**Far be it from me to** interfere, but…"
+            ],
+            [
+              "suffice (it) to say",
+              "baste decir",
+              "**Suffice it to say**, we never went back."
+            ],
+            [
+              "as it were",
+              "por así decirlo",
+              "She's the captain, **as it were**."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "También son subjuntivos *Long **live** the King!*, *God **save** the King* y *Heaven **help** us*. *If needs be* es una variante de *if need be* que se oye en el Reino Unido."
+        }
+      ]
+    },
+    {
+      "title": "«For fear that» y «lest»",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Expresan lo que se quiere evitar: «por miedo a que», «no sea que»."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Estructura",
+            "Registro",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "lest + (should +) infinitivo",
+              "Literario o muy formal",
+              "She hid it **lest** he **(should) see** it."
+            ],
+            [
+              "for fear (that) + might / would / should",
+              "Formal o neutro",
+              "He kept quiet **for fear that** they **might** laugh."
+            ],
+            [
+              "for fear of + -ing",
+              "Neutro",
+              "I didn't ask **for fear of looking** silly."
+            ],
+            [
+              "in case + presente o pasado",
+              "El más corriente",
+              "Take a photo **in case** you **forget**."
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "«Lest» ya contiene la idea negativa: *lest he forget* es «para que no se le olvide». Por eso no se añade «not», salvo que se tema precisamente que algo no ocurra."
+        }
+      ]
+    },
+    {
+      "title": "El «should» de valoración",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Cuando se **valora** o se reacciona ante algo, «should» no significa «debería». Suele equivaler al subjuntivo español: *es raro que diga eso*."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Referencia",
+            "Estructura",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "Presente o general",
+              "should + infinitivo",
+              "It's odd that he **should think** so."
+            ],
+            [
+              "Pasado",
+              "should have + participio",
+              "I'm sorry you **should have felt** ignored."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Va con adjetivos y sustantivos de reacción: *odd, strange, natural, typical, surprising, sad, a pity, a shame*, y con *I'm surprised / sorry / delighted that…*. No es obligatorio: *It's odd that he **thinks** so* es igual de correcto y más directo. Aquí **no** se usa el subjuntivo simple: no se dice *It's odd that he think so*."
+        },
+        {
+          "type": "p",
+          "text": "Con el mismo valor de sorpresa o rechazo:"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "**Why should** I apologise? It wasn't my fault.",
+              "es": "¿Por qué iba yo a disculparme?"
+            },
+            {
+              "en": "**How should** I know?",
+              "es": "¿Y yo qué sé?"
+            },
+            {
+              "en": "I was at the airport when **who should walk in but** my old boss!",
+              "es": "¿Y a que no sabes quién entró? ¡Mi antiguo jefe!"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "bad": "She suggested me to change jobs.",
+      "good": "She suggested that I change jobs.",
+      "why": "«Suggest» no admite persona + infinitivo. También valen «that I should change» y «suggested changing jobs»."
+    },
+    {
+      "bad": "I recommend you that you visit the old town.",
+      "good": "I recommend that you visit the old town.",
+      "why": "«Te recomiendo que» lleva en español un pronombre que en inglés sobra."
+    },
+    {
+      "bad": "They demanded that he doesn't speak to the press.",
+      "good": "They demanded that he not speak to the press.",
+      "why": "En el subjuntivo negativo se pone «not» delante del verbo, sin «do/does». También: «that he should not speak»."
+    },
+    {
+      "bad": "It is essential that the form is sign today.",
+      "good": "It is essential that the form be signed today.",
+      "why": "La pasiva lleva participio: «be signed», «should be signed» o, menos formal, «is signed»."
+    },
+    {
+      "bad": "He insisted in paying.",
+      "good": "He insisted on paying.",
+      "why": "«Insistir en» es «insist on», seguido de «-ing»."
+    },
+    {
+      "bad": "Pass what pass, I'll be there.",
+      "good": "Come what may, I'll be there.",
+      "why": "«Pase lo que pase» no se traduce palabra por palabra: «come what may» o «whatever happens»."
+    }
+  ],
+  "exam": [
+    "**Parte 4.** Las palabras *suggested*, *insisted*, *recommended* y *demanded* piden casi siempre «that + sujeto + (should) + infinitivo» o «-ing». Cuenta las palabras: sin «that» o sin «should» ganas margen.",
+    "**Parte 2.** Se pueden pedir *be* (*that he be told*, *if need be*), *should* (*it's odd that she should…*), *lest*, *fear* (*for fear that*) o *that*. Un verbo sin «-s» detrás de «he» o «she» es la gran pista.",
+    "**Writing, propuestas e informes.** *I would recommend that the centre extend its opening hours* y *It is essential that staff be consulted* dan el tono que se espera en las recomendaciones."
+  ],
+  "exercises": [
+    {
+      "n": 1,
+      "type": "choice",
+      "prompt": "The board insisted that the report ___ until every figure had been checked.",
+      "options": [
+        "not to be published",
+        "didn't be published",
+        "not be published",
+        "not being published"
+      ],
+      "answer": "C",
+      "why": "Petición tras «insisted that», en negativo y en pasiva: «not be + participio».",
+      "others": {
+        "A": "Detrás de «that + sujeto» el subjuntivo va sin «to».",
+        "B": "«Be» no forma la negativa con «did», y el subjuntivo tampoco usa auxiliar.",
+        "D": "La oración con «that» se queda sin verbo conjugado."
+      }
+    },
+    {
+      "n": 2,
+      "type": "choice",
+      "prompt": "If you're going to Galicia in June, I'd suggest ___ a couple of days on the islands.",
+      "options": [
+        "spending",
+        "to spend",
+        "you to spend",
+        "that spend"
+      ],
+      "answer": "A",
+      "why": "«Suggest + -ing» propone una actividad sin decir quién la hace.",
+      "others": {
+        "B": "«Suggest» no va seguido de infinitivo con «to».",
+        "C": "Tampoco admite persona + «to»; sí «suggest (that) you spend».",
+        "D": "Tras «that» falta el sujeto: «that you spend»."
+      }
+    },
+    {
+      "n": 3,
+      "type": "choice",
+      "prompt": "The muddy footprints suggest that the thief ___ through the kitchen window last night.",
+      "options": [
+        "get in",
+        "should get in",
+        "getting in",
+        "got in"
+      ],
+      "answer": "D",
+      "why": "Aquí «suggest» significa indicar: informa de un hecho pasado, así que lleva el tiempo normal, el past simple.",
+      "others": {
+        "A": "El subjuntivo se usa para proponer algo, y unas huellas no proponen nada.",
+        "B": "«Should» también lo convertiría en una recomendación.",
+        "C": "Falta un verbo conjugado detrás de «that the thief»."
+      }
+    },
+    {
+      "n": 4,
+      "type": "choice",
+      "prompt": "We took the back road ___ getting stuck in the holiday traffic.",
+      "options": [
+        "lest",
+        "for fear of",
+        "for fear that",
+        "in case"
+      ],
+      "answer": "B",
+      "why": "Delante de «-ing» hace falta una preposición: «for fear of».",
+      "others": {
+        "A": "«Lest» va con sujeto y verbo: «lest we get stuck».",
+        "C": "«That» introduce una oración con sujeto: «for fear that we might get stuck».",
+        "D": "«In case» también necesita sujeto y verbo: «in case we got stuck»."
+      }
+    },
+    {
+      "n": 5,
+      "type": "choice",
+      "prompt": "It's strange that she ___ have left without saying a word to anyone.",
+      "options": [
+        "shall",
+        "should",
+        "must",
+        "ought"
+      ],
+      "answer": "B",
+      "why": "Es el «should» de valoración: comenta con extrañeza algo que ha pasado («es raro que se haya ido»).",
+      "others": {
+        "A": "«Shall» no se usa para reaccionar ante un hecho.",
+        "C": "«Must have left» deduce que se fue, pero la frase lo da por sabido y lo valora.",
+        "D": "«Ought» necesitaría «to» y hablaría de un deber."
+      }
+    },
+    {
+      "n": 6,
+      "type": "choice",
+      "prompt": "Don't worry about the strike: ___, I'll be at the airport to meet you on Friday.",
+      "options": [
+        "be that as it may",
+        "so be it",
+        "come what may",
+        "as it were"
+      ],
+      "answer": "C",
+      "why": "«Come what may» significa pase lo que pase y refuerza la promesa.",
+      "others": {
+        "A": "Significa «aun así»: admite una objeción que alguien acaba de hacer, y aquí no la hay.",
+        "B": "Expresa resignación ante algo y cierra una idea.",
+        "D": "Significa «por así decirlo» y matiza una expresión."
+      }
+    },
+    {
+      "n": 7,
+      "type": "choice",
+      "prompt": "The consultant ___ me to have the operation as soon as possible.",
+      "options": [
+        "suggested",
+        "insisted",
+        "demanded",
+        "urged"
+      ],
+      "answer": "D",
+      "why": "«Urge + persona + to + infinitivo»: instar a alguien a hacer algo.",
+      "others": {
+        "A": "Sería «suggested that I (should) have».",
+        "B": "Sería «insisted that I have» o «insisted on my having».",
+        "C": "«Demand» no admite persona + «to»: «demanded that I have»."
+      }
+    },
+    {
+      "n": 8,
+      "type": "gap",
+      "prompt": "He crept upstairs in his socks ___ he wake the baby.",
+      "hint": "Una palabra, muy formal o literaria.",
+      "answers": [
+        "lest"
+      ],
+      "why": "«Lest + sujeto + infinitivo» significa «para no» o «no fuera que». La pista es «wake», sin «-s» ni pasado.",
+      "others": "«In case» son dos palabras y llevaría «woke»."
+    },
+    {
+      "n": 9,
+      "type": "gap",
+      "prompt": "It is essential that this medicine ___ (keep) out of the reach of children.",
+      "hint": "Usa «keep» en pasiva.",
+      "answers": [
+        "be kept",
+        "should be kept",
+        "is kept"
+      ],
+      "why": "El medicamento no guarda, es guardado: hace falta la pasiva. «Be kept» es subjuntivo y «should be kept», la opción más británica.",
+      "others": "«Is kept» también se usa en inglés británico, en registro menos formal. «Keep» y «keeps» olvidan la pasiva."
+    },
+    {
+      "n": 10,
+      "type": "gap",
+      "prompt": "We've got one van, but we can hire a second if ___ be.",
+      "answers": [
+        "need",
+        "needs"
+      ],
+      "why": "«If need be» es una expresión fija: si hace falta. «If needs be» es una variante británica.",
+      "others": "«If necessary» significa lo mismo, pero no lleva «be»."
+    },
+    {
+      "n": 11,
+      "type": "gap",
+      "prompt": "The residents' main demand was that the road ___ resurfaced before the winter.",
+      "hint": "Una palabra. Usa el subjuntivo.",
+      "answers": [
+        "be",
+        "get"
+      ],
+      "why": "El sustantivo «demand» pide subjuntivo, igual que el verbo. En pasiva: «be + participio».",
+      "others": "«Was» se oye en registro menos formal, y «should be» son dos palabras."
+    },
+    {
+      "n": 12,
+      "type": "gap",
+      "prompt": "___ forbid that we should ever need it, but it's wise to have insurance.",
+      "hint": "Una palabra: «… no lo quiera».",
+      "answers": [
+        "God",
+        "Heaven"
+      ],
+      "why": "«God forbid» y «Heaven forbid» son subjuntivos fijos: Dios no lo quiera.",
+      "others": "El verbo no lleva «-s» porque expresa un deseo, no un hecho."
+    },
+    {
+      "n": 13,
+      "type": "rewrite",
+      "lead": "'Nina, you should see a physiotherapist about your knee,' said the doctor.",
+      "key": "RECOMMENDED",
+      "before": "The doctor",
+      "after": "a physiotherapist about her knee.",
+      "answers": [
+        "recommended that Nina see",
+        "recommended that Nina should see",
+        "recommended Nina see",
+        "recommended Nina should see",
+        "recommended Nina to see",
+        "recommended that Nina saw",
+        "recommended Nina saw",
+        "recommended that Nina sees",
+        "recommended Nina sees",
+        "recommended that she see",
+        "recommended that she should see",
+        "recommended she see",
+        "recommended she should see",
+        "recommended that she saw",
+        "recommended that she sees"
+      ],
+      "why": "«Recommend that + sujeto + (should) + infinitivo». «Recommended Nina to see» también es correcto en inglés británico.",
+      "others": "«Recommended to Nina to see» no es correcto. «Saw» y «sees» se admiten, pero son menos formales."
+    },
+    {
+      "n": 14,
+      "type": "rewrite",
+      "lead": "'The money must be returned immediately,' she said.",
+      "key": "DEMANDED",
+      "before": "She",
+      "after": "returned immediately.",
+      "answers": [
+        "demanded that the money be",
+        "demanded that the money should be",
+        "demanded the money be",
+        "demanded the money should be",
+        "demanded that the money was",
+        "demanded the money was",
+        "demanded to have the money"
+      ],
+      "why": "«Demand that» con subjuntivo en pasiva: «be returned». Con «should» también cabe en seis palabras.",
+      "others": "«Demanded the money to be returned» no es correcto: «demand» no admite objeto + «to»."
+    },
+    {
+      "n": 15,
+      "type": "rewrite",
+      "lead": "He didn't tell us the truth because he was afraid that we would be angry.",
+      "key": "FEAR",
+      "before": "He didn't tell us the truth",
+      "after": "be angry.",
+      "answers": [
+        "for fear that we would",
+        "for fear we would",
+        "for fear that we might",
+        "for fear we might",
+        "for fear that we should",
+        "for fear we should",
+        "out of fear that we would",
+        "out of fear we would",
+        "out of fear that we might",
+        "out of fear we might",
+        "in fear that we would",
+        "in fear that we might"
+      ],
+      "why": "«For fear (that)» equivale a «because he was afraid that».",
+      "others": "«For fear of» no encaja, porque detrás hay sujeto y verbo."
+    },
+    {
+      "n": 16,
+      "type": "rewrite",
+      "lead": "My aunt said that I really had to stay for dinner.",
+      "key": "INSISTED",
+      "before": "My aunt",
+      "after": "for dinner.",
+      "answers": [
+        "insisted that I stay",
+        "insisted that I should stay",
+        "insisted I stay",
+        "insisted I should stay",
+        "insisted on me staying",
+        "insisted on my staying",
+        "insisted that I stayed",
+        "insisted I stayed",
+        "insisted that I had to stay",
+        "insisted I had to stay",
+        "insisted that I must stay",
+        "insisted I must stay"
+      ],
+      "why": "«Insist that + sujeto + (should) + infinitivo» o «insist on + persona + -ing».",
+      "others": "«Insisted me to stay» no es correcto. «Insisted on staying» diría que se quedó ella."
+    },
+    {
+      "n": 17,
+      "type": "fix",
+      "prompt": "The guide suggested us to set off before sunrise.",
+      "answers": [
+        "The guide suggested that we set off before sunrise",
+        "The guide suggested we set off before sunrise",
+        "The guide suggested that we should set off before sunrise",
+        "The guide suggested we should set off before sunrise",
+        "The guide suggested setting off before sunrise",
+        "The guide suggested to us that we set off before sunrise",
+        "The guide suggested to us that we should set off before sunrise",
+        "The guide advised us to set off before sunrise"
+      ],
+      "why": "«Suggest» no admite persona + «to». Usa «that + sujeto + (should) + infinitivo» o «-ing». Con «advise» sí se puede: «advised us to set off»."
+    },
+    {
+      "n": 18,
+      "type": "fix",
+      "prompt": "The judge ordered that the documents to be destroyed.",
+      "answers": [
+        "The judge ordered that the documents be destroyed",
+        "The judge ordered that the documents should be destroyed",
+        "The judge ordered the documents to be destroyed",
+        "The judge ordered the documents be destroyed",
+        "The judge ordered the documents should be destroyed",
+        "The judge ordered that the documents were destroyed",
+        "The judge ordered that the documents were to be destroyed"
+      ],
+      "why": "Se mezclan dos construcciones: «order that + sujeto + (should) be» y «order + objeto + to be»."
+    },
+    {
+      "n": 19,
+      "type": "fix",
+      "prompt": "It is important that he doesn't be disturbed while he's working.",
+      "answers": [
+        "It is important that he not be disturbed while he's working",
+        "It is important that he should not be disturbed while he's working",
+        "It is important that he is not disturbed while he's working",
+        "It is important he is not disturbed while he's working",
+        "It is important he not be disturbed while he's working",
+        "It is important he should not be disturbed while he's working",
+        "It is important for him not to be disturbed while he's working",
+        "It is important not to disturb him while he's working"
+      ],
+      "why": "El subjuntivo negativo es «not + infinitivo», sin auxiliar: «not be disturbed». «Should not be» e «isn't disturbed» también son correctos."
+    }
+  ]
+}

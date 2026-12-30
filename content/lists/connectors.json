@@ -1,0 +1,1253 @@
+[
+ {
+  "id": "in-addition",
+  "en": "in addition",
+  "es": "además",
+  "example": "The hotel is central. **In addition**, breakfast is included.",
+  "topic": "Añadir ideas"
+ },
+ {
+  "id": "furthermore",
+  "en": "furthermore",
+  "es": "además",
+  "example": "The scheme is costly. **Furthermore**, it is unlikely to work.",
+  "topic": "Añadir ideas",
+  "register": "formal"
+ },
+ {
+  "id": "moreover",
+  "en": "moreover",
+  "es": "además, es más",
+  "example": "The flat is damp. **Moreover**, the lift is often out of order.",
+  "topic": "Añadir ideas",
+  "register": "formal"
+ },
+ {
+  "id": "besides",
+  "en": "besides",
+  "es": "además; además de",
+  "example": "I don't want to go; **besides**, I can't afford it.",
+  "topic": "Añadir ideas"
+ },
+ {
+  "id": "what-is-more",
+  "en": "what is more",
+  "es": "lo que es más",
+  "example": "She speaks five languages. **What is more**, she taught herself.",
+  "topic": "Añadir ideas"
+ },
+ {
+  "id": "on-top-of-that",
+  "en": "on top of that",
+  "es": "encima, además",
+  "example": "We got lost, and **on top of that** it started to snow.",
+  "topic": "Añadir ideas"
+ },
+ {
+  "id": "not-only-but-also",
+  "en": "not only… but also",
+  "es": "no solo… sino también",
+  "example": "The course is **not only** useful **but also** great fun.",
+  "topic": "Añadir ideas",
+  "note": "Si *not only* abre la frase, hay inversión: *Not only is it useful…*"
+ },
+ {
+  "id": "as-well-as",
+  "en": "as well as",
+  "es": "así como, además de",
+  "example": "She writes songs **as well as** poems.",
+  "topic": "Añadir ideas"
+ },
+ {
+  "id": "along-with",
+  "en": "along with",
+  "es": "junto con",
+  "example": "Send your CV **along with** a covering letter.",
+  "topic": "Añadir ideas"
+ },
+ {
+  "id": "coupled-with",
+  "en": "coupled with",
+  "es": "unido a",
+  "example": "High rents, **coupled with** low wages, force many to leave.",
+  "topic": "Añadir ideas",
+  "register": "formal"
+ },
+ {
+  "id": "likewise",
+  "en": "likewise",
+  "es": "asimismo",
+  "example": "The staff were delighted. **Likewise**, the customers approved.",
+  "topic": "Añadir ideas",
+  "register": "formal"
+ },
+ {
+  "id": "however",
+  "en": "however",
+  "es": "sin embargo",
+  "example": "The food was good. **However**, the service was slow.",
+  "topic": "Contrastar",
+  "note": "Va tras punto o punto y coma, y seguido de coma: une dos oraciones independientes."
+ },
+ {
+  "id": "nevertheless",
+  "en": "nevertheless",
+  "es": "no obstante",
+  "example": "It was a risky plan. **Nevertheless**, they went ahead.",
+  "topic": "Contrastar",
+  "register": "formal"
+ },
+ {
+  "id": "nonetheless",
+  "en": "nonetheless",
+  "es": "no obstante",
+  "example": "The task is hard. **Nonetheless**, most students manage it.",
+  "topic": "Contrastar",
+  "register": "formal"
+ },
+ {
+  "id": "although",
+  "en": "although",
+  "es": "aunque",
+  "example": "**Although** it was raining, we went for a walk.",
+  "topic": "Contrastar"
+ },
+ {
+  "id": "even-though",
+  "en": "even though",
+  "es": "aunque (con más fuerza)",
+  "example": "He kept playing **even though** his knee hurt.",
+  "topic": "Contrastar",
+  "note": "*Even if* es aunque en sentido hipotético: *even if it rains*."
+ },
+ {
+  "id": "despite",
+  "en": "despite",
+  "es": "a pesar de",
+  "example": "**Despite** the cold, the beach was busy.",
+  "topic": "Contrastar",
+  "note": "Nunca *despite of*. Con oración: *despite the fact that*."
+ },
+ {
+  "id": "in-spite-of",
+  "en": "in spite of",
+  "es": "a pesar de",
+  "example": "She went to work **in spite of** her headache.",
+  "topic": "Contrastar"
+ },
+ {
+  "id": "whereas",
+  "en": "whereas",
+  "es": "mientras que",
+  "example": "I love the city, **whereas** my husband hates it.",
+  "topic": "Contrastar"
+ },
+ {
+  "id": "while",
+  "en": "while",
+  "es": "mientras que; si bien",
+  "example": "**While** I see your point, I can't agree.",
+  "topic": "Contrastar"
+ },
+ {
+  "id": "on-the-other-hand",
+  "en": "on the other hand",
+  "es": "por otro lado",
+  "example": "Cycling is cheap. **On the other hand**, it can be dangerous.",
+  "topic": "Contrastar"
+ },
+ {
+  "id": "on-the-contrary",
+  "en": "on the contrary",
+  "es": "al contrario",
+  "example": "It isn't boring. **On the contrary**, it's thrilling.",
+  "topic": "Contrastar",
+  "note": "Niega lo anterior; para comparar dos lados se usa *on the other hand*."
+ },
+ {
+  "id": "conversely",
+  "en": "conversely",
+  "es": "a la inversa",
+  "example": "Tall plants need shade. **Conversely**, small ones need sun.",
+  "topic": "Contrastar",
+  "register": "formal"
+ },
+ {
+  "id": "in-contrast-to",
+  "en": "in contrast to",
+  "es": "a diferencia de",
+  "example": "**In contrast to** her sister, she is very shy.",
+  "topic": "Contrastar"
+ },
+ {
+  "id": "by-comparison",
+  "en": "by comparison",
+  "es": "en comparación",
+  "example": "London is noisy; Bath is peaceful **by comparison**.",
+  "topic": "Contrastar"
+ },
+ {
+  "id": "unlike",
+  "en": "unlike",
+  "es": "a diferencia de",
+  "example": "**Unlike** most cats, ours loves water.",
+  "topic": "Contrastar"
+ },
+ {
+  "id": "even-so",
+  "en": "even so",
+  "es": "aun así",
+  "example": "It's an old car. **Even so**, it runs perfectly.",
+  "topic": "Contrastar"
+ },
+ {
+  "id": "that-said",
+  "en": "that said",
+  "es": "dicho esto, ahora bien",
+  "example": "The room is tiny. **That said**, it has a wonderful view.",
+  "topic": "Contrastar"
+ },
+ {
+  "id": "notwithstanding",
+  "en": "notwithstanding",
+  "es": "a pesar de",
+  "example": "**Notwithstanding** the delay, the project was a success.",
+  "topic": "Contrastar",
+  "register": "formal"
+ },
+ {
+  "id": "albeit",
+  "en": "albeit",
+  "es": "aunque, si bien",
+  "example": "He agreed, **albeit** reluctantly.",
+  "topic": "Contrastar",
+  "register": "formal",
+  "note": "No introduce una oración completa: va con adverbio, adjetivo o grupo nominal."
+ },
+ {
+  "id": "instead-of",
+  "en": "instead of",
+  "es": "en lugar de",
+  "example": "Take the stairs **instead of** the lift.",
+  "topic": "Contrastar"
+ },
+ {
+  "id": "because-of",
+  "en": "because of",
+  "es": "a causa de",
+  "example": "The game was called off **because of** the rain.",
+  "topic": "Expresar causa"
+ },
+ {
+  "id": "due-to",
+  "en": "due to",
+  "es": "debido a",
+  "example": "The delay was **due to** an accident.",
+  "topic": "Expresar causa"
+ },
+ {
+  "id": "owing-to",
+  "en": "owing to",
+  "es": "debido a",
+  "example": "**Owing to** illness, she could not attend.",
+  "topic": "Expresar causa",
+  "register": "formal"
+ },
+ {
+  "id": "as-a-result-of",
+  "en": "as a result of",
+  "es": "como consecuencia de",
+  "example": "Many lost their jobs **as a result of** the merger.",
+  "topic": "Expresar causa"
+ },
+ {
+  "id": "thanks-to",
+  "en": "thanks to",
+  "es": "gracias a",
+  "example": "**Thanks to** your help, we finished early.",
+  "topic": "Expresar causa"
+ },
+ {
+  "id": "since",
+  "en": "since",
+  "es": "ya que, puesto que",
+  "example": "**Since** you're here, you can help me.",
+  "topic": "Expresar causa"
+ },
+ {
+  "id": "given-that",
+  "en": "given that",
+  "es": "dado que",
+  "example": "**Given that** he's only six, he reads very well.",
+  "topic": "Expresar causa"
+ },
+ {
+  "id": "seeing-that",
+  "en": "seeing that",
+  "es": "en vista de que",
+  "example": "**Seeing that** nobody was hungry, we skipped lunch.",
+  "topic": "Expresar causa"
+ },
+ {
+  "id": "on-the-basis-of",
+  "en": "on the basis of",
+  "es": "basándose en",
+  "example": "He was chosen **on the basis of** his experience.",
+  "topic": "Expresar causa"
+ },
+ {
+  "id": "in-view-of",
+  "en": "in view of",
+  "es": "en vista de",
+  "example": "**In view of** the weather, the picnic is cancelled.",
+  "topic": "Expresar causa",
+  "register": "formal"
+ },
+ {
+  "id": "therefore",
+  "en": "therefore",
+  "es": "por lo tanto",
+  "example": "The bridge is closed; **therefore**, buses will take another route.",
+  "topic": "Expresar resultado"
+ },
+ {
+  "id": "as-a-result",
+  "en": "as a result",
+  "es": "como resultado",
+  "example": "He overslept and, **as a result**, missed the exam.",
+  "topic": "Expresar resultado"
+ },
+ {
+  "id": "consequently",
+  "en": "consequently",
+  "es": "por consiguiente",
+  "example": "Demand fell. **Consequently**, two shops had to close.",
+  "topic": "Expresar resultado",
+  "register": "formal"
+ },
+ {
+  "id": "thus",
+  "en": "thus",
+  "es": "así, de este modo",
+  "example": "Costs were cut, **thus** saving the company.",
+  "topic": "Expresar resultado",
+  "register": "formal"
+ },
+ {
+  "id": "hence",
+  "en": "hence",
+  "es": "de ahí",
+  "example": "He grew up in Rome, **hence** his love of pasta.",
+  "topic": "Expresar resultado",
+  "register": "formal",
+  "note": "Suele llevar detrás un sustantivo, sin verbo."
+ },
+ {
+  "id": "thereby",
+  "en": "thereby",
+  "es": "con ello",
+  "example": "She resigned, **thereby** avoiding a scandal.",
+  "topic": "Expresar resultado",
+  "register": "formal",
+  "note": "Le sigue un gerundio."
+ },
+ {
+  "id": "so",
+  "en": "so",
+  "es": "así que",
+  "example": "I was tired, **so** I stayed in.",
+  "topic": "Expresar resultado"
+ },
+ {
+  "id": "which-is-why",
+  "en": "which is why",
+  "es": "y por eso",
+  "example": "It's a protected area, **which is why** you can't camp here.",
+  "topic": "Expresar resultado"
+ },
+ {
+  "id": "this-means-that",
+  "en": "this means that",
+  "es": "esto significa que",
+  "example": "The road is icy. **This means that** we'll be late.",
+  "topic": "Expresar resultado"
+ },
+ {
+  "id": "for-this-reason",
+  "en": "for this reason",
+  "es": "por este motivo",
+  "example": "Tickets sell fast. **For this reason**, early booking is advised.",
+  "topic": "Expresar resultado",
+  "register": "formal"
+ },
+ {
+  "id": "in-order-to",
+  "en": "in order to",
+  "es": "para, con el fin de",
+  "example": "She moved to Dublin **in order to** find work.",
+  "topic": "Expresar finalidad"
+ },
+ {
+  "id": "so-as-to",
+  "en": "so as to",
+  "es": "para",
+  "example": "Speak quietly **so as to** avoid waking them.",
+  "topic": "Expresar finalidad",
+  "note": "En negativo, *so as not to*: *so as not to wake them*."
+ },
+ {
+  "id": "so-that",
+  "en": "so that",
+  "es": "para que",
+  "example": "I'll draw you a map **so that** you don't get lost.",
+  "topic": "Expresar finalidad"
+ },
+ {
+  "id": "with-a-view-to",
+  "en": "with a view to",
+  "es": "con vistas a",
+  "example": "He bought the barn **with a view to** converting it.",
+  "topic": "Expresar finalidad",
+  "register": "formal",
+  "note": "*To* es preposición: le sigue un gerundio."
+ },
+ {
+  "id": "with-the-aim-of",
+  "en": "with the aim of",
+  "es": "con el objetivo de",
+  "example": "The club was set up **with the aim of** helping newcomers.",
+  "topic": "Expresar finalidad"
+ },
+ {
+  "id": "in-case",
+  "en": "in case",
+  "es": "por si",
+  "example": "Take an umbrella **in case** it rains.",
+  "topic": "Expresar finalidad"
+ },
+ {
+  "id": "as-long-as",
+  "en": "as long as",
+  "es": "siempre que",
+  "example": "You can borrow it **as long as** you give it back.",
+  "topic": "Poner condiciones"
+ },
+ {
+  "id": "provided-that",
+  "en": "provided that",
+  "es": "siempre que, con tal de que",
+  "example": "You may leave early **provided that** you've finished.",
+  "topic": "Poner condiciones"
+ },
+ {
+  "id": "unless",
+  "en": "unless",
+  "es": "a menos que",
+  "example": "I won't go **unless** you come with me.",
+  "topic": "Poner condiciones"
+ },
+ {
+  "id": "otherwise",
+  "en": "otherwise",
+  "es": "de lo contrario",
+  "example": "Write it down; **otherwise**, you'll forget.",
+  "topic": "Poner condiciones"
+ },
+ {
+  "id": "in-the-event-of",
+  "en": "in the event of",
+  "es": "en caso de",
+  "example": "**In the event of** fire, leave by the stairs.",
+  "topic": "Poner condiciones"
+ },
+ {
+  "id": "regardless-of",
+  "en": "regardless of",
+  "es": "independientemente de",
+  "example": "Everyone is welcome, **regardless of** age.",
+  "topic": "Poner condiciones"
+ },
+ {
+  "id": "depending-on",
+  "en": "depending on",
+  "es": "según, dependiendo de",
+  "example": "Prices vary **depending on** the season.",
+  "topic": "Poner condiciones"
+ },
+ {
+  "id": "to-begin-with",
+  "en": "to begin with",
+  "es": "para empezar",
+  "example": "**To begin with**, the building is far too small.",
+  "topic": "Ordenar el texto"
+ },
+ {
+  "id": "first-and-foremost",
+  "en": "first and foremost",
+  "es": "ante todo",
+  "example": "He is, **first and foremost**, a teacher.",
+  "topic": "Ordenar el texto"
+ },
+ {
+  "id": "firstly",
+  "en": "firstly",
+  "es": "en primer lugar",
+  "example": "**Firstly**, trees improve the air we breathe.",
+  "topic": "Ordenar el texto",
+  "register": "formal",
+  "note": "*At first* es al principio, no en primer lugar."
+ },
+ {
+  "id": "then-there-is-the-question-of",
+  "en": "then there is the question of",
+  "es": "luego está la cuestión de",
+  "example": "**Then there is the question of** who will pay.",
+  "topic": "Ordenar el texto"
+ },
+ {
+  "id": "as-for",
+  "en": "as for",
+  "es": "en cuanto a",
+  "example": "**As for** the food, it was superb.",
+  "topic": "Ordenar el texto"
+ },
+ {
+  "id": "regarding",
+  "en": "regarding",
+  "es": "con respecto a",
+  "example": "There were several complaints **regarding** the noise.",
+  "topic": "Ordenar el texto",
+  "register": "formal"
+ },
+ {
+  "id": "when-it-comes-to",
+  "en": "when it comes to",
+  "es": "en lo que respecta a",
+  "example": "**When it comes to** cooking, he's hopeless.",
+  "topic": "Ordenar el texto",
+  "note": "Le sigue un sustantivo o un gerundio."
+ },
+ {
+  "id": "turning-to",
+  "en": "turning to",
+  "es": "pasando a",
+  "example": "**Turning to** transport, the picture is less positive.",
+  "topic": "Ordenar el texto"
+ },
+ {
+  "id": "last-but-not-least",
+  "en": "last but not least",
+  "es": "por último, pero no por ello menos importante",
+  "example": "**Last but not least**, thank you to our volunteers.",
+  "topic": "Ordenar el texto"
+ },
+ {
+  "id": "meanwhile",
+  "en": "meanwhile",
+  "es": "mientras tanto",
+  "example": "I'll lay the table; **meanwhile**, you can make the salad.",
+  "topic": "Ordenar el texto"
+ },
+ {
+  "id": "for-instance",
+  "en": "for instance",
+  "es": "por ejemplo",
+  "example": "Some birds, **for instance** penguins, can't fly.",
+  "topic": "Dar ejemplos y precisar"
+ },
+ {
+  "id": "such-as",
+  "en": "such as",
+  "es": "como, tales como",
+  "example": "Avoid salty snacks **such as** crisps.",
+  "topic": "Dar ejemplos y precisar"
+ },
+ {
+  "id": "a-case-in-point",
+  "en": "a case in point",
+  "es": "un buen ejemplo de ello",
+  "example": "Small shops are struggling; our baker's is **a case in point**.",
+  "topic": "Dar ejemplos y precisar"
+ },
+ {
+  "id": "in-particular",
+  "en": "in particular",
+  "es": "en particular",
+  "example": "I liked the last chapter **in particular**.",
+  "topic": "Dar ejemplos y precisar"
+ },
+ {
+  "id": "namely",
+  "en": "namely",
+  "es": "a saber, en concreto",
+  "example": "Only one person knew: **namely**, his brother.",
+  "topic": "Dar ejemplos y precisar"
+ },
+ {
+  "id": "in-other-words",
+  "en": "in other words",
+  "es": "en otras palabras",
+  "example": "It's a draft; **in other words**, it isn't finished.",
+  "topic": "Dar ejemplos y precisar"
+ },
+ {
+  "id": "that-is-to-say",
+  "en": "that is to say",
+  "es": "es decir",
+  "example": "He's self-employed, **that is to say**, he has no boss.",
+  "topic": "Dar ejemplos y precisar"
+ },
+ {
+  "id": "to-put-it-another-way",
+  "en": "to put it another way",
+  "es": "dicho de otro modo",
+  "example": "**To put it another way**, we can't afford it.",
+  "topic": "Dar ejemplos y precisar"
+ },
+ {
+  "id": "as-far-as-is-concerned",
+  "en": "as far as… is concerned",
+  "es": "en lo que respecta a",
+  "example": "**As far as** cost **is concerned**, there's little difference.",
+  "topic": "Dar ejemplos y precisar"
+ },
+ {
+  "id": "in-my-view",
+  "en": "in my view",
+  "es": "en mi opinión",
+  "example": "**In my view**, homework should be optional.",
+  "topic": "Dar tu opinión"
+ },
+ {
+  "id": "from-my-point-of-view",
+  "en": "from my point of view",
+  "es": "desde mi punto de vista",
+  "example": "**From my point of view**, the change makes sense.",
+  "topic": "Dar tu opinión"
+ },
+ {
+  "id": "as-i-see-it",
+  "en": "as I see it",
+  "es": "tal como lo veo",
+  "example": "**As I see it**, we have two options.",
+  "topic": "Dar tu opinión"
+ },
+ {
+  "id": "to-my-mind",
+  "en": "to my mind",
+  "es": "a mi parecer",
+  "example": "**To my mind**, the first film was better.",
+  "topic": "Dar tu opinión"
+ },
+ {
+  "id": "i-am-convinced-that",
+  "en": "I am convinced that",
+  "es": "estoy convencido de que",
+  "example": "**I am convinced that** music lessons should be free.",
+  "topic": "Dar tu opinión"
+ },
+ {
+  "id": "i-would-argue-that",
+  "en": "I would argue that",
+  "es": "yo diría, sostengo que",
+  "example": "**I would argue that** libraries matter more than ever.",
+  "topic": "Dar tu opinión",
+  "register": "formal"
+ },
+ {
+  "id": "if-you-ask-me",
+  "en": "if you ask me",
+  "es": "si quieres saber mi opinión",
+  "example": "**If you ask me**, they should never have married.",
+  "topic": "Dar tu opinión"
+ },
+ {
+  "id": "personally",
+  "en": "personally",
+  "es": "personalmente",
+  "example": "**Personally**, I prefer trains to planes.",
+  "topic": "Dar tu opinión"
+ },
+ {
+  "id": "i-tend-to-think-that",
+  "en": "I tend to think that",
+  "es": "me inclino a pensar que",
+  "example": "**I tend to think that** people are basically kind.",
+  "topic": "Dar tu opinión"
+ },
+ {
+  "id": "it-seems-to-me-that",
+  "en": "it seems to me that",
+  "es": "me parece que",
+  "example": "**It seems to me that** we're wasting time.",
+  "topic": "Dar tu opinión"
+ },
+ {
+  "id": "it-could-be-argued-that",
+  "en": "it could be argued that",
+  "es": "podría decirse que",
+  "example": "**It could be argued that** zoos protect rare species.",
+  "topic": "Matizar",
+  "register": "formal"
+ },
+ {
+  "id": "to-some-extent",
+  "en": "to some extent",
+  "es": "hasta cierto punto",
+  "example": "I agree **to some extent**, but there are exceptions.",
+  "topic": "Matizar"
+ },
+ {
+  "id": "generally-speaking",
+  "en": "generally speaking",
+  "es": "en términos generales",
+  "example": "**Generally speaking**, cities are getting greener.",
+  "topic": "Matizar"
+ },
+ {
+  "id": "in-most-cases",
+  "en": "in most cases",
+  "es": "en la mayoría de los casos",
+  "example": "**In most cases**, the pain disappears within a week.",
+  "topic": "Matizar"
+ },
+ {
+  "id": "as-a-rule",
+  "en": "as a rule",
+  "es": "por regla general",
+  "example": "**As a rule**, I don't work on Sundays.",
+  "topic": "Matizar"
+ },
+ {
+  "id": "more-often-than-not",
+  "en": "more often than not",
+  "es": "la mayoría de las veces",
+  "example": "**More often than not**, he's late.",
+  "topic": "Matizar"
+ },
+ {
+  "id": "as-far-as-i-know",
+  "en": "as far as I know",
+  "es": "que yo sepa",
+  "example": "**As far as I know**, the shop is still open.",
+  "topic": "Matizar"
+ },
+ {
+  "id": "it-would-appear-that",
+  "en": "it would appear that",
+  "es": "parece ser que",
+  "example": "**It would appear that** the letter was lost.",
+  "topic": "Matizar",
+  "register": "formal"
+ },
+ {
+  "id": "up-to-a-point",
+  "en": "up to a point",
+  "es": "hasta cierto punto",
+  "example": "You're right, **up to a point**.",
+  "topic": "Matizar"
+ },
+ {
+  "id": "not-necessarily",
+  "en": "not necessarily",
+  "es": "no necesariamente",
+  "example": "Expensive wine is **not necessarily** better.",
+  "topic": "Matizar"
+ },
+ {
+  "id": "admittedly",
+  "en": "admittedly",
+  "es": "es cierto que, hay que reconocer que",
+  "example": "**Admittedly**, it isn't cheap, but it will last.",
+  "topic": "Reconocer otro punto de vista"
+ },
+ {
+  "id": "it-is-true-that",
+  "en": "it is true that",
+  "es": "es cierto que",
+  "example": "**It is true that** cars pollute, but some people need them.",
+  "topic": "Reconocer otro punto de vista"
+ },
+ {
+  "id": "granted",
+  "en": "granted",
+  "es": "de acuerdo, es verdad",
+  "example": "**Granted**, he's young, but he learns fast.",
+  "topic": "Reconocer otro punto de vista"
+ },
+ {
+  "id": "there-is-no-denying-that",
+  "en": "there is no denying that",
+  "es": "no se puede negar que",
+  "example": "**There is no denying that** tourism brings jobs.",
+  "topic": "Reconocer otro punto de vista"
+ },
+ {
+  "id": "some-people-claim-that",
+  "en": "some people claim that",
+  "es": "hay quien afirma que",
+  "example": "**Some people claim that** exams are unfair.",
+  "topic": "Reconocer otro punto de vista"
+ },
+ {
+  "id": "opponents-of-the-idea-argue-that",
+  "en": "opponents of the idea argue that",
+  "es": "quienes se oponen sostienen que",
+  "example": "**Opponents of the idea argue that** it would harm shops.",
+  "topic": "Reconocer otro punto de vista",
+  "register": "formal"
+ },
+ {
+  "id": "having-said-that",
+  "en": "having said that",
+  "es": "dicho esto",
+  "example": "He's strict. **Having said that**, he's always fair.",
+  "topic": "Reconocer otro punto de vista"
+ },
+ {
+  "id": "be-that-as-it-may",
+  "en": "be that as it may",
+  "es": "sea como sea",
+  "example": "**Be that as it may**, rules are rules.",
+  "topic": "Reconocer otro punto de vista"
+ },
+ {
+  "id": "above-all",
+  "en": "above all",
+  "es": "sobre todo",
+  "example": "**Above all**, stay calm.",
+  "topic": "Destacar"
+ },
+ {
+  "id": "in-fact",
+  "en": "in fact",
+  "es": "de hecho",
+  "example": "It isn't far; **in fact**, you can walk.",
+  "topic": "Destacar"
+ },
+ {
+  "id": "indeed",
+  "en": "indeed",
+  "es": "de hecho, en efecto",
+  "example": "The work is hard. **Indeed**, few people last a year.",
+  "topic": "Destacar"
+ },
+ {
+  "id": "needless-to-say",
+  "en": "needless to say",
+  "es": "ni que decir tiene",
+  "example": "**Needless to say**, the children ate all the cake.",
+  "topic": "Destacar"
+ },
+ {
+  "id": "it-is-worth-noting-that",
+  "en": "it is worth noting that",
+  "es": "cabe señalar que",
+  "example": "**It is worth noting that** entry is free on Sundays.",
+  "topic": "Destacar"
+ },
+ {
+  "id": "the-fact-remains-that",
+  "en": "the fact remains that",
+  "es": "lo cierto es que",
+  "example": "**The fact remains that** we need the money.",
+  "topic": "Destacar"
+ },
+ {
+  "id": "what-matters-most-is",
+  "en": "what matters most is",
+  "es": "lo que más importa es",
+  "example": "**What matters most is** that nobody was hurt.",
+  "topic": "Destacar"
+ },
+ {
+  "id": "it-is-advisable-to",
+  "en": "it is advisable to",
+  "es": "es aconsejable",
+  "example": "**It is advisable to** arrive half an hour early.",
+  "topic": "Proponer y recomendar",
+  "register": "formal"
+ },
+ {
+  "id": "i-would-recommend-that",
+  "en": "I would recommend that",
+  "es": "recomendaría que",
+  "example": "**I would recommend that** the café stay open later.",
+  "topic": "Proponer y recomendar",
+  "register": "formal"
+ },
+ {
+  "id": "one-way-to-tackle-this-would-be-to",
+  "en": "one way to tackle this would be to",
+  "es": "una forma de abordarlo sería",
+  "example": "**One way to tackle this would be to** offer free parking.",
+  "topic": "Proponer y recomendar"
+ },
+ {
+  "id": "steps-should-be-taken-to",
+  "en": "steps should be taken to",
+  "es": "deberían tomarse medidas para",
+  "example": "**Steps should be taken to** reduce waste.",
+  "topic": "Proponer y recomendar",
+  "register": "formal"
+ },
+ {
+  "id": "were-this-to-be-adopted",
+  "en": "were this to be adopted",
+  "es": "si se adoptara esta medida",
+  "example": "**Were this to be adopted**, everyone would benefit.",
+  "topic": "Proponer y recomendar",
+  "register": "formal"
+ },
+ {
+  "id": "it-might-be-worth",
+  "en": "it might be worth",
+  "es": "quizá merezca la pena",
+  "example": "**It might be worth** asking the neighbours.",
+  "topic": "Proponer y recomendar",
+  "note": "Le sigue un gerundio."
+ },
+ {
+  "id": "it-is-essential-that",
+  "en": "it is essential that",
+  "es": "es fundamental que",
+  "example": "**It is essential that** all staff be informed.",
+  "topic": "Proponer y recomendar",
+  "register": "formal"
+ },
+ {
+  "id": "this-would-enable-to",
+  "en": "this would enable… to",
+  "es": "esto permitiría a… hacer algo",
+  "example": "**This would enable** parents **to** work longer hours.",
+  "topic": "Proponer y recomendar"
+ },
+ {
+  "id": "in-conclusion",
+  "en": "in conclusion",
+  "es": "en conclusión",
+  "example": "**In conclusion**, both measures have their merits.",
+  "topic": "Concluir"
+ },
+ {
+  "id": "to-sum-up",
+  "en": "to sum up",
+  "es": "en resumen",
+  "example": "**To sum up**, the trip was worth every penny.",
+  "topic": "Concluir"
+ },
+ {
+  "id": "all-things-considered",
+  "en": "all things considered",
+  "es": "bien mirado, teniendo todo en cuenta",
+  "example": "**All things considered**, it was a fair result.",
+  "topic": "Concluir"
+ },
+ {
+  "id": "on-balance",
+  "en": "on balance",
+  "es": "en conjunto, sopesándolo todo",
+  "example": "**On balance**, I think we should accept.",
+  "topic": "Concluir"
+ },
+ {
+  "id": "all-in-all",
+  "en": "all in all",
+  "es": "en resumidas cuentas",
+  "example": "**All in all**, it was a memorable evening.",
+  "topic": "Concluir"
+ },
+ {
+  "id": "in-the-final-analysis",
+  "en": "in the final analysis",
+  "es": "a fin de cuentas",
+  "example": "**In the final analysis**, the decision rests with voters.",
+  "topic": "Concluir"
+ },
+ {
+  "id": "taking-everything-into-account",
+  "en": "taking everything into account",
+  "es": "teniendo todo en cuenta",
+  "example": "**Taking everything into account**, the second option is safer.",
+  "topic": "Concluir"
+ },
+ {
+  "id": "i-am-writing-to-enquire-about",
+  "en": "I am writing to enquire about",
+  "es": "le escribo para informarme sobre",
+  "example": "**I am writing to enquire about** the job advertised on your website.",
+  "topic": "Fórmulas de carta y correo",
+  "register": "formal"
+ },
+ {
+  "id": "i-am-writing-in-response-to",
+  "en": "I am writing in response to",
+  "es": "escribo en respuesta a",
+  "example": "**I am writing in response to** your article on rural schools.",
+  "topic": "Fórmulas de carta y correo",
+  "register": "formal"
+ },
+ {
+  "id": "further-to-our-conversation",
+  "en": "further to our conversation",
+  "es": "en relación con nuestra conversación",
+  "example": "**Further to our conversation**, I enclose the documents.",
+  "topic": "Fórmulas de carta y correo",
+  "register": "formal"
+ },
+ {
+  "id": "please-find-attached",
+  "en": "please find attached",
+  "es": "adjunto",
+  "example": "**Please find attached** a copy of the receipt.",
+  "topic": "Fórmulas de carta y correo",
+  "register": "formal"
+ },
+ {
+  "id": "i-would-be-grateful-if-you-could",
+  "en": "I would be grateful if you could",
+  "es": "le agradecería que",
+  "example": "**I would be grateful if you could** send me the details.",
+  "topic": "Fórmulas de carta y correo",
+  "register": "formal"
+ },
+ {
+  "id": "i-look-forward-to-hearing-from-you",
+  "en": "I look forward to hearing from you",
+  "es": "quedo a la espera de su respuesta",
+  "example": "**I look forward to hearing from you** soon.",
+  "topic": "Fórmulas de carta y correo",
+  "register": "formal",
+  "note": "*To* es preposición: *hearing*, nunca *hear*."
+ },
+ {
+  "id": "yours-faithfully",
+  "en": "yours faithfully",
+  "es": "atentamente (si no sabes el nombre)",
+  "example": "Dear Sir or Madam, … **Yours faithfully**, Ana Ruiz",
+  "topic": "Fórmulas de carta y correo",
+  "register": "formal"
+ },
+ {
+  "id": "yours-sincerely",
+  "en": "yours sincerely",
+  "es": "atentamente (si sabes el nombre)",
+  "example": "Dear Ms Hall, … **Yours sincerely**, Ana Ruiz",
+  "topic": "Fórmulas de carta y correo",
+  "register": "formal"
+ },
+ {
+  "id": "thanks-for-getting-in-touch",
+  "en": "thanks for getting in touch",
+  "es": "gracias por escribir",
+  "example": "**Thanks for getting in touch**. It was lovely to hear your news.",
+  "topic": "Fórmulas de carta y correo",
+  "register": "informal"
+ },
+ {
+  "id": "drop-me-a-line",
+  "en": "drop me a line",
+  "es": "escríbeme unas líneas",
+  "example": "**Drop me a line** when you get there.",
+  "topic": "Fórmulas de carta y correo",
+  "register": "informal"
+ },
+ {
+  "id": "give-my-love-to",
+  "en": "give my love to",
+  "es": "da recuerdos a",
+  "example": "**Give my love to** your parents.",
+  "topic": "Fórmulas de carta y correo",
+  "register": "informal"
+ },
+ {
+  "id": "sorry-its-taken-me-so-long-to-reply",
+  "en": "sorry it's taken me so long to reply",
+  "es": "perdona que haya tardado tanto en contestar",
+  "example": "**Sorry it's taken me so long to reply**; it's been a mad month.",
+  "topic": "Fórmulas de carta y correo",
+  "register": "informal"
+ },
+ {
+  "id": "let-me-think",
+  "en": "let me think",
+  "es": "déjame pensar",
+  "example": "**Let me think**. I suppose it was about ten years ago.",
+  "topic": "Hablar: ganar tiempo"
+ },
+ {
+  "id": "thats-a-good-question",
+  "en": "that's a good question",
+  "es": "buena pregunta",
+  "example": "**That's a good question**. I'd never considered it.",
+  "topic": "Hablar: ganar tiempo"
+ },
+ {
+  "id": "ive-never-really-thought-about-it",
+  "en": "I've never really thought about it",
+  "es": "nunca me lo había planteado",
+  "example": "**I've never really thought about it**, but I'd say yes.",
+  "topic": "Hablar: ganar tiempo"
+ },
+ {
+  "id": "how-shall-i-put-it",
+  "en": "how shall I put it",
+  "es": "cómo lo diría",
+  "example": "She's, **how shall I put it**, rather direct.",
+  "topic": "Hablar: ganar tiempo"
+ },
+ {
+  "id": "what-i-mean-is",
+  "en": "what I mean is",
+  "es": "lo que quiero decir es",
+  "example": "**What I mean is** that nobody warned us.",
+  "topic": "Hablar: ganar tiempo"
+ },
+ {
+  "id": "or-rather",
+  "en": "or rather",
+  "es": "o, mejor dicho",
+  "example": "He's a writer, **or rather**, he'd like to be.",
+  "topic": "Hablar: ganar tiempo"
+ },
+ {
+  "id": "its-on-the-tip-of-my-tongue",
+  "en": "it's on the tip of my tongue",
+  "es": "lo tengo en la punta de la lengua",
+  "example": "His name? **It's on the tip of my tongue**.",
+  "topic": "Hablar: ganar tiempo"
+ },
+ {
+  "id": "both-pictures-show",
+  "en": "both pictures show",
+  "es": "las dos fotos muestran",
+  "example": "**Both pictures show** people working outdoors.",
+  "topic": "Hablar: describir y comparar fotos"
+ },
+ {
+  "id": "in-the-first-picture-whereas-in-the-second",
+  "en": "in the first picture, whereas in the second",
+  "es": "en la primera foto, mientras que en la segunda",
+  "example": "**In the first picture** they look calm, **whereas in the second** they seem stressed.",
+  "topic": "Hablar: describir y comparar fotos"
+ },
+ {
+  "id": "the-most-obvious-difference-is",
+  "en": "the most obvious difference is",
+  "es": "la diferencia más evidente es",
+  "example": "**The most obvious difference is** the setting.",
+  "topic": "Hablar: describir y comparar fotos"
+ },
+ {
+  "id": "they-look-as-if",
+  "en": "they look as if",
+  "es": "parece como si",
+  "example": "**They look as if** they've just had some bad news.",
+  "topic": "Hablar: describir y comparar fotos"
+ },
+ {
+  "id": "they-could-well-be",
+  "en": "they could well be",
+  "es": "es muy posible que sean o estén",
+  "example": "**They could well be** colleagues.",
+  "topic": "Hablar: describir y comparar fotos"
+ },
+ {
+  "id": "they-must-be",
+  "en": "they must be",
+  "es": "deben de ser o estar",
+  "example": "**They must be** exhausted after such a long climb.",
+  "topic": "Hablar: describir y comparar fotos"
+ },
+ {
+  "id": "judging-by",
+  "en": "judging by",
+  "es": "a juzgar por",
+  "example": "**Judging by** their clothes, it must be winter.",
+  "topic": "Hablar: describir y comparar fotos"
+ },
+ {
+  "id": "i-get-the-impression-that",
+  "en": "I get the impression that",
+  "es": "me da la impresión de que",
+  "example": "**I get the impression that** they know each other well.",
+  "topic": "Hablar: describir y comparar fotos"
+ },
+ {
+  "id": "presumably",
+  "en": "presumably",
+  "es": "es de suponer que",
+  "example": "They're **presumably** waiting for a train.",
+  "topic": "Hablar: describir y comparar fotos"
+ },
+ {
+  "id": "shall-we-start-with",
+  "en": "shall we start with",
+  "es": "¿empezamos por…?",
+  "example": "**Shall we start with** this one?",
+  "topic": "Hablar: colaborar en la parte 3"
+ },
+ {
+  "id": "what-do-you-make-of",
+  "en": "what do you make of",
+  "es": "¿qué te parece…?",
+  "example": "**What do you make of** the second idea?",
+  "topic": "Hablar: colaborar en la parte 3"
+ },
+ {
+  "id": "i-see-what-you-mean-but",
+  "en": "I see what you mean, but",
+  "es": "entiendo lo que dices, pero",
+  "example": "**I see what you mean, but** it could be expensive.",
+  "topic": "Hablar: colaborar en la parte 3"
+ },
+ {
+  "id": "i-couldnt-agree-more",
+  "en": "I couldn't agree more",
+  "es": "no puedo estar más de acuerdo",
+  "example": "**I couldn't agree more**. Parks are vital.",
+  "topic": "Hablar: colaborar en la parte 3"
+ },
+ {
+  "id": "thats-a-good-point",
+  "en": "that's a good point",
+  "es": "bien visto",
+  "example": "**That's a good point**. I hadn't thought of the cost.",
+  "topic": "Hablar: colaborar en la parte 3"
+ },
+ {
+  "id": "im-not-so-sure-about-that",
+  "en": "I'm not so sure about that",
+  "es": "no estoy tan seguro de eso",
+  "example": "**I'm not so sure about that**. Not everybody drives.",
+  "topic": "Hablar: colaborar en la parte 3"
+ },
+ {
+  "id": "going-back-to-what-you-said",
+  "en": "going back to what you said",
+  "es": "volviendo a lo que has dicho",
+  "example": "**Going back to what you said** about time, I think you're right.",
+  "topic": "Hablar: colaborar en la parte 3"
+ },
+ {
+  "id": "wouldnt-you-say",
+  "en": "wouldn't you say",
+  "es": "¿no te parece?",
+  "example": "Health matters more than money, **wouldn't you say**?",
+  "topic": "Hablar: colaborar en la parte 3"
+ },
+ {
+  "id": "shall-we-move-on-to",
+  "en": "shall we move on to",
+  "es": "¿pasamos a…?",
+  "example": "**Shall we move on to** the next one?",
+  "topic": "Hablar: colaborar en la parte 3"
+ },
+ {
+  "id": "so-are-we-agreed-that",
+  "en": "so, are we agreed that",
+  "es": "entonces, ¿estamos de acuerdo en que…?",
+  "example": "**So, are we agreed that** training is the priority?",
+  "topic": "Hablar: colaborar en la parte 3"
+ }
+]

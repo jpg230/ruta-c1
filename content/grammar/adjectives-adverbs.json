@@ -1,0 +1,959 @@
+{
+  "id": "adjectives-adverbs",
+  "order": 15,
+  "title": "Adjetivos y adverbios",
+  "summary": "Orden y posición, «-ed / -ing», intensificadores, «hard / hardly», «smell good», «still / yet / already».",
+  "keywords": [
+    "adjectives",
+    "adverbs",
+    "adjetivos",
+    "adverbios",
+    "word order",
+    "orden de adjetivos",
+    "-ed / -ing",
+    "compound adjectives",
+    "gradable",
+    "intensifiers",
+    "absolutely",
+    "highly unlikely",
+    "hard / hardly",
+    "late / lately",
+    "linking verbs",
+    "quite",
+    "rather",
+    "still",
+    "yet",
+    "already",
+    "even",
+    "only"
+  ],
+  "sections": [
+    {
+      "title": "Orden y posición de los adjetivos",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Los adjetivos no tienen plural y van **delante** del sustantivo. Si hay varios, lo subjetivo va primero y lo más propio del objeto, junto al nombre."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Orden",
+            "Ejemplos"
+          ],
+          "rows": [
+            [
+              "1. Opinión",
+              "lovely, ugly, useful"
+            ],
+            [
+              "2. Tamaño",
+              "huge, tiny, long"
+            ],
+            [
+              "3. Edad",
+              "old, brand-new"
+            ],
+            [
+              "4. Forma",
+              "round, square"
+            ],
+            [
+              "5. Color",
+              "pale blue, dark"
+            ],
+            [
+              "6. Origen",
+              "Italian, Victorian"
+            ],
+            [
+              "7. Material",
+              "wooden, leather"
+            ],
+            [
+              "8. Finalidad",
+              "**sleeping** bag, **coffee** table"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "a **beautiful old Italian leather** armchair",
+              "es": "Opinión, edad, origen, material. Más de tres adjetivos seguidos es raro."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Detrás de un verbo, el último va con «and»: *The room was cold* **and** *damp*. Delante del nombre se usa «and» con dos colores: *a black* **and** *white photo*."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Posición",
+            "Adjetivos",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "Solo tras el verbo",
+              "alone, afraid, asleep, alive, alike, awake",
+              "The baby is **asleep**."
+            ],
+            [
+              "Su pareja delante del nombre",
+              "solitary, frightened, sleeping, living, similar",
+              "a **sleeping** baby"
+            ],
+            [
+              "Solo delante",
+              "main, former, mere, utter, elder",
+              "the **main** reason"
+            ],
+            [
+              "Tras something, anyone…",
+              "cualquiera",
+              "something **odd**"
+            ],
+            [
+              "Con complemento",
+              "full of, interested in, similar to…",
+              "a box **full of** letters"
+            ],
+            [
+              "Con medidas",
+              "high, long, deep, old",
+              "two metres **deep**"
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Algunos cambian de sentido según el sitio: *the people* **present** (los asistentes) y *the* **present** *owner* (el actual); *the staff* **concerned** (los afectados) y *a* **concerned** *parent* (preocupado); *the person* **responsible** (el culpable o encargado) y *a* **responsible** *person* (sensato)."
+        }
+      ]
+    },
+    {
+      "title": "«-ed», «-ing» y adjetivos compuestos",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "**-ed** dice cómo se siente alguien; **-ing**, qué lo provoca."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Lo que sientes",
+            "Lo que lo causa"
+          ],
+          "rows": [
+            [
+              "I'm **confused**.",
+              "The map is **confusing**."
+            ],
+            [
+              "We were **exhausted**.",
+              "The climb was **exhausting**."
+            ],
+            [
+              "He looked **embarrassed**.",
+              "It was an **embarrassing** mistake."
+            ],
+            [
+              "I felt **overwhelmed**.",
+              "The choice is **overwhelming**."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Una persona también puede ser «-ing»: *He's so* **boring** = aburre a los demás. No todas las parejas son regulares: *delighted /* **delightful**, *stressed /* **stressful**, *impressed /* **impressive**, *scared /* **scary**."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Compuesto",
+            "Ejemplos"
+          ],
+          "rows": [
+            [
+              "número + nombre en singular",
+              "a **five-year-old** girl, a **ten-minute** walk"
+            ],
+            [
+              "nombre + -ing",
+              "time-consuming, mouth-watering"
+            ],
+            [
+              "adjetivo + -ing",
+              "long-lasting, good-looking"
+            ],
+            [
+              "adverbio + participio",
+              "well-paid, badly-lit"
+            ],
+            [
+              "nombre + participio",
+              "home-made, sun-dried"
+            ],
+            [
+              "adjetivo + nombre + -ed",
+              "old-fashioned, short-sighted, open-minded"
+            ],
+            [
+              "nombre + adjetivo",
+              "tax-free, world-famous"
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Delante del nombre, la medida va en singular y con guiones: *a* **six-month** *contract*. Detrás del verbo, en plural y sin guiones: *The contract is* **six months** *long*. Como sustantivo sí admite plural: *two* **five-year-olds**."
+        }
+      ]
+    },
+    {
+      "title": "Gradables y no gradables",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "*Cold* admite grados; *freezing* ya significa «muy frío». Cada tipo pide sus propios adverbios."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Gradable",
+            "Extremo"
+          ],
+          "rows": [
+            [
+              "cold / hot",
+              "freezing / boiling"
+            ],
+            [
+              "tired / hungry",
+              "exhausted / starving"
+            ],
+            [
+              "angry / surprised",
+              "furious / astonished"
+            ],
+            [
+              "big / small",
+              "enormous / tiny"
+            ],
+            [
+              "good / bad",
+              "superb / dreadful"
+            ],
+            [
+              "interesting / dirty",
+              "fascinating / filthy"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "Adverbio",
+            "Con",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "very, extremely, fairly, slightly, a bit",
+              "gradables",
+              "**very** cold"
+            ],
+            [
+              "absolutely, utterly",
+              "extremos",
+              "**absolutely** freezing"
+            ],
+            [
+              "completely, totally",
+              "absolutos: wrong, empty, different",
+              "**completely** empty"
+            ],
+            [
+              "almost, nearly, virtually",
+              "absolutos: impossible, full",
+              "**virtually** impossible"
+            ],
+            [
+              "really, pretty (informal)",
+              "casi todos",
+              "**really** cold, **pretty** awful"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Quite** cambia con el adjetivo. Con un gradable significa «bastante»: *quite good*. Con un extremo o un absoluto, «totalmente»: *quite extraordinary*, *You're* **quite** *right*. En inglés americano suele valer por «very»."
+        },
+        {
+          "type": "p",
+          "text": "**Rather** es algo más fuerte que «quite». A menudo es negativo (*rather noisy*) o indica sorpresa (*It was rather good, actually*). Es el único de los dos que va con comparativos y con «too»: *rather better*, *rather too salty*. La excepción es *quite better*, que significa recuperado del todo."
+        },
+        {
+          "type": "note",
+          "text": "Orden con artículo: *quite* **a** *good film*; *rather* **a** *good film* o *a rather good film*. Con «very» y «fairly», siempre *a very / fairly good film*."
+        }
+      ]
+    },
+    {
+      "title": "Intensificadores que van juntos",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Todos significan «muy» o «totalmente», pero cada uno tiene sus compañeros. Apréndelos en pareja."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Adverbio",
+            "Va con"
+          ],
+          "rows": [
+            [
+              "**deeply**",
+              "sorry, grateful, moved, offended, divided, unhappy"
+            ],
+            [
+              "**highly**",
+              "unlikely, recommended, qualified, skilled, controversial"
+            ],
+            [
+              "**bitterly**",
+              "disappointed, cold, opposed, divided"
+            ],
+            [
+              "**strongly**",
+              "opposed; to recommend, to believe, to object"
+            ],
+            [
+              "**perfectly**",
+              "clear, capable, normal, safe"
+            ],
+            [
+              "**utterly**",
+              "ridiculous, useless, exhausted, miserable"
+            ],
+            [
+              "**fully**",
+              "aware, booked, equipped, qualified"
+            ],
+            [
+              "**widely**",
+              "available, known, used, regarded"
+            ],
+            [
+              "**heavily**",
+              "dependent, armed, polluted, influenced"
+            ],
+            [
+              "**seriously**",
+              "ill, injured, damaged"
+            ],
+            [
+              "**painfully**",
+              "slow, shy, aware"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "She's **fast asleep**, but I'm **wide awake**.",
+              "es": "Profundamente dormida; completamente despierto."
+            },
+            {
+              "en": "They were **blissfully unaware** of the danger.",
+              "es": "Felizmente ajenos al peligro."
+            },
+            {
+              "en": "It's **vitally important** that you sign both copies.",
+              "es": "De vital importancia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Adverbios con dos formas",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Algunos adverbios son iguales que el adjetivo: *fast, early, straight, daily, weekly*. Otros tienen además una forma en «-ly» **con otro significado**."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Sin «-ly»",
+            "Con «-ly»"
+          ],
+          "rows": [
+            [
+              "She works **hard**. (mucho)",
+              "She **hardly** works. (apenas)"
+            ],
+            [
+              "He arrived **late**. (tarde)",
+              "I've been busy **lately**. (últimamente)"
+            ],
+            [
+              "Birds fly **high**. (alto)",
+              "**highly** qualified (muy)"
+            ],
+            [
+              "Come **near**. (cerca)",
+              "I **nearly** fell. (casi)"
+            ],
+            [
+              "He stopped **short**. (en seco)",
+              "She'll be here **shortly**. (en breve)"
+            ],
+            [
+              "They dug **deep**. (hondo)",
+              "**deeply** hurt (profundamente)"
+            ],
+            [
+              "What I like **most**. (más)",
+              "It's **mostly** water. (sobre todo)"
+            ],
+            [
+              "Stand **close**. (cerca)",
+              "Watch **closely**. (con atención)"
+            ],
+            [
+              "Children eat **free**. (gratis)",
+              "Speak **freely**. (con libertad)"
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "**Hardly ya es negativo** y no lleva otra negación: *I hardly know her*, *hardly ever*, *hardly anyone*. No es el adverbio de «hard»."
+        },
+        {
+          "type": "p",
+          "text": "**No son adverbios**, aunque acaben en «-ly»: *friendly, lively, lonely, silly, elderly*. Se dice *in a* **friendly** *way*. El adverbio de «good» es «well», y el de «public», *publicly*."
+        }
+      ]
+    },
+    {
+      "title": "Verbos copulativos: «smell good»",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Con verbos que describen un **estado** del sujeto va un adjetivo, no un adverbio: *be, seem, look, sound, smell, taste, feel, become, get, stay, remain, keep*."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Estado: adjetivo",
+            "Acción: adverbio"
+          ],
+          "rows": [
+            [
+              "You look **tired**.",
+              "She looked **angrily** at me."
+            ],
+            [
+              "The soup tastes **good**.",
+              "He tasted the soup **carefully**."
+            ],
+            [
+              "He appeared **calm**.",
+              "He appeared **suddenly**."
+            ],
+            [
+              "The milk has gone **sour**.",
+              "She went **quietly** upstairs."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Cambios de estado.** Cada verbo tiene sus parejas: *go* **mad / bald / wrong / bad**, *turn* **red / nasty**, *fall* **ill / asleep**, *get* **old / ready**, *come* **true**."
+        },
+        {
+          "type": "p",
+          "text": "*Look good* se refiere al aspecto; *look well*, a la salud. *Feel bad* es encontrarse mal o sentirse culpable. Delante de un sustantivo hace falta «like»: *It smells* **like** *garlic*, *You look* **like** *your aunt*."
+        }
+      ]
+    },
+    {
+      "title": "Posición de los adverbios; «still», «yet», «even», «only»",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Tipo",
+            "Lugar",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "Frecuencia, certeza, grado",
+              "Antes del verbo principal",
+              "I **rarely** cook."
+            ],
+            [
+              "Los mismos, con «be» o auxiliar",
+              "Detrás del primero",
+              "She has **probably** left."
+            ],
+            [
+              "«Probably» en negativa",
+              "Antes de la negación",
+              "He **probably won't** come."
+            ],
+            [
+              "Modo, lugar, tiempo",
+              "Al final, en ese orden",
+              "He sang **well at the party last night**."
+            ],
+            [
+              "Comentario",
+              "Al principio, con coma",
+              "**Apparently**, they've split up."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Nunca entre el verbo y su objeto:** *She speaks French* **fluently**, no *She speaks fluently French*. *I* **really** *like it* o *I like it* **very much**."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Palabra",
+            "Valor",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "still",
+              "Continúa",
+              "Is it **still** raining?"
+            ],
+            [
+              "still + negación",
+              "Aún no, con impaciencia",
+              "They **still haven't** paid me."
+            ],
+            [
+              "yet",
+              "Negativas y preguntas; al final",
+              "Have they paid you **yet**?"
+            ],
+            [
+              "have / be yet to",
+              "Aún no, formal",
+              "The winner **has yet to** be named."
+            ],
+            [
+              "already",
+              "Ya; antes de lo previsto",
+              "I've **already** eaten. Finished **already**?"
+            ],
+            [
+              "no longer",
+              "Ya no",
+              "She **no longer** drives."
+            ],
+            [
+              "not … any more / any longer",
+              "Ya no",
+              "She **doesn't** drive **any more**."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Even y only** van delante de lo que destacan o, sobre todo al hablar, en la posición central."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "**Only Tom** phoned.",
+              "es": "Llamó Tom y nadie más."
+            },
+            {
+              "en": "Tom **only phoned**; he didn't come round.",
+              "es": "Solo llamó."
+            },
+            {
+              "en": "**Even my dad** danced.",
+              "es": "Hasta mi padre bailó."
+            },
+            {
+              "en": "He **didn't even** say goodbye.",
+              "es": "Ni siquiera se despidió."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "bad": "She works very hardly to support her family.",
+      "good": "She works very hard to support her family.",
+      "why": "«Hardly» significa apenas. El adverbio de «hard» es «hard»."
+    },
+    {
+      "bad": "This soup smells deliciously.",
+      "good": "This soup smells delicious.",
+      "why": "«Smell» describe cómo es la sopa, así que lleva adjetivo."
+    },
+    {
+      "bad": "I like very much this song.",
+      "good": "I like this song very much.",
+      "why": "El adverbio no puede separar el verbo de su objeto."
+    },
+    {
+      "bad": "They have a six-years-old daughter.",
+      "good": "They have a six-year-old daughter.",
+      "why": "Delante del nombre funciona como adjetivo, y los adjetivos no tienen plural."
+    },
+    {
+      "bad": "I'm very boring; let's do something.",
+      "good": "I'm very bored; let's do something.",
+      "why": "«Boring» diría que aburres a los demás."
+    },
+    {
+      "bad": "I haven't still received your reply.",
+      "good": "I still haven't received your reply.",
+      "why": "«Still» va delante del auxiliar negativo. También: «I haven't received your reply yet»."
+    },
+    {
+      "bad": "It was very freezing up there.",
+      "good": "It was absolutely freezing up there.",
+      "why": "«Freezing» ya es extremo: pide «absolutely» o «really», no «very»."
+    }
+  ],
+  "exam": [
+    "**Parte 1.** Las collocations de intensificador + adjetivo son una pregunta clásica: *highly unlikely*, *bitterly disappointed*, *deeply grateful*, *widely available*.",
+    "**Parte 3.** Decide primero si hace falta adjetivo o adverbio: tras *seem* o *look*, adjetivo; junto a un verbo de acción o delante de un adjetivo, adverbio. Repasa también *-ed / -ing* (*disappointed / disappointing*).",
+    "**Parte 2 y parte 4.** En huecos aparecen *yet*, *even*, *only*, *hardly* y *still*. En transformaciones, *has yet to*, *no longer*, *hardly anyone* y *think highly of*.",
+    "**Writing y Speaking.** Un intensificador bien elegido sube el nivel: *I was bitterly disappointed* en una carta de queja, *I would strongly recommend it* en una reseña."
+  ],
+  "exercises": [
+    {
+      "n": 1,
+      "type": "choice",
+      "prompt": "They've bought a ___ table for the dining room.",
+      "options": [
+        "lovely old round wooden",
+        "round wooden old lovely",
+        "wooden lovely old round",
+        "old wooden round lovely"
+      ],
+      "answer": "A",
+      "why": "Opinión, edad, forma, material: «lovely old round wooden».",
+      "others": {
+        "B": "La opinión («lovely») va la primera, no la última.",
+        "C": "El material («wooden») va pegado al sustantivo.",
+        "D": "La opinión no puede ir detrás del material y de la forma."
+      }
+    },
+    {
+      "n": 2,
+      "type": "choice",
+      "prompt": "It is ___ unlikely that the airline will refund you without a receipt.",
+      "options": [
+        "strongly",
+        "heavily",
+        "highly",
+        "bitterly"
+      ],
+      "answer": "C",
+      "why": "«Highly unlikely» es la combinación fija para muy poco probable.",
+      "others": {
+        "A": "«Strongly» va con opiniones: «strongly opposed», «strongly believe».",
+        "B": "«Heavily» va con «dependent», «polluted» o «armed».",
+        "D": "«Bitterly» va con «disappointed» o «cold»."
+      }
+    },
+    {
+      "n": 3,
+      "type": "choice",
+      "prompt": "I've been doing so much overtime that I've ___ seen my children this week.",
+      "options": [
+        "hard",
+        "hardly",
+        "nearly",
+        "shortly"
+      ],
+      "answer": "B",
+      "why": "«Hardly» significa apenas.",
+      "others": {
+        "A": "«Hard» es con esfuerzo, y no va delante del participio con este sentido.",
+        "C": "«Nearly seen» sería «casi los he visto»: no encaja con la consecuencia.",
+        "D": "«Shortly» es en breve y se refiere al futuro cercano."
+      }
+    },
+    {
+      "n": 4,
+      "type": "choice",
+      "prompt": "The sauce tasted rather ___, so I stirred in a pinch of sugar.",
+      "options": [
+        "bitterly",
+        "bitterness",
+        "embittered",
+        "bitter"
+      ],
+      "answer": "D",
+      "why": "«Taste» describe aquí un estado de la salsa, y por eso lleva adjetivo.",
+      "others": {
+        "A": "El adverbio describiría la acción de probar, no el sabor.",
+        "B": "Es un sustantivo; haría falta «of»: «tasted of…».",
+        "C": "«Embittered» solo se dice de personas: amargado por la vida."
+      }
+    },
+    {
+      "n": 5,
+      "type": "choice",
+      "prompt": "Researchers are recording the last ___ speakers of the language before it disappears.",
+      "options": [
+        "alive",
+        "lively",
+        "living",
+        "live"
+      ],
+      "answer": "C",
+      "why": "Delante del nombre se usa «living» para «vivo».",
+      "others": {
+        "A": "«Alive» solo va detrás del verbo o del nombre: «the last speakers alive».",
+        "B": "«Lively» significa animado, con energía.",
+        "D": "«Live» se usa con animales y con emisiones en directo, no para personas que siguen vivas."
+      }
+    },
+    {
+      "n": 6,
+      "type": "choice",
+      "prompt": "The water in the lake was absolutely ___, so nobody stayed in for long.",
+      "options": [
+        "cold",
+        "freezing",
+        "chilly",
+        "cool"
+      ],
+      "answer": "B",
+      "why": "«Absolutely» pide un adjetivo extremo, y «freezing» lo es.",
+      "others": {
+        "A": "«Cold» es gradable: «very cold».",
+        "C": "«Chilly» es gradable: «rather chilly».",
+        "D": "«Cool» es gradable, y además no explicaría que salieran enseguida."
+      }
+    },
+    {
+      "n": 7,
+      "type": "choice",
+      "prompt": "The cause of the fire has ___ to be established, although investigators have been at the site for weeks.",
+      "options": [
+        "already",
+        "hardly",
+        "lately",
+        "yet"
+      ],
+      "answer": "D",
+      "why": "«Have yet to + infinitivo» significa que algo aún no ha ocurrido.",
+      "others": {
+        "A": "«Already» indicaría que ya se conoce, y no se usa con «has to be» de esta forma.",
+        "B": "«Hardly» no forma esta estructura con «to».",
+        "C": "«Lately» va al principio o al final, y significa últimamente."
+      }
+    },
+    {
+      "n": 8,
+      "type": "choice",
+      "prompt": "They ___ come to the wedding, as their baby is due that same week.",
+      "options": [
+        "probably won't",
+        "won't probably",
+        "probably not will",
+        "don't probably"
+      ],
+      "answer": "A",
+      "why": "«Probably» va delante del auxiliar negativo.",
+      "others": {
+        "B": "En negativa, «probably» se adelanta a «won't».",
+        "C": "«Not» tiene que ir detrás de «will».",
+        "D": "Se habla del futuro, y «probably» tampoco iría detrás de «don't»."
+      }
+    },
+    {
+      "n": 9,
+      "type": "gap",
+      "prompt": "On the flight we sat next to a ___ (six, year, old) boy who spoke four languages.",
+      "hint": "Combina las tres palabras.",
+      "answers": [
+        "six-year-old",
+        "6-year-old"
+      ],
+      "why": "Compuesto delante del nombre: con guiones y «year» en singular.",
+      "others": "«Six years old», en plural y sin guiones, va detrás del verbo: «The boy was six years old»."
+    },
+    {
+      "n": 10,
+      "type": "gap",
+      "prompt": "He didn't ___ say thank you; he just took the money and left.",
+      "hint": "Equivale a «ni siquiera».",
+      "answers": [
+        "even"
+      ],
+      "why": "«Not even» significa ni siquiera, y va entre el auxiliar y el verbo.",
+      "others": "«Still» y «yet» hablan de tiempo, no de algo que se esperaba como mínimo."
+    },
+    {
+      "n": 11,
+      "type": "gap",
+      "prompt": "I found the ending of the film deeply ___ (move); half the audience was in tears.",
+      "hint": "Usa la forma correcta de «move».",
+      "answers": [
+        "moving"
+      ],
+      "why": "El final provoca la emoción: «-ing».",
+      "others": "«Moved» describiría al público: «We were deeply moved»."
+    },
+    {
+      "n": 12,
+      "type": "gap",
+      "prompt": "The café's customers are ___ (most) tourists; locals hardly ever go in.",
+      "hint": "Usa la forma correcta de «most».",
+      "answers": [
+        "mostly"
+      ],
+      "why": "«Mostly» significa principalmente.",
+      "others": "«Most» como adverbio significa más: «the café I like most»."
+    },
+    {
+      "n": 13,
+      "type": "gap",
+      "prompt": "Is she ___ living with her parents? I thought she'd moved out years ago.",
+      "hint": "Equivale a «seguir haciendo algo».",
+      "answers": [
+        "still"
+      ],
+      "why": "«Still» indica que una situación continúa, y va delante del verbo principal.",
+      "others": "«Yet» iría al final y preguntaría por algo que se espera."
+    },
+    {
+      "n": 14,
+      "type": "rewrite",
+      "lead": "The council hasn't replied to our letter so far.",
+      "key": "YET",
+      "before": "The council",
+      "after": "to our letter.",
+      "answers": [
+        "has yet to reply",
+        "is yet to reply",
+        "has not yet replied",
+        "hasn't yet replied",
+        "has yet to respond",
+        "is yet to respond",
+        "has not yet responded",
+        "hasn't yet responded",
+        "has yet to write a reply"
+      ],
+      "why": "«Has yet to reply» equivale a «hasn't replied so far», en registro formal, y el verbo va en afirmativo.",
+      "others": "«Hasn't yet to reply» niega dos veces."
+    },
+    {
+      "n": 15,
+      "type": "rewrite",
+      "lead": "There was almost nobody at the meeting.",
+      "key": "HARDLY",
+      "before": "There",
+      "after": "at the meeting.",
+      "answers": [
+        "was hardly anyone",
+        "was hardly anybody",
+        "were hardly any people",
+        "was hardly a soul"
+      ],
+      "why": "«Almost nobody» pasa a «hardly anyone»: «hardly» ya aporta la negación.",
+      "others": "«Hardly nobody» niega dos veces."
+    },
+    {
+      "n": 16,
+      "type": "rewrite",
+      "lead": "My old boss had a very good opinion of you.",
+      "key": "HIGHLY",
+      "before": "My old boss",
+      "after": "you.",
+      "answers": [
+        "thought very highly of",
+        "thought highly of",
+        "used to think very highly of",
+        "used to think highly of"
+      ],
+      "why": "«Think highly of somebody» es tener muy buena opinión de alguien.",
+      "others": "«Speak highly of» es hablar bien de alguien, que no es lo mismo que pensarlo."
+    },
+    {
+      "n": 17,
+      "type": "rewrite",
+      "lead": "Losing the final was a huge disappointment to the players.",
+      "key": "BITTERLY",
+      "before": "The players",
+      "after": "losing the final.",
+      "answers": [
+        "were bitterly disappointed at",
+        "were bitterly disappointed about",
+        "were bitterly disappointed by",
+        "were bitterly disappointed after",
+        "were bitterly disappointed with",
+        "felt bitterly disappointed at",
+        "felt bitterly disappointed about",
+        "felt bitterly disappointed by",
+        "felt bitterly disappointed after"
+      ],
+      "why": "«Bitterly disappointed» es la collocation para una gran decepción. Los jugadores la sienten: «-ed».",
+      "others": "«Bitterly disappointing» describiría la derrota, no a los jugadores."
+    },
+    {
+      "n": 18,
+      "type": "rewrite",
+      "lead": "She doesn't work for the family business any more.",
+      "key": "LONGER",
+      "before": "She",
+      "after": "for the family business.",
+      "answers": [
+        "no longer works",
+        "is no longer working"
+      ],
+      "why": "«No longer» va delante del verbo principal, que queda en afirmativo.",
+      "others": "«Does no longer work» es incorrecto: sobra el auxiliar. «Any longer» iría al final de la frase, con el verbo en negativo."
+    },
+    {
+      "n": 19,
+      "type": "fix",
+      "prompt": "I haven't still decided what to study.",
+      "answers": [
+        "I still haven't decided what to study",
+        "I haven't decided what to study yet",
+        "I haven't yet decided what to study",
+        "I haven't decided yet what to study"
+      ],
+      "why": "«Still» va delante del auxiliar negativo; «yet», al final o detrás de «haven't»."
+    },
+    {
+      "n": 20,
+      "type": "fix",
+      "prompt": "He speaks very well English, but with a strong accent.",
+      "answers": [
+        "He speaks English very well, but with a strong accent",
+        "He speaks very good English, but with a strong accent"
+      ],
+      "why": "El adverbio no puede separar «speaks» de «English». Con adjetivo sí puedes decir «very good English»."
+    }
+  ]
+}

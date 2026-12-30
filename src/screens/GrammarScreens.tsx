@@ -1,9 +1,9 @@
-import { useDeferredValue, useEffect, useMemo, useState, useSyncExternalStore, type ReactNode } from 'react'
+import { Fragment, useDeferredValue, useEffect, useMemo, useState, useSyncExternalStore, type ReactNode } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { ArrowRight, Check, ChevronRight, ClipboardCheck, RotateCw, Search, Volume2, X } from 'lucide-react'
-import type { Block, Grammar, Phrasal, Verb } from '../content/schema.ts'
-import { index, loadGrammar, loadPhrasals, loadVerbs, useGrammar, usePhrasals, useVerbs } from '../lib/content.ts'
+import type { Block, Confusable, Family, Grammar, Phrasal, Term, Verb } from '../content/schema.ts'
+import { familyForms, index, loadConfusables, loadFamilies, loadGrammar, loadPhrasals, loadTerms, loadVerbs, TERM_LISTS, useConfusables, useFamilies, useGrammar, usePhrasals, useTerms, useVerbs, type TermList } from '../lib/content.ts'
 import { canSpeak, speak } from '../lib/audio.ts'
 import { db, openTopic, saveAttempt, toggleCard } from '../lib/db.ts'
 import { matches } from '../lib/scoring.ts'
@@ -14,12 +14,25 @@ import { SelectionBar } from '../ui/words.tsx'
 const STATUS: Record<TopicStatus, [string, string]> = { 'sin-ver': ['Sin ver', ''], 'en-marcha': ['En marcha', 'go'], dominado: ['Dominado', 'ok'] }
 const plain = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
 
+const LISTS: { to: string; title: string; about: string }[] = [
+  { to: 'verbos', title: 'Verbos irregulares', about: `${index.counts.verbs} verbos, de la A a la Z o por tipos` },
+  { to: 'phrasal', title: 'Phrasal verbs', about: `${index.counts.phrasals} de nivel B2 a C1` },
+  ...(['collocations', 'vocabulary', 'connectors'] as TermList[]).map((l) => ({ to: { collocations: 'collocations', vocabulary: 'vocabulario', connectors: 'conectores' }[l], title: TERM_LISTS[l].title, about: `${index.counts[l]} ${TERM_LISTS[l].about}` })),
+  { to: 'familias', title: 'Familias de palabras', about: `${index.counts.families} familias para Word formation` },
+  { to: 'confusiones', title: 'Falsos amigos y palabras que se confunden', about: `${index.counts.confusables} grupos con la diferencia explicada` },
+]
+type All = { grammar: Grammar[]; verbs: Verb[]; phrasals: Phrasal[]; terms: Record<TermList, Term[]>; families: Family[]; confusables: Confusable[] }
+async function loadAll(): Promise<All> {
+  const [grammar, verbs, phrasals, collocations, vocabulary, connectors, families, confusables] = await Promise.all([Promise.all(index.grammar.map((g) => loadGrammar(g.id))), loadVerbs(), loadPhrasals(), loadTerms('collocations'), loadTerms('vocabulary'), loadTerms('connectors'), loadFamilies(), loadConfusables()])
+  return { grammar, verbs, phrasals, terms: { collocations, vocabulary, connectors }, families, confusables }
+}
+
 export function GrammarHome() {
   const [text, setText] = useState('')
   const q = plain(useDeferredValue(text).trim())
   const data = useLiveQuery(async () => ({ attempts: await db.attempts.where('kind').equals('grammar').toArray(), opened: new Set((await db.topics.toArray()).map((t) => t.id)) }))
-  const [all, setAll] = useState<{ grammar: Grammar[]; verbs: Verb[]; phrasals: Phrasal[] } | null>(null)
-  useEffect(() => { if (q && !all) void Promise.all([Promise.all(index.grammar.map((g) => loadGrammar(g.id))), loadVerbs(), loadPhrasals()]).then(([grammar, verbs, phrasals]) => setAll({ grammar, verbs, phrasals })) }, [q, all])
+  const [all, setAll] = useState<All | null>(null)
+  useEffect(() => { if (q && !all) void loadAll().then(setAll) }, [q, all])
   const found = useMemo(() => {
     if (!q || !all) return null
     const has = (...s: string[]) => plain(s.join(' ')).includes(q)
@@ -31,6 +44,9 @@ export function GrammarHome() {
       }),
       verbs: all.verbs.filter((v) => has(v.base, ...v.past, ...v.participle, v.es)),
       phrasals: all.phrasals.filter((p) => has(`${p.verb} ${p.particle}`, p.es, p.def)),
+      terms: (Object.keys(TERM_LISTS) as TermList[]).map((l) => [l, all.terms[l].filter((t) => has(t.en, t.es))] as const).filter(([, t]) => t.length),
+      families: all.families.filter((f) => has(f.base, f.es, ...familyForms(f))),
+      confusables: all.confusables.filter((c) => has(...c.items.flatMap((i) => [i.en, i.es]))),
     }
   }, [q, all])
   return (
@@ -40,10 +56,13 @@ export function GrammarHome() {
         <div className="search"><Search /><input className="field" type="search" value={text} onChange={(e) => setText(e.target.value)} placeholder="Buscar en temas y listas" aria-label="Buscar en temas y listas" /></div>
         {found ? (
           <div className="stack" aria-live="polite">
-            {!found.topics.length && !found.verbs.length && !found.phrasals.length && <p>No hay resultados para «{text}».</p>}
+            {!Object.values(found).some((x) => x.length) && <p>No hay resultados para «{text}».</p>}
             {found.topics.length > 0 && <section className="stack tight"><h2>Temas</h2><ul className="list">{found.topics.map(({ g, where }) => <li key={g.id}><Link className="entry" to={`/gramatica/tema/${g.id}`}><span className="grow"><strong>{g.title}</strong><br /><span className="soft small">{where}</span></span><ChevronRight className="chev" /></Link></li>)}</ul></section>}
             {found.verbs.length > 0 && <section className="stack tight"><h2>Verbos irregulares</h2><div className="lines"><ul>{found.verbs.map((v) => <VerbRow key={v.id} v={v} />)}</ul></div></section>}
             {found.phrasals.length > 0 && <section className="stack tight"><h2>Phrasal verbs</h2><div className="lines"><ul>{found.phrasals.map((p) => <PhrasalRow key={p.id} p={p} />)}</ul></div></section>}
+            {found.terms.map(([l, list]) => <section key={l} className="stack tight"><h2>{TERM_LISTS[l].title}</h2><div className="lines"><ul>{list.map((t) => <TermRow key={t.id} t={t} list={l} />)}</ul></div></section>)}
+            {found.families.length > 0 && <section className="stack tight"><h2>Familias de palabras</h2><div className="lines"><ul>{found.families.map((f) => <FamilyRow key={f.id} f={f} />)}</ul></div></section>}
+            {found.confusables.length > 0 && <section className="stack tight"><h2>Falsos amigos y palabras que se confunden</h2><div className="lines"><ul>{found.confusables.map((c) => <ConfusableRow key={c.id} c={c} />)}</ul></div></section>}
           </div>
         ) : (
           <>
@@ -51,10 +70,7 @@ export function GrammarHome() {
               const [name, cls] = STATUS[data ? topicStatus(g.id, data.attempts, data.opened) : 'sin-ver']
               return <li key={g.id}><Link className="entry" to={`/gramatica/tema/${g.id}`}><span className="grow"><strong>{g.title}</strong><br /><span className="soft small">{g.summary}</span></span><span className={`tag ${cls}`}>{name}</span><ChevronRight className="chev" /></Link></li>
             })}</ul></section>
-            <section className="stack tight"><h2>Listas</h2><ul className="list">
-              <li><Link className="entry" to="/gramatica/verbos"><span className="grow"><strong>Verbos irregulares</strong><br /><span className="soft small">{index.counts.verbs} verbos, de la A a la Z o por tipos</span></span><ChevronRight className="chev" /></Link></li>
-              <li><Link className="entry" to="/gramatica/phrasal"><span className="grow"><strong>Phrasal verbs</strong><br /><span className="soft small">{index.counts.phrasals} de nivel B2 a C1</span></span><ChevronRight className="chev" /></Link></li>
-            </ul></section>
+            <section className="stack tight"><h2>Listas</h2><ul className="list">{LISTS.map((l) => <li key={l.to}><Link className="entry" to={`/gramatica/${l.to}`}><span className="grow"><strong>{l.title}</strong><br /><span className="soft small">{l.about}</span></span><ChevronRight className="chev" /></Link></li>)}</ul></section>
           </>
         )}
       </div>
@@ -114,7 +130,7 @@ function RowActions({ say, card, wide }: { say: string; card: string; wide?: boo
   </div>
 }
 /** Fila de lista: lo esencial a la vista y el resto al tocarla. En pantallas anchas los botones están siempre visibles. */
-function Row({ kind, say, card, cells, more }: { kind: string; say: string; card: string; cells: ReactNode; more: ReactNode }) {
+function Row({ kind, say, card, cells, more }: { kind: string; say: string; card: string; cells: ReactNode; more?: ReactNode }) {
   const [open, setOpen] = useState(false)
   const desk = useWide()
   return <li className={`line ${kind}`}>
@@ -135,6 +151,21 @@ function PhrasalRow({ p }: { p: Phrasal }) {
   return <Row kind="phrasal" say={`${p.verb} ${p.particle}`} card={`pv:${p.id}`}
     cells={<><strong lang="en">{p.verb} {p.particle}</strong><span>{p.es}</span><span className="wide en small" lang="en"><Md>{p.example}</Md></span>{p.note && <span className="wide soft small"><Md>{p.note}</Md></span>}</>}
     more={<><p className="small soft" lang="en">{p.def}</p><p className="row"><span className="tag">{SEP[p.separable]}</span>{p.register !== 'neutro' && <span className="tag">{p.register === 'formal' ? 'Formal' : 'Informal'}</span>}</p>{p.use && <p className="small"><Md>{p.use}</Md></p>}</>} />
+}
+const Tag = ({ register }: { register?: string }) => register ? <> <span className="tag">{register === 'formal' ? 'Formal' : 'Informal'}</span></> : null
+function TermRow({ t, list }: { t: Term; list: TermList }) {
+  return <Row kind="phrasal" say={t.en.replace(/…/g, ', ')} card={`${TERM_LISTS[list].card}:${t.id}`}
+    cells={<><strong lang="en">{t.en}</strong><span>{t.es}<Tag register={t.register} /></span><span className="wide en small" lang="en"><Md>{t.example}</Md></span>{t.note && <span className="wide soft small"><Md>{t.note}</Md></span>}</>} />
+}
+const KINDS = [['noun', 'sust.'], ['verb', 'verbo'], ['adj', 'adj.'], ['adv', 'adv.']] as const
+function FamilyRow({ f }: { f: Family }) {
+  return <Row kind="phrasal" say={familyForms(f).join(', ')} card={`wf:${f.id}`}
+    cells={<><strong lang="en">{f.base}</strong><span>{f.es}</span><span className="wide forms small">{KINDS.map(([k, name]) => f[k] && <span key={k}><span className="soft">{name}</span> <span lang="en">{f[k].join(', ')}</span></span>)}</span>{f.note && <span className="wide soft small"><Md>{f.note}</Md></span>}</>}
+    more={<p className="en" lang="en"><Md>{f.example}</Md></p>} />
+}
+function ConfusableRow({ c }: { c: Confusable }) {
+  return <Row kind="phrasal" say={c.items.map((i) => i.en).join(', ')} card={`cf:${c.id}`}
+    cells={<>{c.items.map((i) => <Fragment key={i.en}><strong lang="en">{i.en}</strong><span>{i.es}</span><span className="wide en small" lang="en"><Md>{i.example}</Md></span></Fragment>)}{c.note && <span className="wide soft small"><Md>{c.note}</Md></span>}</>} />
 }
 function Select({ label, value, options, onChange }: { label: string; value: string; options: string[]; onChange: (v: string) => void }) {
   return <select aria-label={label} value={value} onChange={(e) => onChange(e.target.value)}><option value="">{label}</option>{options.map((o) => <option key={o}>{o}</option>)}</select>
@@ -226,4 +257,32 @@ export function Phrasals() {
       </div>
     </div>
   )
+}
+
+/** Buscador y filtro comunes a las listas agrupadas. */
+function Grouped<T>({ title, list, group, hay, filter, row }: { title: string; list: T[]; group: (x: T) => string; hay: (x: T) => string; filter: string; row: (x: T) => ReactNode }) {
+  const [text, setText] = useState(''), [only, setOnly] = useState('')
+  const q = plain(useDeferredValue(text).trim())
+  const groups = useMemo(() => [...new Set(list.map(group))], [list]) // eslint-disable-line
+  const shown = useMemo(() => list.filter((x) => (!only || group(x) === only) && (!q || plain(hay(x)).includes(q))), [list, only, q]) // eslint-disable-line
+  return (
+    <div className="main">
+      <Bar title={title} sub={`${shown.length} de ${list.length}`} />
+      <div className="stack">
+        <div className="search"><Search /><input className="field" type="search" value={text} onChange={(e) => setText(e.target.value)} placeholder="Inglés o español" aria-label="Buscar en la lista" /></div>
+        {groups.length > 1 && <div className="filters"><Select label={filter} value={only} options={groups} onChange={setOnly} />{(only || text) && <button type="button" className="btn quiet" onClick={() => { setOnly(''); setText('') }}><X />Quitar filtros</button>}</div>}
+        {!shown.length && <p>Nada coincide con la búsqueda.</p>}
+        {groups.map((g) => { const xs = shown.filter((x) => group(x) === g); return xs.length > 0 && <section key={g} className="stack tight">{groups.length > 1 && <h2>{g}</h2>}<div className="lines"><ul>{xs.map(row)}</ul></div></section> })}
+      </div>
+    </div>
+  )
+}
+export function Terms({ list }: { list: TermList }) {
+  return <Grouped title={TERM_LISTS[list].title} list={useTerms(list)} group={(t) => t.topic} hay={(t) => `${t.en} ${t.es}`} filter={TERM_LISTS[list].filter} row={(t) => <TermRow key={t.id} t={t} list={list} />} />
+}
+export function Families() {
+  return <Grouped title="Familias de palabras" list={useFamilies()} group={() => ''} hay={(f) => `${f.base} ${f.es} ${familyForms(f).join(' ')}`} filter="" row={(f) => <FamilyRow key={f.id} f={f} />} />
+}
+export function Confusables() {
+  return <Grouped title="Falsos amigos y palabras que se confunden" list={useConfusables()} group={(c) => c.kind} hay={(c) => c.items.map((i) => `${i.en} ${i.es}`).join(' ')} filter="Tipo" row={(c) => <ConfusableRow key={c.id} c={c} />} />
 }

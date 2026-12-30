@@ -23,8 +23,9 @@ export function Ico({ label, onClick, pressed, disabled, className = '', childre
 
 /** Negrita y cursiva mínimas: **así** y *así*. */
 export function Md({ children }: { children: string }) {
-  return <>{children.split(/(\*\*[^*]+\*\*|\*[^*]+\*)/g).map((s, i) =>
-    s.startsWith('**') ? <strong key={i}>{s.slice(2, -2)}</strong> : s.startsWith('*') && s.length > 2 ? <em key={i} lang="en">{s.slice(1, -1)}</em> : s)}</>
+  // La cursiva puede contener negrita: *had **known***
+  return <>{children.split(/(\*(?:\*\*[^*]+\*\*|[^*])+\*|\*\*[^*]+\*\*)/g).map((s, i) =>
+    /^\*\*[^*]+\*\*$/.test(s) ? <strong key={i}>{s.slice(2, -2)}</strong> : s.startsWith('*') && s.length > 2 ? <em key={i} lang="en"><Md>{s.slice(1, -1)}</Md></em> : s)}</>
 }
 
 export function Dialog({ open, onClose, title, children }: { open: boolean; onClose: () => void; title: string; children: ReactNode }) {

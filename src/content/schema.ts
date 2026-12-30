@@ -224,6 +224,29 @@ export const Phrasal = z.object({
   use: text.optional(),
 })
 
+/** Entrada de collocations, conectores y vocabulario. En `example`, la expresión va en negrita. */
+export const Term = z.object({
+  id,
+  en: text,
+  es: text,
+  example: text,
+  topic: text,
+  register: z.enum(['informal', 'formal']).optional(),
+  /** Contraste o error frecuente: se ve siempre. */
+  note: text.optional(),
+})
+
+const forms = z.array(text).min(1).optional()
+/** Familia de palabras. `example` usa en negrita una de las formas derivadas. */
+export const Family = z.object({ id, base: text, es: text, noun: forms, verb: forms, adj: forms, adv: forms, example: text, note: text.optional() })
+
+export const Confusable = z.object({
+  id,
+  kind: z.enum(['Falsos amigos', 'Palabras que se confunden']),
+  items: z.array(z.object({ en: text, es: text, example: text })).min(2).max(4),
+  note: text.optional(),
+})
+
 // ------------------------------------------------------- Writing y Speaking
 
 export const Writing = z.object({
@@ -262,6 +285,9 @@ export type GrammarExercise = z.infer<typeof GrammarExercise>
 export type Block = z.infer<typeof block>
 export type Verb = z.infer<typeof Verb>
 export type Phrasal = z.infer<typeof Phrasal>
+export type Term = z.infer<typeof Term>
+export type Family = z.infer<typeof Family>
+export type Confusable = z.infer<typeof Confusable>
 export type Writing = z.infer<typeof Writing>
 export type Speaking = z.infer<typeof Speaking>
 export type Turn = z.infer<typeof turn>

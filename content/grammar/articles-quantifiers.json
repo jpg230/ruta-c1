@@ -1,0 +1,977 @@
+{
+  "id": "articles-quantifiers",
+  "order": 14,
+  "title": "Artículos, determinantes y cuantificadores",
+  "summary": "Cuándo usar «a», «the» o nada; incontables, «few» y «a few», «either», «another», «such a».",
+  "keywords": [
+    "a / an",
+    "the",
+    "zero article",
+    "artículos",
+    "uncountable nouns",
+    "incontables",
+    "quantifiers",
+    "cuantificadores",
+    "few",
+    "little",
+    "a great deal of",
+    "the number of",
+    "each",
+    "every",
+    "either",
+    "neither",
+    "another",
+    "whole",
+    "a friend of mine",
+    "such a"
+  ],
+  "sections": [
+    {
+      "title": "«A», «the» o nada",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Pregúntate dos cosas: ¿sabe quien te escucha **de cuál** hablas? ¿O hablas **en general**?"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Artículo",
+            "Cuándo",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "a / an",
+              "Uno cualquiera, o primera mención",
+              "We need **a** plumber."
+            ],
+            [
+              "a / an",
+              "Profesión o tipo",
+              "She's **an** architect."
+            ],
+            [
+              "a / an",
+              "Por cada",
+              "twice **a** week, £3 **a** kilo"
+            ],
+            [
+              "the",
+              "Los dos sabéis cuál es",
+              "Could you shut **the** window?"
+            ],
+            [
+              "the",
+              "Único, ordinal o superlativo",
+              "**the** sun, **the** first page, **the** best option"
+            ],
+            [
+              "the",
+              "Lo que sigue lo concreta",
+              "**the** people I work with"
+            ],
+            [
+              "the + singular",
+              "Inventos y especies en general",
+              "**The bicycle** is making a comeback."
+            ],
+            [
+              "ninguno",
+              "Plurales e incontables en general",
+              "**Cats** sleep a lot. **Patience** pays off."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**A o an** depende del sonido, no de la letra: *an hour*, *an MP*, *an X-ray*; pero *a university*, *a European city*, *a one-off*."
+        },
+        {
+          "type": "p",
+          "text": "**The + adjetivo** designa a un grupo social y lleva el verbo en plural: **The elderly are** *more at risk*, *the unemployed*, *the injured*, *the French*. Para una sola persona o varias concretas necesitas un sustantivo: *a homeless* **man**, *two injured* **people**."
+        },
+        {
+          "type": "note",
+          "text": "Algunos sustantivos abstractos llevan «a» cuando un adjetivo los matiza: *a* **good** *knowledge of French*, *a* **thorough** *understanding of the law*. También *a great help* y *a pity*."
+        }
+      ]
+    },
+    {
+      "title": "Sin artículo: generalizaciones, lugares e instituciones",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Tema",
+            "Sin artículo",
+            "Con «the»"
+          ],
+          "rows": [
+            [
+              "Ideas generales",
+              "**Life** is short.",
+              "**the life** of a nurse"
+            ],
+            [
+              "Países",
+              "Spain, Mexico",
+              "the Netherlands, the UK, the Philippines"
+            ],
+            [
+              "Montes y lagos",
+              "Mount Etna, Lake Como",
+              "the Alps, the Andes"
+            ],
+            [
+              "Ríos, mares, desiertos",
+              "(siempre con «the»)",
+              "the Nile, the Baltic, the Sahara"
+            ],
+            [
+              "Islas",
+              "Crete, Sicily",
+              "the Canary Islands"
+            ],
+            [
+              "Calles y edificios",
+              "Oxford Street, Buckingham Palace",
+              "the British Museum, the Louvre"
+            ],
+            [
+              "Comidas",
+              "We had **lunch** at two.",
+              "**the lunch** she made us"
+            ],
+            [
+              "Transporte",
+              "**by** train, **on** foot",
+              "on **the** train, catch **the** bus"
+            ],
+            [
+              "Ocio",
+              "play **tennis**, watch **TV**",
+              "play **the piano**, listen to **the radio**"
+            ],
+            [
+              "Tiempo",
+              "**next week** (la que viene)",
+              "**the next week** (la siguiente a otra)"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Instituciones.** Sin artículo si vas para lo que sirven; con «the» si piensas en el edificio."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "He's been in **prison** since May. / His lawyer went to **the prison** to see him.",
+              "es": "Está preso. / Fue a la cárcel, al edificio."
+            },
+            {
+              "en": "Is she still at **school**? / There's a meeting at **the school** tonight.",
+              "es": "Sigue estudiando. / Hay una reunión en el colegio."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Funcionan igual *hospital*, *church*, *university*, *court* y *sea*. Tampoco llevan artículo las expresiones *go home*, *go to bed*, *at work* y *at home*. En inglés americano se dice *in* **the** *hospital* también para quien está ingresado."
+        }
+      ]
+    },
+    {
+      "title": "Contables e incontables",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Estas palabras son **incontables** en inglés: ni «a», ni plural, y el verbo va en singular. Para contarlas se usa otra expresión."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Incontable",
+            "En español",
+            "Para contar"
+          ],
+          "rows": [
+            [
+              "advice",
+              "consejo(s)",
+              "a **piece / word of** advice"
+            ],
+            [
+              "news",
+              "noticia(s)",
+              "a **piece of** news"
+            ],
+            [
+              "furniture",
+              "muebles",
+              "a **piece / an item of** furniture"
+            ],
+            [
+              "research",
+              "investigación",
+              "a **piece of** research, a **study**"
+            ],
+            [
+              "evidence",
+              "pruebas",
+              "a **piece of** evidence"
+            ],
+            [
+              "luggage",
+              "equipaje",
+              "a **piece of** luggage, a **suitcase**"
+            ],
+            [
+              "equipment",
+              "material, equipo",
+              "a **piece of** equipment"
+            ],
+            [
+              "luck",
+              "suerte",
+              "a **stroke of** luck"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "También: *information, progress, knowledge, behaviour, traffic, weather, homework, accommodation, software, rubbish, bread*. En inglés americano se usa *accommodations*."
+        },
+        {
+          "type": "p",
+          "text": "**Cambian de significado** según se cuenten o no:"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Palabra",
+            "Incontable",
+            "Contable"
+          ],
+          "rows": [
+            [
+              "experience",
+              "experiencia: *years of experience*",
+              "vivencia: *an odd experience*"
+            ],
+            [
+              "time",
+              "tiempo: *I have no time*",
+              "vez: *three times*"
+            ],
+            [
+              "room",
+              "sitio: *There's no room*",
+              "habitación: *two rooms*"
+            ],
+            [
+              "work",
+              "trabajo: *a lot of work*",
+              "obra: *a work of art*"
+            ],
+            [
+              "paper",
+              "papel: *recycled paper*",
+              "periódico, examen, artículo"
+            ],
+            [
+              "business",
+              "negocios: *do business*",
+              "empresa: *a family business*"
+            ],
+            [
+              "hair",
+              "pelo: *Her hair is long*",
+              "un pelo: *a hair in my soup*"
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "**Singular o plural.** *The news* **is** *good* y *Politics* **bores** *me* van en singular. *The police* **are** *here* y *People* **are** *tired* van en plural. *Series*, *species* y *means* no cambian: *a series*, *two series*. Con *staff*, *team* o *government*, el inglés británico admite los dos."
+        }
+      ]
+    },
+    {
+      "title": "Mucho, poco, bastante",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Expresión",
+            "Va con",
+            "Matiz"
+          ],
+          "rows": [
+            [
+              "much / many",
+              "incontable / plural",
+              "Preguntas y negativas; en afirmativas suena formal"
+            ],
+            [
+              "a lot of, lots of",
+              "los dos",
+              "Neutro o informal"
+            ],
+            [
+              "plenty of",
+              "los dos",
+              "De sobra"
+            ],
+            [
+              "a great deal of",
+              "incontable",
+              "Formal"
+            ],
+            [
+              "a (large) number of",
+              "plural",
+              "Formal; verbo en **plural**"
+            ],
+            [
+              "the number of",
+              "plural",
+              "La cifra; verbo en **singular**"
+            ],
+            [
+              "few / little",
+              "plural / incontable",
+              "Casi nada: idea negativa"
+            ],
+            [
+              "a few / a little",
+              "plural / incontable",
+              "Algo: idea positiva"
+            ],
+            [
+              "quite a few",
+              "plural",
+              "Bastantes, no pocos"
+            ],
+            [
+              "hardly any",
+              "los dos",
+              "Casi ninguno, casi nada"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "**Few** people applied, so they extended the deadline.",
+              "es": "Pocos: menos de los esperados."
+            },
+            {
+              "en": "**A few** people applied, so we can start interviewing.",
+              "es": "Unos cuantos: suficientes."
+            },
+            {
+              "en": "**A number of** complaints **have** been received.",
+              "es": "Varias quejas: plural."
+            },
+            {
+              "en": "**The number of** complaints **has** doubled.",
+              "es": "La cifra: singular."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "text": "**Fewer** va con plurales (*fewer cars*) y **less** con incontables (*less traffic*). *Less cars* se oye mucho, pero evítalo en el examen. Con distancias, dinero y tiempo se usa «less»: *less than ten miles*."
+        },
+        {
+          "type": "p",
+          "text": "Con «of» hace falta otro determinante: **most** *people*, pero **most of the** *people I know*; **many** *students*, pero **many of my** *students*."
+        }
+      ]
+    },
+    {
+      "title": "Todos, cada, ninguno, cualquiera",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Palabra",
+            "Idea",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "each",
+              "Uno a uno; dos o más",
+              "**Each** player **gets** a card."
+            ],
+            [
+              "every",
+              "El grupo completo; tres o más",
+              "**Every** seat **was** taken."
+            ],
+            [
+              "both",
+              "Los dos; plural",
+              "**Both** shops **were** shut."
+            ],
+            [
+              "either",
+              "Uno u otro de dos",
+              "You can pay **either** way."
+            ],
+            [
+              "neither",
+              "Ninguno de dos",
+              "**Neither** answer **is** right."
+            ],
+            [
+              "none",
+              "Ninguno; sin sustantivo detrás",
+              "**None of** us knew."
+            ],
+            [
+              "no",
+              "Ninguno; con sustantivo",
+              "There's **no** milk left."
+            ],
+            [
+              "any",
+              "Cualquiera, en afirmativas",
+              "**Any** bus will take you there."
+            ],
+            [
+              "some",
+              "Ofrecer y pedir, aunque sea pregunta",
+              "Would you like **some** tea?"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Con «of».** *Each of*, *either of* y *neither of* llevan plural detrás y verbo en singular: *Neither of the rooms* **has** *a view*. Al hablar se oye también el plural (*have*). «Every» no admite «of»: *every* **one of** *them*. Con «none of», singular y plural son correctos: *None of them* **is / are** *ready*."
+        },
+        {
+          "type": "p",
+          "text": "**All y whole.** «Whole» acompaña a un contable singular y va detrás del determinante: *all the time* = *the* **whole** *time*, *all my life* = *my* **whole** *life*. Con incontables y plurales se usa normalmente «all»: *all the information*, *all the shops*."
+        },
+        {
+          "type": "p",
+          "text": "Si «todo» va solo, casi siempre es **everything**: *Everything is ready*. «All» necesita una oración detrás: *All* **I need** *is a pen*."
+        },
+        {
+          "type": "note",
+          "text": "*Some* + singular puede ser despectivo o vago: *Some idiot has blocked the drive*. Con números significa «unos»: *some two hundred people*."
+        }
+      ]
+    },
+    {
+      "title": "«Another», «other» y «others»",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Forma",
+            "Va con",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "another",
+              "singular",
+              "Let's try **another** shop."
+            ],
+            [
+              "another",
+              "número o cantidad",
+              "**another** two weeks"
+            ],
+            [
+              "other",
+              "plural o incontable",
+              "**other** people, **other** equipment"
+            ],
+            [
+              "the other",
+              "el otro, los otros (concretos)",
+              "**The other** shoe is missing."
+            ],
+            [
+              "others",
+              "sin sustantivo",
+              "Some agree; **others** don't."
+            ],
+            [
+              "the others",
+              "los demás",
+              "Where are **the others**?"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Con un contable singular, «other» necesita un determinante: *my* **other** *sister*, *any* **other** *question*, *no* **other** *option*."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I go to the gym **every other** day.",
+              "es": "Un día sí y otro no. También «every second day»."
+            },
+            {
+              "en": "I bumped into Laura **the other day**.",
+              "es": "Hace unos días."
+            },
+            {
+              "en": "There was nothing to eat **other than** crisps.",
+              "es": "Aparte de, excepto."
+            },
+            {
+              "en": "They blamed **each other** / **one another**.",
+              "es": "Se culparon el uno al otro."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Posesivos, «such a» y «what a»",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "**Cuerpo y ropa** llevan posesivo donde el español pone artículo: *She broke* **her** *leg*, *Take off* **your** *shoes*. Se usa «the» en la estructura persona + preposición: *The ball hit me* **on the** *head*."
+        },
+        {
+          "type": "table",
+          "caption": "Doble genitivo y otros posesivos",
+          "head": [
+            "Estructura",
+            "Uso",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "a … of mine / yours",
+              "Uno de los míos, tuyos…",
+              "a friend **of mine**"
+            ],
+            [
+              "a … of + nombre + 's",
+              "Uno de los de alguien",
+              "a colleague **of my sister's**"
+            ],
+            [
+              "that … of his",
+              "Con opinión, a menudo crítica",
+              "that awful laugh **of his**"
+            ],
+            [
+              "of my own",
+              "Propio",
+              "a room **of my own**"
+            ],
+            [
+              "tiempo + 's",
+              "Duración o fecha",
+              "a **week's** notice, two **months'** rent"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**«Such» y «what»** llevan «a» solo con un contable singular:"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Sustantivo",
+            "«Such»",
+            "«What»"
+          ],
+          "rows": [
+            [
+              "Contable singular",
+              "such **a** strange day",
+              "What **a** strange day!"
+            ],
+            [
+              "Incontable",
+              "such awful weather",
+              "What awful weather!"
+            ],
+            [
+              "Plural",
+              "such kind neighbours",
+              "What kind neighbours!"
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "«Quite», «rather» y «half» también van delante del artículo: *quite* **a** *long walk*, *rather* **a** *surprise*, *half* **an** *hour*."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "bad": "She gave me a very good advice.",
+      "good": "She gave me some very good advice.",
+      "why": "«Advice» es incontable: ni «a» ni «advices». Si quieres contar, «a piece of advice»."
+    },
+    {
+      "bad": "My brother is engineer.",
+      "good": "My brother is an engineer.",
+      "why": "Las profesiones llevan «a / an», aunque en español no se ponga artículo."
+    },
+    {
+      "bad": "The life is getting more expensive.",
+      "good": "Life is getting more expensive.",
+      "why": "Hablas de la vida en general, así que no se pone «the»."
+    },
+    {
+      "bad": "The people is tired of waiting.",
+      "good": "People are tired of waiting.",
+      "why": "«People» es plural, y sin artículo significa «la gente»."
+    },
+    {
+      "bad": "The most of my colleagues work from home.",
+      "good": "Most of my colleagues work from home.",
+      "why": "«La mayoría de» es «most of», sin artículo. «The most» es el superlativo."
+    },
+    {
+      "bad": "Do you have another questions?",
+      "good": "Do you have any other questions?",
+      "why": "«Another» va con singular. Con plural se usa «other» u «any other»."
+    },
+    {
+      "bad": "I know few people here, so I never feel lonely.",
+      "good": "I know a few people here, so I never feel lonely.",
+      "why": "«Few» es «pocos», idea negativa. «Unos cuantos» es «a few»."
+    }
+  ],
+  "exam": [
+    "**Parte 2.** Es una fuente constante de huecos: *deal* en *a great deal of*, *few*, *little*, *either*, *neither*, *none*, *another*, *every*, *such*. Mira si el sustantivo es plural o incontable y si la frase es positiva o negativa.",
+    "**Parte 4.** Cambios habituales: *hardly any* por *very little / few*, *not… and not…* por *neither… nor*, *one of my friends* por *a friend of mine*, *all* por *the whole*.",
+    "**Parte 3.** Antes de escribir un sustantivo, decide si va en plural: *several* **improvements**, pero *more* **knowledge**. Un incontable en plural es un punto perdido.",
+    "**Writing.** Dos errores que delatan a un hispanohablante son «the» en las generalizaciones (*The technology has changed the society*) y los incontables en plural. Para no repetir *a lot of*, usa *a great deal of* y *a number of*."
+  ],
+  "exercises": [
+    {
+      "n": 1,
+      "type": "choice",
+      "prompt": "Researchers have spent decades studying the effects of ___ on memory.",
+      "options": [
+        "sleep",
+        "the sleep",
+        "a sleep",
+        "sleeps"
+      ],
+      "answer": "A",
+      "why": "Se habla del sueño en general: un incontable sin artículo.",
+      "others": {
+        "B": "«The sleep» exigiría concretar cuál, por ejemplo «the sleep you get before an exam».",
+        "C": "Como fenómeno general, «sleep» es incontable y no lleva «a».",
+        "D": "No tiene plural con este sentido."
+      }
+    },
+    {
+      "n": 2,
+      "type": "choice",
+      "prompt": "The number of people learning Welsh online ___ sharply in the last few years.",
+      "options": [
+        "have risen",
+        "has risen",
+        "are rising",
+        "rise"
+      ],
+      "answer": "B",
+      "why": "«The number of» se refiere a la cifra, que es singular. «In the last few years» pide present perfect.",
+      "others": {
+        "A": "El plural iría con «a number of»; aquí el sujeto es «the number».",
+        "C": "Es plural, y el presente continuo no encaja con «in the last few years».",
+        "D": "Es plural, y el presente simple no expresa un cambio hasta hoy."
+      }
+    },
+    {
+      "n": 3,
+      "type": "choice",
+      "prompt": "The exhibition was a flop: ___ people turned up that they closed it a week early.",
+      "options": [
+        "so little",
+        "quite a few",
+        "so few",
+        "too few"
+      ],
+      "answer": "C",
+      "why": "«People» es plural, así que se usa «few», y «so… that» introduce la consecuencia.",
+      "others": {
+        "A": "«Little» solo va con incontables.",
+        "B": "Significa «bastantes», lo contrario de un fracaso, y no se une a «that».",
+        "D": "«Too» no se combina con «that», sino con «to»."
+      }
+    },
+    {
+      "n": 4,
+      "type": "choice",
+      "prompt": "I tried both keys, but ___ of them fitted the lock, so I'm still standing outside.",
+      "options": [
+        "either",
+        "any",
+        "each",
+        "neither"
+      ],
+      "answer": "D",
+      "why": "Son dos llaves y ninguna vale: «neither of them».",
+      "others": {
+        "A": "«Either» necesitaría una negación delante: «I couldn't get either of them to fit».",
+        "B": "«Any» no tiene valor negativo por sí solo, y se usa con tres o más.",
+        "C": "Diría que las dos abren, y entonces no seguiría en la calle."
+      }
+    },
+    {
+      "n": 5,
+      "type": "choice",
+      "prompt": "The builders say they'll need ___ three weeks to finish the roof.",
+      "options": [
+        "another",
+        "other",
+        "more",
+        "others"
+      ],
+      "answer": "A",
+      "why": "«Another» va con número + plural cuando se entiende como un bloque: otras tres semanas.",
+      "others": {
+        "B": "«Other three weeks» calca el español; en inglés no se dice.",
+        "C": "«More» va detrás del número: «three more weeks».",
+        "D": "«Others» es un pronombre y no puede ir delante de un sustantivo."
+      }
+    },
+    {
+      "n": 6,
+      "type": "choice",
+      "prompt": "There isn't enough ___ in the boot for all your luggage.",
+      "options": [
+        "place",
+        "room",
+        "rooms",
+        "places"
+      ],
+      "answer": "B",
+      "why": "«Room», incontable, significa sitio o espacio.",
+      "others": {
+        "A": "«Place» es un lugar concreto, no espacio libre: es el error típico de «no hay sitio».",
+        "C": "En plural son habitaciones.",
+        "D": "Son lugares o plazas, y con «isn't» no puede ir un plural."
+      }
+    },
+    {
+      "n": 7,
+      "type": "choice",
+      "prompt": "The new tax will hit ___ hardest, as they spend most of their income on food and heating.",
+      "options": [
+        "poors",
+        "the poors",
+        "the poor",
+        "a poor"
+      ],
+      "answer": "C",
+      "why": "«The + adjetivo» designa a todo el grupo y funciona como plural: por eso sigue «they».",
+      "others": {
+        "A": "Los adjetivos no tienen plural, y falta «the».",
+        "B": "Lleva «the», pero el adjetivo no admite «-s».",
+        "D": "Para una sola persona hace falta sustantivo: «a poor person»."
+      }
+    },
+    {
+      "n": 8,
+      "type": "choice",
+      "prompt": "I've never had ___ with a phone company before.",
+      "options": [
+        "so frustrating experience",
+        "such frustrating experience",
+        "a so frustrating experience",
+        "such a frustrating experience"
+      ],
+      "answer": "D",
+      "why": "«Experience» aquí es una vivencia, contable y singular: «such a + adjetivo + sustantivo».",
+      "others": {
+        "A": "«So» va con un adjetivo solo. Con sustantivo, la forma posible es «so frustrating an experience», muy formal.",
+        "B": "Falta «a», obligatorio con un contable singular.",
+        "C": "«So» no puede ir detrás del artículo."
+      }
+    },
+    {
+      "n": 9,
+      "type": "gap",
+      "prompt": "My sister and I speak on the phone every ___ day: Monday, Wednesday, Friday and so on.",
+      "answers": [
+        "other",
+        "second"
+      ],
+      "why": "«Every other day» significa un día sí y otro no.",
+      "others": "«Another» no va detrás de «every»."
+    },
+    {
+      "n": 10,
+      "type": "gap",
+      "prompt": "He's an old colleague of ___ (I); we joined the company on the same day.",
+      "hint": "Usa la forma correcta de «I».",
+      "answers": [
+        "mine"
+      ],
+      "why": "Doble genitivo: detrás de «of» va el pronombre posesivo.",
+      "others": "«Of me» es el calco del español y «of my» necesitaría un sustantivo detrás."
+    },
+    {
+      "n": 11,
+      "type": "gap",
+      "prompt": "Very ___ is known about the painter's childhood, as he always refused to discuss it.",
+      "answers": [
+        "little"
+      ],
+      "why": "«Is known» es singular y la idea es negativa: se sabe muy poco.",
+      "others": "«Few» exigiría un verbo en plural, y «much» contradiría la segunda parte."
+    },
+    {
+      "n": 12,
+      "type": "gap",
+      "prompt": "A great ___ of time and money has been wasted on this project.",
+      "answers": [
+        "deal",
+        "amount"
+      ],
+      "why": "«A great deal of» va con incontables, como «time» y «money».",
+      "others": "«Number» solo va con plurales. «Amount» también se usa, aunque lo más frecuente es «a large amount of»."
+    },
+    {
+      "n": 13,
+      "type": "gap",
+      "prompt": "The avenue has a cycle lane on ___ side, one going north and one going south.",
+      "answers": [
+        "either",
+        "each"
+      ],
+      "why": "«Either side» y «each side» van con singular y significan a los dos lados.",
+      "others": "«Both» exigiría plural: «on both sides»."
+    },
+    {
+      "n": 14,
+      "type": "rewrite",
+      "lead": "There's hardly any milk left in the fridge.",
+      "key": "LITTLE",
+      "before": "There's",
+      "after": "in the fridge.",
+      "answers": [
+        "very little milk left",
+        "very little milk",
+        "little milk left",
+        "only a little milk left",
+        "only a little milk",
+        "very little milk remaining"
+      ],
+      "why": "«Milk» es incontable y «hardly any» es casi nada: «very little».",
+      "others": "«A little milk» sin «only» diría que sí queda algo, con una idea positiva."
+    },
+    {
+      "n": 15,
+      "type": "rewrite",
+      "lead": "Ben doesn't eat meat, and Kate doesn't either.",
+      "key": "NOR",
+      "before": "",
+      "after": "meat.",
+      "answers": [
+        "Neither Ben nor Kate eats",
+        "Neither Ben nor Kate eat",
+        "Neither Kate nor Ben eats",
+        "Neither Kate nor Ben eat"
+      ],
+      "why": "«Neither… nor» une dos negaciones con el verbo en afirmativo. El singular es la forma cuidada; el plural se oye mucho.",
+      "others": "«Neither Ben nor Kate don't eat» negaría dos veces."
+    },
+    {
+      "n": 16,
+      "type": "rewrite",
+      "lead": "One of my neighbours is a professional magician.",
+      "key": "MINE",
+      "before": "A neighbour",
+      "after": "a professional magician.",
+      "answers": [
+        "of mine is",
+        "of mine works as",
+        "of mine is working as"
+      ],
+      "why": "«One of my neighbours» equivale a «a neighbour of mine».",
+      "others": "«A neighbour of me» es incorrecto."
+    },
+    {
+      "n": 17,
+      "type": "rewrite",
+      "lead": "A considerable number of guests complained about the noise.",
+      "key": "FEW",
+      "before": "",
+      "after": "complained about the noise.",
+      "answers": [
+        "Quite a few guests",
+        "Quite a few of the guests",
+        "A good few guests",
+        "A good few of the guests",
+        "Quite a few hotel guests"
+      ],
+      "why": "«Quite a few» significa bastantes, aunque contenga la palabra «few».",
+      "others": "«A few guests» se queda corto y «few guests» diría lo contrario."
+    },
+    {
+      "n": 18,
+      "type": "rewrite",
+      "lead": "The baby next door cried all night.",
+      "key": "WHOLE",
+      "before": "The baby next door cried",
+      "after": ".",
+      "answers": [
+        "the whole night",
+        "for the whole night",
+        "the whole night long",
+        "the whole night through",
+        "throughout the whole night",
+        "the whole of the night",
+        "for the whole of the night"
+      ],
+      "why": "«All night» no lleva artículo, pero «whole» sí lo necesita, y delante.",
+      "others": "«All the whole night» repite la idea, y «whole the night» invierte el orden."
+    },
+    {
+      "n": 19,
+      "type": "fix",
+      "prompt": "I need an advice about which course to choose.",
+      "answers": [
+        "I need some advice about which course to choose",
+        "I need advice about which course to choose",
+        "I need a piece of advice about which course to choose",
+        "I need a bit of advice about which course to choose",
+        "I need a word of advice about which course to choose",
+        "I need a little advice about which course to choose",
+        "I need some advice on which course to choose",
+        "I need advice on which course to choose"
+      ],
+      "why": "«Advice» es incontable: no admite «an». Se dice «some advice» o «a piece of advice»."
+    },
+    {
+      "n": 20,
+      "type": "fix",
+      "prompt": "The most people think that the money can't buy happiness.",
+      "answers": [
+        "Most people think that money can't buy happiness",
+        "Most people think money can't buy happiness",
+        "The majority of people think that money can't buy happiness",
+        "The majority of people think money can't buy happiness"
+      ],
+      "why": "Hay dos errores iguales: tanto «la mayoría de la gente» como «el dinero» en general van sin «the»."
+    }
+  ]
+}

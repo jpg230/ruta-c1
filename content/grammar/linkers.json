@@ -1,0 +1,905 @@
+{
+  "id": "linkers",
+  "order": 12,
+  "title": "Conectores",
+  "summary": "Contraste, causa, resultado, finalidad y más: qué gramática pide cada conector, su registro y su puntuación.",
+  "keywords": [
+    "linking words",
+    "connectors",
+    "although",
+    "despite",
+    "in spite of",
+    "however",
+    "nevertheless",
+    "whereas",
+    "albeit",
+    "owing to",
+    "due to",
+    "therefore",
+    "hence",
+    "thereby",
+    "so that",
+    "so as to",
+    "otherwise",
+    "on the contrary",
+    "conectores",
+    "marcadores del discurso"
+  ],
+  "sections": [
+    {
+      "title": "Tres clases, tres gramáticas",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Antes que el significado, mira **qué puede ir detrás**. Casi todos los errores con conectores vienen de mezclar estas tres clases."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Clase",
+            "Detrás va…",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "Conjunción: although, because, whereas, so that",
+              "sujeto + verbo",
+              "**Although it was late**, nobody left."
+            ],
+            [
+              "Preposición: despite, because of, owing to",
+              "sustantivo o -ing",
+              "**Despite the late hour**, nobody left."
+            ],
+            [
+              "Adverbio: however, therefore, moreover",
+              "una oración independiente",
+              "It was late. **However**, nobody left."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Puntuación**"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Subordinada delante, coma:** *Because the road was icy, we walked.* Si va detrás, normalmente no hace falta: *We walked because the road was icy.*",
+            "**Whereas** y **although** suelen llevar coma también cuando van detrás, porque marcan contraste.",
+            "**However, therefore, moreover…** empiezan oración nueva, tras punto o punto y coma, y llevan coma detrás: *It was late; however, nobody left.*",
+            "**However** también puede ir en medio, entre comas: *Some guests, however, left early.*"
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Una coma sola no basta para unir dos oraciones con «however»: *It was late, however, nobody left* se considera un error de puntuación en el Writing."
+        },
+        {
+          "type": "p",
+          "text": "Para convertir una oración en algo que admita una preposición, usa **the fact that**: **despite the fact that** *it was late*, **owing to the fact that** *the road was closed*."
+        }
+      ]
+    },
+    {
+      "title": "Concesión: «aunque», «a pesar de», «aun así»",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Conector",
+            "Gramática y matiz",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "although / though / even though",
+              "+ oración; «even though» es el más fuerte",
+              "**Even though I'd booked**, there was no table."
+            ],
+            [
+              "despite / in spite of",
+              "+ sustantivo o -ing",
+              "**Despite having booked**, we had to wait."
+            ],
+            [
+              "much as",
+              "+ oración: por mucho que",
+              "**Much as I admire him**, I couldn't work for him."
+            ],
+            [
+              "while / whilst",
+              "+ oración, sobre todo al principio",
+              "**While I see your point**, I can't agree."
+            ],
+            [
+              "albeit",
+              "formal; sin sujeto ni verbo detrás",
+              "It was a useful, **albeit expensive**, lesson."
+            ],
+            [
+              "yet",
+              "une dos oraciones: y sin embargo",
+              "It's an ancient phone, **yet** it works perfectly."
+            ],
+            [
+              "however",
+              "oración nueva; el más general",
+              "The book is long. **However**, it never drags."
+            ],
+            [
+              "nevertheless / nonetheless",
+              "oración nueva; formales",
+              "The risks were clear. **Nonetheless**, they went ahead."
+            ],
+            [
+              "even so / still",
+              "oración nueva; neutros",
+              "It got terrible reviews. **Even so**, it sold out."
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "**«Though» al final** es muy habitual al hablar: *It's expensive. It's worth it,* **though**. «Although» no puede ir ahí.",
+            "**«However» + adjetivo o adverbio** es otra cosa: *However hard I try…* = por mucho que lo intente.",
+            "**«As much as»** también se usa por «much as»: *As much as I admire him…*"
+          ]
+        },
+        {
+          "type": "note",
+          "text": "«Although» y «but» no van juntos: elige uno. *Although it rained, we enjoyed it* o *It rained, but we enjoyed it*. Sí se admite «yet» o «still» como refuerzo: *Although it rained, we* **still** *enjoyed it.*"
+        }
+      ]
+    },
+    {
+      "title": "Contraste: comparar dos cosas",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Conector",
+            "Gramática y matiz",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "whereas / while",
+              "+ oración: mientras que",
+              "I love crowds, **whereas my brother** can't stand them."
+            ],
+            [
+              "unlike / in contrast to",
+              "+ sustantivo",
+              "**Unlike her sister**, she hates sport."
+            ],
+            [
+              "as opposed to / instead of / rather than",
+              "+ sustantivo o -ing",
+              "Walk **instead of driving**."
+            ],
+            [
+              "in / by contrast",
+              "oración nueva",
+              "The north is wet. **By contrast**, the south is almost a desert."
+            ],
+            [
+              "on the other hand",
+              "oración nueva: añade la otra cara",
+              "City life is tiring. **On the other hand**, you're never bored."
+            ],
+            [
+              "on the contrary",
+              "oración nueva: niega lo anterior",
+              "It wasn't a failure. **On the contrary**, it made a fortune."
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "**On the contrary** no compara: rechaza una idea y afirma la opuesta, casi siempre después de una negación. Si solo quieres decir «en cambio», usa *whereas*, *by contrast* u *on the other hand*."
+        }
+      ]
+    },
+    {
+      "title": "Causa",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Conector",
+            "Gramática y matiz",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "because",
+              "+ oración: da la razón",
+              "I left **because I was bored**."
+            ],
+            [
+              "as / since",
+              "+ oración: como, ya que; la razón ya se conoce",
+              "**Since you're here**, you can help."
+            ],
+            [
+              "given that / seeing that",
+              "+ oración: dado que, visto que",
+              "**Given that he's ten**, it's impressive."
+            ],
+            [
+              "for",
+              "+ oración; literario, nunca al principio",
+              "She said nothing, **for** she knew it was useless."
+            ],
+            [
+              "because of / on account of",
+              "+ sustantivo",
+              "We turned back **on account of the fog**."
+            ],
+            [
+              "owing to / due to",
+              "+ sustantivo; formales",
+              "**Owing to a strike**, there are no trains."
+            ],
+            [
+              "thanks to",
+              "+ sustantivo; suele ser positivo",
+              "We won **thanks to her**."
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "**«Due to»** es lo habitual detrás de «be»: *The delay was* **due to** *a technical fault.* Algunas guías solo lo admiten ahí, pero hoy se usa en cualquier posición.",
+            "**«Owing to»** apenas se usa detrás de «be».",
+            "**«As» y «since»** también son temporales. Si la frase queda ambigua, usa «because»."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Resultado y finalidad",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "**Resultado: «así que», «por tanto»**"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Conector",
+            "Gramática y matiz",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "so",
+              "+ oración, tras coma",
+              "I was lost, **so I asked** a policeman."
+            ],
+            [
+              "so … that / such … that",
+              "+ adjetivo / + (a) sustantivo",
+              "It was **such a long queue that** we gave up."
+            ],
+            [
+              "therefore / consequently / as a result",
+              "oración nueva",
+              "Sales fell. **As a result**, two shops closed."
+            ],
+            [
+              "as a result of",
+              "+ sustantivo o -ing",
+              "Two shops closed **as a result of the fall** in sales."
+            ],
+            [
+              "hence",
+              "formal; a menudo + sustantivo, sin verbo",
+              "He grew up in Rome, **hence his accent**."
+            ],
+            [
+              "thereby / thus",
+              "formales; a menudo + -ing",
+              "They did the work themselves, **thereby saving** a fortune."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Finalidad: «para», «para que»**"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Conector",
+            "Gramática y matiz",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "to / in order to / so as to",
+              "+ infinitivo, mismo sujeto",
+              "I set two alarms **so as to be** sure."
+            ],
+            [
+              "so as not to / in order not to",
+              "negativo",
+              "He whispered **so as not to wake** us."
+            ],
+            [
+              "so (that)",
+              "+ sujeto + can, could, will, would",
+              "Speak up **so that everyone can** hear."
+            ],
+            [
+              "in order that",
+              "formal; + sujeto + may, might, can, could",
+              "Notes were kept **in order that errors might** be traced."
+            ],
+            [
+              "with a view to",
+              "formal; + -ing",
+              "They bought it **with a view to renting** it out."
+            ],
+            [
+              "for",
+              "+ sustantivo; + -ing para la función de un objeto",
+              "We stopped **for petrol**. A knife **for cutting** bread."
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "El propósito de una persona se expresa con «to», no con «for + -ing»: *I went to Bath* **to see** *a friend*. Y un simple «not to» no suele bastar para «para no»: usa *so as not to*."
+        },
+        {
+          "type": "p",
+          "text": "Una coma distingue los dos sentidos de «so (that)»: *She left early* **so that** *she could rest* (finalidad); *She left early,* **so** *she missed the speech* (resultado)."
+        }
+      ]
+    },
+    {
+      "title": "Añadir, dar ejemplos y aclarar",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Función",
+            "Conectores",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "Añadir (oración nueva)",
+              "moreover, furthermore, in addition, what is more",
+              "The flat is dark. **Moreover**, it's noisy."
+            ],
+            [
+              "Añadir (+ sustantivo o -ing)",
+              "in addition to, as well as, besides, apart from",
+              "**As well as teaching**, she writes novels."
+            ],
+            [
+              "Reforzar un argumento",
+              "besides, on top of that",
+              "It's too far. **Besides**, I'm tired."
+            ],
+            [
+              "Dar ejemplos",
+              "for example, for instance, such as, including",
+              "Cities **such as** Leeds and York…"
+            ],
+            [
+              "Precisar",
+              "namely (a saber)",
+              "Only one person knew, **namely** Ruth."
+            ],
+            [
+              "Reformular",
+              "that is (to say), in other words",
+              "He's 'resting'; **in other words**, unemployed."
+            ],
+            [
+              "Confirmar y ampliar",
+              "indeed, in fact",
+              "It's cold. **In fact**, it's below zero."
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "**Such as** introduce ejemplos dentro de la frase y no lleva coma detrás. **For example** sí va entre comas. **Namely** no da ejemplos: nombra todo lo que has anunciado."
+        }
+      ]
+    },
+    {
+      "title": "Tiempo y condición",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Conector",
+            "Gramática y matiz",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "when, once, as soon as, the moment",
+              "+ oración",
+              "**Once you've finished**, let me know."
+            ],
+            [
+              "until / by the time",
+              "hasta que / para cuando",
+              "**By the time** we arrived, it was over."
+            ],
+            [
+              "while / as",
+              "+ oración: dos acciones a la vez",
+              "**As** I was leaving, the phone rang."
+            ],
+            [
+              "during",
+              "+ sustantivo",
+              "He slept **during the film**."
+            ],
+            [
+              "meanwhile / in the meantime",
+              "oración nueva: mientras tanto",
+              "Dinner's at eight. **In the meantime**, have an olive."
+            ],
+            [
+              "afterwards / after that",
+              "oración nueva: después",
+              "We ate, and **afterwards** we went for a walk."
+            ],
+            [
+              "otherwise",
+              "oración nueva: si no, de lo contrario",
+              "Hurry; **otherwise**, we'll miss it."
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Futuro:** tras un conector de tiempo se usa presente o present perfect, no «will»: *when I* **get** *home*, no *when I will get home*.",
+            "**«Lastly» y «finally»** cierran una lista; **«at last»** significa «por fin».",
+            "**«Or else»** es la versión informal de «otherwise»."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "*Unless*, *provided that* y *as long as* están en el tema Condicionales; *no sooner … than* y *hardly … when*, en Inversión."
+        }
+      ]
+    },
+    {
+      "title": "Elegir según el registro",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Idea",
+            "Neutro o informal",
+            "Formal"
+          ],
+          "rows": [
+            [
+              "Concesión",
+              "but, though, even so, however",
+              "nevertheless, nonetheless, albeit"
+            ],
+            [
+              "Contraste",
+              "but, while",
+              "whereas, by contrast"
+            ],
+            [
+              "Causa",
+              "because (of), as, since",
+              "owing to, on account of, given that"
+            ],
+            [
+              "Resultado",
+              "so, that's why",
+              "therefore, consequently, hence, thereby"
+            ],
+            [
+              "Finalidad",
+              "to, so (that)",
+              "so as to, in order that, with a view to"
+            ],
+            [
+              "Adición",
+              "also, plus, besides, on top of that",
+              "moreover, furthermore, in addition"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "En un ensayo, no abras cada frase con un conector. Alterna las tres clases (*although…*, *despite…*, *however…*) y deja que algunas ideas se enlacen solas."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "bad": "Despite it was expensive, we bought it.",
+      "good": "Although it was expensive, we bought it.",
+      "why": "«Despite» no admite sujeto y verbo conjugado. También vale «Despite the price» o «Despite the fact that it was expensive»."
+    },
+    {
+      "bad": "Despite of the traffic, I got there on time.",
+      "good": "Despite the traffic, I got there on time.",
+      "why": "«Despite» va sin «of»; la preposición solo aparece en «in spite of»."
+    },
+    {
+      "bad": "Although the exam was hard, but I passed.",
+      "good": "Although the exam was hard, I passed.",
+      "why": "«Although» y «but» hacen el mismo trabajo: elige uno."
+    },
+    {
+      "bad": "My sister is very tidy. On the contrary, I'm a disaster.",
+      "good": "My sister is very tidy, whereas I'm a disaster.",
+      "why": "«On the contrary» niega lo que se acaba de decir. Para comparar («en cambio») se usa «whereas» u «on the other hand»."
+    },
+    {
+      "bad": "I took a taxi for not being late.",
+      "good": "I took a taxi so as not to be late.",
+      "why": "«Para no» es «so as not to» o «in order not to»; «for + -ing» no expresa el propósito de una persona."
+    },
+    {
+      "bad": "The shop was shut, however we found another one.",
+      "good": "The shop was shut; however, we found another one.",
+      "why": "«However» no une dos oraciones como «but»: necesita punto o punto y coma delante."
+    },
+    {
+      "bad": "In the other hand, it creates jobs.",
+      "good": "On the other hand, it creates jobs.",
+      "why": "La preposición es «on»: «on the one hand … on the other hand»."
+    }
+  ],
+  "exam": [
+    "**Parte 1 y Parte 2.** Mira qué sigue al hueco. Con sujeto y verbo, busca una conjunción (*although, whereas*); con un sustantivo o «-ing», una preposición (*despite, owing to*). Son huecos típicos *spite*, *order*, *yet*, *whereas* y *otherwise*.",
+    "**Parte 4.** Cambios clásicos: *although + oración → in spite of + -ing*; *because + oración → on account of / owing to + sustantivo*; *because … not want to → so as not to*.",
+    "**Parte 7.** Los conectores que abren un párrafo (*Even so*, *On the contrary*, *As a result*) te dicen qué relación debe tener con el anterior. Compruébala antes de elegir.",
+    "**Writing.** Se valora que los conectores sean variados, exactos y adecuados al registro. Un «whereas» bien puesto vale más que cinco «moreover»."
+  ],
+  "exercises": [
+    {
+      "n": 1,
+      "type": "choice",
+      "prompt": "___ the fact that the instructions were in Swedish, which none of us speaks, we managed to assemble the wardrobe.",
+      "options": [
+        "Although",
+        "Owing to",
+        "In spite",
+        "Despite"
+      ],
+      "answer": "D",
+      "why": "«Despite the fact that + oración»: a pesar de que. Hay una dificultad y un resultado inesperado.",
+      "others": {
+        "A": "«Although» lleva directamente la oración, sin «the fact that».",
+        "B": "Expresa causa, y no lo consiguieron gracias a que estaban en sueco.",
+        "C": "Falta «of»: «In spite of the fact that…»."
+      }
+    },
+    {
+      "n": 2,
+      "type": "choice",
+      "prompt": "The new bypass hasn't reduced traffic in the village. ___, there are more lorries than ever.",
+      "options": [
+        "On the contrary",
+        "On the other hand",
+        "Otherwise",
+        "Instead of that"
+      ],
+      "answer": "A",
+      "why": "La segunda frase niega la idea de que haya menos tráfico y afirma lo opuesto: «al contrario».",
+      "others": {
+        "B": "Presentaría un aspecto distinto que compensa al anterior; aquí se insiste en la misma idea.",
+        "C": "«Otherwise» significa «de lo contrario» e introduce una consecuencia hipotética.",
+        "D": "Indica sustitución («en lugar de eso»), y nada sustituye a nada."
+      }
+    },
+    {
+      "n": 3,
+      "type": "choice",
+      "prompt": "The council has made some progress, ___ more slowly than residents had hoped.",
+      "options": [
+        "whereas",
+        "albeit",
+        "despite",
+        "in spite of"
+      ],
+      "answer": "B",
+      "why": "«Albeit» (aunque, si bien) puede ir directamente ante un adverbio o un adjetivo, sin verbo.",
+      "others": {
+        "A": "«Whereas» necesita una oración con sujeto y verbo.",
+        "C": "«Despite» necesita un sustantivo o «-ing», no un adverbio.",
+        "D": "Igual que «despite»: no puede ir ante «more slowly»."
+      }
+    },
+    {
+      "n": 4,
+      "type": "choice",
+      "prompt": "The company moved its servers to Iceland, ___ cutting its energy bills by a third.",
+      "options": [
+        "so that",
+        "in order to",
+        "thereby",
+        "so as"
+      ],
+      "answer": "C",
+      "why": "«Thereby + -ing» expresa la consecuencia directa de lo anterior: y con ello redujo la factura.",
+      "others": {
+        "A": "«So that» necesita sujeto y verbo: «so that it could cut».",
+        "B": "«In order to» va con infinitivo: «in order to cut».",
+        "D": "Falta «to» e infinitivo: «so as to cut»."
+      }
+    },
+    {
+      "n": 5,
+      "type": "choice",
+      "prompt": "The roof is being repaired, ___ the scaffolding outside the front door.",
+      "options": [
+        "so",
+        "hence",
+        "due to",
+        "because"
+      ],
+      "answer": "B",
+      "why": "«Hence» puede ir seguido de un sustantivo sin verbo: de ahí el andamio.",
+      "others": {
+        "A": "«So» necesitaría una oración: «so there's scaffolding outside».",
+        "C": "Invierte la lógica: el tejado no se repara a causa del andamio.",
+        "D": "«Because» necesita una oración y, además, invertiría la causa y el efecto."
+      }
+    },
+    {
+      "n": 6,
+      "type": "choice",
+      "prompt": "Only one city met all the committee's requirements, ___ Ljubljana.",
+      "options": [
+        "such as",
+        "for instance",
+        "namely",
+        "as well as"
+      ],
+      "answer": "C",
+      "why": "«Namely» (a saber) nombra exactamente lo que se ha anunciado: esa única ciudad.",
+      "others": {
+        "A": "«Such as» da ejemplos de un grupo, y aquí solo hay una ciudad.",
+        "B": "También introduce un ejemplo entre varios posibles.",
+        "D": "Añadiría otra ciudad, lo que contradice «only one»."
+      }
+    },
+    {
+      "n": 7,
+      "type": "choice",
+      "prompt": "___ I'd love to join you for dinner, I really must finish this report tonight.",
+      "options": [
+        "Much as",
+        "As much",
+        "In spite",
+        "Even"
+      ],
+      "answer": "A",
+      "why": "«Much as + oración» equivale a «although … very much»: por mucho que me gustaría.",
+      "others": {
+        "B": "Falta el segundo «as»: «As much as I'd love to…» sí sería correcto.",
+        "C": "Falta «of», y además no puede ir seguido de sujeto y verbo.",
+        "D": "«Even» solo no une oraciones; haría falta «even though»."
+      }
+    },
+    {
+      "n": 8,
+      "type": "choice",
+      "prompt": "The doctors told him to rest for a month. ___, he was back at his desk within a week.",
+      "options": [
+        "Otherwise",
+        "Hence",
+        "Moreover",
+        "Nonetheless"
+      ],
+      "answer": "D",
+      "why": "Volver tan pronto contradice lo que le dijeron: «nonetheless» significa «no obstante».",
+      "others": {
+        "A": "«De lo contrario» no tiene sentido con un hecho que ya ocurrió.",
+        "B": "«Hence» indicaría que volvió como consecuencia del consejo.",
+        "C": "«Moreover» añade un argumento en la misma dirección, no un contraste."
+      }
+    },
+    {
+      "n": 9,
+      "type": "gap",
+      "hint": "Empieza por «w».",
+      "prompt": "She adores the countryside, ___ her husband gets bored after ten minutes without a shop in sight.",
+      "answers": [
+        "whereas",
+        "while",
+        "whilst"
+      ],
+      "why": "«Whereas» y «while» contrastan dos hechos: mientras que.",
+      "others": "«On the contrary» no sirve para comparar a dos personas."
+    },
+    {
+      "n": 10,
+      "type": "gap",
+      "prompt": "The match was called off ___ to a frozen pitch.",
+      "answers": [
+        "owing",
+        "due",
+        "thanks"
+      ],
+      "why": "«Owing to» y «due to» llevan detrás un sustantivo que indica la causa.",
+      "others": "«Thanks to» suele ser positivo, pero también se usa con ironía o para algo malo. «Because» iría con «of»."
+    },
+    {
+      "n": 11,
+      "type": "gap",
+      "prompt": "Leave a light on ___ that burglars will think someone's at home.",
+      "answers": [
+        "so",
+        "in order"
+      ],
+      "why": "«So that + sujeto + verbo» expresa finalidad cuando hay un sujeto distinto.",
+      "others": "«For that» no existe con este sentido: es un calco de «para que»."
+    },
+    {
+      "n": 12,
+      "type": "gap",
+      "hint": "Una palabra de tres letras: «y, sin embargo,…»",
+      "prompt": "He lives five minutes away, and ___ he's always the last to arrive.",
+      "answers": [
+        "yet",
+        "still",
+        "nevertheless",
+        "nonetheless",
+        "even so"
+      ],
+      "why": "«And yet» significa «y, sin embargo» y subraya lo sorprendente del contraste.",
+      "others": "«However» no se combina con «and» de esta manera."
+    },
+    {
+      "n": 13,
+      "type": "gap",
+      "prompt": "As ___ as walking to work every day, he goes swimming twice a week.",
+      "answers": [
+        "well"
+      ],
+      "why": "«As well as + -ing» añade información: además de ir andando.",
+      "others": "«As far as» y «as long as» van con una oración o una distancia, y no significan «además de»."
+    },
+    {
+      "n": 14,
+      "type": "gap",
+      "prompt": "By the ___ the ambulance got there, the driver had already come round.",
+      "answers": [
+        "time"
+      ],
+      "why": "«By the time + oración» significa «para cuando». Suele acompañarlo un past perfect: «had come round».",
+      "others": "«By the moment» es un calco; se dice «the moment» sin «by», y significa «en cuanto»."
+    },
+    {
+      "n": 15,
+      "type": "rewrite",
+      "lead": "Although he didn't have any experience, he got the job.",
+      "key": "SPITE",
+      "before": "He got the job",
+      "after": "any experience.",
+      "answers": [
+        "in spite of not having",
+        "in spite of lacking",
+        "in spite of not having had"
+      ],
+      "why": "«Although + oración» se convierte en «in spite of + -ing», con «not» delante del gerundio.",
+      "others": "«In spite he didn't have» omite «of» y mantiene el verbo conjugado."
+    },
+    {
+      "n": 16,
+      "type": "rewrite",
+      "lead": "The flight was delayed because the fog was so thick.",
+      "key": "ACCOUNT",
+      "before": "The flight was delayed",
+      "after": "fog.",
+      "answers": [
+        "on account of the thick",
+        "on account of thick",
+        "on account of such thick",
+        "on account of the very thick",
+        "on account of very thick"
+      ],
+      "why": "«On account of» (a causa de) va seguido de un sustantivo: la oración «the fog was so thick» pasa a «the thick fog».",
+      "others": "«On account that» no se usa en inglés británico estándar."
+    },
+    {
+      "n": 17,
+      "type": "rewrite",
+      "lead": "I wrote the name down because I didn't want to forget it.",
+      "key": "SO",
+      "before": "I wrote the name down",
+      "after": "forget it.",
+      "answers": [
+        "so as not to",
+        "so that I would not",
+        "so I would not",
+        "so that I did not",
+        "so I did not",
+        "so that I should not",
+        "so as to not"
+      ],
+      "why": "Para «para no» se usa «so as not to + infinitivo» o «so that I wouldn't».",
+      "others": "«So not to forget» está incompleto: falta «as»."
+    },
+    {
+      "n": 18,
+      "type": "rewrite",
+      "lead": "If you don't sign today, you'll lose the discount.",
+      "key": "OTHERWISE",
+      "before": "Sign today;",
+      "after": "the discount.",
+      "answers": [
+        "otherwise you will lose",
+        "otherwise you are going to lose",
+        "otherwise you will not get",
+        "otherwise you will miss",
+        "otherwise you will miss out on",
+        "otherwise you will be losing",
+        "otherwise you will forfeit"
+      ],
+      "why": "«Otherwise» resume la condición negativa («si no lo haces») e introduce la consecuencia.",
+      "others": "No se añade otro «if»: ya va incluido en «otherwise»."
+    },
+    {
+      "n": 19,
+      "type": "fix",
+      "prompt": "Despite it was snowing, the match went ahead.",
+      "answers": [
+        "Although it was snowing, the match went ahead",
+        "Even though it was snowing, the match went ahead",
+        "Though it was snowing, the match went ahead",
+        "Despite the snow, the match went ahead",
+        "In spite of the snow, the match went ahead",
+        "Despite the fact that it was snowing, the match went ahead",
+        "Despite the fact it was snowing, the match went ahead",
+        "In spite of the fact that it was snowing, the match went ahead",
+        "Despite it snowing, the match went ahead",
+        "In spite of it snowing, the match went ahead",
+        "The match went ahead although it was snowing",
+        "The match went ahead even though it was snowing",
+        "The match went ahead though it was snowing",
+        "The match went ahead despite the snow",
+        "The match went ahead in spite of the snow",
+        "The match went ahead despite the fact that it was snowing",
+        "It was snowing, but the match went ahead",
+        "It was snowing; however, the match went ahead",
+        "Although it was snowing, the match still went ahead"
+      ],
+      "why": "«Despite» no admite un verbo conjugado. O cambias el conector («although») o conviertes la oración en sustantivo («the snow»).",
+      "others": "«Despite it snowing», con «-ing», también es correcto."
+    },
+    {
+      "n": 20,
+      "type": "fix",
+      "prompt": "She moved to Leeds for studying architecture.",
+      "answers": [
+        "She moved to Leeds to study architecture",
+        "She moved to Leeds in order to study architecture",
+        "She moved to Leeds so as to study architecture",
+        "She moved to Leeds so that she could study architecture",
+        "She moved to Leeds so she could study architecture",
+        "She moved to Leeds with a view to studying architecture",
+        "She moved to Leeds in order that she could study architecture",
+        "She moved to Leeds in order that she might study architecture"
+      ],
+      "why": "El propósito de una persona se expresa con «to + infinitivo».",
+      "others": "«For + -ing» describe la función de un objeto: «a table for drawing on»."
+    }
+  ]
+}

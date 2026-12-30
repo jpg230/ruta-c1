@@ -1,0 +1,879 @@
+{
+  "id": "tenses",
+  "order": 1,
+  "title": "Tiempos verbales",
+  "summary": "Presente, pasado y futuro: qué forma elegir y en qué se diferencian las que se parecen.",
+  "keywords": [
+    "present simple",
+    "present continuous",
+    "present perfect",
+    "past simple",
+    "past perfect",
+    "used to",
+    "would",
+    "be used to",
+    "future perfect",
+    "future continuous",
+    "be about to",
+    "be due to",
+    "be to",
+    "by the time",
+    "until",
+    "stative verbs",
+    "tiempos verbales",
+    "futuro",
+    "pasado",
+    "verbos de estado"
+  ],
+  "sections": [
+    {
+      "title": "Presente y verbos de estado",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Forma",
+            "Se usa para",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "Present simple",
+              "Hábitos, hechos y estados",
+              "The clinic **opens** on Saturdays."
+            ],
+            [
+              "Present continuous",
+              "Lo que pasa ahora o en esta temporada",
+              "I**'m covering** for a colleague this month."
+            ],
+            [
+              "Present continuous + always",
+              "Hábito que molesta o llama la atención",
+              "He**'s always losing** his keys."
+            ],
+            [
+              "Present simple narrativo",
+              "Argumentos, chistes, titulares",
+              "In the film, a chef **inherits** a castle."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Los **verbos de estado** no describen una acción, así que normalmente no van en forma continua: *know, believe, own, belong, contain, seem, need, depend, mean, prefer, deserve*. Varios cambian de significado cuando sí la admiten:"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Verbo",
+            "Estado",
+            "Acción"
+          ],
+          "rows": [
+            [
+              "think",
+              "I **think** it's fair. (opino)",
+              "I**'m thinking** of moving. (me lo planteo)"
+            ],
+            [
+              "have",
+              "She **has** a van. (posee)",
+              "She**'s having** lunch. (está comiendo)"
+            ],
+            [
+              "see",
+              "I **see** your point. (entiendo)",
+              "I**'m seeing** the dentist at four. (tengo cita)"
+            ],
+            [
+              "be",
+              "He **is** rude. (es así)",
+              "He**'s being** rude. (se está portando así)"
+            ],
+            [
+              "taste, smell",
+              "It **tastes** of mint. (sabe a)",
+              "He**'s tasting** the sauce. (la prueba)"
+            ],
+            [
+              "weigh",
+              "It **weighs** a ton. (pesa)",
+              "They**'re weighing** the bags. (las pesan)"
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Con *feel*, *look* y *hurt* valen las dos formas sin apenas diferencia: *I feel / I'm feeling better*. Y *I'm loving this* se oye mucho al hablar, pero resulta informal."
+        }
+      ]
+    },
+    {
+      "title": "Present perfect y past simple",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "El **past simple** sitúa algo en un momento terminado. El **present perfect** lo une con el presente: sigue ocurriendo, acaba de pasar o importa ahora."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Past simple",
+            "Present perfect"
+          ],
+          "rows": [
+            [
+              "I **lived** in Leeds for two years. (ya no)",
+              "I**'ve lived** in Leeds for two years. (sigo allí)"
+            ],
+            [
+              "**Did** you **see** her this morning? (ya es por la tarde)",
+              "**Have** you **seen** her this morning? (aún es por la mañana)"
+            ],
+            [
+              "She **wrote** six novels. (obra cerrada)",
+              "She**'s written** six novels. (puede haber más)"
+            ],
+            [
+              "When **did** it **happen**? («when» pide un momento)",
+              "It**'s** just **happened**."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**¿Simple o continuo?** Los dos llegan hasta hoy, pero miran cosas distintas:"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Present perfect simple",
+            "Present perfect continuous"
+          ],
+          "rows": [
+            [
+              "Resultado o cantidad: I**'ve painted** three doors.",
+              "Actividad o duración: I**'ve been painting** all day."
+            ],
+            [
+              "Acción acabada: I**'ve read** your report.",
+              "Puede estar a medias: I**'ve been reading** your report."
+            ],
+            [
+              "Verbos de estado: I**'ve known** him for years.",
+              "Explica lo que se ve: You're soaked! **Have** you **been running**?"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Construcciones con tiempo fijo:"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "**It's the second time** he**'s asked** me.",
+              "es": "«Es la segunda vez que me lo pregunta»: en inglés, present perfect."
+            },
+            {
+              "en": "**It was the first time** I **had flown**.",
+              "es": "En pasado, past perfect."
+            },
+            {
+              "en": "**It's ages since** we last **spoke**. / **It's been** ages **since** we last **spoke**.",
+              "es": "Hace siglos que no hablamos."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Con *just*, *already* y *yet*, el inglés americano usa también el past simple (*Did you eat yet?*). En inglés británico, y en el examen, lo normal es el present perfect."
+        }
+      ]
+    },
+    {
+      "title": "Tiempos narrativos",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Forma",
+            "Papel en el relato",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "Past simple",
+              "Hechos principales, en orden",
+              "She **locked** the door and **left**."
+            ],
+            [
+              "Past continuous",
+              "Escenario o acción interrumpida",
+              "We **were driving** home when it **started** to snow."
+            ],
+            [
+              "Past perfect simple",
+              "Algo anterior y completo",
+              "The shop **had closed**, so we went without."
+            ],
+            [
+              "Past perfect continuous",
+              "Actividad anterior con duración",
+              "He was filthy: he**'d been fixing** the car."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "El past perfect solo hace falta para dejar claro qué pasó antes. Si cuentas las cosas en orden, o lo aclara *before* o *after*, basta el past simple: *After he **left** (o **had left**), we cleared up*. Compara:"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "When I arrived, they **left**.",
+              "es": "Llegué y entonces se fueron."
+            },
+            {
+              "en": "When I arrived, they **had left**.",
+              "es": "Ya se habían ido cuando llegué."
+            },
+            {
+              "en": "When I arrived, they **were leaving**.",
+              "es": "Se estaban yendo cuando llegué."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Un hábito o una serie de hechos terminados va en past simple, aunque dure mucho: *I **worked** nights for ten years*. El past continuous no equivale siempre al imperfecto español: «vivíamos en Vigo» es *we **lived** in Vigo*."
+        }
+      ]
+    },
+    {
+      "title": "«Used to», «would» y «be used to»",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Estructura",
+            "Significado",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "used to + infinitivo",
+              "Hábito o estado pasado que ya no se da",
+              "There **used to be** a cinema here."
+            ],
+            [
+              "would + infinitivo",
+              "Acción repetida en el pasado",
+              "Every Sunday he**'d bake** bread."
+            ],
+            [
+              "be used to + -ing o nombre",
+              "Estar acostumbrado",
+              "She**'s used to living** alone."
+            ],
+            [
+              "get used to + -ing o nombre",
+              "Acostumbrarse",
+              "You'll **get used to** the noise."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Would** no sirve para estados: *I **used to have** a motorbike*, no *I would have a motorbike*. Suele necesitar una referencia de tiempo que ya esté clara."
+        },
+        {
+          "type": "p",
+          "text": "En preguntas y negativas se escribe *Did you **use to**…?* y *I didn't **use to**…*. En registro formal también existe *I **used not to** smoke*."
+        },
+        {
+          "type": "note",
+          "text": "Para un hábito presente no hay «use to»: «suelo ir andando al trabajo» es *I **usually walk** to work*."
+        }
+      ]
+    },
+    {
+      "title": "Formas de futuro",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Forma",
+            "Cuándo",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "will",
+              "Decisión al momento, promesa, opinión sobre el futuro",
+              "I**'ll get** the door."
+            ],
+            [
+              "be going to",
+              "Intención previa o indicios visibles",
+              "Careful, that shelf**'s going to fall**!"
+            ],
+            [
+              "present continuous",
+              "Plan acordado, con fecha o personas",
+              "We**'re meeting** the architect on Monday."
+            ],
+            [
+              "present simple",
+              "Horarios y programas",
+              "The course **starts** on 4 May."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Para matizar más, y muy útiles en el examen:"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Expresión",
+            "Matiz",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "be about to + inf.",
+              "Va a pasar enseguida",
+              "Hurry up, it**'s about to start**."
+            ],
+            [
+              "be on the point / verge of + -ing",
+              "A punto de; a menudo, algo importante",
+              "The firm is **on the verge of collapsing**."
+            ],
+            [
+              "be due to + inf.",
+              "Previsto para un momento",
+              "The bridge **is due to reopen** in June."
+            ],
+            [
+              "be to + inf.",
+              "Anuncio oficial u orden; formal",
+              "The two leaders **are to meet** in Oslo."
+            ],
+            [
+              "be set to + inf.",
+              "Parece seguro; típico de la prensa",
+              "Prices **are set to rise** again."
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "*Be about to* no suele llevar una hora o una fecha: *It's about to leave*, pero *It's **due to leave** at ten*."
+        }
+      ]
+    },
+    {
+      "title": "Futuro continuo y futuro perfecto",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Forma",
+            "Uso",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "will be + -ing",
+              "En pleno desarrollo en un momento futuro",
+              "At noon I**'ll be sitting** my driving test."
+            ],
+            [
+              "will be + -ing",
+              "Algo que ocurrirá de todos modos; suena menos directo",
+              "**Will** you **be using** the car tonight?"
+            ],
+            [
+              "will have + participio",
+              "Terminado antes de un momento futuro",
+              "I**'ll have finished** by six."
+            ],
+            [
+              "will have been + -ing",
+              "Duración acumulada hasta ese momento",
+              "In May we**'ll have been running** the café for ten years."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "La pista habitual es **by** (*by then, by Friday, by the end of the year*): pide futuro perfecto. *At this time tomorrow* o *when you land* suelen pedir futuro continuo."
+        },
+        {
+          "type": "note",
+          "text": "*Will have + participio* expresa además una suposición sobre el pasado: *They**'ll have landed** by now* (ya habrán aterrizado)."
+        }
+      ]
+    },
+    {
+      "title": "El futuro visto desde el pasado",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Para contar lo que entonces era futuro, cada forma retrocede un paso:"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Desde hoy",
+            "Desde el pasado",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "will",
+              "would",
+              "She promised she **would write**."
+            ],
+            [
+              "is going to",
+              "was going to",
+              "I **was going to phone**, but I forgot."
+            ],
+            [
+              "is about to",
+              "was about to",
+              "We **were about to eat** when the lights went out."
+            ],
+            [
+              "is due to",
+              "was due to",
+              "It **was due to open** in March."
+            ],
+            [
+              "is to",
+              "was to",
+              "He **was to become** a famous surgeon."
+            ],
+            [
+              "is meeting",
+              "was meeting",
+              "I was nervous: I **was meeting** her parents that night."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "*Was going to* sugiere a menudo que el plan **no se cumplió**. *Was to* y *would* cuentan, en biografías y crónicas, lo que el destino traería después."
+        },
+        {
+          "type": "p",
+          "text": "Si algo previsto no llegó a ocurrir, el registro formal usa **was to have + participio**: *The ceremony **was to have taken place** outdoors*."
+        }
+      ]
+    },
+    {
+      "title": "Tiempos detrás de «when», «until» y «by the time»",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Detrás de *when, as soon as, once, until, before, after, while, by the time* y *the moment* no se usa «will» para el futuro: va en **presente** o en **present perfect**, si quieres remarcar que la acción está terminada."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Referencia",
+            "Tras el conector",
+            "En la otra parte"
+          ],
+          "rows": [
+            [
+              "Futuro",
+              "By the time you **get** this,",
+              "I**'ll have left**."
+            ],
+            [
+              "Pasado",
+              "By the time I **got** there,",
+              "they **had eaten**."
+            ],
+            [
+              "Futuro",
+              "Once you**'ve signed** it,",
+              "we**'ll send** you a copy."
+            ],
+            [
+              "Pasado",
+              "Until she **retired**,",
+              "she **had** never **travelled**."
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "«When» sí admite «will» cuando significa «cuándo» en una pregunta, directa o indirecta: *I don't know when they**'ll arrive** tomorrow*. Compara: *Call me when they **arrive** tomorrow*."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "bad": "I work here since 2019.",
+      "good": "I've worked here since 2019.",
+      "why": "El español usa el presente («trabajo aquí desde…»). Con «since» o «for», si la situación continúa, el inglés pide present perfect simple o continuo."
+    },
+    {
+      "bad": "Yesterday I've seen your sister.",
+      "good": "Yesterday I saw your sister.",
+      "why": "«Yesterday» es un momento terminado: past simple. En España decimos «hoy he visto», y eso lleva a usar de más el present perfect."
+    },
+    {
+      "bad": "I'll text you when I will arrive.",
+      "good": "I'll text you when I arrive.",
+      "why": "«Cuando llegue» es futuro, pero detrás de «when» se usa el presente."
+    },
+    {
+      "bad": "It's the first time I eat sushi.",
+      "good": "It's the first time I've eaten sushi.",
+      "why": "Con «it's the first time» se cuenta la experiencia hasta ahora: present perfect."
+    },
+    {
+      "bad": "I use to have dinner late.",
+      "good": "I usually have dinner late.",
+      "why": "«Used to» solo existe para el pasado. «Soler» en presente es «usually»."
+    },
+    {
+      "bad": "I'm used to get up early.",
+      "good": "I'm used to getting up early.",
+      "why": "En «be used to», «to» es una preposición: detrás va un nombre o «-ing»."
+    },
+    {
+      "bad": "We were knowing each other since school.",
+      "good": "We had known each other since school.",
+      "why": "«Know» es un verbo de estado y no va en continuo. Para lo que venía de antes, past perfect."
+    }
+  ],
+  "exam": [
+    "**Parte 4.** Cambios habituales: *never before → the first time*, *the last time → not since*, *on the point of → about to*, *find it strange → not be used to*, y *finish before → will have finished by the time*.",
+    "**Parte 2.** Suelen faltar palabras como *since*, *been*, *having*, *about*, *due*, *would* o *until*. Mira el resto de verbos antes de decidir el tiempo.",
+    "**Writing.** En una reseña, cuenta el argumento en present simple. En un informe, usa el present perfect para lo que ha cambiado y el past simple para lo que ocurrió en una fecha.",
+    "**Speaking, partes 1 y 4.** Lucen mucho *I've been meaning to…*, *I was going to… but…* y *By the time I retire, I'll have…*, porque muestran variedad con naturalidad."
+  ],
+  "exercises": [
+    {
+      "n": 1,
+      "type": "choice",
+      "prompt": "I ___ to write to the landlord about the damp for months, but I never seem to get round to it.",
+      "options": [
+        "mean",
+        "am meaning",
+        "have been meaning",
+        "had meant"
+      ],
+      "answer": "C",
+      "why": "«For months» une el pasado con hoy, así que hace falta un present perfect. «Mean to» (tener intención de) admite la forma continua precisamente en esta expresión.",
+      "others": {
+        "A": "El presente no puede abarcar un periodo con «for months».",
+        "B": "Tampoco el present continuous expresa duración hasta ahora.",
+        "D": "El past perfect necesitaría otro momento pasado como referencia, y «I never seem» está en presente."
+      }
+    },
+    {
+      "n": 2,
+      "type": "choice",
+      "prompt": "The company ___ three of its branches since the merger, and two more are under threat.",
+      "options": [
+        "has closed",
+        "has been closing",
+        "closed",
+        "had closed"
+      ],
+      "answer": "A",
+      "why": "«Since the merger» llega hasta hoy, y «three» indica un resultado contado: present perfect simple.",
+      "others": {
+        "B": "La forma continua destaca la actividad y no combina con una cantidad ya completa («three of its branches»).",
+        "C": "El past simple no acompaña a «since» cuando el periodo sigue abierto.",
+        "D": "No hay un momento pasado de referencia: la frase sigue en presente («are under threat»)."
+      }
+    },
+    {
+      "n": 3,
+      "type": "choice",
+      "prompt": "When I finally got through to a human being, I ___ to the same recorded tune for forty minutes.",
+      "options": [
+        "was listening",
+        "have been listening",
+        "listen",
+        "had been listening"
+      ],
+      "answer": "D",
+      "why": "La actividad venía de antes y duró hasta un momento pasado («got through»): past perfect continuous.",
+      "others": {
+        "A": "El past continuous no expresa lo que se llevaba haciendo hasta entonces: con «for forty minutes» hay que retroceder un paso más.",
+        "B": "El present perfect llega hasta ahora, no hasta un momento pasado.",
+        "C": "La historia está en pasado."
+      }
+    },
+    {
+      "n": 4,
+      "type": "choice",
+      "prompt": "Before the bypass was built, this ___ one of the noisiest streets in town.",
+      "options": [
+        "would be",
+        "used to be",
+        "was used to be",
+        "has been"
+      ],
+      "answer": "B",
+      "why": "Describe un estado del pasado que ya no se da: «used to + infinitivo».",
+      "others": {
+        "A": "«Would» sirve para acciones repetidas, no para estados como «be one of the noisiest streets».",
+        "C": "Mezcla dos estructuras: «be used to» significa estar acostumbrado y lleva «-ing».",
+        "D": "El present perfect llega hasta hoy, y aquí se habla de una época cerrada, antes de la circunvalación."
+      }
+    },
+    {
+      "n": 5,
+      "type": "choice",
+      "prompt": "Night shifts don't bother me in the least; after ten years as a nurse, I ___ in the daytime.",
+      "options": [
+        "used to sleep",
+        "am used to sleep",
+        "am used to sleeping",
+        "use to sleep"
+      ],
+      "answer": "C",
+      "why": "Está acostumbrada: «be used to + -ing», porque «to» es aquí una preposición.",
+      "others": {
+        "A": "Hablaría de una costumbre abandonada, y la frase explica por qué los turnos no le molestan ahora.",
+        "B": "Falta el «-ing» detrás de la preposición «to».",
+        "D": "Para hábitos presentes no existe «use to»; se diría «I usually sleep»."
+      }
+    },
+    {
+      "n": 6,
+      "type": "choice",
+      "prompt": "By the end of this year, she ___ at the museum for a quarter of a century.",
+      "options": [
+        "will be working",
+        "will have been working",
+        "has been working",
+        "is going to work"
+      ],
+      "answer": "B",
+      "why": "«By» marca un límite futuro y «for a quarter of a century», la duración acumulada hasta él: future perfect continuous.",
+      "others": {
+        "A": "El futuro continuo muestra algo en marcha en un momento, no el tiempo acumulado.",
+        "C": "El present perfect llega hasta hoy, no hasta final de año.",
+        "D": "Situaría los veinticinco años por delante, lo que choca con «by the end of this year»."
+      }
+    },
+    {
+      "n": 7,
+      "type": "choice",
+      "prompt": "The minister ___ to make a statement at six, but the press conference has just been postponed.",
+      "options": [
+        "was due",
+        "would",
+        "was on the point",
+        "was bound"
+      ],
+      "answer": "A",
+      "why": "«Be due to» indica algo previsto para una hora concreta. En pasado, el plan no se ha cumplido.",
+      "others": {
+        "B": "«Would» va seguido del infinitivo sin «to».",
+        "C": "Se construye con «of + -ing»: «was on the point of making».",
+        "D": "«Was bound to» significa que era inevitable, justo lo contrario de algo que se aplaza."
+      }
+    },
+    {
+      "n": 8,
+      "type": "choice",
+      "prompt": "I'll let you know what I think as soon as I ___ through the whole report.",
+      "options": [
+        "will get",
+        "would get",
+        "had got",
+        "have got"
+      ],
+      "answer": "D",
+      "why": "Tras «as soon as» no se usa «will». El present perfect subraya que antes habrá terminado de leerlo.",
+      "others": {
+        "A": "Es futuro, pero detrás de «as soon as» va presente o present perfect.",
+        "B": "«Would» situaría la frase en un relato pasado, y la otra parte lleva «I'll».",
+        "C": "El past perfect se refiere al pasado, y todavía no lo ha leído."
+      }
+    },
+    {
+      "n": 9,
+      "type": "gap",
+      "prompt": "She's normally very easy-going, but this week she is ___ (be) extremely difficult about the seating plan.",
+      "hint": "Una palabra: la forma correcta de «be».",
+      "answers": [
+        "being"
+      ],
+      "why": "«Is being difficult» describe una conducta pasajera, no su carácter.",
+      "others": "«Is been» no existe: tras «is» va «being» en la forma continua."
+    },
+    {
+      "n": 10,
+      "type": "gap",
+      "prompt": "According to an official statement, the Queen of Denmark ___ to open the new wing of the hospital next month.",
+      "hint": "Una palabra: una forma de «be».",
+      "answers": [
+        "is"
+      ],
+      "why": "«Be to + infinitivo» sirve para anuncios oficiales: está previsto que la inaugure.",
+      "others": "«Will» no puede ir delante de «to». «Is due to» también sería correcto, pero ocupa dos palabras."
+    },
+    {
+      "n": 11,
+      "type": "gap",
+      "prompt": "In 1851 he sailed for Australia, little knowing that he ___ never see his parents again.",
+      "hint": "Una palabra: lo que aún estaba por llegar.",
+      "answers": [
+        "would"
+      ],
+      "why": "Es el futuro visto desde el pasado: en 1851 aún no había ocurrido.",
+      "others": "«Will» exigiría un relato en presente. Otra opción formal es «was never to see»."
+    },
+    {
+      "n": 12,
+      "type": "gap",
+      "prompt": "Please don't move anything until the police ___ (arrive).",
+      "hint": "Usa la forma correcta de «arrive».",
+      "answers": [
+        "arrive",
+        "have arrived"
+      ],
+      "why": "Detrás de «until» el futuro se expresa con presente o present perfect. Además, «police» es plural.",
+      "others": "«Will arrive» es el error típico, y «arrives» no concuerda con «police»."
+    },
+    {
+      "n": 13,
+      "type": "gap",
+      "prompt": "The pitch was waterlogged because it ___ (rain) steadily since dawn.",
+      "hint": "Usa la forma correcta de «rain».",
+      "answers": [
+        "had been raining",
+        "had rained"
+      ],
+      "why": "La lluvia es anterior a «was waterlogged» y explica el estado del campo. El past perfect continuous es lo más natural, porque destaca la duración.",
+      "others": "«Was raining» no combina con «since dawn»."
+    },
+    {
+      "n": 14,
+      "type": "rewrite",
+      "lead": "We have never missed a deadline before.",
+      "key": "TIME",
+      "before": "This is the first",
+      "after": "a deadline.",
+      "answers": [
+        "time we have missed",
+        "time that we have missed",
+        "time we have ever missed",
+        "time that we have ever missed",
+        "time we have failed to meet"
+      ],
+      "why": "Con «this is the first time» se usa el present perfect, aunque en español digamos «es la primera vez que incumplimos».",
+      "others": "«The first time we miss» calca el presente español."
+    },
+    {
+      "n": 15,
+      "type": "rewrite",
+      "lead": "The builders will finish the job before we get back from Rome.",
+      "key": "HAVE",
+      "before": "By the time we get back from Rome, the builders",
+      "after": "the job.",
+      "answers": [
+        "will have finished",
+        "will already have finished",
+        "will have already finished",
+        "will have completed",
+        "will already have completed",
+        "will have already completed",
+        "are going to have finished",
+        "should have finished"
+      ],
+      "why": "«By the time» pone un límite futuro y la acción estará acabada antes: future perfect.",
+      "others": "«Will finish» diría que terminan después de ese momento o justo en él, y además falta la palabra clave."
+    },
+    {
+      "n": 16,
+      "type": "rewrite",
+      "lead": "She was on the point of resigning when they offered her a promotion.",
+      "key": "ABOUT",
+      "before": "She",
+      "after": "when they offered her a promotion.",
+      "answers": [
+        "was about to resign",
+        "was just about to resign",
+        "was about to quit",
+        "was just about to quit"
+      ],
+      "why": "«Be about to + infinitivo» equivale a «be on the point of + -ing». En pasado, la acción quedó interrumpida.",
+      "others": "No se dice «was about resigning»: hace falta «to + infinitivo»."
+    },
+    {
+      "n": 17,
+      "type": "rewrite",
+      "lead": "I still find it strange to drive on the left.",
+      "key": "USED",
+      "before": "I still",
+      "after": "on the left.",
+      "answers": [
+        "am not used to driving",
+        "have not got used to driving",
+        "have not gotten used to driving",
+        "have not become used to driving",
+        "have not grown used to driving",
+        "cannot get used to driving",
+        "am not quite used to driving",
+        "am not really used to driving",
+        "am not fully used to driving",
+        "do not feel used to driving"
+      ],
+      "why": "Si algo te sigue resultando raro, no estás acostumbrado: «not be / get used to + -ing».",
+      "others": "«I still used to drive» hablaría de una costumbre pasada, y «used to drive» sin «-ing» es el error más común."
+    },
+    {
+      "n": 18,
+      "type": "fix",
+      "prompt": "I'm living here since 2018 and I've never had any trouble with the neighbours.",
+      "answers": [
+        "I've lived here since 2018 and I've never had any trouble with the neighbours",
+        "I've been living here since 2018 and I've never had any trouble with the neighbours"
+      ],
+      "why": "La situación empezó en 2018 y continúa: con «since» hace falta present perfect, simple o continuo."
+    },
+    {
+      "n": 19,
+      "type": "fix",
+      "prompt": "I'm thinking your idea is excellent, but we can't afford it.",
+      "answers": [
+        "I think your idea is excellent, but we can't afford it",
+        "I think that your idea is excellent, but we can't afford it"
+      ],
+      "why": "Cuando «think» significa opinar es un verbo de estado y va en present simple. «I'm thinking» se usa para darle vueltas a algo: «I'm thinking about your idea»."
+    },
+    {
+      "n": 20,
+      "type": "fix",
+      "prompt": "When I was at university, I was used to get up at noon.",
+      "answers": [
+        "When I was at university, I used to get up at noon",
+        "When I was at university, I would get up at noon",
+        "When I was at university, I got up at noon",
+        "When I was at university, I usually got up at noon",
+        "When I was at university, I was used to getting up at noon"
+      ],
+      "why": "Para un hábito pasado: «used to + infinitivo», sin «was». También vale «would», porque es una acción repetida. «I was used to getting up» es correcto, pero significa «estaba acostumbrado a»."
+    }
+  ]
+}

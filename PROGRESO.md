@@ -1,6 +1,6 @@
 # Progreso
 
-**Estado: primera entrega terminada y publicada, pendiente del visto bueno del usuario. La segunda no se ha empezado y no debe empezarse hasta que conteste.**
+**Estado: primera entrega publicada, con los cambios que pidió el usuario; pendiente de su visto bueno. La segunda no se ha empezado y no debe empezarse hasta que conteste.**
 
 Publicada en https://jpg230.github.io/ruta-c1/
 
@@ -14,7 +14,7 @@ Para continuar en otro ordenador: clonar `https://github.com/jpg230/ruta-c1`, co
 | Aplicación: pantallas, motor, repaso, progreso sin cuenta, PWA | hecho |
 | 24 ejercicios de examen (dos por parte: `001` examen, `002` exigente) | hecho, resueltos a ciegas y corregidos |
 | 12 audios de Listening | hecho, comparados con el guion por Whisper |
-| 4 temas de gramática (65 ejercicios), 40 verbos irregulares, 40 phrasal verbs | hecho |
+| 4 temas de gramática (65 ejercicios), 203 verbos irregulares, 447 phrasal verbs | hecho |
 | Una tarea de Writing y un juego de Speaking con 6 fotografías | hecho |
 | Pruebas unitarias (corrección, puntuación, repaso, fusión) | hecho |
 | Pruebas de navegador a 390 y 1280 px | hecho, en local y sobre la dirección publicada |
@@ -23,14 +23,20 @@ Para continuar en otro ordenador: clonar `https://github.com/jpg230/ruta-c1`, co
 
 ## Sin comprobar
 
-- Naturalidad de las voces: nadie las ha escuchado todavía; solo hay comprobación automática.
+- Naturalidad de las voces: nadie las ha escuchado todavía; se eligieron con medidas automáticas de naturalidad, entonación y acento.
+- Los últimos 12 verbos y 15 phrasal verbs añadidos se han releído, pero no han tenido la revisión independiente que sí tuvo el resto.
 - Instalación y uso en un teléfono real, y en Safari de iPhone: se ha probado con Edge, en tamaño de móvil y de ordenador.
 - Speaking y Writing no han tenido revisión independiente.
 
 ## Cambios pedidos por el usuario tras probarla
 
-(pendiente)
+| Cambio | Estado |
+|---|---|
+| Verbos irregulares: todos en una lista, con opción «Por tipos» | hecho |
+| Phrasal verbs: inglés, español y ejemplo a la vista; nota solo donde hace falta | hecho |
+| Más contenido: de 40 a 203 verbos y de 40 a 447 phrasal verbs | hecho |
+| Voces más naturales en los 12 audios (Qwen3-TTS, acento británico) | hecho; falta que el usuario las escuche |
 
 ## Segunda entrega
 
-Sin empezar. Orden: gramática y listas completas; Reading y Use of English; Listening; Writing, Speaking, prueba de nivel y simulacros; cuentas y sincronización con el emulador de Firebase; revisión final.
+Sin empezar. Orden: gramática completa (las listas ya lo están); Reading y Use of English; Listening; Writing, Speaking, prueba de nivel y simulacros; cuentas y sincronización con el emulador de Firebase; revisión final.

@@ -1,0 +1,803 @@
+{
+  "id": "relatives",
+  "order": 9,
+  "title": "Oraciones de relativo",
+  "summary": "Con y sin comas, preposiciones, «whose», «which» de frase, reducidas y «whatever».",
+  "keywords": [
+    "relative clauses",
+    "defining",
+    "non-defining",
+    "who",
+    "which",
+    "that",
+    "whose",
+    "whom",
+    "of which",
+    "whereby",
+    "whatever",
+    "whoever",
+    "whichever",
+    "what",
+    "in which case",
+    "by which time",
+    "relativo",
+    "comas",
+    "oraciones reducidas"
+  ],
+  "sections": [
+    {
+      "title": "Qué pronombre usar",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Pronombre",
+            "Se refiere a",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "who",
+              "personas",
+              "the woman **who** runs the shop"
+            ],
+            [
+              "which",
+              "cosas, animales, ideas",
+              "a decision **which** upset many people"
+            ],
+            [
+              "that",
+              "personas o cosas, solo sin comas",
+              "the bus **that** goes to the airport"
+            ],
+            [
+              "whom",
+              "personas, como objeto (formal)",
+              "the candidate **whom** we chose"
+            ],
+            [
+              "whose",
+              "posesión: personas y cosas",
+              "a firm **whose** profits have doubled"
+            ],
+            [
+              "where, when, why",
+              "lugar, tiempo, motivo",
+              "the year **when** we met"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "El pronombre **sustituye** al sujeto o al objeto, así que no lo repitas: *the film that I saw*, no *the film that I saw it*."
+        },
+        {
+          "type": "note",
+          "text": "En lugar de «whom», al hablar se usa «who» o nada: *the candidate (who) we chose*. «Whom» solo es obligatorio **justo detrás de una preposición**: *to whom*, *of whom*."
+        }
+      ]
+    },
+    {
+      "title": "Con comas y sin comas",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "",
+            "Sin comas (especificativa)",
+            "Con comas (explicativa)"
+          ],
+          "rows": [
+            [
+              "Función",
+              "Identifica de quién o de qué hablas",
+              "Añade un dato; se puede quitar"
+            ],
+            [
+              "«That»",
+              "sí",
+              "no"
+            ],
+            [
+              "Omitir el pronombre",
+              "sí, si es objeto",
+              "no"
+            ],
+            [
+              "Ejemplo",
+              "The flat **that I liked** was too expensive.",
+              "The flat, **which I liked**, was too expensive."
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "My sister **who lives in Oslo** is a vet.",
+              "es": "Tengo varias hermanas: hablo de la de Oslo."
+            },
+            {
+              "en": "My sister, **who lives in Oslo**, is a vet.",
+              "es": "Tengo una, o ya sabes de cuál hablo. Lo de Oslo es un dato añadido."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Tras un nombre propio o algo único casi siempre hay comas: *Lisbon,* **which** *I visited in May, …*"
+        },
+        {
+          "type": "note",
+          "text": "Para cosas y sin comas, «that» y «which» son intercambiables en británico. Se prefiere **that** después de *all, everything, something, nothing, little, much, the only* y de superlativos: *the best meal* **(that)** *I've ever had*."
+        }
+      ]
+    },
+    {
+      "title": "Cuándo se puede omitir el pronombre",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Función del pronombre",
+            "¿Se omite?",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "Objeto, sin comas",
+              "Sí",
+              "The man **(who) you met** is my uncle."
+            ],
+            [
+              "Objeto de una preposición final",
+              "Sí",
+              "The bed **(that) I slept in** was too soft."
+            ],
+            [
+              "Sujeto",
+              "No",
+              "The man **who called** is my uncle."
+            ],
+            [
+              "Cualquiera, con comas",
+              "No",
+              "Tom, **who you met**, is my uncle."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Truco: si detrás del hueco hay **otro sujeto** (*you met*), puedes omitirlo. Si hay un **verbo** (*called*), no."
+        }
+      ]
+    },
+    {
+      "title": "Preposiciones, «of which» y «of whom»",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Registro",
+            "Posición",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "Formal",
+              "preposición + which / whom / whose",
+              "the project **on which** we are working"
+            ],
+            [
+              "Neutro e informal",
+              "al final",
+              "the project **(that)** we're working **on**"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Detrás de una preposición solo caben **which** (cosas), **whom** (personas) y **whose**. Ni «that» ni, en inglés cuidado, «who»: *the colleague* **to whom** *I spoke*. En los phrasal verbs, la partícula no se separa: *the noise* **(that)** *we had to* **put up with**."
+        },
+        {
+          "type": "p",
+          "text": "**Cantidad + of which / of whom**, siempre con comas:"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Se refiere a",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "cosas",
+              "She has written six novels, **two of which** have won prizes."
+            ],
+            [
+              "personas",
+              "He has four cousins, **none of whom** he ever sees."
+            ],
+            [
+              "otros sustantivos",
+              "a contract, **the terms of which** are confidential"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Sirven *all, both, each, half, many, most, much, neither, none, several, some*, los números y los superlativos: **the youngest of whom** *is five*."
+        },
+        {
+          "type": "note",
+          "text": "Con «of them» necesitas otra oración: *He has four cousins,* **and** *he never sees any* **of them**. Unir las dos frases solo con una coma es un error."
+        }
+      ]
+    },
+    {
+      "title": "Whose, where, when, why y «the way»",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Palabra",
+            "Alternativas",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "whose + sustantivo (sin artículo)",
+              "the… of which (cosas, formal)",
+              "a house **whose** roof had collapsed"
+            ],
+            [
+              "where",
+              "in / at / on which",
+              "the hotel **where** / **in which** we stayed"
+            ],
+            [
+              "when",
+              "in / on which, that, nada",
+              "the day **(when / that)** she left"
+            ],
+            [
+              "the reason why",
+              "that, nada, for which (formal)",
+              "the reason **(why / that)** I called"
+            ],
+            [
+              "the way",
+              "that, in which, nada",
+              "I like the way **(that / in which)** she talks."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Where o which.** Usa «where» si equivale a «allí»: *the town* **where** *I work* (trabajo allí). Si el lugar es el sujeto o el objeto del verbo, usa «which» o «that»: *a town* **which** *I love* (amo la ciudad). «Where» vale también para *situation*, *case*, *point* o *stage*: *We've reached a point* **where** *we have to decide*."
+        },
+        {
+          "type": "note",
+          "text": "Nunca *the way how*: elige una de las dos. *I like* **the way** *she talks* o *I like* **how** *she talks*."
+        }
+      ]
+    },
+    {
+      "title": "«Which» referido a toda la frase",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Tras una coma, «which» puede resumir **todo lo anterior**. En español es *lo que* o *lo cual*; en inglés, **nunca «what»** ni «that»."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "He forgot my birthday, **which** hurt me.",
+              "es": "Lo que me dolió fue que lo olvidara."
+            },
+            {
+              "en": "The road was closed, **which is why** we were late.",
+              "es": "Por eso llegamos tarde."
+            },
+            {
+              "en": "She speaks Arabic, **which means** she'll get the job.",
+              "es": "Lo que significa que le darán el trabajo."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "head": [
+            "Fórmula",
+            "Significado",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "in which case",
+              "en cuyo caso",
+              "It may be full, **in which case** we'll go elsewhere."
+            ],
+            [
+              "by which time",
+              "y para entonces",
+              "He rang at ten, **by which time** I was asleep."
+            ],
+            [
+              "at which point",
+              "y en ese momento",
+              "She laughed, **at which point** he walked out."
+            ],
+            [
+              "as a result of which",
+              "a consecuencia de lo cual",
+              "The pipe burst, **as a result of which** we lost everything."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Relativas reducidas",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Puedes suprimir pronombre y auxiliar cuando el pronombre es **sujeto**."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Forma",
+            "Equivale a",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "-ing (activa)",
+              "who is waiting, that leads",
+              "the people **waiting** outside; a path **leading** to the beach"
+            ],
+            [
+              "participio (pasiva)",
+              "that was / is made",
+              "a film **made** in 1950"
+            ],
+            [
+              "being + participio (pasiva en curso)",
+              "that is being built",
+              "the houses **being built** there"
+            ],
+            [
+              "infinitivo tras ordinal, superlativo, only",
+              "who left",
+              "the last person **to leave**"
+            ],
+            [
+              "infinitivo (algo por hacer)",
+              "that you must read",
+              "a report **to read** / **to be read** by Monday"
+            ],
+            [
+              "adjetivo + complemento",
+              "who are keen",
+              "anyone **keen** to join"
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "El -ing no sirve para una acción única ya terminada: *The boy* **who broke** *the window has apologised*, no *The boy breaking the window*. Y si el infinitivo lleva preposición, no la pierdas: *someone to talk* **to**, *a chair to sit* **on**."
+        }
+      ]
+    },
+    {
+      "title": "What, whatever, whoever, whichever, whereby",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Palabra",
+            "Significado",
+            "Ejemplo"
+          ],
+          "rows": [
+            [
+              "what",
+              "lo que (= the thing that)",
+              "**What** you need is a holiday."
+            ],
+            [
+              "whatever",
+              "lo que sea que; sea lo que sea",
+              "**Whatever** happens, stay calm."
+            ],
+            [
+              "whoever",
+              "quien; sea quien sea",
+              "**Whoever** told you that was wrong."
+            ],
+            [
+              "whichever",
+              "el que sea (opciones limitadas)",
+              "Take **whichever** suits you best."
+            ],
+            [
+              "wherever, whenever, however",
+              "dondequiera, cuando, por muy… que",
+              "**However** hard I try, I can't do it."
+            ],
+            [
+              "whereby",
+              "por el cual (formal)",
+              "a scheme **whereby** staff can buy shares"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "«What» ya incluye su antecedente, así que no lleva otro delante: *everything* **(that)** *you said*, no *everything what you said*. *Whatever*, *whoever* y *whichever* equivalen a **no matter what / who / which** cuando significan *sea cual sea*."
+        },
+        {
+          "type": "note",
+          "text": "La forma depende de su función en **su propia** oración: *Give it to* **whoever** *needs it* (es el sujeto de «needs»). «Whomever» es muy formal y poco frecuente."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "bad": "The people which live upstairs are very noisy.",
+      "good": "The people who live upstairs are very noisy.",
+      "why": "Para personas, «who» o «that». «Which» es para cosas."
+    },
+    {
+      "bad": "Is this the book that you were looking for it?",
+      "good": "Is this the book that you were looking for?",
+      "why": "«That» ya es el objeto. En español hablado decimos «el libro que lo buscabas»; en inglés, el pronombre sobra."
+    },
+    {
+      "bad": "Our boss, that never arrives on time, complained about the delay.",
+      "good": "Our boss, who never arrives on time, complained about the delay.",
+      "why": "«That» no se usa entre comas."
+    },
+    {
+      "bad": "She passed first time, what surprised everybody.",
+      "good": "She passed first time, which surprised everybody.",
+      "why": "«Lo que» referido a toda la frase es «which», con coma."
+    },
+    {
+      "bad": "I don't agree with all what you say.",
+      "good": "I don't agree with everything you say.",
+      "why": "Con «all» o «everything» no se usa «what». Vale «everything (that) you say» o «all (that) you say»."
+    },
+    {
+      "bad": "That is the reason because I left.",
+      "good": "That is the reason why I left.",
+      "why": "«El motivo por el que» es «the reason why», «the reason that» o simplemente «the reason I left»."
+    },
+    {
+      "bad": "The company in that I work is moving to Vigo.",
+      "good": "The company in which I work is moving to Vigo.",
+      "why": "Detrás de una preposición no puede ir «that». Más natural al hablar: «the company I work for»."
+    }
+  ],
+  "exam": [
+    "**Parte 2.** Es de lo que más cae: *which* tras una preposición o tras una coma, *whose* delante de un sustantivo, *whom* detrás de «of», *what* sin antecedente, *whatever* al principio de la frase. Mira qué hay a cada lado del hueco.",
+    "**Parte 4.** Se unen dos frases con *none of whom* o *most of which*, se convierte *that's the reason* en *which is why* y *it doesn't matter which* en *whichever*.",
+    "**Parte 7.** Para encajar los párrafos, pregúntate a qué se refieren *which*, *this* o *those who*: si el antecedente no está en el párrafo anterior, no es ese.",
+    "**Writing.** *The way in which*, *a system whereby* y las relativas reducidas (*measures* **aimed at** *reducing waste*) dan un tono formal y ahorran palabras."
+  ],
+  "exercises": [
+    {
+      "n": 1,
+      "type": "choice",
+      "prompt": "This is a region ___ I have always wanted to visit.",
+      "options": [
+        "where",
+        "which",
+        "in which",
+        "whose"
+      ],
+      "answer": "B",
+      "why": "La región es el objeto de «visit», así que hace falta «which» (o «that», o nada).",
+      "others": {
+        "A": "«Where» equivaldría a «there», y «visit» necesita un objeto: «visit it».",
+        "C": "«Visit» no lleva la preposición «in».",
+        "D": "«Whose» indica posesión y necesita un sustantivo detrás."
+      }
+    },
+    {
+      "n": 2,
+      "type": "fix",
+      "prompt": "My father, that is 78, still cycles to work.",
+      "answers": [
+        "My father, who is 78, still cycles to work",
+        "My father, who is 78 years old, still cycles to work",
+        "My father, aged 78, still cycles to work",
+        "My father, 78, still cycles to work",
+        "My father is 78 and still cycles to work",
+        "My father, who still cycles to work, is 78"
+      ],
+      "why": "Entre comas no se usa «that»: para una persona, «who»."
+    },
+    {
+      "n": 3,
+      "type": "fix",
+      "prompt": "The couple that we met them on holiday have invited us to stay.",
+      "answers": [
+        "The couple that we met on holiday have invited us to stay",
+        "The couple we met on holiday have invited us to stay",
+        "The couple who we met on holiday have invited us to stay",
+        "The couple whom we met on holiday have invited us to stay",
+        "The couple that we met on holiday has invited us to stay",
+        "The couple we met on holiday has invited us to stay",
+        "The couple who we met on holiday has invited us to stay",
+        "The couple whom we met on holiday has invited us to stay"
+      ],
+      "why": "El relativo ya es el objeto de «met», así que «them» sobra. También puedes omitir el pronombre: «the couple we met»."
+    },
+    {
+      "n": 4,
+      "type": "choice",
+      "prompt": "The company has forty employees, most ___ work from home.",
+      "options": [
+        "of them",
+        "of who",
+        "of whom",
+        "of which"
+      ],
+      "answer": "C",
+      "why": "«Cantidad + of whom» une la segunda oración y se refiere a personas.",
+      "others": {
+        "A": "Dejaría dos oraciones completas unidas solo con una coma. Haría falta «and most of them».",
+        "B": "Detrás de una preposición, en inglés cuidado se usa «whom», no «who».",
+        "D": "«Which» se refiere a cosas, no a empleados."
+      }
+    },
+    {
+      "n": 5,
+      "type": "gap",
+      "prompt": "The colleague to ___ I had addressed the letter had already left the company.",
+      "answers": [
+        "whom"
+      ],
+      "why": "Detrás de una preposición y para una persona, solo «whom».",
+      "others": "«That» no puede ir detrás de una preposición, y «which» es para cosas. Al hablar se diría «the colleague I had addressed the letter to»."
+    },
+    {
+      "n": 6,
+      "type": "gap",
+      "prompt": "She's one of the few politicians ___ judgement I trust.",
+      "answers": [
+        "whose"
+      ],
+      "why": "«Whose + sustantivo» expresa posesión: confío en su criterio.",
+      "others": "«Who» necesitaría un verbo detrás, y «of who judgement» no es posible."
+    },
+    {
+      "n": 7,
+      "type": "choice",
+      "prompt": "I've never liked ___ he speaks to waiters.",
+      "options": [
+        "the way",
+        "the way how",
+        "the way which",
+        "the way what"
+      ],
+      "answer": "A",
+      "why": "«The way + sujeto + verbo», sin nada en medio. También valen «the way that» y «the way in which».",
+      "others": {
+        "B": "«The way» y «how» significan lo mismo: se usa uno u otro, no los dos.",
+        "C": "Con «which» falta la preposición: «the way in which».",
+        "D": "«What» no admite un antecedente delante."
+      }
+    },
+    {
+      "n": 8,
+      "type": "choice",
+      "prompt": "The trains were on strike, ___ meant I had to walk to work.",
+      "options": [
+        "what",
+        "that",
+        "it",
+        "which"
+      ],
+      "answer": "D",
+      "why": "«Which» resume toda la frase anterior: el hecho de que hubiera huelga.",
+      "others": {
+        "A": "«What» no puede referirse a algo que ya se ha dicho; es el calco de «lo que».",
+        "B": "«That» no introduce relativas con coma.",
+        "C": "«It» empezaría otra oración, y no basta una coma para unirlas."
+      }
+    },
+    {
+      "n": 9,
+      "type": "choice",
+      "prompt": "It may rain on Saturday, ___ we'll hold the party indoors.",
+      "options": [
+        "in that case",
+        "in which case",
+        "in case",
+        "by which"
+      ],
+      "answer": "B",
+      "why": "«In which case» (en cuyo caso) enlaza la consecuencia con la posibilidad anterior.",
+      "others": {
+        "A": "Significa lo mismo, pero no une oraciones: iría tras un punto o punto y coma.",
+        "C": "«In case» significa por si acaso y no va con «will».",
+        "D": "«By which» necesitaría algo que hiciera de medio («the system by which»)."
+      }
+    },
+    {
+      "n": 10,
+      "type": "gap",
+      "prompt": "We finally landed at four in the morning, by ___ time all the restaurants had closed.",
+      "answers": [
+        "which"
+      ],
+      "why": "«By which time» significa y para entonces, y enlaza con la hora mencionada.",
+      "others": "«By that time» existe, pero empezaría otra oración y no basta una coma: haría falta «and by that time»."
+    },
+    {
+      "n": 11,
+      "type": "choice",
+      "prompt": "Passengers ___ to Leeds should change at York.",
+      "options": [
+        "travelled",
+        "who travelling",
+        "travelling",
+        "are travelling"
+      ],
+      "answer": "C",
+      "why": "Relativa reducida: «travelling» equivale a «who are travelling».",
+      "others": {
+        "A": "El participio pasado tiene sentido pasivo, y aquí los pasajeros hacen la acción.",
+        "B": "Si mantienes «who», necesitas el auxiliar: «who are travelling».",
+        "D": "Falta el relativo, y la frase tendría dos verbos principales."
+      }
+    },
+    {
+      "n": 12,
+      "type": "choice",
+      "prompt": "The bridge ___ across the estuary at the moment will cut journey times by half.",
+      "options": [
+        "being built",
+        "built",
+        "building",
+        "is being built"
+      ],
+      "answer": "A",
+      "why": "Pasiva y en curso («at the moment»): «being built» = «which is being built».",
+      "others": {
+        "B": "«Built» indicaría que ya está terminado, lo que choca con «at the moment».",
+        "C": "Es activa: el puente no construye nada.",
+        "D": "Falta el relativo («which is being built»); así hay dos verbos principales."
+      }
+    },
+    {
+      "n": 13,
+      "type": "gap",
+      "prompt": "Before we take a vote, there are still several points ___ (discuss).",
+      "hint": "Usa un infinitivo.",
+      "answers": [
+        "to discuss",
+        "to be discussed"
+      ],
+      "why": "El infinitivo reduce una relativa que habla de algo pendiente: «that we have to discuss».",
+      "others": "«Discussed» indicaría que ya se han tratado, lo contrario de «still»."
+    },
+    {
+      "n": 14,
+      "type": "choice",
+      "prompt": "___ wins the election will inherit a huge deficit.",
+      "options": [
+        "Anyone",
+        "Whatever",
+        "Whom",
+        "Whoever"
+      ],
+      "answer": "D",
+      "why": "«Whoever» es quien gane, sea quien sea: hace de sujeto de «wins» y de toda la oración a la vez.",
+      "others": {
+        "A": "Haría falta un relativo: «Anyone who wins».",
+        "B": "«Whatever» se refiere a cosas, no a la persona que gana.",
+        "C": "«Whom» es una forma de objeto, y aquí hace falta el sujeto de «wins»."
+      }
+    },
+    {
+      "n": 15,
+      "type": "gap",
+      "prompt": "___ surprised me most was how calm everybody seemed.",
+      "answers": [
+        "What"
+      ],
+      "why": "«What» = «the thing that»: lo que más me sorprendió.",
+      "others": "«Which» necesita un antecedente, y al principio de la frase no lo hay. «That» tampoco sirve aquí."
+    },
+    {
+      "n": 16,
+      "type": "gap",
+      "prompt": "The two sisters have an arrangement ___ each of them looks after the shop for six months a year.",
+      "hint": "Una sola palabra, formal, equivalente a «by which».",
+      "answers": [
+        "whereby"
+      ],
+      "why": "«Whereby» equivale a «by which» o «according to which» y es propio de *arrangement*, *system*, *scheme* o *agreement*.",
+      "others": "«Where» se oye con ese sentido al hablar, pero es menos preciso. «Which» necesitaría una preposición: «under which»."
+    },
+    {
+      "n": 17,
+      "type": "rewrite",
+      "lead": "He has three daughters, but not one of them lives in Spain.",
+      "key": "WHOM",
+      "before": "He has three daughters,",
+      "after": "in Spain.",
+      "answers": [
+        "none of whom lives",
+        "none of whom live",
+        "none of whom is living",
+        "none of whom are living",
+        "not one of whom lives"
+      ],
+      "why": "«None of whom»: cantidad + «of whom» para personas. Tras «none», el verbo puede ir en singular o en plural.",
+      "others": "«None of whom don't live» sería una doble negación, y «none of them» necesitaría una conjunción."
+    },
+    {
+      "n": 18,
+      "type": "rewrite",
+      "lead": "There is nowhere to park here. That's the reason I came by bus.",
+      "key": "WHY",
+      "before": "There is nowhere to park here,",
+      "after": "by bus.",
+      "answers": [
+        "which is why I came",
+        "which explains why I came",
+        "and that is why I came",
+        "and this is why I came",
+        "so that is why I came"
+      ],
+      "why": "«Which is why» resume lo anterior y presenta la consecuencia: por eso vine en autobús.",
+      "others": "«What is why» es el calco de «lo que»: para referirse a toda la frase se usa «which»."
+    },
+    {
+      "n": 19,
+      "type": "rewrite",
+      "lead": "We stayed in a hotel that was right on the beach.",
+      "key": "WHICH",
+      "before": "The hotel",
+      "after": "was right on the beach.",
+      "answers": [
+        "in which we stayed",
+        "which we stayed in",
+        "at which we stayed",
+        "which we stayed at",
+        "in which we were staying",
+        "at which we were staying",
+        "which we were staying in",
+        "which we were staying at"
+      ],
+      "why": "«Which» necesita la preposición de «stay in / at», delante (formal) o al final.",
+      "others": "«The hotel which we stayed» se queda sin preposición. Con «where» no haría falta, pero la palabra clave es «which»."
+    },
+    {
+      "n": 20,
+      "type": "rewrite",
+      "lead": "It doesn't matter which route you take; you'll hit traffic.",
+      "key": "WHICHEVER",
+      "before": "You'll hit traffic",
+      "after": "take.",
+      "answers": [
+        "whichever route you",
+        "whichever route you decide to",
+        "whichever route you choose to",
+        "whichever way you",
+        "whichever road you",
+        "whichever of the routes you"
+      ],
+      "why": "«Whichever + sustantivo» equivale a «no matter which»: tomes la ruta que tomes.",
+      "others": "«Whichever route do you» invierte el orden, y no es una pregunta."
+    }
+  ]
+}

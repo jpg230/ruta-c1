@@ -30,7 +30,7 @@ export type Memory = {
   state: number
   last_review?: number
 }
-/** id: `q:ejercicio:n`, `g:tema:n`, `pv:id`, `iv:id` o `w:texto`. Gana la versión más reciente. */
+/** id: `q:ejercicio:n`, `g:tema:n`, `pv:id`, `iv:id`, `co|vo|cn|wf|cf:id` (listas) o `w:texto`. Gana la versión más reciente. */
 export type Card = {
   id: string
   memory: Memory
