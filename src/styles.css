@@ -172,7 +172,7 @@ mark.hl { cursor: pointer; }
 .split.docked > .text, .split.docked > .qs { visibility: visible; }
 .split.docked > .qs { grid-area: 2 / 1; border-top: 1px solid var(--line); background: var(--surface); padding-block: .5rem calc(.6rem + env(safe-area-inset-bottom)); max-height: 55dvh; }
 @media (max-width: 899px) { .docked .q:not(.now) { display: none; } .docked .q { border: 0; padding: 0; background: none; } .docked .options { grid-template-columns: 1fr 1fr; } .docked .discard { display: none; } }
-@media (max-width: 899px) { .player input[type=range] { order: -1; flex-basis: 100%; height: 32px; } .player select { margin-left: auto; } }
+@media (max-width: 899px) { .main .player input[type=range] { order: -1; flex-basis: 100%; height: 32px; } .player select { margin-left: auto; } }
 @media (min-width: 900px) {
   .paneswitch { display: none; }
   .runner { padding-bottom: 0; padding-right: 0; }

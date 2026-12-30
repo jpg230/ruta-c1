@@ -67,7 +67,7 @@ test('cerrar y reabrir a mitad conserva pantalla, respuestas y tiempo; atrás no
   await expect(p).toHaveURL(/#\/ejercicio\/rue5-001/)
   await expect(p.locator('[data-q="1"] .opt').nth(1)).toHaveClass(/on/)
   await expect(p.locator('[data-q="2"] .opt').first()).toHaveClass(/out/)
-  await expect(p.locator('.bar .sub')).toContainText('1 de 6')
+  await expect(p.locator('.bar .sub')).toContainText('1/6')
   expect(await p.locator('.bar .sub').textContent()).not.toContain('0:00')
   await p.goBack()
   await expect(p).toHaveURL(/#\/$/)

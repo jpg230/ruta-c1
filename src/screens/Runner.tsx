@@ -110,7 +110,7 @@ function Running({ ex, d, draft }: { ex: Exercise; d: ReturnType<typeof useDraft
   return (
     <div className="main runner">
       <div>
-      <Bar title={ex.title} sub={<span className="num">Parte {p.number} · {answered} de {count}{!exam && <> · <span className={limit && left < 0 ? 'error' : ''}>{limit ? clock(left) : clock(seconds)}</span></>}</span>}>
+      <Bar title={ex.title} sub={<span className="num">Parte {p.number} · {answered}/{count}{!exam && <> · <span className={limit && left < 0 ? 'error' : ''}>{limit ? clock(left) : clock(seconds)}</span></>}</span>}>
         <Ico label="Empezar de nuevo" onClick={() => setAsk('discard')}><Trash2 /></Ico>
         <button type="button" className="btn primary" onClick={() => (answered < count ? setAsk('finish') : void finish())}><Check />Corregir</button>
       </Bar>
