@@ -19,6 +19,7 @@ jobs:
           python-version: '3.12'
           cache: pip
           cache-dependency-path: tools/audio/requirements.txt
+      - run: sudo apt-get update -q && sudo apt-get install -yq ffmpeg
       - run: pip install -r tools/audio/requirements.txt
       - uses: actions/cache@v4
         with:
