@@ -86,7 +86,7 @@ test('la corrección sustituye al ejercicio: atrás no lo reabre', async ({ page
   await finishExam(page)
   await page.getByRole('button', { name: 'Volver' }).click()
   await expect(page).toHaveURL(/#\/examen\/reading\?parte=4/)
-  await expect(page.getByRole('button', { name: /^Parte 4.*1 de 12/ })).toHaveAttribute('aria-pressed', 'true')
+  await expect(page.getByRole('button', { name: /^Parte 4.*1\/12/ })).toHaveAttribute('aria-pressed', 'true')
 })
 
 test('en el móvil, cambiar entre texto y preguntas no pierde la posición', async ({ page }, info) => {

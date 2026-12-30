@@ -34,7 +34,7 @@ export default function Exam() {
         {listening && <DownloadAudios />}
         <div className="seg parts" role="group" aria-label="Parte del examen">{parts.map((p) => {
           const all = practice.filter((e) => e.part === p), n = all.filter((e) => done.has(e.id)).length
-          return <button key={p} type="button" aria-pressed={p === current} aria-label={`Parte ${PARTS[p].number}, ${PARTS[p].name}: ${n} de ${all.length} hechos`} onClick={() => setParams({ parte: String(PARTS[p].number) }, { replace: true })}><span>{PARTS[p].number}</span><small>{n}/{all.length}</small></button>
+          return <button key={p} type="button" aria-pressed={p === current} title={PARTS[p].name} onClick={() => setParams({ parte: String(PARTS[p].number) }, { replace: true })}><span><span className="sr">Parte </span>{PARTS[p].number}</span> <small>{n}/{all.length}<span className="sr"> hechos</span></small></button>
         })}</div>
         {[current].map((p) => (
           <section key={p} aria-labelledby={p}>
