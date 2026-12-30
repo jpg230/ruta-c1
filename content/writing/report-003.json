@@ -1,0 +1,45 @@
+{
+  "id": "report-003", "part": 2, "type": "report",
+  "title": "A custom that is changing",
+  "task": [
+    "You have seen this announcement on the website of an international organisation:",
+    "'The Institute for Daily Life is studying how everyday customs are changing around the world, and we would like to receive reports from the people who live with them. Choose one custom that is changing in your area or your workplace. Describe what it used to be like, explain what has changed and why, and recommend what, if anything, should be done to keep the best of it alive.'",
+    "Write your report for the Institute."
+  ],
+  "instruction": "Write your report in 220–260 words in an appropriate style.",
+  "plan": [
+    { "title": "The custom (unas 60 palabras)", "text": "Dónde vives, qué costumbre es y cómo era. Te lee alguien de otro país: explica lo que aquí se da por sabido, como la hora de cenar. *Used to* + infinitivo para lo que ya no se hace; *use to* en presente no existe." },
+    { "title": "What has changed (unas 65 palabras)", "text": "El cambio y dos causas, con un caso cercano: tu empresa, tu calle. *Present perfect* si el proceso sigue abierto y *past simple* si das la fecha." },
+    { "title": "Gains and losses (unas 55 palabras)", "text": "Un informe valora por los dos lados. Evita la nostalgia sin más: di quién ha salido ganando. *Lose* es perder; *loose*, suelto." },
+    { "title": "Recommendations (unas 65 palabras)", "text": "Qué salvarías y quién puede hacerlo: empresas, familias, ayuntamiento. También vale decir que no hay que intervenir, si lo razonas. Trata al lector como a un especialista, sin *you should*." }
+  ],
+  "phrases": [
+    { "use": "Describir cómo era", "items": ["Until about… years ago, …", "Visitors found this baffling, but…", "It was common practice to…"] },
+    { "use": "Explicar el cambio y sus causas", "items": ["… had little choice but to do the same", "A growing number of residents now…", "This has gone hand in hand with…"] },
+    { "use": "Pesar lo ganado y lo perdido", "items": ["Few of my colleagues would go back", "What has been lost is harder to measure", "Those who have benefited most are…"] },
+    { "use": "Recomendar con realismo", "items": ["It would be unrealistic to try to…", "Employers could be encouraged to…", "… for their part, might…"] }
+  ],
+  "model": {
+    "text": [
+      "The disappearing long lunch: a report from southern Spain",
+      "The custom",
+      "Until about fifteen years ago, Montalbar, a town of 20,000, came to a halt at two o'clock. Shops pulled down their shutters, employees went home, and most families shared a hot meal before returning to work at five. Visitors found this baffling, but it shaped the whole day, including our habit of dining at ten.",
+      "What has changed",
+      "Today, only the smallest shops still close at two. When a shopping centre that never shuts for lunch opened nearby, others had little choice but to do the same. A growing number of residents also commute to the city, which makes going home to eat impossible. In my own office, we voted in 2021 to cut the break from three hours to forty-five minutes and finish at half past five.",
+      "Gains and losses",
+      "Few of my colleagues would go back. Parents, above all, value having their evenings free. What has been lost is harder to measure. Weekday lunch is often a sandwich in front of a screen, and my father, now retired, eats alone at a table that used to be full.",
+      "Recommendations",
+      "It would be unrealistic to try to bring back the old timetable. Employers, however, could be encouraged to provide a proper dining area where staff can eat together. Families, for their part, might do as several in my street have done and set aside one weekday evening for a shared meal. The three-hour break may not survive, but the conversation that went with it is worth saving."
+    ],
+    "comments": [
+      { "quote": "came to a halt at two o'clock", "note": "*Come to a halt*: detenerse por completo. Una imagen clara para un lector extranjero que no ha visto un pueblo cerrado a mediodía (*Language*)." },
+      { "quote": "Visitors found this baffling, but it shaped the whole day", "note": "Mira la costumbre con los ojos de quien no la conoce y le explica su importancia. *Baffling*: desconcertante (*Communicative Achievement*)." },
+      { "quote": "others had little choice but to do the same", "note": "*Have little choice but to* + infinitivo: «no quedarle a uno más remedio que». Une la causa y el efecto en pocas palabras." },
+      { "quote": "we voted in 2021 to cut the break from three hours to forty-five minutes", "note": "Un caso propio, con fecha y cifras, da valor al informe: es lo que el instituto no puede encontrar por su cuenta (*Content*)." },
+      { "quote": "Few of my colleagues would go back.", "note": "*Few*, sin *a*, significa «casi ninguno». Abre el apartado con una valoración, no con otro dato." },
+      { "quote": "What has been lost is harder to measure.", "note": "Bisagra del párrafo: cierra las ganancias y abre las pérdidas sin recurrir a *On the other hand* (*Organisation*)." },
+      { "quote": "It would be unrealistic to try to bring back the old timetable.", "note": "Descarta la solución fácil antes de proponer otras. Tus recomendaciones ganan credibilidad." },
+      { "quote": "Families, for their part, might do as several in my street have done", "note": "*For their part*: por su parte. Cambia de destinatario, y *might* sugiere sin dar lecciones." }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "report-001", "part": 2, "type": "report",
+  "title": "A work placement",
+  "task": [
+    "You have just finished a three-month work placement organised by your college. The placements coordinator, Mr Adeyemi, has sent you this message:",
+    "'Before we send anyone else to the same organisation, I would like a report from you. Please describe the work you were given, assess the support you received while you were there, and recommend any changes that would make the placement more useful for the next student.'",
+    "Write your report for Mr Adeyemi."
+  ],
+  "instruction": "Write your report in 220–260 words in an appropriate style.",
+  "plan": [
+    { "title": "Introduction (unas 30 palabras)", "text": "Dónde has estado, cuánto tiempo y para qué es el informe. «Prácticas» es *a placement* o *an internship*; *practices* no significa eso." },
+    { "title": "Duties (unas 55 palabras)", "text": "Qué hacías y cómo fue cambiando. Son hechos ya terminados: *past simple*, sin *I have been doing*. «Tareas» es *duties* o *tasks*; *homework* es la del colegio." },
+    { "title": "Support (unas 70 palabras)", "text": "Evalúa, no te limites a contar: qué ayuda funcionó y cuál no, con una consecuencia. Tono neutro, aunque estés molesto, porque el informe lo puede leer la empresa." },
+    { "title": "Benefits (unas 30 palabras)", "text": "Qué sabes hacer ahora que antes no. Sirve para equilibrar la crítica. *I learned a lot* no dice nada: nombra una cosa." },
+    { "title": "Recommendations (unas 60 palabras)", "text": "Dos cambios que salgan de los problemas que acabas de señalar, dirigidos al centro o a la empresa. *I would recommend that trainees spend*, sin *to*." }
+  ],
+  "phrases": [
+    { "use": "Abrir el informe", "items": ["This report describes my three-month placement at…", "… and suggests how future placements could be improved", "The placement ran from… to…"] },
+    { "use": "Contar las tareas y cómo cambiaron", "items": ["For the first month, I mainly…", "From the fifth week onwards, I was trusted with…", "By the end, I had…"] },
+    { "use": "Valorar con equilibrio", "items": ["Day-to-day help was excellent", "Formal supervision, by contrast, was…", "As a result, I did not discover until… that…"] },
+    { "use": "Recomendar cambios", "items": ["It would be helpful if trainees…", "This would spare them…", "Provided that these changes are introduced, …"] }
+  ],
+  "model": {
+    "text": [
+      "Report on a placement at Radio Carrow",
+      "Introduction",
+      "This report describes my three-month placement at Radio Carrow, a local station with a staff of nine, and suggests how future placements could be improved.",
+      "Duties",
+      "For the first month, I mainly answered the phone and typed up weather bulletins. From the fifth week onwards, I was trusted with more demanding work, such as finding guests for the morning programme and editing short interviews. By the end, I had produced two features of my own, one of which was broadcast twice.",
+      "Support",
+      "Day-to-day help was excellent. The sound engineer, in particular, always explained why a recording had not worked instead of simply correcting it. Formal supervision, by contrast, was patchy. My supervisor had a heavy workload, and of the twelve weekly meetings we had been promised, only three took place. As a result, I did not discover until the second month that my scripts were too long.",
+      "Benefits",
+      "Despite this, the placement was well worth doing. I now know how to write for listeners rather than readers, and phoning strangers no longer frightens me.",
+      "Recommendations",
+      "I would recommend that the college and the station agree on a written timetable of meetings before the next placement begins. It would also be helpful if students spent their first week shadowing different members of staff. This would show them how programmes are made and spare them a month at the front desk. Provided that these changes are introduced, I would happily recommend Radio Carrow to the next student."
+    ],
+    "comments": [
+      { "quote": "a local station with a staff of nine", "note": "Un dato en aposición sitúa al lector sin gastar una frase. *A staff of nine*: una plantilla de nueve personas." },
+      { "quote": "From the fifth week onwards, I was trusted with more demanding work", "note": "Los marcadores de tiempo (*For the first month*, *From the fifth week onwards*, *By the end*) ordenan el párrafo y muestran la evolución (*Organisation*)." },
+      { "quote": "Formal supervision, by contrast, was patchy.", "note": "*Patchy*: irregular, a ratos bien y a ratos no. Valora con una palabra y sin acusar a nadie (*Communicative Achievement*)." },
+      { "quote": "of the twelve weekly meetings we had been promised, only three took place", "note": "Una cifra sostiene la crítica mejor que *There were very few meetings*. Observa el *past perfect* para lo prometido antes." },
+      { "quote": "As a result, I did not discover until the second month that my scripts were too long.", "note": "Dice qué efecto tuvo el fallo. Evaluar es eso, y es lo que pide el enunciado (*Content*)." },
+      { "quote": "phoning strangers no longer frightens me", "note": "Un beneficio concreto y personal, con un gerundio como sujeto. Se recuerda más que *I improved my communication skills*." },
+      { "quote": "I would recommend that the college and the station agree on a written timetable", "note": "*Recommend that* + sujeto + verbo, sin *to*. La medida responde al problema de las reuniones y dice quién debe actuar (*Language*)." },
+      { "quote": "shadowing different members of staff", "note": "*Shadow somebody*: acompañar a alguien en su trabajo para aprender. En plural se dice *members of staff*, no *staffs*." }
+    ]
+  }
+}

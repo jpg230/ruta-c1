@@ -1,0 +1,45 @@
+{
+  "id": "review-003", "part": 2, "type": "review",
+  "title": "An app or website you really use",
+  "task": [
+    "You see the following notice in the staff newsletter of the company where you work.",
+    "Apps we can't do without",
+    "Most of us have dozens of apps on our phones and use about five of them. Tell your colleagues about an app or a website that you really do use, for anything except work.",
+    "Write a review explaining what it does and how easy it is to use, describing how it has changed the way you do something, and suggesting what could be improved.",
+    "Remember that not all of our readers are experts in technology!"
+  ],
+  "instruction": "Write your review in 220–260 words in an appropriate style.",
+  "plan": [
+    { "title": "Título y para qué sirve (unas 45 palabras)", "text": "Parte de una situación que cualquier compañero reconozca y explica la aplicación en una frase, sin tecnicismos. *App* es contable (*an app*), pero *information* y *software* no: nada de *an information* ni *softwares*." },
+    { "title": "Facilidad de uso (unas 50 palabras)", "text": "Cuenta los pasos en presente y pon de ejemplo a alguien torpe con el móvil. *It is easy to use*, sin *it* al final: *easy to use it* es un error frecuente." },
+    { "title": "Qué ha cambiado en tu vida (unas 65 palabras)", "text": "Compara el antes y el ahora con casos concretos. Es el sitio del *present perfect* (*since then I have borrowed…*) y de *used to*. No confundas *I used to buy* (solía) con *I am used to buying* (estoy acostumbrado)." },
+    { "title": "Qué mejorarías (unas 50 palabras)", "text": "Uno o dos fallos reales y una solución para alguno. No basta con decir que es mejorable: el aviso pide que sugieras." },
+    { "title": "Cierre (unas 30 palabras)", "text": "Anima a probarla a quien le venga bien. Al ser para compañeros, cabe una broma, pero nada que no leerías en voz alta en la oficina." }
+  ],
+  "phrases": [
+    { "use": "Explicar qué hace", "items": ["…, which is precisely the idea behind…", "It lets people… without having to…", "All you have to do is…"] },
+    { "use": "Hablar de lo fácil que es", "items": ["It could hardly be simpler", "Registering took me about three minutes", "Even my father, who…, managed it", "It takes a while to get the hang of…"] },
+    { "use": "Contar qué ha cambiado", "items": ["Since then I have…", "I… far less than I used to", "More surprisingly, …"] },
+    { "use": "Criticar y proponer mejoras", "items": ["It does have its weak points", "More annoyingly, …", "A simple… would solve that", "Even so, it is well worth a try"] }
+  ],
+  "model": {
+    "text": [
+      "Overfence: borrow it, don't buy it",
+      "Somewhere in your home there is probably a drill that has been used twice. Your neighbour has one too, which is precisely the idea behind Overfence, a free app that lets people living within a kilometre of each other lend and borrow things.",
+      "It could hardly be simpler. You type in what you need, a map shows who has one, and you send a message to arrange a time. Registering took me about three minutes, and my father, who regards most technology with deep suspicion, managed it without ringing me once.",
+      "I downloaded it a year ago, when I needed a ladder for one afternoon. Since then I have borrowed a tent, a sewing machine and an enormous paella pan, and I have lent my drill so often that it has earned its place in the cupboard. I buy far less than I used to. More surprisingly, I now know half the people in my street by name.",
+      "It does have its weak points. The search is too literal: ask for a 'hoover' and you will not be shown a single vacuum cleaner. More annoyingly, there are no reminders, so borrowers forget and lenders have to chase them. A simple alert the day before an item is due back would solve that.",
+      "Even so, it is well worth a try, particularly if you have just moved house. You will save money, and you may well make a friend. But please, not my drill on a Saturday morning."
+    ],
+    "comments": [
+      { "quote": "Somewhere in your home there is probably a drill that has been used twice.", "note": "Habla directamente al compañero que lee y le hace sonreír. Es el tono de un boletín de empresa: cercano, sin ser descuidado (*Communicative Achievement*)." },
+      { "quote": "lets people living within a kilometre of each other lend and borrow things", "note": "Explica la aplicación en una línea y sin tecnicismos, como pedía el aviso. *Lend* es prestar y *borrow*, pedir prestado: el español usa «prestar» para las dos cosas y de ahí la confusión." },
+      { "quote": "It could hardly be simpler.", "note": "«No podría ser más sencillo». Anuncia el asunto del párrafo, la facilidad de uso, y las frases siguientes lo prueban paso a paso (*Organisation*)." },
+      { "quote": "my father, who regards most technology with deep suspicion, managed it without ringing me once", "note": "Un ejemplo vale más que repetir *easy*. *Regard… with suspicion* es «mirar con recelo», y tras *without* va *-ing*." },
+      { "quote": "Since then I have borrowed a tent, a sewing machine and an enormous paella pan", "note": "*Since then* pide *present perfect*, porque llega hasta hoy. El *past simple* de *I downloaded it a year ago* marca el contraste (*Language*)." },
+      { "quote": "ask for a 'hoover' and you will not be shown a single vacuum cleaner", "note": "La crítica se entiende porque trae un caso. Imperativo + *and* + futuro equivale a «si pides…, no te saldrá…»." },
+      { "quote": "A simple alert the day before an item is due back would solve that.", "note": "El aviso pedía sugerir mejoras, no solo quejarse, y esta es concreta (*Content*). *Be due back* se dice de lo que hay que devolver en una fecha." },
+      { "quote": "But please, not my drill on a Saturday morning.", "note": "Vuelve al taladro del principio con una broma. Una frase sin verbo se admite aquí por el tono informal; en un ensayo no la pongas." }
+    ]
+  }
+}

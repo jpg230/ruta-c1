@@ -1,0 +1,48 @@
+{
+  "id": "proposal-002", "part": 2, "type": "proposal",
+  "title": "Spending a local grant",
+  "task": [
+    "A regional foundation has awarded your town a grant of €30,000. The town council has published this announcement:",
+    "'The whole grant must go to a single project that improves everyday life for local people, and we would like to hear your ideas. In your proposal, tell us what the town lacks at the moment, how you would spend the money, and how the project could continue once the grant has run out.'",
+    "Write your proposal for the town council."
+  ],
+  "instruction": "Write your proposal in 220–260 words in an appropriate style.",
+  "plan": [
+    { "title": "The need (unas 55 palabras)", "text": "Qué falta en tu pueblo o barrio, con una prueba: una tienda que cerró, los kilómetros que hay que hacer. «Falta un taller» es *there is no workshop* o *the town lacks a workshop*, sin *of*." },
+    { "title": "The project (unas 65 palabras)", "text": "Una sola idea, porque lo exige el ayuntamiento: dónde, cuándo abriría, quién la llevaría. Tras *I propose that*, el verbo va sin *-s* ni *to*: *that the grant be used*." },
+    { "title": "How the money would be spent (unas 40 palabras)", "text": "Dos o tres partidas que sumen 30.000 euros. Se dice *spend money on something*, no *in*. Pon la coma de los miles: *€10,000*." },
+    { "title": "After the grant (unas 55 palabras)", "text": "Es el punto que casi todos olvidan. Cuotas, voluntarios, un acuerdo con una empresa. Una cuenta sencilla convence más que *it will be sustainable*." },
+    { "title": "Why this project? (unas 30 palabras)", "text": "Un último argumento, distinto de los anteriores. No repitas el resumen del principio." }
+  ],
+  "phrases": [
+    { "use": "Mostrar que algo hace falta", "items": ["Since… closed, there has been nowhere to…", "Residents either… or…", "At present, the town lacks…"] },
+    { "use": "Explicar el proyecto", "items": ["I propose that the grant be used to…", "… in much the same way as…", "The scheme would be open to…"] },
+    { "use": "Repartir el dinero", "items": ["About half of the grant would go on…", "A further €… would buy…", "The remainder would cover…"] },
+    { "use": "Garantizar el futuro", "items": ["… should be able to support itself from… onwards", "This would bring in enough to…", "Those who cannot afford… could… instead"] }
+  ],
+  "model": {
+    "text": [
+      "A repair and lending workshop for our town",
+      "The need",
+      "Since the hardware shop in Castle Street closed, there has been nowhere in town to have a lamp mended or buy a screw. Residents either drive twenty kilometres to the retail park or throw things away. Meanwhile, most of us own tools we use once a year.",
+      "The project",
+      "I propose that the grant be used to open a community workshop in the old post office, which belongs to the council and has stood empty for three years. On two evenings a week and on Saturday mornings, volunteers would help people to repair their belongings. The workshop would also lend out sanders, carpet cleaners and hedge trimmers, in much the same way as a library lends books.",
+      "How the money would be spent",
+      "About half of the grant would go on making the building safe and accessible. A further €10,000 would buy tools, and the remainder would cover insurance, heating and publicity for the first year.",
+      "After the grant",
+      "The workshop should be able to support itself from the second year onwards. If 200 households paid an annual fee of €25, this would bring in €5,000, enough to meet the running costs. Those who cannot afford the fee could give a few hours of their time instead. Two retired electricians and a dressmaker have already offered to help.",
+      "Why this project?",
+      "A sander is cheap. A place where neighbours teach one another to use it is far harder to come by, and this grant could provide one."
+    ],
+    "comments": [
+      { "quote": "there has been nowhere in town to have a lamp mended", "note": "El problema se ve en un objeto corriente. *Have something mended*: llevarlo a arreglar, no arreglarlo tú (*Language*)." },
+      { "quote": "Residents either drive twenty kilometres to the retail park or throw things away.", "note": "Enseña qué hace hoy la gente por no tener el servicio. Así se demuestra una carencia, en lugar de afirmarla (*Content*)." },
+      { "quote": "I propose that the grant be used to open", "note": "Subjuntivo tras *propose that*: *be* (o *should be*), no *is* ni *will be*. Es la forma propia de una propuesta formal." },
+      { "quote": "in much the same way as a library lends books", "note": "Explica una idea poco conocida comparándola con otra que el lector ya tiene en la cabeza (*Communicative Achievement*)." },
+      { "quote": "and the remainder would cover insurance, heating and publicity", "note": "*The remainder*: el resto, en registro formal. Con *about half* y *a further*, reparte el dinero sin caer en una lista (*Organisation*)." },
+      { "quote": "enough to meet the running costs", "note": "*Meet the costs*: cubrir los gastos. *Running costs* son los de funcionamiento, justo lo que preocupa cuando se acabe la ayuda." },
+      { "quote": "Those who cannot afford the fee could give a few hours of their time instead.", "note": "Se adelanta a una objeción evidente. Hazlo siempre que tu idea cueste dinero a alguien." },
+      { "quote": "A sander is cheap.", "note": "Tras frases largas, una muy corta llama la atención (*sander* es «lijadora»). El cierre aporta una razón nueva y no repite las anteriores." }
+    ]
+  }
+}

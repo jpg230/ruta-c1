@@ -1,0 +1,43 @@
+{
+  "id": "review-002", "part": 2, "type": "review",
+  "title": "A series or documentary few people know",
+  "task": [
+    "You see the following announcement on an English-language website about television and film.",
+    "The one nobody told you about",
+    "Everyone has seen the big hits. We want to hear about a series or documentary that deserves to be better known, or that is little known for good reason!",
+    "Send us a review in which you outline what it is about, explain what makes it different from others of its kind, and say whether it is worth the time it takes to watch.",
+    "We will publish the most interesting reviews on our home page."
+  ],
+  "instruction": "Write your review in 220–260 words in an appropriate style.",
+  "plan": [
+    { "title": "Título y primera impresión (unas 40 palabras)", "text": "Engancha con algo inesperado: lo que no pasa, una escena, tu reacción. Da el título de la obra y di si es serie o documental. *A series* es singular aunque acabe en -s: *this series is*, *one series*." },
+    { "title": "De qué trata (unas 60 palabras)", "text": "Presenta la situación y a dos o tres personas, y párate ahí: no destripes el final. Cuenta el argumento en presente (*it follows*, *she discovers*), no en pasado, como tendemos a hacer." },
+    { "title": "Qué la distingue (unas 70 palabras)", "text": "Compárala con lo habitual en su género: la música, el ritmo, quién habla. Un detalle de una escena lo prueba. Para «trata de», usa *it is about* o *it deals with*, nunca *it treats of*." },
+    { "title": "Si merece el tiempo (unas 70 palabras)", "text": "Di cuánto dura, qué parte sobra y a qué clase de espectador le gustará. La pregunta era si vale la pena, así que contéstala: *it is worth watching*, no *it is worth to watch*." }
+  ],
+  "phrases": [
+    { "use": "Resumir el argumento sin destriparlo", "items": ["It follows a group of… who…", "The cameras are there for…", "Little by little it dawns on us that…"] },
+    { "use": "Decir qué la hace distinta", "items": ["What sets the series apart is…", "Most documentaries of this kind…", "Here there is neither… nor…"] },
+    { "use": "Hablar del efecto en ti", "items": ["It kept me on the sofa for…", "By the end I had changed sides twice", "I expected to give up after one episode", "It has stayed with me ever since"] },
+    { "use": "Valorar si merece la pena", "items": ["Is it worth… hours of your life?", "If you need a twist every ten minutes, probably not", "The fourth episode goes over old ground", "Anyone who has ever… will recognise…"] }
+  ],
+  "model": {
+    "text": [
+      "Six hours on a ferry",
+      "Nothing much happens in Last Boat to Kelsay. Nobody is murdered, nobody gets rich, and the most dramatic scene involves a lorry full of sheep. And yet this six-part documentary kept me on the sofa for an entire wet weekend.",
+      "It follows the crew of a small boat that has linked a Scottish island to the mainland for sixty years. A bridge is about to open, which will cut the journey from forty minutes to three and put all eleven out of work. The cameras are there for the final winter, as the captain, the cook and a nervous young deckhand wonder what on earth they will do next.",
+      "What sets the series apart is its patience. Most documentaries rely on sad music and a famous narrator to tell you what to feel. Here there is neither. We listen to people talking over mugs of tea, and little by little it dawns on us that the islanders are divided: the shopkeeper dreads the bridge, whereas a mother who once missed a hospital appointment because of a storm cannot wait for it. By the end I had changed sides twice.",
+      "Is it worth six hours of your life? If you need a twist every ten minutes, probably not, and even I would have cut the fourth episode, which goes over old ground. But anyone who has ever seen a familiar place change for good will be moved by it. Just put your phone away first. It is the faces that tell the story."
+    ],
+    "comments": [
+      { "quote": "Nothing much happens in Last Boat to Kelsay.", "note": "Una primera frase que parece una crítica despierta la curiosidad. Además da ya el título de la obra, que nunca debe faltar." },
+      { "quote": "And yet this six-part documentary kept me on the sofa for an entire wet weekend", "note": "Expresa la opinión con un hecho, sin *I liked it very much*. *Six-part* va con guion y en singular porque funciona como adjetivo." },
+      { "quote": "put all eleven out of work", "note": "*Put someone out of work* es «dejar a alguien sin trabajo». Con esto el lector entiende qué está en juego y puede seguir el resto (*Content*)." },
+      { "quote": "What sets the series apart is its patience.", "note": "Responde al segundo punto del anuncio en la primera frase del párrafo; lo demás lo demuestra. *Set apart* es «distinguir» (*Organisation*)." },
+      { "quote": "it dawns on us that the islanders are divided", "note": "*It dawns on someone that…*: «uno empieza a darse cuenta de que…». Encaja con un documental que no da las cosas explicadas (*Language*)." },
+      { "quote": "By the end I had changed sides twice.", "note": "Frase corta tras una muy larga. Cuenta el efecto que tuvo en quien escribe, que es lo que diferencia una reseña de un resumen." },
+      { "quote": "Is it worth six hours of your life? If you need a twist every ten minutes, probably not", "note": "Habla al lector de la web en su tono y reconoce que no gustará a todos. Ese juicio matizado inspira más confianza que un elogio total (*Communicative Achievement*)." },
+      { "quote": "It is the faces that tell the story.", "note": "Oración escindida que explica el consejo de guardar el móvil. *It is* no cambia aunque *faces* sea plural, pero el verbo que sigue, *tell*, sí concuerda." }
+    ]
+  }
+}

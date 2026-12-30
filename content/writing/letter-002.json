@@ -1,0 +1,45 @@
+{
+  "id": "letter-002", "part": 2, "type": "letter",
+  "title": "A cancelled crossing",
+  "task": [
+    "You recently booked a journey with Halden Ferries, but your crossing was cancelled at short notice. You have seen this message on the company's website:",
+    "'We want to learn from the days when things go wrong. If your journey was disrupted, please write to our Customer Relations Manager, Ms Helen Ward. Tell us how you found out about the problem, how our staff dealt with it and what you would like us to do now.'",
+    "Write a letter to Ms Ward, covering the three points mentioned in the message."
+  ],
+  "instruction": "Write your letter in 220–260 words in an appropriate style.",
+  "plan": [
+    { "title": "Saludo y datos del viaje (unas 45 palabras)", "text": "Hay un nombre, así que *Dear Ms Ward*. Da la fecha, la ruta y el motivo de la carta: quien la recibe tiene que poder localizar tu caso. La fecha, a la británica: *on Friday 9 October*, sin *of* ni *the* al escribirla." },
+    { "title": "Cómo te enteraste (unas 60 palabras)", "text": "Cuenta los hechos por orden y sin adornos: cuánto esperaste, quién te lo dijo, qué aviso faltó. Combina *past perfect* y *past simple*: *We had been waiting for two hours when…* Los hechos convencen más que *It was a disgrace*." },
+    { "title": "Cómo respondió el personal (unas 50 palabras)", "text": "Puede ser bueno, malo o desigual. Si reconoces lo que se hizo bien, la queja resulta más creíble. *Staff* suele llevar el verbo en plural, y un empleado es *a member of staff*, no *a staff*." },
+    { "title": "Qué pides (unas 70 palabras)", "text": "Algo para ti (un reembolso, con su importe) y algo para los demás viajeros. Exige con cortesía: *I would be grateful if…* en lugar de *I want*." },
+    { "title": "Cierre (unas 25 palabras)", "text": "Di que esperas respuesta: *I look forward to hearing from you*, con *-ing*. Despedida: *Yours sincerely*." }
+  ],
+  "phrases": [
+    { "use": "Situar el caso", "items": ["I am writing about the… crossing from… to…", "I would like to set out what happened…", "I was one of the passengers affected by…"] },
+    { "use": "Describir el problema sin perder las formas", "items": ["What caused the most frustration was…", "No announcement had been made, nor had we…", "It was only when… that we discovered…"] },
+    { "use": "Reconocer lo que se hizo bien", "items": ["… deserve a great deal of credit", "… could not have been more helpful", "In fairness to your staff, …"] },
+    { "use": "Pedir con firmeza", "items": ["I have yet to receive…", "I would be grateful if this could be settled…", "I would urge you to…", "Had we known earlier, we could have…"] }
+  ],
+  "model": {
+    "text": [
+      "Dear Ms Ward,",
+      "I am writing about the 18.30 crossing from Port Ellis to Sandholm on Friday 9 October, which was cancelled because of a technical fault. As your website invites passengers to comment, I would like to set out what happened to my family.",
+      "What caused the most frustration was not the cancellation itself but the way we learned of it. We had been waiting in the car for almost two hours when another driver, who had been checking your website, told us that the ferry would not be sailing. No announcement had been made, nor had we received a message, even though you had my mobile number.",
+      "Your staff, on the other hand, deserve a great deal of credit. One employee in particular, Tomas, went from car to car handing out water and, late that night, found a guest house with room for the four of us. He was clearly doing his best with very little information.",
+      "I would ask you to do two things. First, I have yet to receive a refund for the guest house, although I sent you the receipt, for £94, three weeks ago. I would be grateful if this could be settled promptly. Second, I would urge you to text passengers as soon as a crossing is in doubt. Had we known by five o'clock, we could have stayed with friends nearby.",
+      "I have used your ferries for years and would like to go on doing so. I look forward to hearing from you.",
+      "Yours sincerely,",
+      "Irene Salas"
+    ],
+    "comments": [
+      { "quote": "the 18.30 crossing from Port Ellis to Sandholm on Friday 9 October", "note": "Hora, ruta y fecha en la primera línea. En una carta a una empresa, lo primero es que puedan encontrar tu caso (*Communicative Achievement*)." },
+      { "quote": "What caused the most frustration was not the cancellation itself but the way we learned of it.", "note": "Empezar con *What…* pone el foco en la verdadera queja, y *not… but…* la separa de lo que no se discute (*Language*)." },
+      { "quote": "nor had we received a message", "note": "«Ni habíamos recibido ningún mensaje». Detrás de *nor*, el auxiliar va antes que el sujeto, como en una pregunta." },
+      { "quote": "Your staff, on the other hand, deserve a great deal of credit.", "note": "El párrafo se abre con su idea y con el contraste ya marcado. Se sabe de qué trata sin leer el resto (*Organisation*). *Deserve credit*: merecer un reconocimiento." },
+      { "quote": "I have yet to receive a refund", "note": "«Todavía no he recibido». *Have yet to* + infinitivo es formal y deja ver la impaciencia sin subir el tono." },
+      { "quote": "I would urge you to text passengers", "note": "La segunda petición mira a los demás viajeros. El mensaje de la web pide propuestas, no solo quejas (*Content*)." },
+      { "quote": "Had we known by five o'clock", "note": "Condicional sin *if*: *If we had known*. Demuestra con un caso concreto para qué habría servido el aviso." },
+      { "quote": "would like to go on doing so", "note": "*Do so* evita repetir *use your ferries*. Recordar que eres cliente habitual es una forma amable de pedir que te atiendan." }
+    ]
+  }
+}

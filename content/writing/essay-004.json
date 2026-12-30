@@ -1,0 +1,47 @@
+{
+  "id": "essay-004", "part": 1, "type": "essay",
+  "title": "What we learn outside school",
+  "task": [
+    "Your class has held a debate about which experiences outside school contribute most to a person's development. You have made the notes below."
+  ],
+  "notes": {
+    "title": "Experiences outside school that help people to develop",
+    "points": ["travelling", "having a job", "playing a team sport"],
+    "opinions": [
+      "'A month abroad taught me more than a whole year of geography lessons.'",
+      "'You grow up fast the first time a customer shouts at you.'",
+      "'In a team you soon find out that it isn't all about you.'"
+    ]
+  },
+  "instruction": "Write an essay discussing two of the ideas in your notes. You should explain which experience contributes more to a person's development, giving reasons in support of your answer. You may, if you wish, make use of the opinions expressed in the debate, but you should use your own words as far as possible. Write your answer in 220–260 words in an appropriate style.",
+  "plan": [
+    { "title": "Introducción (unas 50 palabras)", "text": "Empieza por lo que el colegio no enseña: tratar con desconocidos, resolver un imprevisto, trabajar con gente que no has elegido. «Formación» aquí es *development* o *education*; *formation* no se usa así." },
+    { "title": "Primera experiencia (unas 75 palabras)", "text": "Si hablas de viajar, explica qué obliga a aprender (no entender los carteles, pedir ayuda) y qué viaje no enseña nada. *Travel* es incontable: di *a trip* o *a journey*, nunca *a travel*." },
+    { "title": "Segunda experiencia (unas 75 palabras)", "text": "Sitúa el trabajo o el deporte en una escena: un sábado en una tienda, un partido perdido por culpa de uno. Di también su inconveniente. No mezcles *learn* y *teach*: *a job teaches you to…*, *you learn to…*" },
+    { "title": "Conclusión (unas 50 palabras)", "text": "Decide con un criterio claro, por ejemplo cuál te exige más o cuál está al alcance de más gente. Si dices solo que las dos son importantes, no has contestado." }
+  ],
+  "phrases": [
+    { "use": "Hablar de lo que se aprende", "items": ["There are lessons that…", "… forces you to…", "to broaden someone's mind", "to find out where your limits lie"] },
+    { "use": "Valorar si algo está al alcance de todos", "items": ["… is within almost everyone's reach", "… is beyond the means of many families", "Much depends on…, though"] },
+    { "use": "Pasar de una experiencia a la otra", "items": ["The case for… is easy to make", "…, by contrast, …", "It is true that…, but…"] },
+    { "use": "Dar tu elección", "items": ["If I had to choose between the two, I would opt for…", "…, however modest, …", "I can think of no better preparation for… than…"] }
+  ],
+  "model": {
+    "text": [
+      "Schools can teach us to solve equations, but there are lessons that no timetable has room for. We generally find out elsewhere how to deal with strangers, how to cope when plans fall apart and where our own limits lie. Travel and paid work are two of the experiences that teach these things best.",
+      "The case for travel is easy to make. Being in a country where you cannot read the signs forces you to observe, to ask for help and to accept that your own way of doing things is only one of many. Much depends on the kind of trip, though. A fortnight by a hotel pool broadens nobody's mind, and more adventurous journeys are beyond the means of many families.",
+      "A first job, by contrast, is within almost everyone's reach, and it never lets you remain a spectator. Working Saturdays in a bakery, a teenager discovers that turning up late means leaving somebody else to face the queue alone. They also learn to stay polite when a customer is rude, and how little ten hours of effort can look once converted into money. It is true that such work is often dull, but even boredom has something to teach.",
+      "If I had to choose between the two, I would opt for work. Travel shows us how other people live, which is valuable, but it asks little of us in return. A job, however modest, means that others are relying on us, and I can think of no better preparation for adult life than that."
+    ],
+    "comments": [
+      { "quote": "there are lessons that no timetable has room for", "note": "Plantea el tema con una imagen sencilla (el horario escolar) en vez de copiar *experiences outside school*. La preposición se queda al final, como es natural en inglés." },
+      { "quote": "Travel and paid work are two of the experiences that teach these things best.", "note": "Anuncia las dos ideas elegidas. *These things* recoge lo que acaba de enumerar y une la introducción con lo que sigue (*Organisation*)." },
+      { "quote": "forces you to observe, to ask for help and to accept", "note": "*Force someone to do*: con *to*, a diferencia de *make someone do*. El *you* general suena natural en un ensayo si no abusas de él; aquí equivale a «a uno le obliga a…»." },
+      { "quote": "Much depends on the kind of trip, though.", "note": "Una frase breve introduce el matiz. *Though* al final hace de *however*, algo menos formal, y va precedido de coma." },
+      { "quote": "Working Saturdays in a bakery, a teenager discovers that", "note": "Participio al inicio con el mismo sujeto que la oración principal: quien trabaja es *a teenager*. Si el sujeto cambiara, sería un error (*Language*)." },
+      { "quote": "They also learn to stay polite when a customer is rude", "note": "Aprovecha la opinión del cliente que grita, con otras palabras. *They* se refiere a *a teenager* sin indicar sexo, lo habitual en el inglés actual." },
+      { "quote": "Travel shows us how other people live, which is valuable, but it asks little of us in return.", "note": "Compara las dos experiencias con un criterio, qué nos exigen, y responde a *which experience contributes more* (*Content*)." },
+      { "quote": "A job, however modest, means that others are relying on us", "note": "*However* + adjetivo es «por muy modesto que sea». Se adelanta a quien piense que ese empleo no enseña nada, sin perder el tono sereno del ensayo (*Communicative Achievement*)." }
+    ]
+  }
+}

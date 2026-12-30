@@ -1,0 +1,43 @@
+{
+  "id": "review-004", "part": 2, "type": "review",
+  "title": "A place that was not what you expected",
+  "task": [
+    "You see the following announcement on a travel website.",
+    "Not what I expected!",
+    "Have you ever been to a restaurant, a museum or any other place for visitors that turned out to be much better, or much worse, than you had imagined?",
+    "Write a review for our readers. Tell them what you had expected and why, describe what the place is really like, and give some practical advice to anyone who is thinking of going.",
+    "The most useful reviews will be included in our guide for visitors."
+  ],
+  "instruction": "Write your review in 220–260 words in an appropriate style.",
+  "plan": [
+    { "title": "Título y expectativas (unas 55 palabras)", "text": "Di qué lugar es, dónde está y qué esperabas, con el porqué: una mala experiencia anterior, las fotos, lo que te contaron. Para lo que pensabas antes de ir, usa *I had expected* o *I was expecting*; *I hoped* solo vale si lo deseabas." },
+    { "title": "Cómo es en realidad (unas 90 palabras)", "text": "Es el párrafo principal. Contrasta punto por punto con lo anterior y da datos: qué comiste o viste, cuánto costó. *Actually* significa «en realidad»; «actualmente» es *currently*." },
+    { "title": "Lo que no convence (unas 55 palabras)", "text": "Si salió mejor de lo previsto, busca los defectos; si salió peor, algo que se salve. Con *people*, *staff* y *stairs*, verbo en plural." },
+    { "title": "Consejos (unas 45 palabras)", "text": "Cosas útiles y propias de ese lugar: reservar, qué calzado llevar, a qué hora ir, quién debería evitarlo. «Te aconsejo reservar» es *I would advise you to book* o *I would advise booking*, nunca *I advise you booking*." }
+  ],
+  "phrases": [
+    { "use": "Contar qué esperabas", "items": ["Experience has taught me that…", "I knew what I was in for", "I had been told to expect…"] },
+    { "use": "Contrastar con la realidad", "items": ["I was wrong on all counts", "… turned out to be…", "… lives up to its reputation", "To begin with, …"] },
+    { "use": "Poner peros", "items": ["Not everything was perfect", "…, a detail that the website mentions only in very small print", "The service was friendly but slow"] },
+    { "use": "Aconsejar al visitante", "items": ["My advice is to…", "Book at least a fortnight ahead", "Anyone who has trouble with… should…", "It is best avoided at weekends"] }
+  ],
+  "model": {
+    "text": [
+      "The Lamp Room: never mind the view",
+      "Experience has taught me that the better the view, the worse the food. So when friends booked a table at The Lamp Room, a restaurant at the top of a disused lighthouse near Port Merran, I knew what I was in for: a glorious sunset, a frozen fish pie and an outrageous bill.",
+      "I was wrong on all three counts. To begin with, thick fog had rolled in, and the famous view consisted of our own reflections in the glass. With nothing else to look at, we paid attention to our plates, and they deserved it. The menu is short and depends on what the local boats bring in. My smoked haddock soup was the best thing I have eaten this year, and warm bread kept appearing without our having to ask. We paid £34 each, wine included, which is less than you would spend at most places on the seafront.",
+      "Not everything was perfect. There are 112 steps and no lift, a detail that the website mentions only in very small print, and with nine tables packed into one round room, you will hear every word your neighbours say. The service was friendly but slow; we waited almost half an hour for our puddings.",
+      "My advice is to book at least a fortnight ahead, wear flat shoes and ignore the weather forecast. Anyone who has trouble with stairs, or is planning to propose, should choose somewhere else. The rest of you should go, and hope for fog."
+    ],
+    "comments": [
+      { "quote": "the better the view, the worse the food", "note": "*The* + comparativo, *the* + comparativo: «cuanto mejor es la vista, peor es la comida». No hace falta verbo en ninguna de las dos partes (*Language*)." },
+      { "quote": "I knew what I was in for", "note": "«Sabía lo que me esperaba», casi siempre algo malo. Los dos puntos que siguen dan las tres expectativas, primer punto del anuncio (*Content*)." },
+      { "quote": "I was wrong on all three counts.", "note": "«Me equivoqué en las tres cosas». Une los dos párrafos y promete al lector un orden: vista, comida y precio, que es el que se sigue (*Organisation*)." },
+      { "quote": "the famous view consisted of our own reflections in the glass", "note": "Cuenta la decepción con ironía, sin quejarse. *Consist* lleva siempre *of*, no *in* como pediría el español." },
+      { "quote": "without our having to ask", "note": "«Sin que tuviéramos que pedirlo». El inglés no tiene ese subjuntivo: usa *without* + posesivo + *-ing*. Con *us* sería igual de correcto y menos formal." },
+      { "quote": "which is less than you would spend at most places on the seafront", "note": "Un precio solo dice algo si se compara. Es la información que busca quien lee una guía de viajes (*Communicative Achievement*)." },
+      { "quote": "There are 112 steps and no lift", "note": "Un dato exacto informa más que *it is difficult to get there*. El defecto reaparece en los consejos, donde se vuelve útil." },
+      { "quote": "The rest of you should go, and hope for fog.", "note": "Recomienda sin rodeos y recuerda la niebla del segundo párrafo. Dirigirse al lector (*the rest of you*) es natural en una reseña, no en un informe." }
+    ]
+  }
+}

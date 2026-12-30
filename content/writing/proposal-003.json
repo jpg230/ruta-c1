@@ -1,0 +1,48 @@
+{
+  "id": "proposal-003", "part": 2, "type": "proposal",
+  "title": "An event to bring in new members",
+  "task": [
+    "You belong to a club in your town which has been losing members for several years. The club's committee has sent this email to everyone:",
+    "'This spring we are going to hold a one-day event for people who have never thought of joining us, and we need your ideas. What should the event consist of? Why would it appeal to newcomers? And how can we make sure that they come back afterwards?'",
+    "Write your proposal for the committee. You may write about any kind of club."
+  ],
+  "instruction": "Write your proposal in 220–260 words in an appropriate style.",
+  "plan": [
+    { "title": "Introduction (unas 35 palabras)", "text": "Qué club es y cuánta gente ha perdido, con un dato. El comité ya conoce el club: no le cuentes su historia. «Socio» es *member*, no *partner*." },
+    { "title": "The event (unas 60 palabras)", "text": "Qué, dónde, cuándo y cuánto dura, con un nombre que llame la atención. Una sola actividad bien explicada. «Celebrar un acto» es *hold an event*, no *celebrate*." },
+    { "title": "Why it would work (unas 60 palabras)", "text": "Piensa en lo que frena a quien nunca ha venido (vergüenza, precio, creer que hay que ser bueno) y muestra cómo lo resuelve tu idea. *Appeal to somebody*, siempre con *to*." },
+    { "title": "Bringing people back (unas 55 palabras)", "text": "El tercer punto pide algo distinto del acto: sesiones gratis, un compañero que acompañe, un mensaje a tiempo. Sé tan concreto como antes." },
+    { "title": "Cost (unas 30 palabras)", "text": "Cierra con lo que cuesta y lo que se ganaría. Un comité decide por eso." }
+  ],
+  "phrases": [
+    { "use": "Plantear el problema con datos", "items": ["Our… has lost… members in… years", "The average age has crept up to…", "… designed to reach people who would never…"] },
+    { "use": "Describir el acto", "items": ["I suggest that we hold…", "There would be no… and no…", "The morning would end with…"] },
+    { "use": "Ponerse en el lugar del que no viene", "items": ["What puts them off is the fear of…", "People who would think twice about… will happily…", "Nobody feels exposed in…"] },
+    { "use": "Asegurar la continuidad", "items": ["Enthusiasm fades quickly, so…", "Each newcomer could be paired with…", "Even if only… stayed, we would have…"] }
+  ],
+  "model": {
+    "text": [
+      "'Can't Sing? Come Anyway'",
+      "Introduction",
+      "Our choir has lost fifteen members in four years, while the average age has crept up to sixty-two. This proposal outlines an event designed to reach people who would never answer an ordinary advertisement.",
+      "The event",
+      "I suggest that we hold a singing morning in the covered market on a Saturday in April. In an hour, visitors would learn a well-known pop song and then perform it among the stalls with our members beside them. There would be no audition and no sheet music, and the morning would end with coffee.",
+      "Why it would work",
+      "When I ask friends why they have never joined, they rarely mention time. What puts them off is the fear of making fools of themselves. A title that admits as much shows that we understand, and nobody feels exposed in a crowd. The setting matters just as much. People who would think twice about walking into the church hall on a Tuesday evening will happily stop at the market.",
+      "Bringing people back",
+      "Enthusiasm fades quickly, so we should act within days. I would offer everyone three free rehearsals, starting the very next Tuesday. Each newcomer could be paired with a member, who would text them beforehand and sit next to them. It might also be wise to leave the Latin pieces until summer.",
+      "Cost",
+      "The market is free for community groups, so our only expenses would be posters and coffee. Even if only ten people stayed, we would have replaced two thirds of those we have lost."
+    ],
+    "comments": [
+      { "quote": "the average age has crept up to sixty-two", "note": "*Creep up*: subir poco a poco, casi sin que se note. Un verbo con matiz donde muchos pondrían *has increased* (*Language*)." },
+      { "quote": "designed to reach people who would never answer an ordinary advertisement", "note": "Define a quién se dirige el acto. Todo lo que viene después se justifica por ese público (*Content*)." },
+      { "quote": "There would be no audition and no sheet music", "note": "Contar lo que no habrá tranquiliza a quien duda. *Sheet music* es la partitura; *audition*, la prueba de acceso." },
+      { "quote": "What puts them off is the fear of making fools of themselves.", "note": "*Put somebody off*: echar para atrás. La frase va al motivo de fondo, y el plan entero responde a él." },
+      { "quote": "The setting matters just as much.", "note": "Frase corta que abre la segunda razón dentro del mismo párrafo, sin necesidad de *Secondly* (*Organisation*)." },
+      { "quote": "starting the very next Tuesday", "note": "«Ya el martes siguiente». Una fecha concreta da al comité algo que aprobar, no una buena intención." },
+      { "quote": "It might also be wise to leave the Latin pieces until summer.", "note": "Sugiere un cambio delicado con mucho tacto. Escribes a quienes eligen el repertorio (*Communicative Achievement*)." },
+      { "quote": "we would have replaced two thirds of those we have lost", "note": "Cierra con una cuenta que remite a los quince socios del principio. El lector ve de un vistazo si compensa." }
+    ]
+  }
+}

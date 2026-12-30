@@ -1,0 +1,45 @@
+{
+  "id": "letter-003", "part": 2, "type": "letter",
+  "title": "Should I get a dog?",
+  "task": [
+    "You have received an email from your English friend, Ellie. This is part of what she says:",
+    "'I've more or less decided to get a dog! The thing is, I live on the fourth floor and I'm at the office three days a week, so my sister thinks I've lost my mind. You've had dogs for years. Is it fair on the animal? Should I go for a puppy or an older dog? And is there anything nobody tells you beforehand?'",
+    "Write an email to Ellie, answering her three questions and giving her advice based on your own experience."
+  ],
+  "instruction": "Write your email in 220–260 words in an appropriate style.",
+  "plan": [
+    { "title": "Saludo y reacción (unas 35 palabras)", "text": "*Hi Ellie*, y reacciona a la noticia antes de aconsejar: una broma, una sorpresa. Nada de *I am writing to…*. Aquí van las contracciones y las frases cortas." },
+    { "title": "¿Es justo para el perro? (unas 70 palabras)", "text": "Habla del piso y de los tres días de oficina, que son sus dos dudas. Da una salida práctica. *Advice* es incontable: *some advice* o *a piece of advice*, nunca *an advice*." },
+    { "title": "¿Cachorro o adulto? (unas 60 palabras)", "text": "Elige uno y di por qué, con algo que te pasara a ti. Si no tienes perro, invéntalo: en el examen se valora el inglés, no la verdad. Un perro es *he* o *she* para su dueño, no *it*." },
+    { "title": "Lo que nadie te cuenta (unas 50 palabras)", "text": "Una pega y una alegría: los viajes, la gente que conoces en el parque. Un detalle visto de cerca vale más que *it is a big responsibility*." },
+    { "title": "Despedida (unas 30 palabras)", "text": "Cierra con un ofrecimiento o una pregunta para que la conversación siga. *Lots of love*, *Take care* o *Best wishes*; jamás *Yours sincerely*." }
+  ],
+  "phrases": [
+    { "use": "Reaccionar a una noticia", "items": ["Is this the same… who…?", "Seriously, though, …", "I can't say I'm surprised, but…"] },
+    { "use": "Dar consejo a un amigo", "items": ["If I were you, I'd…", "Go for…, no doubt about it", "Whatever you do, don't…", "You might want to… before you…"] },
+    { "use": "Avisar de un inconveniente", "items": ["What… can't stand is…", "… will set you back around…", "You can't just… on a whim any more"] },
+    { "use": "Pasar de un asunto a otro", "items": ["As for…, …", "Failing that, …", "On the plus side, …", "And the thing nobody tells you?"] }
+  ],
+  "model": {
+    "text": [
+      "Hi Ellie,",
+      "A dog! Is this the same Ellie who managed to kill a cactus? Seriously, though, I think it's a lovely idea, whatever your sister says.",
+      "The flat isn't the problem. Bruno spent six years in my old place, which was the size of a cupboard, and he was perfectly happy because he got two proper walks a day. What dogs can't stand is being on their own for hours, so if I were you, I'd sort out those office days before anything else. Is there a neighbour who could pop in at lunchtime? Failing that, a dog walker will set you back around £12 a time.",
+      "As for age, go for an older dog, no doubt about it. Puppies are adorable for about ten minutes, and then they eat your shoes. Bruno was four when I got him, already house-trained and only too pleased to sleep all night. Most rescue centres let you take a dog out for a walk or two before you commit, so you'd soon see whether you got on.",
+      "And the thing nobody tells you? You can't just go away for the weekend on a whim any more, and it's amazing how busy your friends get when you need a dog-sitter. On the plus side, I've met more people in the park than I ever did at the gym.",
+      "Why don't you borrow Bruno for a weekend in May? I'm off to a wedding, so you'd be doing me a favour, and by Sunday night you'd know.",
+      "Lots of love,",
+      "Nuria"
+    ],
+    "comments": [
+      { "quote": "Is this the same Ellie who managed to kill a cactus?", "note": "Una broma que solo cabe entre amigas. Marca el registro desde la primera línea y reacciona a la noticia antes de aconsejar (*Communicative Achievement*)." },
+      { "quote": "The flat isn't the problem.", "note": "Frase corta que contesta sin rodeos a la primera duda. Lo que sigue la explica (*Content*)." },
+      { "quote": "Is there a neighbour who could pop in at lunchtime?", "note": "*Pop in*: pasarse un momento. Un consejo en forma de pregunta suena a conversación, no a lista de instrucciones." },
+      { "quote": "will set you back around £12 a time", "note": "*Set somebody back*: costarle a alguien, en registro informal. En una carta formal sería *will cost* (*Language*)." },
+      { "quote": "As for age", "note": "*As for* introduce el siguiente asunto. Con un amigo resulta natural; *With regard to* sería demasiado tieso (*Organisation*)." },
+      { "quote": "only too pleased to sleep all night", "note": "«Encantado de dormir toda la noche». *Only too* + adjetivo refuerza; no tiene aquí el sentido negativo de *too*." },
+      { "quote": "on a whim", "note": "«Por un capricho, sin pensarlo». Un matiz que *suddenly* no recoge." },
+      { "quote": "Why don't you borrow Bruno for a weekend in May?", "note": "Termina con una propuesta que además resuelve la duda de Ellie. Mejor que el consabido *I hope this helps*." }
+    ]
+  }
+}

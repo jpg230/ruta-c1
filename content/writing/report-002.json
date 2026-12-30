@@ -1,0 +1,48 @@
+{
+  "id": "report-002", "part": 2, "type": "report",
+  "title": "How people use the swimming pool",
+  "task": [
+    "You have a part-time job at the public swimming pool in your town. The manager, who has received a number of complaints, has sent you this message:",
+    "'I need a clearer idea of how people are using the pool. Could you write a report for me? Explain who uses it and at what times, describe the problems that swimmers mention most often, and recommend what we could do to improve things without taking on more staff.'",
+    "Write your report for the manager."
+  ],
+  "instruction": "Write your report in 220–260 words in an appropriate style.",
+  "plan": [
+    { "title": "Introduction (unas 30 palabras)", "text": "De dónde salen los datos: registro de entradas, charlas con los usuarios. «Encuesta» es *survey*. Escribes a tu jefa o jefe: tono profesional, sin saludo de carta." },
+    { "title": "Who comes, and when (unas 60 palabras)", "text": "Grupos y franjas: madrugadores, clubes, familias por la tarde. Usa el presente, porque describes una costumbre, y expresiones de cantidad: *almost half*, *two out of three*." },
+    { "title": "Main complaints (unas 70 palabras)", "text": "Dos problemas bien explicados y, si acaso, uno menor. Ordénalos por importancia. Uno se queja *about* un servicio; *complain of* se usa sobre todo con dolores y síntomas." },
+    { "title": "Recommendations (unas 65 palabras)", "text": "Una solución por problema, y ninguna que exija contratar a nadie: lo dice el mensaje. *I would suggest reducing*, no *I would suggest to reduce*." },
+    { "title": "Conclusion (unas 25 palabras)", "text": "Una valoración de conjunto en un par de frases. No metas aquí ideas que no hayan salido antes." }
+  ],
+  "phrases": [
+    { "use": "Presentar los datos", "items": ["This report draws on… and on…", "Almost half of all visits take place…", "… attract a smaller but loyal group"] },
+    { "use": "Exponer las quejas", "items": ["… came up in two out of three conversations", "The second most common complaint concerns…", "People turn up only to find…"] },
+    { "use": "Recomendar con límites", "items": ["As no additional staff can be taken on, …", "I would suggest making better use of…", "… would probably tempt… away from…"] },
+    { "use": "Valorar el conjunto", "items": ["Most of these problems stem from…", "… can be dealt with at little expense", "Overall, the picture is one of…"] }
+  ],
+  "model": {
+    "text": [
+      "Report on the use of Fenwick Road Pool",
+      "Introduction",
+      "This report draws on the entry figures for October and on short conversations with sixty swimmers.",
+      "Who comes, and when",
+      "The pool is well used, but very unevenly. Almost half of all visits take place between six and eight in the evening, when office workers, club members and parents with children compete for six lanes. Early mornings attract a smaller but loyal group, most of whom are over sixty. Between eleven and four, on the other hand, there are sometimes more lifeguards than swimmers.",
+      "Main complaints",
+      "Overcrowding came up in two out of three conversations. Swimmers object not so much to sharing a lane as to sharing it with someone who swims at a completely different speed. The second most common complaint concerns information. As the online timetable does not show when lanes are reserved for clubs, swimmers turn up only to find half the pool closed.",
+      "Recommendations",
+      "As no additional staff can be taken on, I would suggest making better use of the quiet hours. A lower price before four o'clock would probably tempt students and shift workers away from the evening rush. Lanes should be clearly marked slow, medium or fast, and club sessions could start at eight instead of seven. Finally, club bookings need to appear on the website.",
+      "Conclusion",
+      "The pool does not need to be bigger. Most of these problems stem from the fact that everyone arrives at once without knowing what to expect, and this can be put right at little expense."
+    ],
+    "comments": [
+      { "quote": "This report draws on the entry figures for October", "note": "*Draw on*: basarse en, servirse de. Presenta las fuentes sin el gastado *The aim of this report is to…*" },
+      { "quote": "The pool is well used, but very unevenly.", "note": "Primero la conclusión y después los datos que la apoyan. Quien lea por encima ya se lleva lo esencial (*Organisation*)." },
+      { "quote": "most of whom are over sixty", "note": "*Most of whom* añade información sobre el grupo sin empezar otra frase. *Most of them* tras una coma sería un error (*Language*)." },
+      { "quote": "not so much to sharing a lane as to sharing it with someone who swims at a completely different speed", "note": "«No tanto… como…». Tras *object to* va *-ing*, y el *to* se repite en las dos partes. Afina la queja, y de ahí saldrá la solución de los carriles por velocidad." },
+      { "quote": "turn up only to find half the pool closed", "note": "*Only to find*: para encontrarse con que. Transmite el chasco sin salirse del tono neutro." },
+      { "quote": "As no additional staff can be taken on", "note": "Recoge la condición del encargo antes de proponer nada. *Take on staff*: contratar personal (*Content*)." },
+      { "quote": "would probably tempt students and shift workers away from the evening rush", "note": "*Probably* reconoce que es una previsión. En un informe se agradece esa prudencia más que un *will* rotundo (*Communicative Achievement*)." },
+      { "quote": "Most of these problems stem from the fact that", "note": "*Stem from*: tener su origen en. Permite reunir varios problemas bajo una sola causa y cerrar sin repetirlos." }
+    ]
+  }
+}

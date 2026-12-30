@@ -1,0 +1,43 @@
+{
+  "id": "review-001", "part": 2, "type": "review",
+  "title": "A course or workshop",
+  "task": [
+    "You see the following announcement in a local magazine called Free Time.",
+    "Reviews wanted: courses and workshops",
+    "Have you been on a short course or taken part in a workshop recently? We would like to publish reviews by people who have tried one, to help our readers decide how to spend their free time and their money.",
+    "In your review, describe what the course was like and how it was taught, explain whether you learned what you had hoped to learn, and say who you would and would not recommend it to.",
+    "The best reviews will appear in next month's issue."
+  ],
+  "instruction": "Write your review in 220–260 words in an appropriate style.",
+  "plan": [
+    { "title": "Título y arranque (unas 45 palabras)", "text": "Cuenta por qué te apuntaste: algo que se te daba mal, un regalo, una apuesta. Di ya qué curso era, dónde y cuánto duraba. Un curso se *hace* con *do* o *take* (*I did a course in…*), no con *make*." },
+    { "title": "Cómo era y cómo se enseñaba (unas 75 palabras)", "text": "Elige dos o tres detalles que se vean: cuántos erais, qué hacíais con las manos, cómo corregía el profesor. No resumas el programa. *Teacher* o *instructor* sirven; *professor* es solo el catedrático de universidad." },
+    { "title": "Qué aprendiste y qué no (unas 60 palabras)", "text": "Responde a la pregunta del anuncio con hechos: qué sabes hacer ahora. Añade algo que fallara y cómo se arreglaría. Una reseña que solo alaba parece publicidad." },
+    { "title": "Para quién sí y para quién no (unas 60 palabras)", "text": "Son dos recomendaciones, y la segunda se olvida a menudo. Describe a cada tipo de lector por lo que hace o necesita. Cuidado con *recommend*: *I recommend it to beginners* o *I recommend that you go*, no *I recommend you it*." }
+  ],
+  "phrases": [
+    { "use": "Contar por qué te apuntaste", "items": ["I signed up on the spot", "For years I had been meaning to…", "What attracted me was…"] },
+    { "use": "Describir al profesor y las clases", "items": ["There were… of us, each with…", "… has the rare gift of…", "She let us get on with it", "He only steps in when…"] },
+    { "use": "Valorar lo aprendido", "items": ["Did I learn what I had hoped to? Largely, yes.", "… was crammed into the last half hour", "… would have made all the difference"] },
+    { "use": "Decir a quién se lo recomiendas", "items": ["If you are tired of…, this is money well spent", "… would be better off looking elsewhere", "You need no experience, just…"] }
+  ],
+  "model": {
+    "text": [
+      "Getting my hands dirty at The Spoke Shed",
+      "For years I took my bicycle to the shop every time it squeaked, paid whatever I was asked and felt slightly foolish. So when The Spoke Shed, a small cooperative near the station, advertised a two-Saturday course in basic bike maintenance, I signed up on the spot.",
+      "There were eight of us, each with a bike on a stand, and that is the best thing about the course: you do not watch repairs, you do them. Our instructor, Nadia, demonstrated each job once and then let us get on with it. She has the rare gift of keeping her hands in her pockets while you struggle, and only steps in when you are about to break something.",
+      "Did I learn what I had hoped to? Largely, yes. I can now mend a puncture, replace a chain and adjust my brakes without swearing. The session on gears, on the other hand, was crammed into the last forty minutes, and most of us left more confused than when we arrived. A third Saturday would have made all the difference.",
+      "If you cycle to work and are tired of paying for jobs that take ten minutes, this is £60 well spent. You need no experience, just old clothes. Keen cyclists who already own a toolbox, however, would be better off looking elsewhere, as there is little here they will not know. As for me, I have not set foot in the repair shop since, and the squeak has gone."
+    ],
+    "comments": [
+      { "quote": "Getting my hands dirty at The Spoke Shed", "note": "El título dice de qué trata y qué tono tendrá. *Get your hands dirty* es «mancharse las manos», en sentido literal y figurado: trabajar de verdad." },
+      { "quote": "For years I took my bicycle to the shop every time it squeaked", "note": "Empieza con un problema que muchos lectores comparten, no con *I am going to write about a course*. Así se engancha al público de una revista (*Communicative Achievement*)." },
+      { "quote": "you do not watch repairs, you do them", "note": "Resume el método con un contraste mínimo. Es más claro y convincente que *the course was very practical*." },
+      { "quote": "keeping her hands in her pockets while you struggle", "note": "Describe a la instructora por lo que hace, no con adjetivos como *good* o *patient*. El lector saca la conclusión solo." },
+      { "quote": "Did I learn what I had hoped to? Largely, yes.", "note": "Convierte en pregunta el segundo punto del anuncio y lo contesta. Sirve de enlace entre párrafos y deja claro que ese punto está tratado (*Organisation*)." },
+      { "quote": "was crammed into the last forty minutes", "note": "*Cram into* es «meter con calzador». Un verbo preciso ahorra explicar que faltó tiempo y que hubo prisas (*Language*)." },
+      { "quote": "Keen cyclists who already own a toolbox, however, would be better off looking elsewhere", "note": "El anuncio pedía también a quién no se lo recomiendas, y aquí está, con el motivo (*Content*). *Be better off* + *-ing* es «hacer mejor en…»." },
+      { "quote": "the squeak has gone", "note": "Recupera el chirrido de la primera frase. El texto queda cerrado y el resultado del curso, demostrado." }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "essay-005", "part": 1, "type": "essay",
+  "title": "Throwing away less food",
+  "task": [
+    "Your class has watched a documentary about the amount of food that is thrown away and what could be done to reduce it. You have made the notes below."
+  ],
+  "notes": {
+    "title": "Ways to reduce the amount of food thrown away",
+    "points": ["laws for supermarkets", "practical cooking lessons", "changes in restaurants"],
+    "opinions": [
+      "'Shops bin perfectly good food every night. That should be illegal.'",
+      "'My grandmother could get three meals out of one chicken. I can't.'",
+      "'I never finish what I'm served when I eat out, and nobody offers me a box.'"
+    ]
+  },
+  "instruction": "Write an essay discussing two of the ideas in your notes. You should explain which idea would be more effective in reducing the amount of food thrown away, giving reasons in support of your answer. You may, if you wish, make use of the opinions expressed in the documentary, but you should use your own words as far as possible. Write your answer in 220–260 words in an appropriate style.",
+  "plan": [
+    { "title": "Introducción (unas 50 palabras)", "text": "Una escena reconocible funciona mejor que una cifra inventada: la bolsa de ensalada que acaba en la basura sin abrir. Luego nombra las dos medidas. *Food* es incontable: *too much food*, no *too many foods*." },
+    { "title": "Primera medida (unas 75 palabras)", "text": "Con las clases de cocina, piensa en lo que no sabemos hacer (planificar, leer las fechas, aprovechar sobras) y en que los resultados tardan. «Sobras» es *leftovers*, y «tirar», *throw away*; *throw* solo es «lanzar»." },
+    { "title": "Segunda medida (unas 70 palabras)", "text": "Los supermercados mueven mucha comida, pero una ley hay que vigilarla; los restaurantes pueden cambiar mañana, aunque comemos fuera de vez en cuando. Compara el alcance de una y otra. Para medidas que aún no existen, usa *would* y *could*, no *will*." },
+    { "title": "Conclusión (unas 50 palabras)", "text": "Decide por alcance, rapidez o coste, y di cuál de los tres pesa más para ti. Reconoce qué se pierde con tu elección." }
+  ],
+  "phrases": [
+    { "use": "Presentar un problema cotidiano", "items": ["There is something absurd about…", "…, only to…", "Of the various ways of tackling the problem, I would like to examine two"] },
+    { "use": "Explicar las causas", "items": ["A good deal of… is due to…", "… through ignorance rather than carelessness", "Many of us have no idea what to do with…"] },
+    { "use": "Medir el alcance de una medida", "items": ["Results would be slow to appear", "The impact would be limited to…", "Even if every… followed suit, …", "… requires neither… nor…"] },
+    { "use": "Justificar la elección", "items": ["That is why, despite…, I consider… the better investment", "It deals with the problem where it happens most often", "… would be welcome, but…"] }
+  ],
+  "model": {
+    "text": [
+      "There is something absurd about the way we carry heavy bags home from the supermarket, only to empty part of them into the bin a week later. Of the various ways of tackling the problem, I would like to examine two: teaching people to plan and cook better, and changing the way restaurants serve food.",
+      "A good deal of food is wasted through ignorance rather than carelessness. Many of us shop without a list, confuse 'best before' with 'use by' and have no idea what to do with half a cabbage. Our grandparents knew, because they had to. A few practical lessons at secondary school, in which pupils learnt to turn leftovers into soup or a decent omelette, would give them habits for life. The drawback is that results would be slow to appear.",
+      "Restaurants could act much sooner. Offering two sizes of each dish, or a box for whatever is left on the plate, requires neither new laws nor much money, and customers who pay less for a smaller portion are unlikely to object. Nevertheless, most people eat out only occasionally. Even if every restaurant followed suit, the impact would be limited to a small fraction of our meals.",
+      "That is why, despite the wait, I consider teaching the better investment. It deals with waste where it happens most often, in our own kitchens, and it saves families money, which is perhaps the most persuasive argument. Smaller portions would be welcome, but the real culprit is the forgotten lettuce at the back of the fridge."
+    ],
+    "comments": [
+      { "quote": "only to empty part of them into the bin a week later", "note": "*Only to* + infinitivo presenta un resultado decepcionante: «para acabar vaciando…». Resume el problema en una escena, sin cifras dudosas (*Language*)." },
+      { "quote": "Of the various ways of tackling the problem, I would like to examine two", "note": "Reconoce que hay más medidas y acota las suyas, que es justo lo que pide la tarea. *Tackle a problem* es una colocación útil en casi cualquier ensayo." },
+      { "quote": "through ignorance rather than carelessness", "note": "Distingue la causa que le interesa de otra que el lector podría suponer. De ahí sale la solución: si falta conocimiento, hay que enseñar." },
+      { "quote": "Our grandparents knew, because they had to.", "note": "Reformula la opinión de la abuela y el pollo en siete palabras. Tras dos frases más largas, una corta da ritmo y se recuerda." },
+      { "quote": "Restaurants could act much sooner.", "note": "Enlaza con el final del párrafo anterior (*slow to appear*) y abre la segunda medida con una comparación, sin necesidad de *On the other hand* (*Organisation*)." },
+      { "quote": "Even if every restaurant followed suit", "note": "*Follow suit* es «hacer lo mismo». Con *even if* + pasado imagina el mejor caso posible y muestra que ni así bastaría." },
+      { "quote": "It deals with waste where it happens most often, in our own kitchens", "note": "Da el criterio de la elección, el alcance, y con él contesta a cuál sería más eficaz (*Content*)." },
+      { "quote": "Smaller portions would be welcome, but the real culprit is the forgotten lettuce", "note": "Cede algo a la medida descartada y termina con una imagen. *Culprit*, «culpable», pone una nota ligera que no rompe el tono del ensayo (*Communicative Achievement*)." }
+    ]
+  }
+}

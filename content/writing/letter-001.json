@@ -1,0 +1,45 @@
+{
+  "id": "letter-001", "part": 2, "type": "letter",
+  "title": "Paying in cash: a letter to the editor",
+  "task": [
+    "You have read an article in your local newspaper, the Eastvale Gazette, in which the writer argues that shops and cafés should stop accepting cash altogether. This is part of the article:",
+    "'The only people still counting out coins are those who are too stubborn to change or who have something to hide. The rest of us are tired of queuing behind them.'",
+    "You decide to write a letter to the editor of the newspaper in response to the article. In your letter, you should say whether you agree with the writer's description of people who pay in cash, explain how your area would be affected if businesses stopped accepting it, and suggest what approach local shops and cafés should take."
+  ],
+  "instruction": "Write your letter in 220–260 words in an appropriate style.",
+  "plan": [
+    { "title": "Saludo y motivo (unas 45 palabras)", "text": "*Dear Sir or Madam*, qué artículo has leído y tu postura en una frase. El lector del periódico puede no haber visto el artículo: resume su idea con tus palabras. Se dice *in response to the article*, no *answering to the article*." },
+    { "title": "Los que pagan en efectivo (unas 55 palabras)", "text": "¿Es justo lo que dice el autor? Habla de una persona que conozcas: quien reparte el dinero de la semana en sobres, quien no se aclara con el móvil. Critica la idea, no al periodista: el tono es firme, pero educado." },
+    { "title": "Qué pasaría en tu zona (unas 65 palabras)", "text": "Baja a lo concreto: un apagón, el mercadillo, los músicos de la calle, la propina. Es un caso hipotético, así que toca *would*. *Effect* suele ser el sustantivo y *affect*, el verbo." },
+    { "title": "Qué deberían hacer los negocios (unas 55 palabras)", "text": "Una o dos medidas sencillas: una caja solo para efectivo, un cartel que pida billetes pequeños. Recuerda que *suggest* no admite *to* + infinitivo: *I suggest keeping* o *I suggest that they keep*." },
+    { "title": "Cierre y despedida (unas 25 palabras)", "text": "Una última idea que se quede en la cabeza. Si has empezado con *Dear Sir or Madam*, termina con *Yours faithfully*." }
+  ],
+  "phrases": [
+    { "use": "Reaccionar a un artículo", "items": ["I am writing in response to…", "I was dismayed to read that…", "The author seems to believe that…", "I found this description…"] },
+    { "use": "Rebatir con educación", "items": ["Far from being…, …", "This simply does not match my experience of…", "The writer overlooks the fact that…"] },
+    { "use": "Imaginar las consecuencias", "items": ["Were every business to…", "I wonder what would become of…", "Those who stand to lose most are…"] },
+    { "use": "Proponer una solución intermedia", "items": ["I do sympathise with anyone who…", "The answer, however, is surely not to…", "Neither idea would cost much, and both would…"] }
+  ],
+  "model": {
+    "text": [
+      "Dear Sir or Madam,",
+      "I am writing in response to last week's article on cash, whose author believes that anyone who still uses notes and coins is either stubborn or dishonest. I pay for almost everything with my phone, so I have no personal stake in the matter. Even so, I found this description unfair.",
+      "The people I see paying in cash at the market do not fit this picture. My neighbour, who lives on a modest pension, keeps her weekly food money in an envelope because she can tell at a glance what she has left. Far from being stubborn, she has found a method that suits her better than any banking app.",
+      "Were every business in Eastvale to refuse cash, she would not be the only one to suffer. Last November, a power cut put card machines out of action for an afternoon. The bakery in Mill Street, which keeps a tin of change under the counter, was soon serving half the town. I also wonder what would become of our street musicians and the Sunday flea market, which depend on loose change.",
+      "That said, I do sympathise with anyone stuck in a slow queue. The answer, however, is surely not to turn customers away. Larger shops could keep one till for cash, while cafés might put up a sign asking for small notes. Neither idea would cost much, and both would leave people free to choose.",
+      "It would be a pity to take that choice away for the sake of a few seconds.",
+      "Yours faithfully,",
+      "Daniel Ortiz"
+    ],
+    "comments": [
+      { "quote": "whose author believes that anyone who still uses notes and coins is either stubborn or dishonest", "note": "Resume el artículo con otras palabras (*have something to hide* pasa a *dishonest*). Así lo entiende también quien no lo leyó (*Communicative Achievement*)." },
+      { "quote": "I pay for almost everything with my phone, so I have no personal stake in the matter", "note": "Dice desde dónde habla. *Have a stake in something* es «tener intereses en ello»; aclarar que no es tu caso da peso a tu opinión." },
+      { "quote": "keeps her weekly food money in an envelope", "note": "Una persona concreta contesta mejor a la generalización del autor que otra generalización. Queda cubierto el primer punto (*Content*)." },
+      { "quote": "Far from being stubborn", "note": "«Lejos de ser terca». *Far from* + *-ing* sirve para negar una idea y dar la contraria en la misma frase (*Language*)." },
+      { "quote": "Were every business in Eastvale to refuse cash", "note": "Equivale a *If every business refused cash*. Es más formal, y encaja en una carta a un periódico. Con una vez basta." },
+      { "quote": "put card machines out of action", "note": "*Put something out of action*: dejar algo fuera de servicio. Más preciso que *the machines didn't work*." },
+      { "quote": "That said, I do sympathise with anyone stuck in a slow queue.", "note": "Cede en algo antes de proponer. *That said* marca el giro y el *do* enfático refuerza la concesión (*Organisation*)." },
+      { "quote": "for the sake of a few seconds", "note": "«Por ganar unos segundos». El cierre vuelve a la queja del artículo, las colas, y la deja pequeña sin necesidad de atacar a nadie." }
+    ]
+  }
+}

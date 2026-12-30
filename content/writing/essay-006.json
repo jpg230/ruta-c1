@@ -1,0 +1,47 @@
+{
+  "id": "essay-006", "part": 1, "type": "essay",
+  "title": "Helping adults to change career",
+  "task": [
+    "Your class has listened to a podcast in which several people talked about changing career in their thirties, forties and fifties, and what would have made it easier. You have made the notes below."
+  ],
+  "notes": {
+    "title": "Ways to help adults who want to change career",
+    "points": ["financial support", "courses at convenient times", "chances to try a job out"],
+    "opinions": [
+      "'I'd love to retrain, but who's going to pay my mortgage in the meantime?'",
+      "'A course that starts at ten in the morning is no use to me.'",
+      "'I'd been studying for two years before I found out I hated the job.'"
+    ]
+  },
+  "instruction": "Write an essay discussing two of the ideas in your notes. You should explain which idea would be more helpful to adults who want to change career, giving reasons in support of your answer. You may, if you wish, make use of the opinions expressed in the podcast, but you should use your own words as far as possible. Write your answer in 220–260 words in an appropriate style.",
+  "plan": [
+    { "title": "Introducción con tu postura (unas 65 palabras)", "text": "Di qué frena a un adulto y no a un estudiante: la hipoteca, los hijos, el miedo a equivocarse. Aquí puedes adelantar tu respuesta desde el principio, siempre que después la defiendas. «Carrera» como estudios es *degree*; *career* es la trayectoria profesional." },
+    { "title": "La idea que apoyas menos (unas 70 palabras)", "text": "Trátala en serio, con su mejor argumento. Probar un oficio unos días ahorra años; estudiar por la noche permite no dejar el empleo. Acaba el párrafo con lo que no resuelve, y tendrás hecho el enlace con el siguiente." },
+    { "title": "La idea que defiendes (unas 70 palabras)", "text": "Concreta en qué consistiría (¿una beca, un préstamo?, ¿quién lo paga?) y contesta a una objeción previsible. Un curso de reciclaje es *a retraining course*, no *a recycling course*." },
+    { "title": "Conclusión (unas 45 palabras)", "text": "Pon las dos ideas frente a frente: qué consigue cada una y cuál resulta imprescindible. No la abras con *As a conclusion*, calco de «como conclusión»." }
+  ],
+  "phrases": [
+    { "use": "Plantear la dificultad", "items": ["It is one thing to… and quite another to…", "Good intentions are not enough", "What they need above all is…"] },
+    { "use": "Defender una medida", "items": ["… has a great deal to recommend it", "… would open the door to those who…", "This is where… comes in", "to have no savings to fall back on"] },
+    { "use": "Contestar a una objeción", "items": ["Critics will point out that…", "That is a fair objection, but…", "This could be met by…"] },
+    { "use": "Contraponer las dos ideas al final", "items": ["The former is…; the latter is…", "…, whereas…", "Without…, … is of little use"] }
+  ],
+  "model": {
+    "text": [
+      "It is one thing to dream of a new career at forty and quite another to hand in your notice. Adults who would like to start again usually have bills to pay and people depending on them. In my view, what they need above all is money to live on while they retrain, although the chance to try a job out also has a great deal to recommend it.",
+      "A short trial can prevent expensive mistakes. An office worker who fancies becoming a chef may change her mind after a week of twelve-hour shifts in a hot kitchen, and it is far better to discover that in seven days than in two years. What a trial cannot do is get anyone through the long months of study that come afterwards.",
+      "This is where financial support comes in. A monthly grant, or a loan repaid only once the person has found work in their new field, would open the door to those who have no savings to fall back on. Critics will point out that some of the money would go to people who never finish their course. That is a fair objection, but it could be met by making payments conditional on attendance.",
+      "A trial week, then, helps people decide whether they want to change, whereas financial help makes the change itself possible. The former is useful; the latter is indispensable. If we are expected to go on working until we are nearly seventy, we should not have to spend all those years in the wrong job."
+    ],
+    "comments": [
+      { "quote": "It is one thing to dream of a new career at forty and quite another to hand in your notice.", "note": "«Una cosa es… y otra muy distinta…». Plantea el conflicto en la primera frase. *Hand in your notice* es presentar la dimisión." },
+      { "quote": "In my view, what they need above all is money to live on while they retrain", "note": "Da su respuesta ya en la introducción. Es tan válido como reservarla para el final, y el corrector ve desde el principio que la pregunta se contesta (*Content*)." },
+      { "quote": "An office worker who fancies becoming a chef may change her mind after a week of twelve-hour shifts", "note": "Un caso inventado pero creíble vale como argumento. *May* deja claro que es una posibilidad, no un hecho." },
+      { "quote": "What a trial cannot do is get anyone through the long months of study", "note": "Señala el límite de la primera idea y prepara la entrada de la segunda. *Get someone through* es «ayudar a alguien a superar» una etapa." },
+      { "quote": "This is where financial support comes in.", "note": "«Aquí es donde entra…». Una frase breve enlaza los dos párrafos y presenta el tema del nuevo (*Organisation*)." },
+      { "quote": "That is a fair objection, but it could be met by", "note": "Reconoce la crítica y la responde con una medida concreta. Discutir con respeto da al ensayo el tono razonado que se espera (*Communicative Achievement*)." },
+      { "quote": "making payments conditional on attendance", "note": "«Condicionar los pagos a la asistencia». Fíjate en la preposición, *on*, y en que «asistencia» a clase es *attendance*, no *assistance* (*Language*)." },
+      { "quote": "The former is useful; the latter is indispensable.", "note": "*The former* y *the latter* («la primera», «la segunda») solo sirven con dos elementos. El punto y coma pone las dos valoraciones frente a frente." }
+    ]
+  }
+}

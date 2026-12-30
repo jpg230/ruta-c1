@@ -1,0 +1,48 @@
+{
+  "id": "proposal-001", "part": 2, "type": "proposal",
+  "title": "Bringing the courtyard back to life",
+  "task": [
+    "The college where you study has an inner courtyard that hardly anyone uses. The principal has sent this message to all students:",
+    "'We would like the courtyard to become a place where people actually want to spend time. There is a small budget for improvements, and the work could be done over the summer. Please send me your proposals, explaining why the courtyard is so little used at present, what changes you would make and how the college would benefit.'",
+    "Write your proposal for the principal."
+  ],
+  "instruction": "Write your proposal in 220–260 words in an appropriate style.",
+  "plan": [
+    { "title": "Introduction (unas 40 palabras)", "text": "Para qué es la propuesta y en qué se basa: conversaciones con compañeros, lo que has visto tú. Ponle un título. No empieces con *Dear…*: una propuesta no es una carta." },
+    { "title": "Why it stands empty (unas 55 palabras)", "text": "Causas concretas del patio, no quejas generales: sol, lluvia, bancos, ruido. Vigila *there is* y *there are*, y recuerda que «actualmente» es *at present*, no *actually*." },
+    { "title": "Suggested changes (unas 60 palabras)", "text": "Dos o tres mejoras baratas, porque el presupuesto es pequeño y el director lo ha dicho. *I recommend that the college install* o *I recommend installing*; nunca *I recommend you to install*." },
+    { "title": "What the college would gain (unas 60 palabras)", "text": "Es la parte que convence, y muchos la despachan en una línea. Piensa en el centro entero: comedor lleno, grupos que no coinciden, clases al aire libre. Usa *would*: aún no ha ocurrido." },
+    { "title": "Next steps (unas 30 palabras)", "text": "Plazo y ofrecimiento. Una propuesta termina empujando a actuar, no resumiendo lo ya dicho." }
+  ],
+  "phrases": [
+    { "use": "Decir en qué se basa la propuesta", "items": ["This proposal looks at why…", "It is based on conversations with…", "… and puts forward a number of inexpensive changes"] },
+    { "use": "Analizar por qué algo no funciona", "items": ["… is not unpopular so much as…", "As things stand, there is nowhere to…", "People have no reason to…"] },
+    { "use": "Proponer mejoras", "items": ["I would recommend starting with…", "It would also be worth installing…", "… would cost far less than…"] },
+    { "use": "Vender las ventajas", "items": ["This would ease the pressure on…", "There would be a less obvious benefit, too", "None of this calls for…"] }
+  ],
+  "model": {
+    "text": [
+      "A courtyard worth staying in",
+      "Introduction",
+      "This proposal looks at why the courtyard is usually empty and puts forward some inexpensive changes that could be made before September. It is based on conversations with thirty students.",
+      "Why it stands empty",
+      "The courtyard is not unpopular so much as uncomfortable. Its two benches stand in full sun until mid-afternoon, which makes them too hot to use in June, and when it rains there is nowhere to shelter. People therefore cross it on their way to class but have no reason to stop.",
+      "Suggested changes",
+      "I would recommend starting with shade. A canvas awning along the sunniest wall would cost far less than a permanent roof and would also keep off light rain. Beneath it, we could place the wooden tables currently stored in the basement, once volunteers had sanded and painted them. It would also be worth installing outdoor sockets, since many of us work on laptops between lessons.",
+      "What the college would gain",
+      "At lunchtime the canteen is so crowded that some students eat standing in the corridor. Forty extra seats outside would ease the pressure immediately. There would be a less obvious benefit, too. Daytime and evening students hardly ever meet, because there is nowhere to linger between the two sets of classes. A pleasant courtyard would give them that place.",
+      "Next steps",
+      "None of this calls for major building work. If the awning were ordered in June, everything could be ready for the new academic year, and I would gladly organise the volunteers."
+    ],
+    "comments": [
+      { "quote": "It is based on conversations with thirty students", "note": "Decir de dónde salen los datos da autoridad a la propuesta. Una línea basta, y la cifra puede ser inventada (*Communicative Achievement*)." },
+      { "quote": "not unpopular so much as uncomfortable", "note": "«Más que impopular, es incómodo». *Not X so much as Y* corrige una idea y la cambia por otra más exacta (*Language*)." },
+      { "quote": "too hot to use in June", "note": "Un dato que cualquiera puede comprobar. Explicar la causa antes de proponer hace que las mejoras parezcan inevitables (*Content*)." },
+      { "quote": "I would recommend starting with shade.", "note": "La primera mejora ataca el primer problema del apartado anterior. Ese orden paralelo guía al lector sin conectores (*Organisation*)." },
+      { "quote": "would cost far less than a permanent roof", "note": "El director avisó de que hay poco dinero. Tenerlo en cuenta demuestra que escribes para él. *Far* refuerza el comparativo; *very less* no existe." },
+      { "quote": "ease the pressure", "note": "*Ease the pressure*: aliviar la carga, la saturación. Sirve para comedores, hospitales o carreteras." },
+      { "quote": "nowhere to linger", "note": "*Linger*: quedarse un rato sin prisa. Un verbo exacto ahorra una frase entera." },
+      { "quote": "If the awning were ordered in June", "note": "Segunda condicional en pasiva, con *were*. La fecha convierte la idea en un plan y anima a decidir." }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "essay-003", "part": 1, "type": "essay",
+  "title": "Getting young people involved in local life",
+  "task": [
+    "Your class has attended a talk by a town councillor on how to encourage young people to play a more active part in the life of their local area. You have made the notes below."
+  ],
+  "notes": {
+    "title": "Ways to involve young people in their local area",
+    "points": ["places to meet", "a say in decisions", "voluntary work through schools"],
+    "opinions": [
+      "'Give us somewhere to go in the evenings and we'll organise things ourselves.'",
+      "'They ask us what we think and then do what they were going to do anyway.'",
+      "'I only joined the clean-up group because of school, but I'm still in it.'"
+    ]
+  },
+  "instruction": "Write an essay discussing two of the ideas in your notes. You should explain which idea would be more successful in involving young people in their local area, giving reasons in support of your answer. You may, if you wish, make use of the opinions expressed during the talk, but you should use your own words as far as possible. Write your answer in 220–260 words in an appropriate style.",
+  "plan": [
+    { "title": "Introducción (unas 50 palabras)", "text": "Parte de una queja que todos hemos oído (los jóvenes pasan de todo) y dale la vuelta: ¿qué les ha ofrecido el barrio? Cierra con tus dos ideas. *Young people* lleva verbo en plural y no admite *the* cuando hablas de los jóvenes en general." },
+    { "title": "Primera idea (unas 70 palabras)", "text": "Un local donde reunirse da independencia, pero alguien tiene que pagarlo y abrirlo; opinar en el ayuntamiento motiva, siempre que alguien haga caso. Pon un ejemplo pequeño, como una pista de patinaje. «Participar» es *take part in* o *get involved in*; «asistir» a una reunión es *attend*, porque *assist* significa «ayudar»." },
+    { "title": "Segunda idea (unas 80 palabras)", "text": "Con el voluntariado desde el instituto puedes discutir una paradoja: es casi obligatorio, pero llega a todos. Di qué harían en concreto y con quién. Evita *do a voluntary*: se dice *do voluntary work* o *volunteer*." },
+    { "title": "Conclusión (unas 45 palabras)", "text": "Explica qué debe ir antes: sentirse parte del lugar o tener voz en él. Esa relación entre las dos ideas justifica tu elección mejor que una lista de ventajas." }
+  ],
+  "phrases": [
+    { "use": "Poner en duda una creencia común", "items": ["Adults often complain that…", "A fairer question might be…", "At first sight, nothing could be more…"] },
+    { "use": "Hablar de participación", "items": ["to have a say in…", "to put yourself forward for…", "to draw people into…", "to feel that you belong"] },
+    { "use": "Reconocer un defecto y compensarlo", "items": ["… has less appeal on paper", "Its great strength, however, is that…", "… is often little more than a gesture"] },
+    { "use": "Tomar partido", "items": ["Both ideas have something to offer, yet…", "I am convinced that… would achieve more", "… matters most to people who…"] }
+  ],
+  "model": {
+    "text": [
+      "Adults often complain that teenagers take no interest in the place where they live. A fairer question might be what that place has ever asked of them. In this essay I shall look at two ways of drawing young people into local life: giving them a say in council decisions and organising voluntary work through schools.",
+      "At first sight, nothing could be more motivating than being consulted. If a skate park is to be built, it makes sense to ask the people who will use it, and those who have helped to design something tend to look after it. Unfortunately, such consultations are often little more than a gesture. A sixteen-year-old who fills in a questionnaire and never hears another word about it learns that taking part is a waste of time.",
+      "Voluntary work has less appeal on paper, as it sounds suspiciously like homework. Its great strength, however, is that it reaches everybody, not just the confident few who would put themselves forward for a youth council. Pupils who spend an afternoon a week serving lunch at a day centre get to know neighbours they would otherwise never have spoken to. Some will drop out the moment they are allowed to, but a good number will carry on.",
+      "Both ideas have something to offer, yet I am convinced that the second would achieve more. Having a say matters most to people who already feel they belong, and that feeling comes from doing things alongside others. Start with the lunches, and the opinions will follow."
+    ],
+    "comments": [
+      { "quote": "A fairer question might be what that place has ever asked of them.", "note": "Da la vuelta a la queja anterior y plantea el problema desde un punto de vista propio. *Might* suaviza la crítica." },
+      { "quote": "two ways of drawing young people into local life: giving them a say in council decisions and organising voluntary work through schools", "note": "Tras los dos puntos, las dos ideas van con la misma forma (*giving…, organising…*). El lector sabe qué vendrá y en qué orden (*Organisation*)." },
+      { "quote": "If a skate park is to be built", "note": "*Be to* + infinitivo para algo previsto: «si se va a construir». Es formal y ahorra explicar quién lo ha decidido (*Language*)." },
+      { "quote": "such consultations are often little more than a gesture", "note": "Es la opinión de las notas (*they… do what they were going to do anyway*) dicha en estilo de ensayo. *Often* evita acusar a todos los ayuntamientos (*Communicative Achievement*)." },
+      { "quote": "it sounds suspiciously like homework", "note": "«Se parece sospechosamente a los deberes». Admite el defecto de la idea que va a defender, con un toque de humor que cabe en un ensayo." },
+      { "quote": "Pupils who spend an afternoon a week serving lunch at a day centre", "note": "Concreta quién hace qué y dónde. Sin este ejemplo, «el voluntariado une a la gente» sería una afirmación vacía. Recuerda: *spend* + tiempo + *-ing*." },
+      { "quote": "Having a say matters most to people who already feel they belong", "note": "No se limita a elegir: explica qué relación hay entre las dos ideas y por qué una va antes. Eso responde a *giving reasons in support of your answer* (*Content*)." },
+      { "quote": "Start with the lunches, and the opinions will follow.", "note": "Imperativo + *and* + futuro equivale a una condicional: «si empiezas por…, … vendrá después». Cierra con las dos ideas en una frase breve." }
+    ]
+  }
+}

@@ -16,13 +16,23 @@ import { Estimate, ESTIMATE_NOTE } from './AttemptView.tsx'
 export const TYPES: Record<Writing['type'], string> = { essay: 'Ensayo', letter: 'Carta o correo', proposal: 'Propuesta', report: 'Informe', review: 'Reseña' }
 export const marksTotal = (w: WritingEntry) => (w.marks ? w.marks.C + w.marks.CA + w.marks.O + w.marks.L : 0)
 
+const PLURAL: Record<Writing['type'], string> = { essay: 'Ensayos', letter: 'Cartas y correos', proposal: 'Propuestas', report: 'Informes', review: 'Reseñas' }
+
 export function ExpressionHome() {
+  const mine = useLiveQuery(() => db.writings.toArray(), [])
+  const status = (id: string) => {
+    const all = (mine ?? []).filter((e) => e.taskId === id && e.text.trim()).sort((a, b) => b.updatedAt - a.updatedAt)
+    const marked = all.find((e) => e.marks)
+    return marked ? `${String(marksTotal(marked)).replace('.', ',')}/20` : all.length ? 'Empezada' : ''
+  }
+  const groups = (Object.keys(PLURAL) as Writing['type'][]).map((t) => [t, index.writing.filter((w) => w.type === t)] as const).filter(([, l]) => l.length)
   return (
     <div className="main">
       <Bar title={index.speaking.length ? 'Writing y Speaking' : 'Writing'} />
       <div className="stack">
-        {index.writing.length > 0 && <section className="stack tight"><h2>Writing</h2><ul className="list">{index.writing.map((w) => <li key={w.id}><Link className="entry" to={`/writing/${w.id}`}><PencilLine /><span className="grow"><strong>{w.title}</strong><br /><span className="soft small">Parte {w.part} · {TYPES[w.type]}{w.model && ' · con modelo comentado'}</span></span><ChevronRight className="chev" /></Link></li>)}</ul></section>}
-        {index.speaking.length > 0 && <section className="stack tight"><h2>Speaking</h2><ul className="list">{index.speaking.map((s) => <li key={s.id}><Link className="entry" to={`/speaking/${s.id}`}><Mic /><span className="grow"><strong>{s.title}</strong><br /><span className="soft small">Las cuatro partes</span></span><ChevronRight className="chev" /></Link></li>)}</ul></section>}
+        {groups.length > 0 && <section className="stack"><div><h2>Writing</h2><p className="soft small">Todas las tareas llevan guion, expresiones{index.writing.every((w) => w.model) ? ' y un modelo comentado' : ''}. En el examen haces un ensayo y eliges uno de los otros textos.</p></div>
+          {groups.map(([t, list]) => <section key={t} className="stack tight"><h3>{PLURAL[t]} <span className="soft small">· parte {list[0].part}</span></h3><ul className="list">{list.map((w) => <li key={w.id}><Link className="entry" to={`/writing/${w.id}`}><PencilLine /><span className="grow"><strong lang="en">{w.title}</strong></span>{status(w.id) && <span className="soft small num">{status(w.id)}</span>}<ChevronRight className="chev" /></Link></li>)}</ul></section>)}</section>}
+        {index.speaking.length > 0 && <section className="stack tight"><h2>Speaking</h2><p className="soft small">Cada juego tiene las cuatro partes del examen, con sus tiempos y respuestas modelo.</p><ul className="list">{index.speaking.map((s) => <li key={s.id}><Link className="entry" to={`/speaking/${s.id}`}><Mic /><span className="grow"><strong lang="en">{s.title}</strong></span><ChevronRight className="chev" /></Link></li>)}</ul></section>}
       </div>
     </div>
   )
@@ -133,6 +143,7 @@ function Result({ entry }: { entry: WritingEntry }) {
 
 function Model({ w }: { w: Writing }) {
   const m = w.model!
+  const heading = (t: string) => w.type !== 'letter' && w.type !== 'essay' && t.length < 80 && !/[.!?,:]$/.test(t)
   const parts = (t: string) => {
     const hits = m.comments.map((c, i) => ({ i, at: t.indexOf(c.quote), len: c.quote.length })).filter((x) => x.at >= 0).sort((a, b) => a.at - b.at)
     const out: React.ReactNode[] = []
@@ -140,7 +151,7 @@ function Model({ w }: { w: Writing }) {
     for (const h of hits) { if (h.at < at) continue; out.push(t.slice(at, h.at), <mark key={h.i} className="ev">{t.slice(h.at, h.at + h.len)}<sup className="n"> {h.i + 1}</sup></mark>); at = h.at + h.len }
     return [...out, t.slice(at)]
   }
-  return <div className="stack"><p className="soft small">Escribe antes tu versión: te servirá más.</p><div className="prose" lang="en">{m.text.map((t, i) => <p key={i}>{parts(t)}</p>)}</div><ol className="stack tight">{m.comments.map((c, i) => <li key={i}><span className="n">{i + 1}</span> <Md>{c.note}</Md></li>)}</ol></div>
+  return <div className="stack"><p className="soft small">Escribe antes tu versión: te servirá más.</p><div className="prose" lang="en">{m.text.map((t, i) => <p key={i}>{heading(t) ? <strong>{parts(t)}</strong> : parts(t)}</p>)}</div><ol className="stack tight">{m.comments.map((c, i) => <li key={i}><span className="n">{i + 1}</span> <Md>{c.note}</Md></li>)}</ol></div>
 }
 
 // --------------------------------------------------------------- Speaking

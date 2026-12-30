@@ -1,0 +1,45 @@
+{
+  "id": "letter-004", "part": 2, "type": "letter",
+  "title": "A reference for a friend",
+  "task": [
+    "A friend of yours has applied for a job at a small theatre and has given your name as a referee. You have received this message from the theatre manager, Robert Lyle:",
+    "'We need someone to join our front-of-house team, welcoming audiences, selling tickets and staying calm when things don't go to plan. Could you tell us how you know the applicant, how he or she deals with the public, and whether there is anything we would need to help him or her with at first?'",
+    "Write a letter of reference to Mr Lyle."
+  ],
+  "instruction": "Write your letter in 220–260 words in an appropriate style.",
+  "plan": [
+    { "title": "Saludo y de qué os conocéis (unas 45 palabras)", "text": "*Dear Mr Lyle*, nombre completo de la persona, puesto y tiempo. *I have known her for seven years*, con *present perfect*; *I know her since* es el error que todo corrector espera de un español." },
+    { "title": "Trato con el público (unas 90 palabras)", "text": "Es lo que más le importa al teatro. Una cualidad y una anécdota que la demuestre, mejor que cuatro adjetivos seguidos. Relee el mensaje: habla de mantener la calma cuando algo falla." },
+    { "title": "Otra virtud útil (unas 25 palabras)", "text": "Algo breve que toque la venta de entradas: puntualidad, cuidado con el dinero. *Responsible* sirve, pero *dependable* o *reliable* dicen mejor «de fiar»." },
+    { "title": "En qué necesitaría ayuda (unas 50 palabras)", "text": "No te lo saltes: lo piden. Elige algo que se aprenda y cuenta cómo lo superó otra vez. Una carta sin una sola pega se cree menos." },
+    { "title": "Recomendación y despedida (unas 35 palabras)", "text": "Recomienda sin rodeos y ofrécete a dar más datos: *further information*, sin *-s*. Despedida: *Yours sincerely*." }
+  ],
+  "phrases": [
+    { "use": "Presentar a la persona", "items": ["I am delighted to support…'s application to…", "I have known… for…, first as… and later as…", "We have worked side by side since…"] },
+    { "use": "Hablar de sus cualidades", "items": ["… has a gift for putting people at their ease", "I have been even more impressed by…", "She is equally dependable when it comes to…"] },
+    { "use": "Señalar un punto flojo con tacto", "items": ["If there is one area in which she would need support, it is…", "… is more comfortable with… than with…", "Once shown how…, though, she…"] },
+    { "use": "Recomendar y despedirse", "items": ["I have no hesitation in recommending…", "… would be an asset to any team", "Should you need any further information, …"] }
+  ],
+  "model": {
+    "text": [
+      "Dear Mr Lyle,",
+      "I am delighted to support Carla Benet's application to join your front-of-house team. I have known Carla for seven years, first as a neighbour and later as a fellow volunteer at our town's film festival, where we have run the ticket desk since 2022.",
+      "Carla has a gift for putting people at their ease. She remembers visitors who come only once a year, and she will patiently help a nervous customer to choose a seat without letting the queue get out of hand. I have been even more impressed, however, by how she reacts when things go wrong. Two summers ago, the projector broke down in front of three hundred people. While the rest of us were arguing about what to do, Carla walked on stage, explained the situation with good humour and offered everyone a ticket for the following evening. Hardly anyone asked for their money back.",
+      "She is equally dependable when it comes to routine tasks. She has never missed a shift, and at closing time her till always balances.",
+      "If there is one area in which she would need support, it is technology. Carla is more comfortable with people than with booking software, and when the festival changed its system, it took her a couple of sessions to get used to it. Once shown how it worked, though, she was soon teaching the newer volunteers.",
+      "I have no hesitation in recommending her. Should you need any further information, I would be happy to speak to you by phone.",
+      "Yours sincerely,",
+      "Marc Ferrer"
+    ],
+    "comments": [
+      { "quote": "I have known Carla for seven years, first as a neighbour and later as a fellow volunteer", "note": "Cuánto tiempo y en qué papel: el primer punto queda resuelto en una frase (*Content*). *Fellow volunteer*: compañera de voluntariado." },
+      { "quote": "has a gift for putting people at their ease", "note": "«Tiene un don para que la gente se sienta cómoda». La cualidad abre el párrafo y los ejemplos la demuestran." },
+      { "quote": "I have been even more impressed, however, by how she reacts when things go wrong.", "note": "Enlaza la primera cualidad con la segunda y avisa de que viene lo importante. Además, responde al mensaje del teatro (*Organisation*)." },
+      { "quote": "While the rest of us were arguing about what to do", "note": "El contraste con los demás enseña su serenidad sin necesidad de escribir *She is very calm*. Fíjate en *while* + pasado continuo." },
+      { "quote": "her till always balances", "note": "«Siempre le cuadra la caja». Cuatro palabras precisas dicen más que *She is very responsible with money* (*Language*)." },
+      { "quote": "If there is one area in which she would need support, it is technology.", "note": "Manera diplomática de nombrar un punto flojo. Lo limita a una sola cosa y evita *Her problem is…* (*Communicative Achievement*)." },
+      { "quote": "Once shown how it worked, though", "note": "Participio en lugar de *Once she had been shown*. Convierte la pega en una prueba de que aprende deprisa." },
+      { "quote": "Should you need any further information", "note": "*Should* + sujeto en lugar de *If you need*. Fórmula habitual para cerrar una carta formal." }
+    ]
+  }
+}

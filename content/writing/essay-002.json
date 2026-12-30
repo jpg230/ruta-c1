@@ -1,0 +1,47 @@
+{
+  "id": "essay-002", "part": 1, "type": "essay",
+  "title": "Persuading employees to stay",
+  "task": [
+    "Your class has listened to a radio discussion about why people leave their jobs and what companies can do to keep their staff. You have made the notes below."
+  ],
+  "notes": {
+    "title": "Ways for companies to keep their staff",
+    "points": ["pay", "flexible working", "opportunities for promotion"],
+    "opinions": [
+      "'If another firm offers you two hundred more a month, you go. Simple as that.'",
+      "'I turned down a better job because this one lets me pick up my kids.'",
+      "'Nobody stays long in a place where they can see they're going nowhere.'"
+    ]
+  },
+  "instruction": "Write an essay discussing two of the ideas in your notes. You should explain which idea would be more effective in helping companies to keep their staff, giving reasons in support of your answer. You may, if you wish, make use of the opinions expressed in the discussion, but you should use your own words as far as possible. Write your answer in 220–260 words in an appropriate style.",
+  "plan": [
+    { "title": "Introducción (unas 45 palabras)", "text": "Explica por qué a una empresa le sale caro que la gente se vaya: hay que buscar a otro, formarlo y, mientras tanto, los demás cargan con su trabajo. Después nombra tus dos ideas. Ojo con *staff*: es un colectivo, así que se dice *staff are* o *members of staff*, nunca *a staff*." },
+    { "title": "Primera idea (unas 65 palabras)", "text": "Si eliges el sueldo, reconoce que cuenta (el alquiler, la oferta de la competencia) y busca su punto débil: siempre habrá alguien que pague más. Para hablar de dinero usa *financial*, no *economic*, y recuerda que una subida de sueldo es *a pay rise*." },
+    { "title": "Segunda idea (unas 80 palabras)", "text": "El horario flexible y el ascenso piden un caso concreto: el padre que lleva a su hija al colegio, la empleada que lleva ocho años en el mismo puesto. Añade a quién no le sirve. *Work* es incontable: *a job* o *jobs*, pero no *a work*." },
+    { "title": "Conclusión (unas 50 palabras)", "text": "Elige una y di qué pasa con la otra. No hace falta despreciarla: puedes presentarla como condición previa (un sueldo digno) y explicar por qué, a partir de ahí, decide la tuya." }
+  ],
+  "phrases": [
+    { "use": "Mostrar por qué importa el asunto", "items": ["It is in any company's interest to…", "The cost of… is not only financial", "Two of the methods most often suggested are…"] },
+    { "use": "Señalar el límite de una idea", "items": ["The trouble is that…", "The effect soon wears off", "It is not a solution for everyone, of course", "No amount of… will…"] },
+    { "use": "Explicar por qué algo pesa en la vida diaria", "items": ["… is difficult to put a price on", "It makes a real difference to…", "… can hardly be blamed for…"] },
+    { "use": "Elegir sin descartar la otra idea", "items": ["For this reason, I believe…", "This is not to say that…", "Once… is/are in place, though, …", "… makes people think twice before…"] }
+  ],
+  "model": {
+    "text": [
+      "Replacing an experienced employee is expensive, and the cost is not only financial: customers notice, and colleagues are left to pick up the extra work. It is therefore in any company's interest to hold on to the people it has. Two of the methods most often suggested are raising salaries and giving staff more control over their hours.",
+      "Pay is the obvious place to start. When rents are climbing, someone who is offered a significantly higher wage elsewhere can hardly be blamed for accepting it, and no amount of free coffee will change their mind. The trouble is that the effect of a rise soon wears off. Within months the new salary feels normal, and another firm will always offer slightly more.",
+      "Flexible working is a different matter, because it alters everyday life. A father who can start at ten and take his daughter to school has something that is difficult to put a price on, and it costs his employer relatively little. It is not a solution for everyone, of course: a nurse or a bus driver cannot simply log on from the kitchen. Even in such jobs, however, being able to swap shifts at short notice makes a real difference.",
+      "For this reason, I believe flexibility is the more powerful of the two. This is not to say that companies can get away with paying badly, since convenient hours do not pay anybody's bills. Once wages are fair, though, it is the freedom to organise their own lives that makes people think twice before leaving."
+    ],
+    "comments": [
+      { "quote": "the cost is not only financial: customers notice, and colleagues are left to pick up the extra work", "note": "Los dos puntos anuncian la explicación y la dan enseguida. Así la primera frase ya contiene una idea, no solo el tema." },
+      { "quote": "Two of the methods most often suggested are raising salaries and giving staff more control over their hours.", "note": "Dice qué dos ideas va a tratar y cambia las palabras de las notas: *pay* pasa a *raising salaries* y *flexible working*, a *more control over their hours* (*Content*)." },
+      { "quote": "can hardly be blamed for accepting it", "note": "«Difícilmente se le puede reprochar que acepte». Recoge la opinión de las notas en un registro propio de un ensayo: quien habló dijo *you go, simple as that* (*Communicative Achievement*)." },
+      { "quote": "The trouble is that the effect of a rise soon wears off.", "note": "Una frase corta marca el giro del párrafo, de la ventaja al inconveniente. *Wear off* es «pasarse» un efecto, y sirve también para un medicamento o para la novedad." },
+      { "quote": "Flexible working is a different matter, because it alters everyday life.", "note": "La primera frase del párrafo presenta la segunda idea y la compara con la anterior. No hace falta empezar con *Secondly* (*Organisation*)." },
+      { "quote": "Even in such jobs, however, being able to swap shifts at short notice", "note": "Responde a la objeción que acaba de plantear. *Such jobs* evita repetir la enfermera y el conductor; *at short notice* es «con poca antelación»." },
+      { "quote": "This is not to say that companies can get away with paying badly", "note": "Sirve para adelantarse a un malentendido: «esto no quiere decir que…». *Get away with* + *-ing* es «hacer algo sin pagar las consecuencias»." },
+      { "quote": "it is the freedom to organise their own lives that makes people think twice", "note": "Oración escindida (*it is… that…*): destaca la respuesta a la pregunta justo al final. Fíjate en *makes*, en singular, porque concuerda con *freedom* (*Language*)." }
+    ]
+  }
+}

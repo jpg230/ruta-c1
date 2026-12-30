@@ -29,7 +29,7 @@
   "model": {
     "text": [
       "Few would dispute that our towns would be healthier and more pleasant places if there were fewer cars in them. The question is how drivers can be persuaded to change their habits. This essay will consider two possible approaches: improving public transport and imposing restrictions on drivers.",
-      "The most obvious way to tempt people out of their cars is to offer them something better. At present, many commuters drive not because they enjoy it but because buses are infrequent, slow or simply fail to appear. Were services to become reliable, a considerable number of these people would surely make the switch. Admittedly, this requires heavy investment, and there will always be some who prefer the comfort of their own vehicle.",
+      "The most obvious way to tempt people out of their cars is to offer them something better. At present, many commuters drive not because they enjoy it but because buses are infrequent and slow, or simply fail to appear. Were services to become reliable, a considerable number of these people would surely make the switch. Admittedly, this requires heavy investment, and there will always be some who prefer the comfort of their own vehicle.",
       "Restrictions, such as charging motorists to enter the city centre, tend to produce faster results. Not only do they reduce traffic almost overnight, but they also raise money. However, they are open to the criticism that they are unfair. While a wealthy driver will barely notice the charge, a cleaner who starts work at five in the morning, when no buses are running, may have no choice but to pay it.",
       "On balance, I would argue that better public transport is the more effective of the two measures. Restrictions may discourage people from driving, but they do nothing to help them reach their destination. Only when there is a genuine alternative will the majority give up their cars willingly, and a change that people have chosen is far more likely to last."
     ],
@@ -38,10 +38,10 @@
       { "quote": "This essay will consider two possible approaches", "note": "Anuncia las dos medidas elegidas. El corrector sabe desde el principio que se cumple la tarea (*Content*)." },
       { "quote": "Were services to become reliable", "note": "Condicional con inversión. Estructura de C1, usada donde encaja, no como adorno (*Language*)." },
       { "quote": "Admittedly, this requires heavy investment", "note": "Concede una objeción antes de seguir. Un ensayo que solo ve ventajas parece menos meditado (*Communicative Achievement*)." },
-      { "quote": "Not only do they reduce traffic almost overnight, but they also raise money.", "note": "Inversión con «not only». Una sola en todo el texto es suficiente." },
+      { "quote": "Not only do they reduce traffic almost overnight, but they also raise money.", "note": "Inversión con «not only»: el auxiliar pasa delante del sujeto (*do they reduce*). Es muy llamativa, así que úsala una sola vez por texto." },
       { "quote": "a cleaner who starts work at five in the morning", "note": "Un ejemplo concreto recoge la opinión de las notas (*the less well-off*) con palabras propias." },
       { "quote": "better public transport is the more effective of the two measures", "note": "Responde de forma directa a la pregunta. Al comparar dos elementos se usa el comparativo con «the»." },
-      { "quote": "Only when there is a genuine alternative will the majority give up their cars willingly", "note": "Cierra con un argumento que resuelve la comparación, en lugar de repetir lo ya dicho (*Organisation*)." }
+      { "quote": "Only when there is a genuine alternative will the majority give up their cars willingly", "note": "Cierra con un argumento que resuelve la comparación, en lugar de repetir lo ya dicho (*Organisation*). Con *only when*, la inversión va en la segunda parte: *will the majority give up*." }
     ]
   }
 }
