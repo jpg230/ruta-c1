@@ -1,48 +1,59 @@
-# Compara modelos de voz por su expresividad. Solo se lanza a mano.
+# Prepara las muestras alegres y molestas de cada voz (tools/audio/emocion.py). Solo se lanza a mano.
 name: Emocion
-on:
-  workflow_dispatch:
-    inputs:
-      m:
-        description: Modelos, en JSON
-        default: '["mezcla","mezcla2"]'
+on: workflow_dispatch
 permissions:
   contents: read
-  actions: read
 env:
   PIP_EXTRA_INDEX_URL: https://download.pytorch.org/whl/cpu
 jobs:
-  muestras:
+  tomas:
     runs-on: ubuntu-latest
     timeout-minutes: 120
     strategy:
       fail-fast: false
-      matrix: { m: "${{ fromJSON(inputs.m) }}" }
+      matrix: { v: [p226, p227, p231, p236, p240, p243, p254, p257, p274, p276, p294, p345] }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
-        with: { python-version: "${{ (matrix.m == 'qwen' || matrix.m == 'mezcla') && '3.12' || '3.11' }}" }
-      - run: sudo apt-get update -q && sudo apt-get install -yq ffmpeg sox
-      - if: matrix.m == 'qwen' || matrix.m == 'mezcla'
-        run: pip install -q torch torchaudio qwen-tts soundfile
-      - if: matrix.m == 'chatter' || matrix.m == 'turbo' || matrix.m == 'mezcla2'
-        run: pip install -q 'setuptools<81' torch==2.6.0 torchaudio==2.6.0 chatterbox-tts soundfile
-      - if: matrix.m == 'cosy'
-        run: |
-          git clone -q --recursive --depth 1 https://github.com/FunAudioLLM/CosyVoice
-          pip install -q 'setuptools<70' wheel
-          pip install -q --no-build-isolation openai-whisper==20231117
-          pip install -q torch==2.3.1 torchaudio==2.3.1 numpy==1.26.4 conformer==0.3.2 diffusers==0.29.0 hydra-core==1.3.2 HyperPyYAML==1.2.3 'ruamel.yaml<0.18' inflect==7.3.1 librosa==0.10.2 lightning==2.2.4 matplotlib==3.7.5 modelscope==1.20.0 networkx==3.1 omegaconf==2.3.0 onnx==1.16.0 onnxruntime==1.18.0 protobuf==4.25 pyarrow==18.1.0 pydantic==2.7.0 pyworld==0.3.4 rich==13.7.1 soundfile==0.12.1 gdown wget transformers==4.51.3 x-transformers==2.11.24 wetext==0.0.4 'huggingface_hub<0.35' 'setuptools<70'
-          python -c "from huggingface_hub import snapshot_download as d; d('FunAudioLLM/Fun-CosyVoice3-0.5B-2512', local_dir='modelos/cosy3')"
-      - uses: actions/download-artifact@v4
-        with: { name: emocion, path: antes, run-id: 52829294046, github-token: '${{ github.token }}' }
-      - run: python tools/audio/emocion.py ${{ matrix.m }} v
+        with: { python-version: '3.11' }
+      - run: pip install -q 'setuptools<81' torch==2.6.0 torchaudio==2.6.0 chatterbox-tts soundfile
+      - run: python tools/audio/emocion.py tomas t ${{ matrix.v }}
       - uses: actions/upload-artifact@v4
-        if: always()
-        with: { name: 'v-${{ matrix.m }}', path: v }
+        with: { name: 't-${{ matrix.v }}', path: t }
+  elegir:
+    needs: tomas
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - uses: actions/download-artifact@v4
+        with: { pattern: 't-*', path: t, merge-multiple: true }
+      - run: sudo apt-get update -q && sudo apt-get install -yq ffmpeg
+      - run: pip install -q torch==2.7.1 torchaudio==2.7.1 speechbrain==1.0.3 'huggingface_hub<0.30' 'transformers<4.52' librosa soundfile
+      - run: python tools/audio/emocion.py elegir t muestras
+      - uses: actions/upload-artifact@v4
+        with: { name: muestras, path: muestras }
+  probar:
+    needs: elegir
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix: { n: [0, 1, 2, 3] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - uses: actions/download-artifact@v4
+        with: { name: muestras, path: muestras }
+      - run: sudo apt-get update -q && sudo apt-get install -yq ffmpeg sox
+      - run: pip install -q torch torchaudio qwen-tts soundfile
+      - run: python tools/audio/emocion.py probar muestras v ${{ matrix.n }}
+      - uses: actions/upload-artifact@v4
+        with: { name: 'v-${{ matrix.n }}', path: v }
   medir:
-    needs: muestras
-    if: always()
+    needs: probar
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -52,11 +63,8 @@ jobs:
         with: { pattern: 'v-*', path: v, merge-multiple: true }
       - run: sudo apt-get update -q && sudo apt-get install -yq ffmpeg
       - run: pip install -q torch==2.7.1 torchaudio==2.7.1 speechbrain==1.0.3 'huggingface_hub<0.30' 'transformers<4.52' librosa soundfile faster-whisper
-      - uses: actions/download-artifact@v4
-        with: { name: emocion, path: antes, run-id: 52829294046, github-token: '${{ github.token }}' }
-      - run: python tools/audio/emocion.py parecido v
+      - run: python tools/audio/emocion.py medir v
       - run: python tools/audio/acentos.py medir v
-      - run: python tools/audio/emocion.py animo v
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: emocion, path: v }
