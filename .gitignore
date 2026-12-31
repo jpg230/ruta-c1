@@ -12,3 +12,4 @@ src/generated/
 .sheet.mjs
 .caps.mjs
 dist-emulador
+__pycache__/
