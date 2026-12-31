@@ -1,6 +1,6 @@
 # Progreso
 
-**Estado: segunda entrega en marcha. El usuario dio el visto bueno el 30-12-2026. Hechos el bloque de gramática y listas y el de Reading y Use of English; lo siguiente es Listening.**
+**Estado: segunda entrega en marcha, con el visto bueno del usuario del 30-12-2026.**
 
 Publicada en https://jpg230.github.io/ruta-c1/
 
@@ -23,10 +23,8 @@ Para continuar en otro ordenador: clonar `https://github.com/jpg230/ruta-c1`, co
 
 ## Sin comprobar
 
-- Naturalidad de las voces: nadie las ha escuchado todavía; se eligieron con medidas automáticas de naturalidad, entonación y acento.
 - Los últimos 12 verbos y 15 phrasal verbs añadidos se han releído, pero no han tenido la revisión independiente que sí tuvo el resto.
 - Instalación y uso en un teléfono real, y en Safari de iPhone: se ha probado con Edge, en tamaño de móvil y de ordenador.
-- Speaking y Writing no han tenido revisión independiente.
 
 ## Cambios pedidos por el usuario tras probarla
 
@@ -35,7 +33,8 @@ Para continuar en otro ordenador: clonar `https://github.com/jpg230/ruta-c1`, co
 | Verbos irregulares: todos en una lista, con opción «Por tipos» | hecho |
 | Phrasal verbs: inglés, español y ejemplo a la vista; nota solo donde hace falta | hecho |
 | Más contenido: de 40 a 203 verbos y de 40 a 447 phrasal verbs | hecho |
-| Voces más naturales en los 12 audios (Qwen3-TTS, acento británico) | hecho; falta que el usuario las escuche |
+| Voces más naturales en los 12 audios (Qwen3-TTS, acento británico) | hecho y aprobado por el usuario; pide más expresividad |
+| Guion a la vista durante la escucha | hecho y publicado |
 
 ## Segunda entrega
 
@@ -44,7 +43,12 @@ Para continuar en otro ordenador: clonar `https://github.com/jpg230/ruta-c1`, co
 | Gramática: 19 temas, 363 ejercicios | hecho, los 15 nuevos resueltos a ciegas y corregidos |
 | Listas: verbos, phrasal verbs, collocations, familias, palabras confusas, conectores y vocabulario por temas | hecho, revisadas entrada a entrada |
 | Reading y Use of English: 12 ejercicios de cada una de las partes 1 a 4 y 8 de cada una de las partes 5 a 8 | hecho, los 64 nuevos resueltos a ciegas y corregidos |
-| Listening | pendiente |
-| Writing, Speaking, prueba de nivel y simulacros | pendiente |
-| Cuentas y sincronización con el emulador de Firebase | pendiente |
+| Voces más expresivas | comparación en marcha en GitHub Actions |
+| Opciones de Listening 1 y 3 y Reading 5: se adivinaban sin texto ni audio | rehaciéndose |
+| Listening: 24 ejercicios nuevos | escritos y revisados; faltan los audios |
+| Writing: 20 tareas con modelo | hecho, revisado y publicado |
+| Speaking: 15 juegos con 90 fotografías | hecho y revisado |
+| Simulacros de Reading y Use of English (3) | hechos y resueltos a ciegas |
+| Simulacros de Listening (3) y prueba de nivel | escritos y revisados; faltan los audios |
+| Cuentas y sincronización | hecho y probado con el emulador; ocultas hasta tener la configuración (`CUENTAS.md`) |
 | Revisión final | pendiente |

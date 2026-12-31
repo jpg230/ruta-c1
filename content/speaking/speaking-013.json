@@ -1,0 +1,85 @@
+{
+  "id": "speaking-013",
+  "title": "Lending a hand",
+  "part1": {
+    "questions": [
+      "Who do you admire for the way they treat other people?",
+      "Are you good at keeping in touch with old friends?",
+      "When did a stranger last do something kind for you?",
+      "Which household job do you mind least?",
+      "Do people tend to tell you their problems? (Why do you think that is?)",
+      "Have you ever done any voluntary work?"
+    ],
+    "model": {
+      "q": "When did a stranger last do something kind for you?",
+      "a": "It was a couple of weeks ago, in the supermarket. I'd got to the till with a full trolley and realised my wallet was on the kitchen table. The man behind me, who I'd never seen before, simply offered to pay, and wrote his number on the receipt. I sent him the money before I'd even unpacked."
+    }
+  },
+  "part2": [
+    {
+      "instruction": "Here are your pictures. They show people helping others. I'd like you to compare two of the pictures, and say what difference this help might make, and how the people who are giving it might be feeling.",
+      "prompts": [ "What difference might this help make?", "How might the people who are giving it be feeling?" ],
+      "photos": [
+        { "file": "blood-donor.jpg", "alt": "A smiling man in a red polo shirt giving blood, with a woman in a white coat beside him.", "author": "EPIDE Officiel", "license": "CC BY-SA 4.0, recortada", "source": "https://commons.wikimedia.org/wiki/File:Don_du_sang_par_le_centre_EPIDE_de_Cambrai.jpg" },
+        { "file": "volcano-view.jpg", "alt": "A woman pointing out something to a person in a wheelchair as they look over a wide, steaming crater.", "author": "Hawai‘i Volcanoes NPS", "license": "dominio público", "source": "https://commons.wikimedia.org/wiki/File:20190206_HAVO_Couple_at_Steaming_Bluff_JWei_(46327691215).jpg" },
+        { "file": "bike-repair.jpg", "alt": "Two young men in yellow hooded tops kneeling on a pavement and working on an upturned bicycle.", "author": "Pacopac", "license": "CC BY-SA 4.0, recortada", "source": "https://commons.wikimedia.org/wiki/File:2020-02-25_Reparaci%C3%B3_improvisada_de_bicicleta_a_Xirivella.jpg" }
+      ],
+      "followUp": "Which of these kinds of help do you think is most appreciated? (Why?)",
+      "model": "The man giving blood and the woman beside the wheelchair are both doing something for somebody else, although in his case he'll never know who. That's what I find admirable about it. He's lying back with his arm out and a grin on his face, and all he'll get is a drink and a biscuit, but his blood could save the life of someone who's had an accident. I imagine he's feeling rather proud, and perhaps relieved that the needle wasn't as bad as he'd feared. The help in the other picture is much more personal. The woman has her hand on the man's shoulder and she's pointing something out, so I'd say they know each other well. It isn't a matter of life and death, but seeing a landscape like that can mean a great deal if it's normally difficult for you to get to places like that. And she doesn't look as though she's making a sacrifice. If anything, she's enjoying it as much as he is.",
+      "followUpModel": "Possibly the help with the bike, if it was a stranger who stopped. Kindness you weren't expecting tends to stick in your mind. Supposing it were me, stuck beside a main road with a wheel off, I'd be telling the story for years. Then again, they're dressed almost the same, so they may just be friends."
+    },
+    {
+      "instruction": "Here are your pictures. They show people cleaning. I'd like you to compare two of the pictures, and say why it might be important to keep these places clean, and what these people might find frustrating about the work.",
+      "prompts": [ "Why might it be important to keep these places clean?", "What might these people find frustrating about the work?" ],
+      "photos": [
+        { "file": "train-cleaner.jpg", "alt": "A man in an orange vest on a station platform cleaning the front of a train with a long pole.", "author": "Jivee Blau", "license": "CC BY-SA 3.0, recortada", "source": "https://commons.wikimedia.org/wiki/File:Berliner_Hauptbahnhof-_auf_Bahnsteig_zu_Gleis_8-_Zugreiniger_mit_ICE_401_561-6_(Tz_61,_Bebra)_9.8.2009.JPG" },
+        { "file": "beach-cleanup.jpg", "alt": "A group of people in hats and masks collecting rubbish in black bags on a sandy beach.", "author": "Environmental Management Bureau, DENR (Filipinas)", "license": "dominio público", "source": "https://commons.wikimedia.org/wiki/File:Boracay_Cleanup_EMB_DENR_R6.jpg" },
+        { "file": "window-ladder.jpg", "alt": "A woman standing on a ladder and wiping a window made up of many small panes.", "author": "Frank Vincentz", "license": "CC BY-SA 3.0, recortada", "source": "https://commons.wikimedia.org/wiki/File:Bergisch_Gladbach_Herrenstrunden_-_Burg_Zweiffel_06_ies.jpg" }
+      ],
+      "followUp": "Which of these jobs would you least like to do? (Why?)",
+      "model": "What my two pictures have in common, the train and the beach, is that the job will need doing all over again before long. The man on the platform is washing the front of a high-speed train with a brush on a long pole. He's probably only got a few minutes before it leaves, so he must be under pressure. It isn't just for show, either: the driver has to be able to see out, and at that speed the glass must end up covered in insects. On the beach it's more of a team effort. There's a crowd of people filling black bags, and a few of them are wearing masks, so I'd imagine it smells. Nobody wants to swim next to rubbish, quite apart from the harm it does to the sea. The frustrating thing, I suppose, is knowing that the next tide will bring in more. The man at the station may feel something similar, except that hardly anybody will even notice he's been there.",
+      "followUpModel": "The windows, believe it or not. It doesn't look too bad on a sunny day, but she's got dozens of tiny panes to get through, and she's up a ladder. You'd finish the last one just as the first was getting dirty again. I'd sooner be out on the beach, where at least there's somebody to talk to."
+    }
+  ],
+  "part3": {
+    "instruction": "Here are some things that can help people who are going through a difficult time, and a question for you to discuss. First you have some time to look at the task. Now, talk to each other about how these things might help someone who is going through a difficult time.",
+    "question": "How might these things help someone who is going through a difficult time?",
+    "prompts": [ "help with everyday chores", "someone to talk to", "a gift of money", "time on their own", "professional advice" ],
+    "decision": "Now you have about a minute to decide which of these things friends should offer first.",
+    "model": [
+      { "who": "A", "t": "It might be easier if we imagine a particular person. Let's say someone who's just lost their job." },
+      { "who": "B", "t": "OK. In that case, money's the obvious answer, isn't it? The bills don't stop coming." },
+      { "who": "A", "t": "They don't, but offering it is another matter. A friend of mine lent her cousin some money, and things have been awkward between them ever since." },
+      { "who": "B", "t": "This would be a gift, though, not a loan. Even so, I agree it can be embarrassing. What about something less delicate, like doing their shopping or having the children for an afternoon?" },
+      { "who": "A", "t": "I like that. It's modest, but it gives people room to breathe. And you don't have to say anything clever, either." },
+      { "who": "B", "t": "Unlike when they want to talk. I never know what to say, so I end up giving advice that nobody asked for." },
+      { "who": "A", "t": "I suspect most people aren't looking for answers. They just want someone who'll listen without looking at the clock." },
+      { "who": "B", "t": "Perhaps that's where a professional comes in, then. They're trained to listen, and they won't take offence at anything you say." },
+      { "who": "A", "t": "Yes, but it can take people months to reach that point. And some would sooner be left in peace for a while. I know I would." },
+      { "who": "B", "t": "For a day or two, maybe. The danger is that everybody respects your privacy so much that nobody rings. So what should friends offer first?" },
+      { "who": "A", "t": "I was all set to say someone to talk to, but after what you've said, I wonder whether the chores might be a better way in." },
+      { "who": "B", "t": "I think so, because you can talk while you're peeling the potatoes. One leads to the other. Chores first, then." }
+    ]
+  },
+  "part4": {
+    "questions": [
+      "Should young people have to do some kind of community service?",
+      "Do you think people help each other less than they used to?",
+      "Who should be mainly responsible for looking after people in need: their families or the state?",
+      "Some people say that we only help others because it makes us feel good. What do you think?",
+      "Should companies give their staff time off to do voluntary work?",
+      "Can trying to help ever do more harm than good?"
+    ],
+    "model": {
+      "q": "Some people say that we only help others because it makes us feel good. What do you think?",
+      "a": "There's probably some truth in it, but I can't see why it should count against anybody. If I spend a Saturday driving my neighbour to hospital and come home feeling pleased with myself, well, he's still got to hospital. I'd be more suspicious of people who film themselves doing it. And then there are times when it doesn't feel good at all. Anyone who's looked after a sick parent will tell you it's exhausting, and yet they carry on regardless. You'd have a hard time explaining that as selfishness."
+    }
+  },
+  "phrases": [
+    { "use": "Imaginar un caso", "items": [ "Let's say someone who…", "It might be easier if we imagine…", "Supposing it were me, I'd…" ] },
+    { "use": "Hablar de situaciones delicadas", "items": [ "…is another matter.", "It can be a bit awkward when…", "You wouldn't want them to feel…" ] },
+    { "use": "Interpretar gestos y expresiones", "items": [ "From the look on her face, …", "He seems to be taking care not to…", "They don't look as though they…" ] },
+    { "use": "Construir sobre lo que dice el otro", "items": [ "After what you've said, I wonder whether…", "Perhaps that's where… comes in.", "One leads to the other." ] },
+    { "use": "Conceder algo y responder", "items": [ "There's probably some truth in it, but…", "I can't see why it should…", "You'd have a hard time explaining…" ] }
+  ]
+}

@@ -17,6 +17,8 @@ npm run content    # valida el contenido y genera el índice
 npm test           # pruebas unitarias
 npm run build
 npm run e2e        # pruebas de navegador sobre la compilación
+npm run emulador    # reglas y sincronización con el emulador de Firebase (Java 21)
+npm run e2e:cuentas # entrar con Google y sincronizar, también con el emulador
 npm run capturas   # con CAPTURAS=1: capturas de todas las pantallas en capturas/
 ```
 

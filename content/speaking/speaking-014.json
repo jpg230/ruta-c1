@@ -1,0 +1,85 @@
+{
+  "id": "speaking-014",
+  "title": "Days to remember",
+  "part1": {
+    "questions": [
+      "How do you like to celebrate your birthday?",
+      "What's your earliest memory?",
+      "Do you keep things like old tickets, letters or cards?",
+      "Is there a family tradition you'd be sorry to lose?",
+      "How good are you at remembering names and dates?",
+      "What present have you most enjoyed giving someone?"
+    ],
+    "model": {
+      "q": "What's your earliest memory?",
+      "a": "I think it's sitting on the back step at my aunt's, shelling peas into a metal bowl and loving the noise they made. I must have been about three. The trouble is, there's a photo of that very afternoon, so I've never been sure whether I actually remember it or just remember the picture."
+    }
+  },
+  "part2": [
+    {
+      "instruction": "Here are your pictures. They show people celebrating. I'd like you to compare two of the pictures, and say why these occasions might be important to these people, and what they might remember about them in years to come.",
+      "prompts": [ "Why might these occasions be important to these people?", "What might they remember about them in years to come?" ],
+      "photos": [
+        { "file": "graduation-caps.jpg", "alt": "A large group of graduates in black gowns throwing their caps into the air, with a few people in ordinary clothes beside them.", "author": "Sbmt", "license": "CC BY-SA 3.0, recortada", "source": "https://commons.wikimedia.org/wiki/File:MBA_graduation_ceremony,_June_2008.JPG" },
+        { "file": "street-meal.jpg", "alt": "A long line of people eating at outdoor tables under strings of coloured flags.", "author": "Broken72", "license": "CC BY-SA 3.0, recortada", "source": "https://commons.wikimedia.org/wiki/File:14_juillet_mezeray.JPG" },
+        { "file": "wedding-crowd.jpg", "alt": "Men in orange turbans and women in saris clapping and dancing with their arms in the air.", "author": "Dinesh Mendhe", "license": "CC BY-SA 4.0, recortada", "source": "https://commons.wikimedia.org/wiki/File:Wedding_Dance_Ceremony_1.jpg" }
+      ],
+      "followUp": "Which of these occasions would you most like to have been invited to? (Why?)",
+      "model": "These are both happy occasions, the graduation and the meal in the street, but that's about all they have in common. The graduates must have been looking forward to that moment for years. They're in black gowns, they've just thrown their caps in the air, and most of them are looking up and laughing. It's bound to matter to them, and to their parents even more. With the meal, it's hard to say exactly what's being celebrated. There are coloured flags over the road and one endless line of tables with people squeezed in on both sides, so it could be a local festival or a national holiday. What counts there is probably that so many neighbours have turned out. The graduates will always have that photograph, although in twenty years I wonder how many of the faces they'll be able to name. At the meal, it'll be the small things: who they sat next to, or a joke somebody told. Those tend to last longer than speeches.",
+      "followUpModel": "The wedding, please! If that's what it is, of course, but the turbans and the saris make me think so. Everybody's waving their arms, the colours are gorgeous, and nobody seems to mind whether they can dance or not. It takes me back to my cousin's wedding, where I danced until my shoes fell apart."
+    },
+    {
+      "instruction": "Here are your pictures. They show people with objects from the past. I'd like you to compare two of the pictures, and say why these people might be interested in these objects, and what might be going through their minds.",
+      "prompts": [ "Why might these people be interested in these objects?", "What might be going through their minds?" ],
+      "photos": [
+        { "file": "museum-sofa.jpg", "alt": "The back of a visitor's head above a large grey sofa, facing three portraits in gold frames.", "author": "APK", "license": "CC BY-SA 3.0, recortada", "source": "https://commons.wikimedia.org/wiki/File:Napoleon_and_the_man_on_a_grey_couch.JPG" },
+        { "file": "mirror-restorer.jpg", "alt": "A man in a white coat and blue gloves working on an ornate gold mirror frame with a tiny brush.", "author": "Marek Ślusarczyk (Tupungato)", "license": "CC BY 3.0, recortada", "source": "https://commons.wikimedia.org/wiki/File:06_Restoration_of_gilded_mirror_in_Muzeum_Gornoslaskie,_Bytom,_Poland_-_furniture_restorer_working.jpg" },
+        { "file": "old-instruments.jpg", "alt": "A man and a woman with headphones looking at old wind instruments in a glass case.", "author": "dalbera", "license": "CC BY 2.0, recortada", "source": "https://commons.wikimedia.org/wiki/File:Visiteurs_devant_la_vitrine_des_hautbois_(mus%C3%A9e_de_la_musique)_(3771902174).jpg" }
+      ],
+      "followUp": "Which of these objects would you most like to know more about? (Why?)",
+      "model": "Of the three, I've chosen the visitor on the sofa and the man working on the mirror. The visitor can only look. He's sitting alone in an enormous room, in front of a portrait of Napoleon, if I'm not mistaken. He may be a history lover, or he may simply have sore feet! If he is thinking about the painting, he could be wondering what the man was really like behind that famous pose. The other man, who I assume is restoring the frame, gets to touch the past. He's wearing blue gloves and leaning right over it with a tiny brush, so I doubt he's thinking about history at all, just the next centimetre. What draws him to it is probably the craftsmanship. Somebody made those golden leaves by hand, maybe centuries ago, and now it's his turn to look after them. So while one is all about imagining how people lived, the other's about making sure there's something left to look at.",
+      "followUpModel": "The instruments, because I'd want to know what they sounded like. That couple have got headphones on, so perhaps they can hear each one being played, which would bring the whole display to life. I can still picture my grandfather's old clarinet, actually. It sat on top of a wardrobe, and none of us ever heard him play it."
+    }
+  ],
+  "part3": {
+    "instruction": "Here are some things that can help people to remember important moments, and a question for you to discuss. First you have some time to look at the task. Now, talk to each other about how these things might help people to remember important moments in their lives.",
+    "question": "How might these things help people to remember important moments in their lives?",
+    "prompts": [ "taking lots of photos", "keeping a diary", "telling the story again", "keeping small objects", "celebrating every year" ],
+    "decision": "Now you have about a minute to decide which of these things is most likely to mean something to a family in fifty years' time.",
+    "model": [
+      { "who": "A", "t": "What do you make of taking lots of photos? I've got something like eleven thousand on my phone." },
+      { "who": "B", "t": "And how often do you look at them?" },
+      { "who": "A", "t": "Practically never, that's the thing. I can't help feeling that if I'd taken ten, they'd mean more." },
+      { "who": "B", "t": "I know what you mean. My parents have one group photo of their wedding, and every face in it has a story. A diary would be the opposite, wouldn't it? It's private, and it tells you what you were really thinking." },
+      { "who": "A", "t": "If you're honest in it, yes. I kept one for a year when I was fifteen, and reading it now is excruciating. I'd never part with it, though." },
+      { "who": "B", "t": "So it does work. It's just that so few people have the patience. Telling stories is easier. In our house, somebody always brings up the day my uncle drove off without my aunt." },
+      { "who": "A", "t": "Every family has one of those! Does it change each time? Ours certainly does." },
+      { "who": "B", "t": "Oh, it gets better every year. I don't suppose it matters, as long as people are laughing." },
+      { "who": "A", "t": "It matters if you want to know what really happened. That's the advantage of keeping an object: a ticket or a shell doesn't exaggerate." },
+      { "who": "B", "t": "No, but it doesn't explain itself, either. When my grandmother died, we found a box of buttons, and nobody had any idea why she'd kept them." },
+      { "who": "A", "t": "What a shame. So the object needs the story to go with it, and a yearly celebration is really just an excuse to tell it again. For me, the stories win." },
+      { "who": "B", "t": "I'm with you there. In fifty years' time your phone won't even switch on, but somebody will still be going on about my aunt." }
+    ]
+  },
+  "part4": {
+    "questions": [
+      "How important is it for a country to keep its traditions alive?",
+      "Do you think some celebrations have become too commercial?",
+      "Why do people often remember the same event in very different ways?",
+      "Are people today too busy recording their lives to enjoy them?",
+      "How much should young people know about their family's past?",
+      "Is it sometimes better to forget? (Why? / Why not?)"
+    ],
+    "model": {
+      "q": "Why do people often remember the same event in very different ways?",
+      "a": "I suppose because we were never paying attention to the same things in the first place. My brother and I disagree completely about the summer we moved house. He remembers an adventure; I remember leaving my friends. Neither of us is lying. Besides, every time you tell a story, you tidy it up a little, and after twenty years it's the tidy version you remember. It makes me wonder how far we can trust witnesses in court, for instance. They may be absolutely certain of what they saw and still be wrong."
+    }
+  },
+  "phrases": [
+    { "use": "Hablar de recuerdos", "items": [ "It takes me back to…", "It must bring back memories of…", "I can still picture…" ] },
+    { "use": "Suponer lo que ha pasado antes", "items": [ "They've probably just…", "He must have been looking forward to…", "She can't have seen… for years." ] },
+    { "use": "Señalar lo que de verdad importa", "items": [ "…, that's the thing.", "I don't suppose it matters, as long as…", "What counts in the end is…" ] },
+    { "use": "Contraponer dos ideas", "items": [ "…would be the opposite, wouldn't it?", "Neither of them…, but…", "While one is all about…, the other…" ] },
+    { "use": "Reaccionar a lo que cuenta el otro", "items": [ "Every family has one of those!", "What a shame.", "I'm with you there." ] }
+  ]
+}

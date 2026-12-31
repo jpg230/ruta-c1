@@ -1,0 +1,204 @@
+{
+  "id": "speaking-003",
+  "title": "What's cooking?",
+  "part1": {
+    "questions": [
+      "What did you use to eat as a child that you rarely eat now?",
+      "How often do you cook for other people?",
+      "Do you prefer eating at home or eating out? (Why?)",
+      "Is there any food you've learned to like as an adult?",
+      "What's the first thing you usually do when you get home in the evening?",
+      "Do you enjoy trying things you've never done before?"
+    ],
+    "model": {
+      "q": "Is there any food you've learned to like as an adult?",
+      "a": "Olives, definitely. I couldn't stand them until I was about twenty-five, which was slightly embarrassing, given that my uncle produces them. Then one autumn I helped him with the harvest, and I tried one out of politeness. I can't say what changed, but now there's always a jar open in my fridge."
+    }
+  },
+  "part2": [
+    {
+      "instruction": "Here are your pictures. They show people preparing food in different places. I'd like you to compare two of the pictures, and say what might be challenging about preparing food in these places, and how these people might feel about the food they are making.",
+      "prompts": [
+        "What might be challenging about preparing food in these places?",
+        "How might these people feel about the food they are making?"
+      ],
+      "photos": [
+        {
+          "file": "trainee-chefs.jpg",
+          "alt": "Four men in white uniforms gathered round a worktop in a large professional kitchen.",
+          "author": "Hayehot",
+          "license": "CC BY-SA 4.0, recortada",
+          "source": "https://commons.wikimedia.org/wiki/File:Hotel_management_degree.jpg"
+        },
+        {
+          "file": "market-soup-stall.jpg",
+          "alt": "A man and a woman behind steaming pots at an outdoor food stall, with people eating beside them.",
+          "author": "Superbass",
+          "license": "CC BY-SA 4.0, recortada",
+          "source": "https://commons.wikimedia.org/wiki/File:2004-09-18_Otavalo_Cattle-Market_2.jpg"
+        },
+        {
+          "file": "flatbread-baker.jpg",
+          "alt": "A woman rolling out dough in a dark wooden room next to an open fire.",
+          "author": "Simone Fontana",
+          "license": "CC BY-SA 3.0, recortada",
+          "source": "https://commons.wikimedia.org/wiki/File:Il_Panificio_(87103609).jpeg"
+        }
+      ],
+      "followUp": "In which of these places do you think the food would taste best? (Why?)",
+      "model": "I'll talk about the men in the professional kitchen and the woman rolling out dough. The first thing that strikes me is the difference in atmosphere. The kitchen is spotless, and the man in the tall hat appears to be showing the others something, so I'd guess they're still training. The woman's in a dark wooden building with an open fire, and from her clothes I wonder if it's some sort of living museum. The challenge for the trainees must be the pressure: there's someone senior watching, and in a restaurant every plate has to come out exactly the same. She hasn't got a timer or a thermostat, so she has to judge the heat by eye, and one moment's distraction means a burnt flatbread. As far as the food's concerned, my impression is that the trainees are more anxious than proud at this stage. She looks completely absorbed, and there's probably something satisfying about making what people there would have eaten two hundred years ago.",
+      "followUpModel": "At the market stall, I'd say. Those pots look as if they've been in use for decades, there's steam pouring off them, and the people eating beside them seem far too busy to talk. That's usually a good sign. The chefs' food would look prettier, no doubt, but you can't beat something hot in the open air."
+    },
+    {
+      "instruction": "Here are your pictures. They show people wearing special clothing for their work. I'd like you to compare two of the pictures, and say why it might be important for these people to dress in this way, and how the clothing might affect the way they work.",
+      "prompts": [
+        "Why might it be important for these people to dress in this way?",
+        "How might the clothing affect the way they work?"
+      ],
+      "photos": [
+        {
+          "file": "rooftop-beekeepers.jpg",
+          "alt": "Two people in hats and veils on a rooftop; one is brushing bees off a frame above a hive.",
+          "author": "USDA (Lance Cheung)",
+          "license": "dominio público",
+          "source": "https://commons.wikimedia.org/wiki/File:20140905-AMS-LSC-0334_(14965637958).jpg"
+        },
+        {
+          "file": "street-welder.jpg",
+          "alt": "A man crouching on the ground outside a workshop, holding a mask to his face as he welds.",
+          "author": "KelvinJM",
+          "license": "CC BY-SA 4.0, recortada",
+          "source": "https://commons.wikimedia.org/wiki/File:A_man_is_welding.jpg"
+        },
+        {
+          "file": "clean-room.jpg",
+          "alt": "Two people in white suits, hoods and masks looking at complicated equipment in a white room.",
+          "author": "Nutsinee Kijbunchoo",
+          "license": "CC BY 4.0, recortada",
+          "source": "https://commons.wikimedia.org/wiki/File:Baffled_LIGO_Scientists.jpg"
+        }
+      ],
+      "followUp": "Which of these people do you think most needs special clothing? (Why?)",
+      "model": "I've picked the beekeepers and the two people in white suits. On the face of it they're dressed for the same reason, but if you think about it, it's almost the reverse. The beekeepers are protecting themselves: there are bees flying all around, and the one on the left is brushing them off a frame, which can't make him very popular. The other two are in what looks like a laboratory, and I don't think they're in any danger. It's the equipment that needs protecting, probably from dust, or a hair, or whatever we bring in from outside. Those gloves look pretty thick, so the beekeeper must find it hard to be delicate. And up on a roof in full sun, he's bound to be boiling. In the lab it's more of a social problem: you can't see each other's faces, so you'd have to rely on your voice. Not that they look in the mood for a chat.",
+      "followUpModel": "The man welding, surely. He's got sparks flying up very close to his knees and bare hands, and all he seems to have is a mask, so if anything he could do with more protection. A bee sting's unpleasant, but most of us get over it. You don't get a second pair of hands."
+    }
+  ],
+  "part3": {
+    "instruction": "Here are some things that can influence what people eat, and a question for you to discuss. First you have some time to look at the task. Now, talk to each other about how much these things might influence what people choose to eat.",
+    "question": "How much might these things influence what people choose to eat?",
+    "prompts": [
+      "the price of food",
+      "what their family ate",
+      "having little time to cook",
+      "advice about health",
+      "wanting to impress guests"
+    ],
+    "decision": "Now you have about a minute to decide which of these things makes it hardest for people to change their eating habits.",
+    "model": [
+      {
+        "who": "A",
+        "t": "Let's take price first, shall we? When I was a student it decided everything. I practically lived on lentils."
+      },
+      {
+        "who": "B",
+        "t": "Same here, except that in my case it was pasta. Still, lentils are cheap and good for you, so I'm not sure price explains as much as people claim."
+      },
+      {
+        "who": "A",
+        "t": "Fair enough. Maybe it's price and time together. If you get home at nine, you're not going to start soaking lentils."
+      },
+      {
+        "who": "B",
+        "t": "No, you'll grab whatever's in the freezer. What about health advice, though? Do people take any notice?"
+      },
+      {
+        "who": "A",
+        "t": "Some do, for about a fortnight! The trouble is, it keeps changing. One year eggs are terrible, the next they're marvellous."
+      },
+      {
+        "who": "B",
+        "t": "True. And then there's wanting to impress guests, which I'd put at the bottom of the list. How often does that happen? Once a month?"
+      },
+      {
+        "who": "A",
+        "t": "Hmm, it does get people to try new recipes, mind you. That's how I ended up learning to make curry."
+      },
+      {
+        "who": "B",
+        "t": "OK, I'll give you that. But going back to what's hardest to change, I keep thinking about family. My father still won't sit down to a meal without bread."
+      },
+      {
+        "who": "A",
+        "t": "Oh, mine's exactly the same. And it isn't really about taste, is it? It's about feeling at home."
+      },
+      {
+        "who": "B",
+        "t": "That's just it. You can find time, and you can find cheaper ingredients, but you can't undo twenty years of Sunday lunches."
+      },
+      {
+        "who": "A",
+        "t": "Nicely put. Are we happy to go with family, then?"
+      },
+      {
+        "who": "B",
+        "t": "Yes, I think so. With lack of time a close second."
+      }
+    ]
+  },
+  "part4": {
+    "questions": [
+      "Is it important for families to eat together every day? (Why? / Why not?)",
+      "Some people think that all children should be taught to cook at school. Do you agree?",
+      "Why do you think cookery programmes are so popular, even with people who never cook?",
+      "Should restaurants be made to do something about the food they throw away?",
+      "Do you think traditional dishes lose something when they are adapted to modern tastes?",
+      "To what extent should a government try to influence what people eat?"
+    ],
+    "model": {
+      "q": "Why do you think cookery programmes are so popular, even with people who never cook?",
+      "a": "It's odd, isn't it? I know people who'll watch an hour of somebody making pastry while eating a frozen pizza. Partly I think it's relaxing: there's a clear beginning and end, and nothing terrible happens beyond a sunken cake. But I'd also say they sell a version of life that we'd like to have, with time, a big kitchen and friends dropping in. Whether anyone learns anything is another matter. I've picked up one or two tricks myself, though I must admit I still can't make a decent omelette."
+    }
+  },
+  "phrases": [
+    {
+      "use": "Contrastar lo aparente y lo real",
+      "items": [
+        "On the face of it, …",
+        "If you think about it, it's almost the reverse.",
+        "…, so if anything…"
+      ]
+    },
+    {
+      "use": "Señalar lo que más llama la atención",
+      "items": [
+        "The first thing that strikes me is…",
+        "My impression is that…",
+        "There's something satisfying about…"
+      ]
+    },
+    {
+      "use": "Expresar casi certeza",
+      "items": [
+        "He's bound to be…",
+        "…, which can't make him very…",
+        "She must find it hard to…"
+      ]
+    },
+    {
+      "use": "Ceder en parte",
+      "items": [
+        "I'll give you that. But…",
+        "Fair enough. Maybe…",
+        "I'm not sure … explains as much as people claim."
+      ]
+    },
+    {
+      "use": "Volver al asunto y cerrar",
+      "items": [
+        "Going back to what's hardest to…, …",
+        "Are we happy to go with…?",
+        "With … a close second."
+      ]
+    }
+  ]
+}

@@ -4,15 +4,18 @@ import type { Attempt, Card, Draft, Flag, Progress, TopicState, WritingEntry } f
 import { mergeProgress } from './merge.ts'
 import { newCard, registerFailure, review, type Grade } from './srs.ts'
 
-class RutaDB extends Dexie {
+export class RutaDB extends Dexie {
   attempts!: Table<Attempt, string>
   cards!: Table<Card, string>
   drafts!: Table<Draft, string>
   flags!: Table<Flag, string>
   writings!: Table<WritingEntry, string>
   topics!: Table<TopicState, string>
-  constructor() {
-    super('ruta-c1')
+  /** Solo para la cuenta: última versión que la nube y este dispositivo tienen en común. */
+  synced!: Table<{ key: string; stamp: number }, string>
+  meta!: Table<{ key: string; value: unknown }, string>
+  constructor(name = 'ruta-c1') {
+    super(name)
     this.version(1).stores({
       attempts: 'id, ref, kind, part, finishedAt',
       cards: 'id, memory.due, updatedAt',
@@ -21,6 +24,7 @@ class RutaDB extends Dexie {
       writings: 'id, taskId, updatedAt',
       topics: 'id, updatedAt',
     })
+    this.version(2).stores({ synced: 'key', meta: 'key' })
   }
 }
 export const db = new RutaDB()
@@ -103,7 +107,7 @@ export async function importProgress(raw: string): Promise<number> {
 }
 
 export async function deleteEverything() {
-  await db.transaction('rw', tables, () => Promise.all(tables.map((t) => (t as Table).clear())))
+  await db.transaction('rw', [...tables, db.synced], () => Promise.all([...tables, db.synced].map((t) => (t as Table).clear())))
   localStorage.clear()
   if ('caches' in window) await caches.delete('audios')
 }

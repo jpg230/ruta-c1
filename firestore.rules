@@ -1,0 +1,19 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Cada persona, solo lo suyo. Todo lo que no se nombra aquí está cerrado.
+    match /users/{uid}/data/{row} {
+      function mine() { return request.auth != null && request.auth.uid == uid; }
+      function valid() {
+        let d = request.resource.data;
+        return d.keys().hasOnly(['table', 'id', 'stamp', 'json', 'at'])
+          && d.table in ['attempts', 'cards', 'flags', 'writings', 'topics', '_reset']
+          && d.id is string && d.stamp is number
+          && d.json is string && d.json.size() < 200000
+          && d.at == request.time;
+      }
+      allow read, delete: if mine();
+      allow create, update: if mine() && valid();
+    }
+  }
+}

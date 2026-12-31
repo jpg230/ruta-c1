@@ -32,7 +32,6 @@ Cada ejercicio se resolvió en una pasada independiente, con subagentes que no v
 - **Corregidos:** 20 ejercicios de examen y los 4 temas. Que la clave coincidiera no bastó: los revisores señalaron opciones incorrectas defendibles, enunciados mejorables, datos dudosos y cinco ejercicios más fáciles que la muestra oficial (`rue2-001`, `rue4-001`, `lis2-001`, `lis3-001`, `lis4-001`), que se endurecieron.
 - **Descartados:** ninguno.
 - **Sin segunda pasada:** `rue2-002`, `rue4-002`, `lis1-001` y los temas de gramática, porque después de la primera solo tuvieron cambios menores o respuestas admitidas añadidas.
-- **Speaking y Writing:** tienen comprobación mecánica, no revisión independiente.
 
 Los revisores son modelos de lenguaje: detectan claves erróneas y ambigüedades, pero no sustituyen el juicio de un profesor sobre el nivel.
 
@@ -58,7 +57,7 @@ Los revisores son modelos de lenguaje: detectan claves erróneas y ambigüedades
 
 ## Listening, segunda entrega
 
-24 ejercicios nuevos (seis por parte, dos de ellos «Exigente»), 180 preguntas. Cada parte la escribió una persona del equipo y la resolvió a ciegas otra distinta, sobre el guion escrito y sin la clave.
+24 ejercicios nuevos (seis por parte, dos de ellos «Exigente»), 180 preguntas. Un agente escribió cada parte y otro distinto la resolvió a ciegas, sobre el guion escrito y sin la clave.
 
 | Parte | Preguntas | Aciertos a ciegas |
 |---|---|---|
@@ -68,8 +67,35 @@ Los revisores son modelos de lenguaje: detectan claves erróneas y ambigüedades
 | 4 | 60 | 60 |
 
 - **Corregido aunque la clave coincidiera:** preguntas que se acertaban sin oír el audio, opciones falsas sin apoyo en el guion, opciones de la parte 4 que valían para dos hablantes y enunciados que delataban la respuesta por la gramática.
-- **Segunda pasada:** 35 preguntas, las cambiadas y las de su misma tarea, resueltas de nuevo por alguien que no las había visto. 35 aciertos.
+- **Segunda pasada:** 35 preguntas, las cambiadas y las de su misma tarea, resueltas de nuevo por un agente que no las había visto. 35 aciertos.
 - **Queda en duda:** `lis1-004` 6, `lis1-007` 6, `lis2-005` 3 y 7, `lis3-005` 6 y `lis3-008` 4 son algo previsibles.
+
+## Simulacros de Reading y Use of English, y prueba de nivel
+
+Tres simulacros con contenido propio, que no aparece en la práctica: 24 ejercicios y 168 preguntas. La prueba de nivel tiene 32.
+
+| | Preguntas | Aciertos a ciegas |
+|---|---|---|
+| Partes 1 a 4 | 90 | 90 |
+| Partes 5 a 8 | 78 | 78 |
+| Prueba de nivel | 32 | 32 |
+
+- **Corregido aunque la clave coincidiera:** en las partes 1 a 4, huecos con más de una respuesta y respuestas válidas que no se admitían; en la prueba de nivel, una pregunta con dos opciones defendibles y tres demasiado fáciles; en las partes 5 a 8, solo redacción y explicaciones.
+- **Nivel:** ninguno se sale del de los ejercicios de examen de su parte. Algo por debajo de la media, `rue1-m2`, `rue3-m2`, `rue4-m1` y `rue4-m2`.
+
+## Writing
+
+20 tareas con modelo comentado. Un agente las escribió y otro las revisó como si fuera el examinador, con los cuatro criterios de Cambridge. Se corrigieron enunciados y modelos según sus notas. Los modelos tienen entre 253 y 260 palabras.
+
+## Speaking
+
+15 juegos con 90 fotografías. Los revisó un agente distinto del que los escribió, mirando también las fotos: nota media de 4,1 sobre 5 antes de corregir. Se acortaron 27 modelos de la parte 2 para que quepan en un minuto (159-173 palabras), se cambiaron preguntas parecidas entre juegos y se corrigieron dos afirmaciones que no se veían en la foto.
+
+Fotos más flojas, que se han mantenido: `harp-carrier` (posada) y `night-laptops` (muy oscura).
+
+## Cuentas
+
+Con el emulador de Firebase y las reglas puestas: 11 pruebas de reglas y sincronización y 4 en el navegador, con la ventana de Google del emulador. Cubren dos personas que no pueden leer, listar, escribir ni borrar lo del otro; la misma persona en dos dispositivos, también sin conexión y con un corte a mitad; el cambio de cuenta en un dispositivo compartido y el borrado total. No se ha probado con un proyecto real de Firebase.
 
 ## Gramática y listas
 

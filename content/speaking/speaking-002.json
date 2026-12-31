@@ -1,0 +1,200 @@
+{
+  "id": "speaking-002",
+  "title": "Getting from A to B",
+  "part1": {
+    "questions": [
+      "How do you normally get to work or to the place where you study?",
+      "What's the best journey you've ever been on?",
+      "Do you like to plan your holidays carefully, or do you prefer to improvise?",
+      "Is there a place near you that visitors tend to miss?",
+      "What do you usually do to pass the time on long journeys?",
+      "Would you rather spend a holiday in a city or in the countryside? (Why?)"
+    ],
+    "model": {
+      "q": "What do you usually do to pass the time on long journeys?",
+      "a": "I always pack a book and then never open it, to be honest. What I actually do is stare out of the window with my headphones on. My parents live five hours away by coach, and I've listened to the same three albums so often on that route that I associate each song with a particular town."
+    }
+  },
+  "part2": [
+    {
+      "instruction": "Here are your pictures. They show people travelling in different ways. I'd like you to compare two of the pictures, and say why these people might have chosen to travel in this way, and how much they might be enjoying the journey.",
+      "prompts": [
+        "Why might these people have chosen to travel in this way?",
+        "How much might they be enjoying the journey?"
+      ],
+      "photos": [
+        {
+          "file": "cyclist-rice-fields.jpg",
+          "alt": "A woman in a cycling helmet standing beside her bike and looking out over golden rice fields.",
+          "author": "Imacim",
+          "license": "CC BY-SA 4.0, recortada",
+          "source": "https://commons.wikimedia.org/wiki/File:Bali_ebike_cycling_jatiluwih_UNESCO_fahrrad_bersepda_fietsen_harvest_time.jpg"
+        },
+        {
+          "file": "lake-ferry-passengers.jpg",
+          "alt": "Dozens of passengers sitting on the open deck of a boat on a lake, under a striped awning.",
+          "author": "Daniel Case",
+          "license": "CC BY-SA 3.0, recortada",
+          "source": "https://commons.wikimedia.org/wiki/File:Rear_deck_of_Lake_Como_ferry,_with_passengers.jpg"
+        },
+        {
+          "file": "evening-bus.jpg",
+          "alt": "Two women sitting on opposite sides of an almost empty bus.",
+          "author": "Pmattes",
+          "license": "CC BY-SA 4.0, recortada",
+          "source": "https://commons.wikimedia.org/wiki/File:OTS_20151022_180051.jpg"
+        }
+      ],
+      "followUp": "Which of these people do you think will remember their journey for longest? (Why?)",
+      "model": "I'd like to compare the woman with the bike and the two passengers on the bus. They're all on the move, or at least they were a moment ago, but I doubt their journeys have much else in common. The cyclist has stopped beside some golden rice fields, and she's gazing into the distance, which makes me think the scenery is the whole point. She could easily have hired a car, but then you'd miss the smells, the sounds, all of that. The women on the bus, by contrast, are probably travelling like this because it's cheap and it goes where they need to go. It seems to be getting dark outside, so they may well be on their way home. The cyclist must be having a wonderful time, even if her legs are aching. The other two don't look unhappy, exactly; they look patient. Then again, if I'd been on my feet all day, I'd be perfectly content to sit there and let somebody else do the driving.",
+      "followUpModel": "Probably the cyclist, because she's had to make an effort to get there, and that tends to fix things in your mind. The people on the boat will have lovely photos, I'm sure, but with so many passengers crowded round them, it might blur into every other excursion they've been on. And nobody remembers a bus ride."
+    },
+    {
+      "instruction": "Here are your pictures. They show people looking at something very carefully. I'd like you to compare two of the pictures, and say why these people might be looking so carefully, and how they might react if somebody interrupted them.",
+      "prompts": [
+        "Why might these people be looking so carefully?",
+        "How might they react if somebody interrupted them?"
+      ],
+      "photos": [
+        {
+          "file": "gallery-photo.jpg",
+          "alt": "A woman in a flowery dress holding up a small camera in front of a huge painting in a gallery.",
+          "author": "Valfex",
+          "license": "CC BY-SA 3.0, recortada",
+          "source": "https://commons.wikimedia.org/wiki/File:MonetPhoto.jpg"
+        },
+        {
+          "file": "birdwatchers.jpg",
+          "alt": "Three men standing in long grass, two with binoculars and one with a telescope on a tripod.",
+          "author": "Ryan Hagerty",
+          "license": "dominio público",
+          "source": "https://commons.wikimedia.org/wiki/File:A_group_of_men_stand_birdwatching.jpg"
+        },
+        {
+          "file": "beetle-collection.jpg",
+          "alt": "A man working with a microscope behind a table covered with glass cases full of beetles.",
+          "author": "Natural History Museum, Londres (sección de coleópteros)",
+          "license": "CC BY 2.0, recortada",
+          "source": "https://commons.wikimedia.org/wiki/File:Beetle_display-007-220714_(15310536293).jpg"
+        }
+      ],
+      "followUp": "Which of these people do you think has the most patience? (Why?)",
+      "model": "I'm going for the birdwatchers and the man with the insect collection, because in a way they're mirror images of each other. The three men in the field are looking at something far away that could vanish at any second, whereas he's examining something tiny that isn't going anywhere. I suppose the birdwatchers might be trying to identify a rare species, or perhaps they're counting birds for a survey; one of them has a badge on his jacket, so it could be more than a hobby. The other man is surrounded by hundreds of beetles in glass cases, and he might be comparing two that look identical to the rest of us. Now, if somebody interrupted them… well, I imagine the birdwatchers would be quite annoyed, because a loud voice might scare the bird off. The scientist would lose his concentration, certainly, but he could pick up where he left off. He might even be glad of the company. It looks like rather solitary work to me.",
+      "followUpModel": "I'd go for the man with the beetles. The woman in the gallery will probably move on to the next painting within a minute or two, and the birdwatchers at least have each other to chat to. He, on the other hand, seems to have case after case to get through, all on his own."
+    }
+  ],
+  "part3": {
+    "instruction": "Here are some things that can affect a journey, and a question for you to discuss. First you have some time to look at the task. Now, talk to each other about how these things might affect whether people enjoy a journey.",
+    "question": "How might these things affect whether people enjoy a journey?",
+    "prompts": [
+      "who you travel with",
+      "how long it takes",
+      "how much you've planned",
+      "the means of transport",
+      "what you see on the way"
+    ],
+    "decision": "Now you have about a minute to decide which of these things is most likely to ruin a journey.",
+    "model": [
+      {
+        "who": "A",
+        "t": "Right, where shall we begin? The company you're in seems like a big one to me."
+      },
+      {
+        "who": "B",
+        "t": "Huge. I once drove across Portugal with a friend who complained about everything from the coffee to the road signs. Lovely country, awful week."
+      },
+      {
+        "who": "A",
+        "t": "Oh dear. Although I suppose the opposite's true as well: with the right people, even a six-hour delay turns into a funny story."
+      },
+      {
+        "who": "B",
+        "t": "Which makes me wonder whether the length of the journey matters all that much. What do you reckon?"
+      },
+      {
+        "who": "A",
+        "t": "It does if you're travelling with small children. For me, though, it depends on the transport. Ten hours on a train is fine, because I can walk about. Ten hours on a coach, no thank you."
+      },
+      {
+        "who": "B",
+        "t": "I'm the other way round, funnily enough; I sleep like a baby on coaches. But yes, the two go together. How about planning?"
+      },
+      {
+        "who": "A",
+        "t": "I'd have said a bit of planning helps, but if every minute's accounted for, you spend the whole time looking at your watch."
+      },
+      {
+        "who": "B",
+        "t": "And you stop noticing what's outside the window, which is half the fun. So what could actually ruin a journey? I'd rule out the scenery straight away."
+      },
+      {
+        "who": "A",
+        "t": "Agreed, a dull view never spoiled anyone's trip. I was leaning towards the length, but you've half persuaded me with your friend in Portugal."
+      },
+      {
+        "who": "B",
+        "t": "Well, think about it: you can break up a long journey, or change your plans, but you can't really leave somebody at a petrol station."
+      },
+      {
+        "who": "A",
+        "t": "Tempting as it might be! No, you're right. The wrong company it is."
+      }
+    ]
+  },
+  "part4": {
+    "questions": [
+      "Do you think travelling really changes the way people think?",
+      "Some people say that tourism does more harm than good to the places people visit. What's your view?",
+      "Should governments make it more expensive to travel by plane? (Why? / Why not?)",
+      "Why do you think some people have no desire to travel at all?",
+      "Is it possible to get to know a country in just a few days?",
+      "How might the way we travel be different in fifty years' time?"
+    ],
+    "model": {
+      "q": "Why do you think some people have no desire to travel at all?",
+      "a": "I think we tend to assume there's something wrong with them, when actually they may just be happy where they are. My grandfather hardly ever left his valley, and he was one of the most curious people I've known; he simply aimed all that curiosity at what was around him. Of course, for others it's a matter of money, or health, or a fear of flying they'd rather not admit to. What I don't accept is that they must be narrow-minded. I've met people who've been to forty countries and learned nothing from any of them."
+    }
+  },
+  "phrases": [
+    {
+      "use": "Presentar las fotos que eliges",
+      "items": [
+        "I'm going for … and …, because in a way…",
+        "I'd like to compare … and…",
+        "I doubt they have much else in common."
+      ]
+    },
+    {
+      "use": "Deducir a partir de un detalle",
+      "items": [
+        "…, which makes me think…",
+        "…, so it could be more than a hobby.",
+        "It seems to be getting dark, so they may well be…"
+      ]
+    },
+    {
+      "use": "Corregirte sobre la marcha",
+      "items": [
+        "…, or at least they were a moment ago.",
+        "They don't look unhappy, exactly; they look…",
+        "Then again, if I…"
+      ]
+    },
+    {
+      "use": "Reaccionar a lo que dice el otro",
+      "items": [
+        "Which makes me wonder whether…",
+        "I'm the other way round, funnily enough.",
+        "What do you reckon?"
+      ]
+    },
+    {
+      "use": "Descartar opciones y decidir",
+      "items": [
+        "I'd rule out … straight away.",
+        "I was leaning towards …, but you've half persuaded me.",
+        "No, you're right. … it is."
+      ]
+    }
+  ]
+}

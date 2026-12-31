@@ -8,6 +8,8 @@ import { copyText } from '../lib/claude.ts'
 import { setSettings, useSettings, type Settings as S } from '../lib/settings.ts'
 import { describe, describeGrammar } from '../exam/describe.ts'
 import { canInstall, install, useInstall } from '../lib/install.ts'
+import { AccountSection } from './Account.tsx'
+import { useAccount, wipeAccount } from '../lib/account.ts'
 import { Bar, Dialog, Ico, notify } from '../ui/base.tsx'
 
 /** Descarga de los audios para usarlos sin conexión, solo si se pide. */
@@ -34,7 +36,7 @@ export default function Settings() {
   const flags = useLiveQuery(() => db.flags.filter((f) => !f.deleted).toArray())
   const [ask, setAsk] = useState(false), [error, setError] = useState('')
   const file = useRef<HTMLInputElement>(null)
-  const inst = useInstall()
+  const inst = useInstall(), account = useAccount()
   async function save() {
     const url = URL.createObjectURL(new Blob([JSON.stringify(await exportProgress())], { type: 'application/json' }))
     const a = Object.assign(document.createElement('a'), { href: url, download: `ruta-c1-${new Date().toISOString().slice(0, 10)}.json` })
@@ -54,6 +56,7 @@ export default function Settings() {
     <div className="main">
       <Bar title="Ajustes" />
       <div className="stack" style={{ gap: '1.8rem', maxWidth: '44rem' }}>
+        <AccountSection />
         <section className="stack"><h2>Lectura</h2>
           <Choice name="theme" label="Aspecto" options={[['auto', 'Automático'], ['light', 'Claro'], ['dark', 'Oscuro']]} />
           <Choice name="size" label="Tamaño de letra" options={[['s', 'Pequeña'], ['m', 'Media'], ['l', 'Grande'], ['xl', 'Muy grande']]} />
@@ -63,7 +66,7 @@ export default function Settings() {
             : <ul className="md dots stack tight"><li><b>Android (Chrome):</b> menú ⋮ → «Añadir a pantalla de inicio» → «Instalar».</li><li><b>iPhone (Safari):</b> botón Compartir → «Añadir a pantalla de inicio».</li><li><b>Ordenador (Chrome o Edge):</b> icono de instalar a la derecha de la barra de direcciones.</li></ul>}
         </section>}
         <section className="stack tight"><h2>Sin conexión</h2><p>La teoría, las listas y los ejercicios de texto funcionan siempre. Los audios se guardan al usarlos.</p><DownloadAudios /></section>
-        <section className="stack tight"><h2>Tus datos</h2><p>El progreso se guarda solo en este dispositivo. Exporta una copia para llevarlo a otro o por seguridad; al importarla se suma a lo que ya haya.</p>
+        <section className="stack tight"><h2>Tus datos</h2><p>{account.status === 'in' ? 'El progreso se guarda en este dispositivo y en tu cuenta. Puedes exportar una copia por seguridad; al importarla se suma a lo que ya haya.' : 'El progreso se guarda solo en este dispositivo. Exporta una copia para llevarlo a otro o por seguridad; al importarla se suma a lo que ya haya.'}</p>
           <div className="row"><button type="button" className="btn" onClick={() => void save()}><FileDown />Exportar</button><button type="button" className="btn" onClick={() => file.current!.click()}><FileUp />Importar</button><button type="button" className="btn danger" onClick={() => setAsk(true)}><Trash2 />Borrar todo</button></div>
           <input ref={file} type="file" accept="application/json,.json" hidden aria-label="Archivo de progreso" onChange={async (e) => {
             const f = e.target.files?.[0]
@@ -77,8 +80,8 @@ export default function Settings() {
         <section className="stack tight small soft"><h2 style={{ color: 'var(--ink)' }}>Acerca de</h2><p>Ruta C1 es un proyecto independiente y gratuito. No está vinculado a Cambridge University Press & Assessment ni cuenta con su respaldo. Los textos, las preguntas y los audios son originales, y las puntuaciones son orientativas.</p><p>Voces de los audios: sintéticas, creadas con Qwen3-TTS (Apache 2.0) a partir de muestras adaptadas del corpus <a href="https://doi.org/10.7488/ds/2645" target="_blank" rel="noreferrer">CSTR VCTK</a> de la Universidad de Edimburgo (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noreferrer">CC BY 4.0</a>). Tipografías: Atkinson Hyperlegible Next y Literata (OFL). Iconos: Lucide (ISC). Las fotografías llevan su autoría al pie.</p></section>
       </div>
       <Dialog open={ask} onClose={() => setAsk(false)} title="¿Borrar todos tus datos?">
-        <p>Se eliminan los intentos, las correcciones, el repaso, los textos y los audios guardados en este dispositivo. No se puede deshacer. Si quieres conservarlos, exporta antes una copia.</p>
-        <div className="row"><button type="button" className="btn danger" onClick={async () => { await deleteEverything(); location.hash = '#/'; location.reload() }}><Trash2 />Borrar todo</button><button type="button" className="btn" onClick={() => setAsk(false)}>Cancelar</button></div>
+        <p>Se eliminan los intentos, las correcciones, el repaso, los textos y los audios guardados en este dispositivo{account.status === 'in' && ', y también lo que hay en tu cuenta y en tus otros dispositivos'}. No se puede deshacer. Si quieres conservarlos, exporta antes una copia.</p>
+        <div className="row"><button type="button" className="btn danger" onClick={async () => { try { await wipeAccount() } catch { setAsk(false); return setError('Sin conexión no se puede borrar lo guardado en la cuenta. No se ha borrado nada.') } await deleteEverything(); location.hash = '#/'; location.reload() }}><Trash2 />Borrar todo</button><button type="button" className="btn" onClick={() => setAsk(false)}>Cancelar</button></div>
       </Dialog>
     </div>
   )

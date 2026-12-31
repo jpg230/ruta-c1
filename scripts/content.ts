@@ -234,6 +234,7 @@ if (args[0] === '--check') {
   const given = JSON.parse(readFileSync(args[1], 'utf8')) as Record<string, Record<string, string | string[]>>
   let same = 0, all = 0
   for (const [id, answers] of Object.entries(given)) {
+    if (id === 'level-test') { for (const q of levelItems) { all++; if ([answers[q.n]].flat()[0] === q.answer) same++; else console.log(`DISTINTA  ${id} ${q.n}: «${answers[q.n]}»`) } continue }
     const ex = exercises.find((e) => e.id === id), g = grammar.find((x) => `grammar-${x.id}` === id || x.id === id)
     if (!ex && !g) { console.log(`?? ${id}`); continue }
     const items = ex ? questionsOf(ex) : g!.exercises

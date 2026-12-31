@@ -15,11 +15,13 @@ import numpy as np
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 RATE = 24000
-VERSION = 4          # súbelo para regenerar todo
+VERSION = 5          # súbelo para regenerar todo
 ANNOUNCER = 'p228'
 MODEL = 'Qwen/Qwen3-TTS-12Hz-1.7B-Base'
 TAKES = 4
 X_VECTOR = True     # solo se toma el timbre de la muestra; la entonación la pone el modelo, que suena más viva
+# De la muestra se toma también el ánimo: cada voz tiene una alegre y otra molesta (emocion.py).
+MOODS = {'alegre': 'alegre', 'divertido': 'alegre', 'molesto': 'molesto'}
 NUMBERS = ['zero', 'one', 'two', 'three', 'four', 'five']
 
 
@@ -34,6 +36,10 @@ def tracks():
 
 def fingerprint(t):
     return hashlib.sha256(json.dumps([VERSION, t], sort_keys=True, ensure_ascii=False).encode()).hexdigest()[:16]
+
+
+def sample(voice, mood):
+    return f'{voice}-{MOODS[mood]}' if mood in MOODS else voice
 
 
 def silence(seconds):
@@ -113,7 +119,7 @@ def build(t, voice):
         elif previous:
             add(silence(turn.get('gap', rnd.uniform(0.22, 0.5))))
         starts.append(round(at / RATE, 2))
-        spoken = voice.say(turn.get('say', turn['t']), who['voice'], who.get('speed', 1.0), turn['t'])
+        spoken = voice.say(turn.get('say', turn['t']), sample(who['voice'], turn.get('mood')), who.get('speed', 1.0), turn['t'])
         add(spoken)
         if len(spoken) > len(samples.get(turn['s'], [])): samples[turn['s']] = spoken
         previous = turn['s']

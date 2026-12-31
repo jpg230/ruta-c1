@@ -1,0 +1,204 @@
+{
+  "id": "speaking-008",
+  "title": "Show me how",
+  "part1": {
+    "questions": [
+      "Is there somebody who has taught you something important?",
+      "What subject did you enjoy least at school? (Why?)",
+      "Do you find it easy to ask for help?",
+      "How do you feel when somebody corrects your English?",
+      "Is there anything you'd like to study if you had the time?",
+      "Do you remember things better when you hear them or when you see them?"
+    ],
+    "model": {
+      "q": "Is there somebody who has taught you something important?",
+      "a": "My neighbour Carmen taught me to listen, although she'd be amazed to hear it. She's ninety-one, and when I was a teenager I used to take her shopping up. I'd plan to stay two minutes, and an hour later I'd still be there. I learned that if you don't interrupt people, they'll eventually tell you the good part."
+    }
+  },
+  "part2": [
+    {
+      "instruction": "Here are your pictures. They show people learning something with other people. I'd like you to compare two of the pictures, and say why these people might want to learn these things, and how they might feel if they made a mistake.",
+      "prompts": [
+        "Why might these people want to learn these things?",
+        "How might they feel if they made a mistake?"
+      ],
+      "photos": [
+        {
+          "file": "portrait-class.jpg",
+          "alt": "Several adults at easels drawing a man who is sitting on a table in an art studio.",
+          "author": "Jackm135",
+          "license": "CC BY-SA 4.0, recortada",
+          "source": "https://commons.wikimedia.org/wiki/File:Art_Class_in_session_at_Lyme_Art_Association_2016.jpg"
+        },
+        {
+          "file": "phone-workshop.jpg",
+          "alt": "Someone leaning over an older man to point at his phone, while a woman beside him looks at hers.",
+          "author": "Alhassan Mohammed Awal",
+          "license": "CC BY-SA 4.0, recortada",
+          "source": "https://commons.wikimedia.org/wiki/File:Dagaare_Wiki_Community_In-person_training_in_Wa,_Ghana.jpg"
+        },
+        {
+          "file": "chef-demonstration.jpg",
+          "alt": "A chef laying out rows of small pieces of pasta while other people in white jackets watch.",
+          "author": "Haverhillgr1",
+          "license": "CC BY-SA 4.0, recortada",
+          "source": "https://commons.wikimedia.org/wiki/File:Jb_house.jpg"
+        }
+      ],
+      "followUp": "Which of these people do you think are learning the most useful skill? (Why?)",
+      "model": "I've decided on the group with the phones and the people in the kitchen. They're all learning from somebody who's right beside them, but I suspect their reasons are miles apart. The older man is being shown something on his phone, and he may just want to keep in touch with his family. In the kitchen they look like professionals. The man in the middle is laying out tiny pieces of pasta, or something of the sort, in perfect rows, and the others are watching closely, probably because they'll have to do the same in a minute. So for them it's about getting on in their careers. A mistake would feel far worse in the kitchen, with all your colleagues watching and somebody's dinner in the bin. With a phone, you press the wrong button, you go back, and nobody's any the wiser. Then again, people who come to technology late are often convinced they're going to break it, so he might actually be more nervous.",
+      "followUpModel": "Using a phone's the practical answer, since it's getting hard to so much as book a doctor's appointment without one. But I'd defend the people drawing. They're learning to look at a face properly, for an hour or more, and I can't think of many things that would do the rest of us more good."
+    },
+    {
+      "instruction": "Here are your pictures. They show people who work on the water. I'd like you to compare two of the pictures, and say what these people might enjoy about their work, and what might make it more difficult on some days than on others.",
+      "prompts": [
+        "What might these people enjoy about their work?",
+        "What might make it more difficult on some days than on others?"
+      ],
+      "photos": [
+        {
+          "file": "gondolier.jpg",
+          "alt": "A man in a striped top and a straw hat rowing a gondola, seen from above.",
+          "author": "Markus Sax",
+          "license": "CC BY-SA 3.0, recortada",
+          "source": "https://commons.wikimedia.org/wiki/File:Gondoliere_2006.jpg"
+        },
+        {
+          "file": "lake-fisherman.jpg",
+          "alt": "A fisherman kneeling at the end of a small boat with a paddle, in front of a large round net.",
+          "author": "Jakub Hałun",
+          "license": "CC BY-SA 4.0, recortada",
+          "source": "https://commons.wikimedia.org/wiki/File:20160805_Inle_Lake_7434.jpg"
+        },
+        {
+          "file": "oyster-farmers.jpg",
+          "alt": "Two men in waterproofs standing in shallow sea water and unloading trays of shellfish from a boat.",
+          "author": "Jean-Pierre Bazard",
+          "license": "CC BY-SA 4.0, recortada",
+          "source": "https://commons.wikimedia.org/wiki/File:D%C3%A9chargement_de_poches_d%27huitres_d%27un_chaland_(34).JPG"
+        }
+      ],
+      "followUp": "Which of these jobs do you think is most likely to disappear? (Why?)",
+      "model": "I'll go for the man in the straw hat and the two men unloading the boat. They all earn their living from the water, as far as I can tell, but he's selling an experience, while they're selling a product, probably some kind of shellfish. He's dressed for the part, with his striped top, so I imagine he enjoys the contact with people, and maybe showing off a little. He's making something difficult look easy, and you'd have to be proud of that. The others are up to their shins in the sea in filthy waterproofs. What they might like is the freedom: no office, no boss breathing down their necks. On a day like this, with the sun out, I quite envy them. In January I wouldn't, because you can't do a job like that with frozen fingers. For the man in the hat, it's more likely to be the wind, or simply the crowds: too many boats, too many tourists, and the same question forty times a day.",
+      "followUpModel": "The one with the big round net, I'd say. It's just him and a tiny boat, and it must be hard to compete with anyone who's got proper equipment. If he has children, they may well want to do something else. Tourists will always pay to be rowed around, though, and people aren't going to stop eating shellfish."
+    }
+  ],
+  "part3": {
+    "instruction": "Here are some people we can learn from, and a question for you to discuss. First you have some time to look at the task. Now, talk to each other about what we might learn from each of these people.",
+    "question": "What might we learn from these people?",
+    "prompts": [
+      "our grandparents",
+      "young children",
+      "people we disagree with",
+      "close friends",
+      "strangers we meet by chance"
+    ],
+    "decision": "Now you have about a minute to decide which of these people we learn most from in the course of our lives.",
+    "model": [
+      {
+        "who": "A",
+        "t": "Could we start with the people we disagree with? I think they're the ones we ignore most."
+      },
+      {
+        "who": "B",
+        "t": "We avoid them, don't we? I certainly do. But you're right, if somebody challenges you, you've at least got to work out why you think what you think."
+      },
+      {
+        "who": "A",
+        "t": "And now and then you find out you were wrong, which is horrible and very good for you. What can you learn from a small child, though?"
+      },
+      {
+        "who": "B",
+        "t": "How to ask questions! My niece asked me why the sea's salty, and I just stood there with my mouth open. They haven't learned to be embarrassed about not knowing."
+      },
+      {
+        "who": "A",
+        "t": "I like that. Whereas grandparents have the answers. Or at any rate, they've got the stories, and you can see how things turned out in the end."
+      },
+      {
+        "who": "B",
+        "t": "Though not all of it's still useful. My grandmother's advice on finding a husband was, let's say, of its time."
+      },
+      {
+        "who": "A",
+        "t": "Ha! Fine, but it's not so much the advice as the example they set. Mine never once complained, and that stays with you."
+      },
+      {
+        "who": "B",
+        "t": "True. Strangers are hit and miss, I'd say. You might have one amazing conversation on a train and then nothing for ten years."
+      },
+      {
+        "who": "A",
+        "t": "So it's between grandparents and friends, if we're thinking of a whole lifetime. Friends are with you for longer, after all."
+      },
+      {
+        "who": "B",
+        "t": "Yes, and they'll tell you the truth when nobody else will. But don't we choose friends who already think like us?"
+      },
+      {
+        "who": "A",
+        "t": "To some extent, I suppose we do. Even so, mine have changed me far more than I'd care to admit."
+      },
+      {
+        "who": "B",
+        "t": "Mine too, come to think of it. Let's say friends, then, as long as they're honest ones."
+      }
+    ]
+  },
+  "part4": {
+    "questions": [
+      "Is it better to learn from your own mistakes or from other people's?",
+      "What can older people learn from the young, if anything?",
+      "What makes somebody a good teacher?",
+      "Some people say that we no longer need teachers, because everything is on the internet. Do you agree?",
+      "Why do some people find it so hard to accept advice?",
+      "Should famous people feel obliged to set a good example?"
+    ],
+    "model": {
+      "q": "Why do some people find it so hard to accept advice?",
+      "a": "Often it's not the advice, it's the timing. When you've just made a mess of something, the last thing you want is somebody explaining how you could have avoided it. There's pride involved too, naturally: taking advice means admitting that you didn't have it all under control. I'm dreadful myself. My sister told me for years that I was in the wrong job, and I only listened once I'd come to the same conclusion on my own, or thought I had. What I've learned is that people accept a question much more easily than an opinion."
+    }
+  },
+  "phrases": [
+    {
+      "use": "Hablar de algo que no ves claro",
+      "items": [
+        "…, or something of the sort, …",
+        "As far as I can tell, …",
+        "…, probably some kind of…"
+      ]
+    },
+    {
+      "use": "Comparar motivos",
+      "items": [
+        "I suspect their reasons are miles apart.",
+        "So for them it's about…",
+        "It's less about … than about…"
+      ]
+    },
+    {
+      "use": "Reformular una idea",
+      "items": [
+        "It's not so much … as…",
+        "Or at any rate, …",
+        "What I've learned is that…"
+      ]
+    },
+    {
+      "use": "Valorar con reservas",
+      "items": [
+        "… are hit and miss, I'd say.",
+        "…, let's say, of its time.",
+        "Even so, … far more than I'd care to admit."
+      ]
+    },
+    {
+      "use": "Acordar con una condición",
+      "items": [
+        "Let's say …, then, as long as…",
+        "So it's between … and…",
+        "Mine too, come to think of it."
+      ]
+    }
+  ]
+}

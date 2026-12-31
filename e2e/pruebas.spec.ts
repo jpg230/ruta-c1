@@ -47,9 +47,22 @@ test('simulacro de Reading: al acabarse el tiempo se corrige solo', async ({ pag
   await page.goto('./#/simulacro/rue-m1')
   await page.getByRole('button', { name: 'Empezar', exact: true }).click()
   await expect(page.locator('.mockparts')).toBeVisible()
-  await page.clock.runFor(80.5 * 60_000)
-  await expect(page.getByText('Quedan diez minutos.')).toBeVisible()
-  await page.clock.runFor(10 * 60_000)
+  // Se adelanta el tiempo gastado en vez de simular hora y media segundo a segundo.
+  await page.waitForTimeout(1000)
+  await page.goto('./#/examen'); await page.waitForTimeout(500)
+  await page.evaluate(() => new Promise<void>((ok) => {
+    const r = indexedDB.open('ruta-c1')
+    r.onsuccess = () => {
+      const s = r.result.transaction('drafts', 'readwrite').objectStore('drafts'), g = s.get('rue-m1')
+      g.onsuccess = () => { s.put({ ...g.result, seconds: 80 * 60 - 3 }).onsuccess = () => { r.result.close(); ok() } }
+    }
+  }))
+  await page.goto('./#/simulacro/rue-m1')
+  await expect(page.locator('.mockparts')).toBeVisible()
+  const soon = page.getByText('Quedan diez minutos.')
+  for (let i = 0; i < 5 && !(await soon.isVisible()); i++) await page.clock.runFor(1000)
+  await expect(soon).toBeVisible()
+  for (let i = 0; i < 21; i++) { await page.clock.runFor(30_000); await page.waitForTimeout(100) }
   await expect(page).toHaveURL(/resultado/)
   await expect(page.getByText('0/50')).toBeVisible()
 })

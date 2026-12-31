@@ -12,7 +12,9 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview --port 4173 --strictPort",
     "test": "vitest run",
+    "emulador": "npx --yes firebase-tools@15 emulators:exec --project demo-ruta-c1 --only auth,firestore \"vitest run --config vitest.emulador.ts\"",
     "e2e": "playwright test",
+    "e2e:cuentas": "npx --yes firebase-tools@15 emulators:exec --project demo-ruta-c1 --only auth,firestore \"playwright test --config playwright.cuentas.ts\"",
     "capturas": "playwright test capturas"
   },
   "dependencies": {
@@ -20,6 +22,7 @@
     "@fontsource-variable/literata": "^6.0.2",
     "dexie": "^4.4.7",
     "dexie-react-hooks": "^4.4.0",
+    "firebase": "^13.5.1",
     "lucide-react": "^1.97.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
@@ -29,6 +32,7 @@
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",
+    "@firebase/rules-unit-testing": "^6.0.0",
     "@playwright/test": "^1.66.1",
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",

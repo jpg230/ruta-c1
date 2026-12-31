@@ -35,7 +35,20 @@
 - **Repaso:** FSRS con un 90 % de retención. Si se falla algo ya aprendido, cuenta como olvido.
 - **Borrados del repaso:** se guardan como marca, para que una copia antigua no los devuelva.
 - **Grabaciones de Speaking:** solo en memoria; se borran al cambiar de parte, salvo que las guardes.
-- **Repaso, estadísticas y fusión** son funciones puras, preparadas para la sincronización de la segunda entrega. Por ahora no aparece ningún botón de entrar.
+
+## Simulacros y prueba de nivel
+- **Reading y Use of English:** 90 minutos con cuenta atrás; al agotarse se corrige solo. Se puede saltar de una parte a otra y seguir otro día.
+- **Listening:** las cuatro partes seguidas, con dos escuchas y sin controles de reproducción.
+- **El contenido de los simulacros es exclusivo** y no aparece en la práctica por partes.
+- **Prueba de nivel:** 24 preguntas de lengua, 4 de lectura y 4 de escucha. Orienta sobre por dónde empezar; no da una nota de Cambridge.
+
+## Cuentas y sincronización
+- **Una sola colección, `users/{uid}/data`,** con cada fila guardada como texto JSON. Las reglas quedan cortas y fáciles de revisar.
+- **Sin cola de envíos:** cada dispositivo recuerda qué versión de cada fila tiene en común con la nube y sube las que han cambiado. Un corte a mitad no pierde ni duplica nada.
+- **Los intentos nunca se pisan** (cada uno tiene su identificador). En el resto gana lo más reciente. Si un texto de Writing se cambia sin conexión en dos sitios, se conservan las dos versiones.
+- **Los ejercicios a medias no se sincronizan:** el encargo pide guardar al terminar.
+- **Al cerrar sesión, el progreso se queda en el dispositivo.** Si después entra otra persona, la app avisa antes de quitarlo.
+- **Firebase solo se descarga** en quien abre Ajustes o ya tiene la sesión iniciada, y solo si hay configuración.
 
 ## Diseño
 - Identidad basada en las marcas de sendero: verde pino, amarillo de baliza y ejercicios como hitos de un camino.
@@ -43,6 +56,7 @@
 
 ## Fotografías
 - De Wikimedia Commons, con licencia libre y atribución visible. Openverse rechazaba las consultas automáticas.
+- No se descargan al instalar la app: se guardan la primera vez que se ven.
 
 ## Pruebas
 - En el equipo de desarrollo se usa Edge, ya instalado, en lugar del navegador de Playwright.

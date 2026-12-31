@@ -1,0 +1,85 @@
+{
+  "id": "speaking-010",
+  "title": "Home, street, city",
+  "part1": {
+    "questions": [
+      "What's your favourite room in your home? (Why?)",
+      "How well do you know your neighbours?",
+      "Is there anything you'd like to change about your home?",
+      "What can you hear from your bedroom window?",
+      "Would you rather live in the centre of a city or on the outskirts?",
+      "Which building in your town do you like least?"
+    ],
+    "model": {
+      "q": "How well do you know your neighbours?",
+      "a": "Some of them better than I'd like, to be honest, because the walls are like paper. The woman across the landing has a spare set of my keys and waters my plants when I'm away, and in return I feed her cat every August. The people upstairs, though, I'd barely recognise in the street."
+    }
+  },
+  "part2": [
+    {
+      "instruction": "Here are your pictures. They show people painting buildings. I'd like you to compare two of the pictures, and say why this work might matter to the people who use these buildings, and what could go wrong while they are doing it.",
+      "prompts": [ "Why might this work matter to the people who use these buildings?", "What could go wrong while they are doing it?" ],
+      "photos": [
+        { "file": "roof-painter.jpg", "alt": "A woman in a yellow safety harness sitting on a roof and painting with a small brush.", "author": "Jeremy Ware (US Marine Corps)", "license": "dominio público", "source": "https://commons.wikimedia.org/wiki/File:USMC-100507-M-2046W-002.jpg" },
+        { "file": "blue-room.jpg", "alt": "Several women in headscarves painting an empty room bright blue with rollers on long poles.", "author": "Shirin", "license": "CC BY-SA 4.0, recortada", "source": "https://commons.wikimedia.org/wiki/File:8%D9%87%D9%85%DB%8C%D8%A7%D8%B1%D8%A7%D9%86.jpg" },
+        { "file": "whitewash-ladders.jpg", "alt": "Two men in white overalls on ladders, painting the wall of a white house in a narrow street.", "author": "Jorge Royan", "license": "CC BY-SA 3.0, recortada", "source": "https://commons.wikimedia.org/wiki/File:Capri_-_7135.jpg" }
+      ],
+      "followUp": "Which of these places do you think will look most different when the work is finished? (Why?)",
+      "model": "A roof and an empty room: in both cases people are giving a building a fresh coat of paint, but one is a delicate job and the other is anything but. The woman on the roof is working with a small brush, right up against the tiles, so she can't afford to be clumsy. Even with that yellow harness, I'd be far too aware of the drop. Down in the blue room, nobody's going to fall off anything. The worst that can happen is that somebody knocks over the bucket, or they miss a patch near the ceiling and only notice when it's dry. With those long poles, your arms must soon start to ache, which is when people get careless. Why does it matter? If there's a family about to move into that house, the paint will help to keep the rain out for years. The room could be a classroom, or somewhere people meet. A cheerful colour won't change anybody's life, but it does tell them that somebody's taken the trouble.",
+      "followUpModel": "Probably the blue room. At the moment there's only a bare bulb and a filthy floor, so once it's been cleaned and there's some furniture in it, you'd hardly recognise it. The street looks spotless already. I imagine those two men just go over the white walls every couple of years to keep them that way."
+    },
+    {
+      "instruction": "Here are your pictures. They show people spending time in public places. I'd like you to compare two of the pictures, and say why these people might have chosen to come to these places, and how the places might affect their mood.",
+      "prompts": [ "Why might these people have chosen to come to these places?", "How might the places affect their mood?" ],
+      "photos": [
+        { "file": "plaza-tango.jpg", "alt": "Dozens of couples dancing close together in a city square surrounded by trees and old buildings.", "author": "Helge Høifødt", "license": "CC BY-SA 3.0, recortada", "source": "https://commons.wikimedia.org/wiki/File:San_Telmo_Plaza_Dorrego.JPG" },
+        { "file": "bench-bmx.jpg", "alt": "A young man sitting on a street bench using his phone, with a small bike lying on the ground in front of him.", "author": "Nemo bis", "license": "CC BY-SA 3.0, recortada", "source": "https://commons.wikimedia.org/wiki/File:ASA_%C3%85A_2019-05-18_(17).jpg" },
+        { "file": "park-picnic.jpg", "alt": "A group of people sitting on a striped blanket and folding chairs beside a small tent in a park.", "author": "Choe Kwangmo (최광모)", "license": "CC0", "source": "https://commons.wikimedia.org/wiki/File:2015-06-06_16.10.45_%EC%B5%9C%EA%B4%91%EB%AA%A8.jpg" }
+      ],
+      "followUp": "Which of these places would you most like to have near your home? (Why?)",
+      "model": "The couples dancing in the square and the young man on the bench are all making use of a space that costs nothing, yet in completely different ways. The square is packed. There must be twenty or thirty couples, of all ages, and judging by the shoes and the dresses, some of them came prepared to dance rather than just joining in as they walked past. With the trees and the old buildings round them, there's a real sense of occasion. The lad on the bench is on his own, typing something on his phone, with his bike dumped on the ground in front of him. He might be arranging to meet somebody, or he may simply have stopped because it's a warm, quiet corner. I wouldn't say he looks lonely, though. If anything, he seems quite content. So the square gives people energy and company, whereas the bench offers the one thing that's hard to find in a city, which is a bit of peace.",
+      "followUpModel": "The park, because you can do almost anything there. That group have brought a blanket, folding chairs and even a tent, so they're obviously planning to stay all afternoon. I'd love to dance in the street once in a while, but not if it were under my window every Sunday. I need my sleep."
+    }
+  ],
+  "part3": {
+    "instruction": "Here are some changes that can happen in a city neighbourhood, and a question for you to discuss. First you have some time to look at the task. Now, talk to each other about how these changes might affect the people who live there.",
+    "question": "How might these changes affect the people who live in a city neighbourhood?",
+    "prompts": [ "closing streets to traffic", "opening more late-night bars", "letting flats to tourists", "planting trees on every street", "building taller blocks of flats" ],
+    "decision": "Now you have about a minute to decide which of these changes would cause most disagreement among neighbours.",
+    "model": [
+      { "who": "A", "t": "Shall we take closing streets to traffic first? I'd be all for it. They did it near my office, and suddenly there were people sitting outside and children on scooters." },
+      { "who": "B", "t": "I'm sure it's lovely if you live there. But what about somebody who has to drive to work at six in the morning, or a plumber with a van full of tools?" },
+      { "who": "A", "t": "I hadn't thought of the plumber. I suppose it depends on whether there's a decent bus service. Trees, on the other hand… Can anybody really object to trees?" },
+      { "who": "B", "t": "Oh, they can! My neighbours complained that the leaves blocked their drains. But no, on the whole they make a street cooler and quieter, and they don't cost a fortune." },
+      { "who": "A", "t": "Right, so that one's unlikely to start a war. How about the bars?" },
+      { "who": "B", "t": "That's more complicated. For people my age, it'd be great to have somewhere to go, and a busy street can feel safer at night. Then again, I wouldn't want to live above one." },
+      { "who": "A", "t": "Nor would I. At least a bar can be told to close at midnight, though. With tourist flats, the damage is harder to undo, because once rents go up, local people move out for good." },
+      { "who": "B", "t": "True, but don't forget the owners. For a retired couple, letting a room might be what pays the heating." },
+      { "who": "A", "t": "A room, yes. I was thinking more of whole buildings. Could taller blocks be part of the answer, then? More homes, lower rents?" },
+      { "who": "B", "t": "In theory, although whoever loses their sunlight won't thank you for it. So, which would people fall out over most? I'm torn between the bars and the tourist flats." },
+      { "who": "A", "t": "I'd go for the flats. Noise is annoying, but this is about who gets to live there at all, and half the building may be making money out of it." },
+      { "who": "B", "t": "Put like that, yes. The neighbours would be arguing with each other, not just with the council. Tourist flats, then. That settles it." }
+    ]
+  },
+  "part4": {
+    "questions": [
+      "Should cities be designed more for pedestrians than for drivers?",
+      "Why do you think so many people feel lonely in big cities?",
+      "Is it better to rent a home or to buy one? (Why?)",
+      "Some people say that every city centre now looks the same. Do you agree?",
+      "How much say should local people have in what is built near them?",
+      "Can a neighbourhood improve without becoming too expensive for the people who live there?"
+    ],
+    "model": {
+      "q": "Some people say that every city centre now looks the same. Do you agree?",
+      "a": "To a large extent, yes. You get off the train and there are the same coffee shops, the same clothes, even the same benches. I put it down to rents: only the big chains can afford the main street. Still, I don't think you have to go far to find the real place. Walk ten minutes in any direction and you'll come across a hardware shop that's been there for sixty years. What worries me is how long those shops can hold on, because once they've gone, nobody's going to bring them back."
+    }
+  },
+  "phrases": [
+    { "use": "Explicar las consecuencias de un cambio", "items": [ "That would have a knock-on effect on…", "The damage is harder to undo.", "It'd make life easier for…, but not for…" ] },
+    { "use": "Ponerse en el lugar de otros", "items": [ "If I put myself in their shoes, …", "I'm sure it's lovely if…, but what about…?", "Don't forget the people who…" ] },
+    { "use": "Describir el ambiente de un lugar", "items": [ "There's a real sense of…", "It strikes me as the sort of place where…", "It has a rather… feel to it." ] },
+    { "use": "Dudar entre dos opciones", "items": [ "I'm torn between… and…", "It's a toss-up between… and…", "If I really had to choose, …" ] },
+    { "use": "Cerrar la decisión", "items": [ "Put like that, yes.", "Can we agree on…?", "That settles it." ] }
+  ]
+}

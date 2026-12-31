@@ -1,0 +1,85 @@
+{
+  "id": "speaking-012",
+  "title": "What things are worth",
+  "part1": {
+    "questions": [
+      "Do you enjoy shopping, or do you see it as a chore?",
+      "What's the best bargain you've ever found?",
+      "How good are you at saving money?",
+      "What did you spend your pocket money on as a child?",
+      "Is there anything you own that you'd never sell?",
+      "When something breaks, do you try to repair it or buy a new one?"
+    ],
+    "model": {
+      "q": "Is there anything you own that you'd never sell?",
+      "a": "There's a battered old armchair that belonged to my grandfather. Nobody would give me twenty euros for it, and the cat has wrecked one of the arms, but it's where I read every evening. I've moved house four times since I inherited it, and each time it's been the first thing into the van."
+    }
+  },
+  "part2": [
+    {
+      "instruction": "Here are your pictures. They show people deciding what to buy. I'd like you to compare two of the pictures, and say why these people might need to think carefully before they buy something, and what might persuade them in the end.",
+      "prompts": [ "Why might these people need to think carefully before they buy something?", "What might persuade them in the end?" ],
+      "photos": [
+        { "file": "jewellery-stall.jpg", "alt": "Two women at a brightly lit jewellery stall, one of them holding a strip of gold-coloured pieces.", "author": "Biswarup Ganguly", "license": "CC BY 3.0, recortada", "source": "https://commons.wikimedia.org/wiki/File:Ornament_Stall_-_Stuart_Saunders_Hogg_Market_-_Kolkata_2013-10-10_3246.JPG" },
+        { "file": "supermarket-label.jpg", "alt": "A woman with glasses reading the label on a packet of meat in a supermarket.", "author": "USDA", "license": "dominio público", "source": "https://commons.wikimedia.org/wiki/File:Agriculture_Research_Service_(ARS)_(8411827143).jpg" },
+        { "file": "record-shop.jpg", "alt": "A young woman with long hair looking through boxes of records by the window of a shop.", "author": "Seth Doyle", "license": "CC0", "source": "https://commons.wikimedia.org/wiki/File:Buying_Old_Records_(Unsplash).jpg" }
+      ],
+      "followUp": "Which of these people do you think is enjoying the shopping most? (Why?)",
+      "model": "The pictures I've chosen are the two women at the jewellery stall and the lady in the supermarket. Nobody seems to be in a hurry, but what they're weighing up is quite different. The lady with the glasses is reading the label on a packet of meat, presumably to check the price or the date, and it's the sort of decision she must make several times a week. If she gets it wrong, it's one disappointing dinner. Jewellery's another story. One of the women is examining a strip of something gold, and with hundreds of pieces glittering all round her, it can't be easy to choose. It might be for a wedding, and on a stall like that you can't always tell what's genuine. What'll persuade her in the end? Her friend, I suspect, or the seller, if he's willing to come down a bit. In the supermarket there's nobody to bargain with, so it'll depend on whether the meat looks fresh and seems worth the money.",
+      "followUpModel": "The young woman in the record shop, for sure. She might not even buy anything; for people like her, half the pleasure lies in flicking through the boxes and coming across something unexpected. Take my brother, for instance. He can spend a whole Saturday morning doing that, come home with one scratched record and be perfectly happy."
+    },
+    {
+      "instruction": "Here are your pictures. They show people selling things. I'd like you to compare two of the pictures, and say what might be difficult about selling things in these places, and what kind of person might be good at it.",
+      "prompts": [ "What might be difficult about selling things in these places?", "What kind of person might be good at it?" ],
+      "photos": [
+        { "file": "old-bookseller.jpg", "alt": "An elderly man in a flat cap going through a box of records in a shop crammed with books.", "author": "Saadou taleb bendiab", "license": "CC BY-SA 4.0, recortada", "source": "https://commons.wikimedia.org/wiki/File:Le_libraire_de_mon_quartier.jpg" },
+        { "file": "tuna-auction.jpg", "alt": "A man with one arm raised standing above a crowd of buyers, with large fish lying on the floor.", "author": "Chris 73", "license": "CC BY-SA 3.0, recortada", "source": "https://commons.wikimedia.org/wiki/File:Auction_Tsukiji_fishmarket.jpg" },
+        { "file": "farmers-market.jpg", "alt": "A man at a vegetable stall reaching across to a customer, with sunflowers and broccoli in front of him.", "author": "Dig Downtown Detroit", "license": "CC BY 2.0, recortada", "source": "https://commons.wikimedia.org/wiki/File:Eastern_Market_Vendors_(4497678376).jpg" }
+      ],
+      "followUp": "Which of these things would you find it easiest to sell? (Why?)",
+      "model": "I'll take the man in the bookshop and the auction, where somebody standing above the crowd has his arm in the air. They're both trying to sell something, but at a completely different pace. At the auction there must be thirty or forty buyers, with enormous fish laid out on the floor around them. Fish doesn't keep, so everything has to go within minutes, probably at some dreadful hour of the morning. The man in charge needs a strong voice and a quick head for figures, and he can't let anybody feel they've been treated unfairly. Nothing on the bookseller's shelves is going to go off, but there's so much of it that finding a particular title must be a nightmare, and whole days may go by without a customer. For a job like that you'd need patience and a very good memory. And you'd have to love it, because nobody opens a shop like that to get rich. Judging by the way he's going through those records, he does.",
+      "followUpModel": "Vegetables, I think, because you don't have to convince anybody that they need them. People can see what they're getting, you have a quick chat, hand over the bag, and they'll be back next week. I'd be hopeless at the auction. I'd panic and end up selling the whole lot for next to nothing."
+    }
+  ],
+  "part3": {
+    "instruction": "Here are some things that can influence what people buy, and a question for you to discuss. First you have some time to look at the task. Now, talk to each other about how these things might influence what people decide to buy.",
+    "question": "How might these things influence what people decide to buy?",
+    "prompts": [ "special offers", "friends' recommendations", "a well-known brand", "how long it will last", "how it was made" ],
+    "decision": "Now you have about a minute to decide which of these things people should pay more attention to.",
+    "model": [
+      { "who": "A", "t": "Special offers work on me every time, I'm ashamed to say. If it says three for the price of two, I come home with three." },
+      { "who": "B", "t": "And do you ever use all three?" },
+      { "who": "A", "t": "Not once! There's a cupboard full of shampoo at home. That's the trouble: you feel as if you're saving when you're actually spending more." },
+      { "who": "B", "t": "Quite. I'm more easily swayed by friends, especially when it's something expensive. When I needed a washing machine, I simply bought the one my neighbour had been raving about." },
+      { "who": "A", "t": "That makes sense, because she had nothing to gain by it. I trust brands less and less, though. Half the time you're just paying for the name." },
+      { "who": "B", "t": "Half the time, maybe, but a good name can also mean there's somebody to repair the thing if it breaks. Which leads on to how long it'll last." },
+      { "who": "A", "t": "Yes, and people say they care about that, but do they? There was nothing wrong with my last phone, and I still changed it." },
+      { "who": "B", "t": "Not everybody can afford to think that way, either. If you've got thirty euros and your son needs shoes, you buy the thirty-euro pair, even though you know they won't see out the winter." },
+      { "who": "A", "t": "That's very true, and I imagine the same applies to how things are made. We all know a T-shirt can't honestly cost three euros, but it's easier not to ask." },
+      { "who": "B", "t": "So is that what people should think about more? It's certainly the one we ignore most." },
+      { "who": "A", "t": "I'd be tempted to say so, except that it's so hard to find out. How long something will last is at least a question you can ask in the shop." },
+      { "who": "B", "t": "And if things lasted longer, we wouldn't need to make so many of them in the first place. All right, let's go for that one." }
+    ]
+  },
+  "part4": {
+    "questions": [
+      "Is it a good idea to teach children about money at an early age?",
+      "Do you think advertising has too much influence on us?",
+      "Why do people go on buying things they don't need?",
+      "Would it matter if cash disappeared completely?",
+      "Does having more money make people more generous?",
+      "Should we be prepared to pay more for things that are produced locally?"
+    ],
+    "model": {
+      "q": "Would it matter if cash disappeared completely?",
+      "a": "It'd matter to me, even though I hardly ever carry any. For one thing, there are people who manage their money by putting it in envelopes: so much for food, so much for the gas. You can't do that so easily with a card. For another, what do you do when the system goes down? We had a power cut in my town last year, and the only shop still selling anything was the one with an old tin full of change. I'm all in favour of convenience, but I'd like to keep a way out."
+    }
+  },
+  "phrases": [
+    { "use": "Hablar de lo que nos influye", "items": [ "I'm easily swayed by…", "It's hard to resist…", "What puts people off is…" ] },
+    { "use": "Apoyarse en un ejemplo", "items": [ "Take my neighbour, for instance.", "When I needed…, I simply…", "The same applies to…" ] },
+    { "use": "Encadenar razones", "items": [ "For one thing, … For another, …", "Which leads on to…", "And as if that weren't enough, …" ] },
+    { "use": "Contrastar lo que se dice y lo que se hace", "items": [ "People say they care about…, but do they?", "It's all very well saying…, but…", "We all know…, but it's easier not to…" ] },
+    { "use": "Aceptar o proponer con reservas", "items": [ "I'd be tempted to say so, except that…", "I'd go for…, provided that…", "All right, let's go for that one." ] }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "speaking-009",
+  "title": "Taking a chance",
+  "part1": {
+    "questions": [
+      "What kind of exercise, if any, do you do in a normal week?",
+      "Have you ever won anything? (What was it?)",
+      "Are you a competitive person?",
+      "What's the bravest thing you've done recently?",
+      "Is there a sport you've never tried but would like to?",
+      "Would you rather play a sport or watch one? (Why?)"
+    ],
+    "model": {
+      "q": "Are you a competitive person?",
+      "a": "I like to think I'm not, but my family would tell you otherwise. We play cards every Christmas, and last year I went to bed in a sulk because my sister had beaten me three times running. At work it's different, though. I'm quite happy for somebody else to get the credit, as long as the job gets done."
+    }
+  },
+  "part2": [
+    {
+      "instruction": "Here are your pictures. They show people doing demanding sports. I'd like you to compare two of the pictures, and say why these people might have chosen these sports, and how they might have prepared for this moment.",
+      "prompts": [ "Why might these people have chosen these sports?", "How might they have prepared for this moment?" ],
+      "photos": [
+        { "file": "climber-overhang.jpg", "alt": "A climber in a yellow T-shirt hanging by his hands from an overhanging rock, with a rope attached to his harness.", "author": "Merijane76", "license": "CC BY-SA 4.0, recortada", "source": "https://commons.wikimedia.org/wiki/File:BBA8283.jpg" },
+        { "file": "big-wave-surfer.jpg", "alt": "A surfer in a yellow top with his arms spread, riding down the face of an enormous breaking wave.", "author": "Shalom Jacobovitz / Brocken Inaglory", "license": "CC BY-SA 2.0, recortada", "source": "https://commons.wikimedia.org/wiki/File:2010_mavericks_competition_edit1.jpg" },
+        { "file": "skateboard-jump.jpg", "alt": "A young man in a red hooded top jumping over a cardboard box on a skateboard while four others sit and watch.", "author": "Trougnouf", "license": "CC BY 4.0, recortada", "source": "https://commons.wikimedia.org/wiki/File:Skateboarder_jumping_over_a_cardboard_box_at_Skatepark_des_Ursulines_in_Brussels,_Belgium_(DSCF4497-cropped).jpg" }
+      ],
+      "followUp": "Which of these people do you think is taking the biggest risk? (Why?)",
+      "model": "The climber and the young man on the skateboard have one thing in common: neither of them has his feet on the ground. But there's far more at stake for the climber. He's hanging from the rock by his hands, with one foot hooked up near his fingers, so if he slips he'll be left dangling on that rope. The skateboarder is only jumping over a cardboard box. The worst he can expect is a sprained wrist and some teasing from the four friends sitting behind him. That may be part of the attraction, actually: there's a group to belong to and somebody to impress. What drives the climber is probably more private, a battle with the rock, or with himself. He must have spent years building up that strength, and I'd imagine he studied the route and checked his equipment before he left the ground. The skateboarder has probably just tried the same jump again and again, starting with something lower than a box.",
+      "followUpModel": "The surfer, surely. The climber looks more frightening at first, but he's got a rope, and rock tends to stay where it is. You can't say that of a wave the size of a block of flats. If he falls, it'll come crashing down on top of him, and I can't see anybody close enough to help."
+    },
+    {
+      "instruction": "Here are your pictures. They show people playing games. I'd like you to compare two of the pictures, and say what these people might get out of playing together, and how seriously they might be taking the game.",
+      "prompts": [ "What might these people get out of playing together?", "How seriously might they be taking the game?" ],
+      "photos": [
+        { "file": "backgammon-players.jpg", "alt": "Three men leaning over a backgammon board in front of a patterned tiled wall.", "author": "Monaam Ben Fredj", "license": "CC BY-SA 4.0, recortada", "source": "https://commons.wikimedia.org/wiki/File:Tawleh_Players_03.jpg" },
+        { "file": "mahjong-table.jpg", "alt": "Four older women playing a game with tiles at a table with a white cloth, coffee cups and a glass of wine.", "author": "Isles Yacht Club", "license": "CC BY 2.0, recortada", "source": "https://commons.wikimedia.org/wiki/File:Card_and_Game_Day_2014_(12001361363).jpg" },
+        { "file": "giant-chess.jpg", "alt": "Two men in shorts standing among knee-high chess pieces in a shady park.", "author": "Adam Jones", "license": "CC BY-SA 3.0, recortada", "source": "https://commons.wikimedia.org/wiki/File:Park_Chess_Game_Underway_-_Geneva_-_Switzerland.jpg" }
+      ],
+      "followUp": "Which of these games do you think would be the most fun to watch? (Why?)",
+      "model": "The two I've picked are the men playing backgammon and the women round the table with the white cloth. You can tell at once how absorbed everybody is: nobody's looking at the camera, and nobody seems to be chatting. In the first one, only one man is making a move, while the others follow his hand as if something important depended on it. The older man in the middle looks particularly stern, as if he disapproved of the move. I'd say they're taking it very seriously indeed, perhaps because they play every day and have a reputation to keep up. The women appear more relaxed. There's coffee, a glass of wine, even a bottle of beer, and there's another table playing behind them, so it could easily be a club that meets once a week. For them, the game might be largely an excuse to get out and see friends. Actually, I suspect the men need the company just as much. They might simply be less willing to admit it.",
+      "followUpModel": "The giant chess, I'd say, even though I barely know the rules. You can follow it from the other side of the park, and there's something funny about grown men having to carry a horse around. With the other two, you'd have to lean over somebody's shoulder, and I doubt the older man would appreciate that."
+    }
+  ],
+  "part3": {
+    "instruction": "Here are some things that can affect whether people take up a risky sport, and a question for you to discuss. First you have some time to look at the task. Now, talk to each other about how these things might affect someone's decision to take up a risky sport.",
+    "question": "How might these things affect someone's decision to take up a risky sport?",
+    "prompts": [ "the excitement of danger", "their family's opinion", "the cost of the equipment", "videos they've seen online", "wanting to prove something" ],
+    "decision": "Now you have about a minute to decide which of these things has the strongest influence on young adults.",
+    "model": [
+      { "who": "A", "t": "Where do you want to begin? The excitement seems the obvious one to me." },
+      { "who": "B", "t": "It's certainly what people say when you ask them. I'm not sure it's the whole story, though. Plenty of climbers will tell you they hate being scared, and that what they enjoy is staying in control." },
+      { "who": "A", "t": "Really? I hadn't thought of it like that. So perhaps excitement gets people through the door, and something else keeps them there." },
+      { "who": "B", "t": "Yes, that's a nice way of putting it. And what about videos? My nephew had never shown the slightest interest in skateboarding until he started watching clips of people his own age doing it." },
+      { "who": "A", "t": "And did the clips show anybody falling off?" },
+      { "who": "B", "t": "Hardly ever! That's what bothers me about them. You see the one jump that worked and not the fifty that didn't." },
+      { "who": "A", "t": "Which is where families come in, presumably. Somebody has to mention broken wrists. Then again, if my parents had told me not to do something at eighteen, I'd have signed up the same afternoon." },
+      { "who": "B", "t": "So would I. In other words, a family's opinion may well push people in the opposite direction. Cost, on the other hand, is a real barrier. You can't just take up paragliding on a student's budget." },
+      { "who": "A", "t": "No, but that only decides which sport you do. A second-hand board is within most people's reach. We haven't said anything about wanting to prove something." },
+      { "who": "B", "t": "I was saving that one. For me, it's the strongest of the lot, if we're talking about young adults. Even the videos work because people want to show they can do the same." },
+      { "who": "A", "t": "I was going to say the videos, but you've talked me round. They're more a way of showing off than a reason in themselves." },
+      { "who": "B", "t": "So we're agreed: wanting to prove something. Which explains a lot about my nephew!" }
+    ]
+  },
+  "part4": {
+    "questions": [
+      "Should people who get hurt doing dangerous sports have to pay for their own rescue?",
+      "Do you think children today are protected too much? (Why? / Why not?)",
+      "Why do so many people enjoy watching sports that they would never do themselves?",
+      "Some people say that professional sport is more about money than about sport. What do you think?",
+      "Is it possible to be successful in life without taking risks?",
+      "How good are we at judging how dangerous something really is?"
+    ],
+    "model": {
+      "q": "Should people who get hurt doing dangerous sports have to pay for their own rescue?",
+      "a": "I can see why people ask, particularly when a helicopter has to go out because somebody climbed a mountain in trainers. But once you start down that road, where do you stop? Far more people must get hurt playing football on a Sunday than jumping out of planes, and nobody suggests sending them a bill. I suppose I'd make an exception for anyone who ignores a clear warning, a closed ski slope, say. Otherwise, I'd rather we all shared the cost than have someone too worried about money to call for help."
+    }
+  },
+  "phrases": [
+    { "use": "Hablar de los motivos de alguien", "items": [ "What drives them is probably…", "It may have less to do with… than with…", "They might be doing it purely for…" ] },
+    { "use": "Comparar grados de riesgo", "items": [ "There's far more at stake for…", "…is nowhere near as risky as…", "Both of them involve…, but in one case…" ] },
+    { "use": "Reconocer que te han convencido", "items": [ "You've talked me round.", "I hadn't thought of it like that.", "I was going to say…, but…" ] },
+    { "use": "Cuestionar una idea con tacto", "items": [ "I'm not sure it's the whole story, though.", "But once you start down that road, where do you stop?", "I can see why people say that. Even so, …" ] },
+    { "use": "Poner límites a lo que afirmas", "items": [ "I'd make an exception for…", "Not in every case, obviously, but…", "That only holds true if…" ] }
+  ]
+}

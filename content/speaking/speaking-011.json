@@ -1,0 +1,84 @@
+{
+  "id": "speaking-011",
+  "title": "Always switched on",
+  "part1": {
+    "questions": [
+      "What's the first thing you look at on your phone in the morning?",
+      "Do you prefer ringing people or sending them messages?",
+      "Which app would you find hardest to give up?",
+      "When did you last write something by hand?",
+      "What do you do when your phone or computer stops working?",
+      "How do you feel about having your photo taken?"
+    ],
+    "model": {
+      "q": "When did you last write something by hand?",
+      "a": "Apart from shopping lists, you mean? Last month, actually. A colleague was retiring, and I offered to write the card on behalf of the whole office. I had to do it twice, because halfway through my handwriting fell to pieces. I used to fill whole notebooks at university, so it came as a bit of a shock."
+    }
+  },
+  "part2": [
+    {
+      "instruction": "Here are your pictures. They show people using technology in different situations. I'd like you to compare two of the pictures, and say why these people might need technology in these situations, and what problems they might have with it.",
+      "prompts": [ "Why might these people need technology in these situations?", "What problems might they have with it?" ],
+      "photos": [
+        { "file": "mountain-laptop.jpg", "alt": "A man with a camera at his side sitting on the ground and using a laptop connected to a small panel, with high mountains behind him.", "author": "Gustavo Cherro Photography", "license": "CC BY-SA 4.0, recortada", "source": "https://commons.wikimedia.org/wiki/File:Aconcagua_Work.jpg" },
+        { "file": "vr-pilot.jpg", "alt": "A man wearing a virtual reality headset in front of a large screen showing the view from a cockpit.", "author": "Ministério da Defesa", "license": "CC BY 2.0, recortada", "source": "https://commons.wikimedia.org/wiki/File:LAAD_2025_-_Hisaac_Gomes-MD_(54442826607).jpg" },
+        { "file": "laptop-group.jpg", "alt": "Five women gathered round a table covered with laptops, bottles and cups.", "author": "Jaluj", "license": "CC BY-SA 4.0, recortada", "source": "https://commons.wikimedia.org/wiki/File:2015_11_noviembre%2B_006.jpg" }
+      ],
+      "followUp": "Who do you think would find it hardest to manage without technology? (Why?)",
+      "model": "In the first of my two pictures there's a man using a laptop high up in the mountains, and in the second, somebody with a virtual reality headset in what seems to be a flight simulator. One has taken an ordinary computer to an extraordinary place, while the other is sitting indoors, pretending to be in the sky. I'd say the man in the mountains is a photographer, because there's a camera hanging at his side. He could well be sending his pictures to a magazine. The other man may be learning to fly, or just trying the machine out at an exhibition. It makes sense to train that way, since nobody gets hurt if you crash. Up in the mountains, the problem's bound to be power, not to mention getting a signal, and that may be what the little panel next to him is for. In the simulator, I imagine it's more a question of feeling sick, and of remembering that real planes aren't so forgiving.",
+      "followUpModel": "The man with the headset, because without the machine there's nothing left for him to do. The women round the table could carry on with pens and paper, and they'd probably talk more. As for the photographer, he'd still have the mountains. Or rather, he'd have the mountains but no way of showing them to anybody."
+    },
+    {
+      "instruction": "Here are your pictures. They show people taking photographs. I'd like you to compare two of the pictures, and say why these people might want to take these photographs, and how difficult it might be to get a good result.",
+      "prompts": [ "Why might these people want to take these photographs?", "How difficult might it be to get a good result?" ],
+      "photos": [
+        { "file": "water-photographer.jpg", "alt": "A bearded man in a wetsuit and sun hat, up to his shoulders in the sea, holding a camera in a yellow waterproof case.", "author": "Juan Ramón Rodríguez Sosa", "license": "CC BY-SA 2.0, recortada", "source": "https://commons.wikimedia.org/wiki/File:Campeonato_del_Mundo_de_Bodyboard_El_Confital_2010_(5229802050).jpg" },
+        { "file": "portrait-session.jpg", "alt": "A woman seen from behind photographing another woman, who is sitting smiling in front of a patterned cloth.", "author": "Heathart", "license": "CC BY-SA 4.0, recortada", "source": "https://commons.wikimedia.org/wiki/File:Black_Lunch_Table_x_Art%2BFeminism_editathon_09.jpg" },
+        { "file": "storm-photographer.jpg", "alt": "A person with a hood and a backpack standing beside a camera on a tripod under dark clouds.", "author": "bluesbby", "license": "CC BY 2.0, recortada", "source": "https://commons.wikimedia.org/wiki/File:A_photographer_(41282821100).jpg" }
+      ],
+      "followUp": "Which of these people's photographs would you most like to see? (Why?)",
+      "model": "Right, I'm going to look at the man in the sea and the woman taking a portrait. He's at the mercy of the waves, while she has almost everything under control. The man's up to his shoulders in the water, in a wetsuit and a sun hat, holding a camera inside a bulky yellow case. He isn't even looking through it; he's staring ahead, as though something were about to happen. It may be that he's there to photograph surfers, in which case he'll probably come home with two decent shots out of three hundred. The woman indoors has hung up some patterned cloth as a background. The portrait might be for a website or an exhibition. You'd think it would be easy, but people tend to freeze in front of a camera, and the real skill lies in getting them to forget it's there. It seems to be working, because the other woman has a lovely natural smile. So he needs luck, whereas she needs charm.",
+      "followUpModel": "Whatever comes out of that storm. A portrait of somebody I've never met wouldn't mean much to me, however good it was, but with a sky like that you can't help wondering what happened next. It might have been lightning, or the sun breaking through for ten seconds. Or nothing at all, and two hundred pictures of a grey cloud."
+    }
+  ],
+  "part3": {
+    "instruction": "Here are some situations in which people now use technology, and a question for you to discuss. First you have some time to look at the task. Now, talk to each other about what the advantages and disadvantages of using technology in these situations might be.",
+    "question": "What might be the advantages and disadvantages of using technology in these situations?",
+    "prompts": [ "finding a partner", "keeping elderly people company", "entertaining small children", "choosing staff for a job", "giving medical advice" ],
+    "decision": "Now you have about a minute to decide in which of these situations it is most important to deal with a human being.",
+    "model": [
+      { "who": "A", "t": "Let's start with finding a partner, because that's how my brother met his wife. He went on some dreadful dates first, but the advantage is that you meet people you'd never come across otherwise." },
+      { "who": "B", "t": "And in the end you still have to sit opposite each other and talk. What worries me more is choosing staff. If a program rejects you, who do you complain to?" },
+      { "who": "A", "t": "Exactly, you'd never find out what was wrong with your application. On the plus side, a machine doesn't care about your accent, or which school you went to." },
+      { "who": "B", "t": "Doesn't it, though? It learns from whoever was hired before, so it may be just as unfair, only faster." },
+      { "who": "A", "t": "Good point, I take that back. What about medical advice? I must confess I look things up all the time." },
+      { "who": "B", "t": "Who doesn't? For a rash or a cold, it saves everybody time. But I wouldn't like to get serious news from a screen." },
+      { "who": "A", "t": "No, absolutely not. And something similar goes for elderly people, doesn't it? An alarm in case they fall is brilliant. A robot to keep them company… I find that a bit sad." },
+      { "who": "B", "t": "So do I, unless the alternative is nobody at all. We've left out small children. Handing them a tablet in a restaurant isn't ideal, but I don't think it's in the same league." },
+      { "who": "A", "t": "Nor do I. That leaves medical advice and elderly people, doesn't it? With a doctor, the facts matter as much as the kindness." },
+      { "who": "B", "t": "Whereas with someone who's old and on their own, the company is the whole point. Shall we choose that one?" },
+      { "who": "A", "t": "Yes, let's. A machine can check you're all right, but it can't be pleased to see you." }
+    ]
+  },
+  "part4": {
+    "questions": [
+      "Do you think technology has given us more free time or less?",
+      "Should children be allowed to use mobile phones at school?",
+      "How worried should we be about the amount of information companies have about us?",
+      "Are people too quick to replace devices that still work?",
+      "Is there any invention you think the world would be better off without?",
+      "Are older people being left behind because so many services are only available online?"
+    ],
+    "model": {
+      "q": "Are older people being left behind because so many services are only available online?",
+      "a": "Some of them are, and I'd say it's more serious than people realise. My father's perfectly sharp, but he's had to ask me to book every doctor's appointment since the surgery went online. It's not so much that he can't learn as that the website changes every six months, just when he's got used to it. He finds it humiliating, frankly. I'm not suggesting we go back to paper, because for most of us it's far quicker this way. All I'd ask for is a phone number with a real person at the other end."
+    }
+  },
+  "phrases": [
+    { "use": "Sopesar ventajas e inconvenientes", "items": [ "On the plus side, …", "The downside is that…", "Whether it's worth it depends on…" ] },
+    { "use": "Retirar o matizar lo que has dicho", "items": [ "Let me put that another way.", "I take that back.", "Or rather, …" ] },
+    { "use": "Especular con cautela", "items": [ "She could well be…", "It may be that…", "For all we know, …" ] },
+    { "use": "Medir la importancia de las cosas", "items": [ "It's not in the same league as…", "It's not so much that… as that…", "…is the whole point." ] },
+    { "use": "Objetar con una pregunta", "items": [ "Doesn't it, though?", "Who do you complain to if…?", "And what happens when…?" ] }
+  ]
+}

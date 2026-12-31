@@ -1,0 +1,85 @@
+{
+  "id": "speaking-015",
+  "title": "Clocking off",
+  "part1": {
+    "questions": [
+      "What did you want to be when you were growing up?",
+      "Are you at your best in the morning or later in the day?",
+      "What helps you to relax after a busy day?",
+      "How much sleep do you need?",
+      "What was the first job you ever did?",
+      "Do you prefer to work or study at home, or to go somewhere else?"
+    ],
+    "model": {
+      "q": "Are you at your best in the morning or later in the day?",
+      "a": "First thing in the morning, without question. I'm usually at my desk by seven, and I get more done before nine than in the rest of the day put together. The downside is that I'm useless in the evenings. Friends have learnt not to invite me to anything that starts after ten, because I'll fall asleep in my chair."
+    }
+  },
+  "part2": [
+    {
+      "instruction": "Here are your pictures. They show people at work. I'd like you to compare two of the pictures, and say what might be demanding about their work, and how it might affect the rest of their lives.",
+      "prompts": [ "What might be demanding about their work?", "How might it affect the rest of their lives?" ],
+      "photos": [
+        { "file": "bakers-dough.jpg", "alt": "Two bakers in white T-shirts and caps shaping dough side by side at a floury table.", "author": "Jarkko Laine", "license": "CC BY 2.0, recortada", "source": "https://commons.wikimedia.org/wiki/File:Bakers_at_work,_2013.jpg" },
+        { "file": "night-office.jpg", "alt": "Several people working on laptops round a table covered in cables, with dark windows behind them.", "author": "Clint Gordon-Carroll", "license": "CC BY 2.0, recortada", "source": "https://commons.wikimedia.org/wiki/File:Novell_people_working_late_2007.jpg" },
+        { "file": "night-laptops.jpg", "alt": "A man in a cap looking at his phone in front of an open laptop, with another man beside him and city lights behind the glass.", "author": "Muhammad Raufan Yusup", "license": "CC0", "source": "https://commons.wikimedia.org/wiki/File:Working_Late_(Unsplash).jpg" }
+      ],
+      "followUp": "Which of these people do you think has the most freedom? (Why?)",
+      "model": "I'll compare the bakers with the people round the table in the office. I'm assuming it's late in the second one, because it's dark outside and the table's covered in cables, bottles and snacks. They look as if they could do with a good night's sleep, especially the man on the left, so the demanding part must be thinking clearly when you're worn out. The bakers' work is more physical. They're on their feet for hours, and if people want fresh bread at seven, I imagine they have to start at three or four. They seem calmer, though, working side by side. A baker can at least plan his life around those hours: he'll miss most dinners with friends, but he'll be free when his children come out of school. The office workers may not know when they'll get home, which I'd have thought was harder on a family. On the other hand, a deadline only lasts a week or two, whereas the bakers will be up again tomorrow.",
+      "followUpModel": "Presumably the man in the cap with his phone. He's got a drink beside him and no boss looking over his shoulder, so he may have chosen those hours himself. Then again, people who can work anywhere often end up working everywhere. He's even checking his phone in front of the laptop, which doesn't look much like freedom."
+    },
+    {
+      "instruction": "Here are your pictures. They show people taking a break. I'd like you to compare two of the pictures, and say why these people might need a break, and how much good it might do them.",
+      "prompts": [ "Why might these people need a break?", "How much good might it do them?" ],
+      "photos": [
+        { "file": "hammock-lake.jpg", "alt": "A person in a purple jacket lying in a hammock between two trees at the edge of the water.", "author": "Joakim Berndes", "license": "CC BY-SA 2.0, recortada", "source": "https://commons.wikimedia.org/wiki/File:Almedalen_2014_(16932174943).jpg" },
+        { "file": "coffee-break.jpg", "alt": "Two men talking at a high table in a crowded room; one of them has a name badge and a cup in his hand.", "author": "EnergieAgentur.NRW", "license": "CC BY 2.0, recortada", "source": "https://commons.wikimedia.org/wiki/File:23-Kaffeepause_-_Strommarkt_im_Umbruch_(9358495152).jpg" },
+        { "file": "garden-reader.jpg", "alt": "An elderly man in a pale hat reading a newspaper on a wooden garden chair.", "author": "Acabashi", "license": "CC BY-SA 4.0, recortada", "source": "https://commons.wikimedia.org/wiki/File:Man_on_bench_Easton_Lodge_Gardens,_Little_Easton,_Essex,_England.jpg" }
+      ],
+      "followUp": "Which of these ways of taking a break would suit you best? (Why?)",
+      "model": "Neither the person in the hammock nor the two men with their coffee are working at this moment, but I'm not convinced they're all resting. The one by the water certainly is, wrapped up in a purple jacket, feet up, with nothing to look at but the trees and the sea, or perhaps it's a lake. It looks to me like somebody who's had an exhausting few weeks and has promised themselves one evening without a screen. One of the men at the table's wearing a name badge, so I'd guess they're at a conference and they've been let out for quarter of an hour. But look at how intently they're listening to each other: they could easily be discussing business, in which case it's hardly a break at all. A quick coffee will get them through the afternoon, and they may make a useful contact. In the hammock, the effect ought to last a good deal longer, provided whoever it is doesn't fall asleep and wake up freezing.",
+      "followUpModel": "Given the choice, I'd join the man with the newspaper. I can't lie still for more than five minutes, so a hammock would be wasted on me, and standing around making small talk is harder work than working. A garden chair, some shade and something to read would do me perfectly, preferably with a flask of tea."
+    }
+  ],
+  "part3": {
+    "instruction": "Here are some things that might help people to balance work and free time, and a question for you to discuss. First you have some time to look at the task. Now, talk to each other about how these things might help people to have a better balance between work and free time.",
+    "question": "How might these things help people to have a better balance between work and free time?",
+    "prompts": [ "a four-day week", "working from home", "no emails after work", "longer holidays", "a job near home" ],
+    "decision": "Now you have about a minute to decide which of these things would make the biggest difference to people with young children.",
+    "model": [
+      { "who": "A", "t": "Can I start with working from home? I did it for a couple of years, and I've got mixed feelings about it." },
+      { "who": "B", "t": "Really? I'd have thought it was ideal. No travelling, lunch in your own kitchen…" },
+      { "who": "A", "t": "That part was wonderful. The snag is that you never actually leave. I'd be answering messages at ten at night, in my slippers." },
+      { "who": "B", "t": "In that case, banning emails after work might be the real solution, wherever you happen to be sitting." },
+      { "who": "A", "t": "Might it? If you've got clients in another time zone, somebody has to reply. And some people would rather leave early and finish things off in the evening." },
+      { "who": "B", "t": "So a strict rule could backfire. Yes, I can see that. How about the four-day week? A friend's company tried it, and they got through the same amount of work." },
+      { "who": "A", "t": "In an office, maybe. You can't ask a nurse to see five days' worth of patients in four." },
+      { "who": "B", "t": "No, you'd have to take on more nurses. That wouldn't be a bad thing, but somebody has to pay for it. Longer holidays would be simpler to organise." },
+      { "who": "A", "t": "They would, only I'm not convinced they solve the problem. You come back, and within a week it's as if you'd never been away. I'd sooner have an extra hour every day." },
+      { "who": "B", "t": "Which is precisely what a job near home gives you. If you've got small children, being ten minutes from the school must be worth more than any holiday." },
+      { "who": "A", "t": "I'd never have picked that one, but I think you're right. There's no long journey, no panic if the school rings, and you can still shut the door on work." },
+      { "who": "B", "t": "And, unlike the four-day week, it'd suit a nurse as much as anybody else. So that's our answer: a job near home." }
+    ]
+  },
+  "part4": {
+    "questions": [
+      "Do you think people are judged too much by the job they do?",
+      "Would people still work if they didn't need the money?",
+      "Is it harder to relax now than it was for our grandparents?",
+      "Should everyone retire at the same age, whatever job they do?",
+      "Can being bored ever be good for us?",
+      "How do you think working life will change over the next twenty or thirty years?"
+    ],
+    "model": {
+      "q": "Can being bored ever be good for us?",
+      "a": "Definitely, although I'd never have admitted it to my mother, who used to say that only boring people got bored. When I've got nothing to do and no phone within reach, my mind starts to wander, and that's when I finally work out how to fix something at work. The trouble is, we hardly ever let it happen. You even see people take their phones out in a lift! What I'm talking about is half an hour, though. Being bored all day long, in a job you hate, say, is soul-destroying."
+    }
+  },
+  "phrases": [
+    { "use": "Señalar la pega", "items": [ "The snag is that…", "That could backfire if…", "The trouble is, we hardly ever…" ] },
+    { "use": "Expresar preferencias", "items": [ "I'd sooner… than…", "Given the choice, I'd…", "…must be worth more than…" ] },
+    { "use": "Mostrar dudas u opiniones encontradas", "items": [ "I've got mixed feelings about…", "I'm not convinced that…", "I'd have thought…, but…" ] },
+    { "use": "Describir el estado de ánimo de alguien", "items": [ "He looks as if he could do with…", "They're clearly making the most of…", "She seems lost in thought." ] },
+    { "use": "Hacer avanzar la conversación", "items": [ "Can I start with…?", "Which is precisely what…", "So that's our answer: …" ] }
+  ]
+}

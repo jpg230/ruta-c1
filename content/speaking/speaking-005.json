@@ -1,0 +1,200 @@
+{
+  "id": "speaking-005",
+  "title": "Animals and us",
+  "part1": {
+    "questions": [
+      "Did you have any pets when you were growing up?",
+      "What sort of thing makes you laugh?",
+      "Who do you usually turn to when you need advice?",
+      "Is there an animal you're afraid of?",
+      "What kind of stories did you enjoy as a child?",
+      "What was the last thing you made with your own hands?"
+    ],
+    "model": {
+      "q": "Is there an animal you're afraid of?",
+      "a": "Geese, and I'm not joking. When I was six, one chased me the whole length of a farmyard while my cousins stood there laughing. I'm fine with snakes and spiders, which tends to surprise people, but if I see a goose by the river, I'll quite happily walk ten minutes out of my way."
+    }
+  },
+  "part2": [
+    {
+      "instruction": "Here are your pictures. They show people with animals. I'd like you to compare two of the pictures, and say what the relationship between the people and the animals might be like, and what might be hard about looking after them.",
+      "prompts": [
+        "What might the relationship between the people and the animals be like?",
+        "What might be hard about looking after them?"
+      ],
+      "photos": [
+        {
+          "file": "vet-puppy.jpg",
+          "alt": "A vet shining a light into a small dog's eye while a man holds its head.",
+          "author": "Army Medicine",
+          "license": "CC BY 2.0, recortada",
+          "source": "https://commons.wikimedia.org/wiki/File:1Veterinary.jpg"
+        },
+        {
+          "file": "mountain-shepherd.jpg",
+          "alt": "A shepherd in a hat and waistcoat walking on a grassy slope with his flock and a large white dog.",
+          "author": "Cybularny",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:2022_Dolina_Ko%C5%9Bcieliska,_owce_i_pies,_1.jpg"
+        },
+        {
+          "file": "two-poodles.jpg",
+          "alt": "A woman walking two large poodles past a ticket office by a harbour.",
+          "author": "Mr. Johnson, often nefarious",
+          "license": "CC BY-SA 2.0, recortada",
+          "source": "https://commons.wikimedia.org/wiki/File:2009_05_16_Old_Town_Waterfront_1036_edited-1.jpg"
+        }
+      ],
+      "followUp": "Which of these animals do you think has the best life? (Why?)",
+      "model": "I'm going to look at the vet's surgery and the man with the sheep. They're all responsible for animals, but the relationship's quite different. The woman with the little torch, or whatever that instrument is, has probably only just met this dog, so there's not much trust between them yet. You can see it in the dog's face. The man holding its head might be the owner, or an assistant; either way, he's being very gentle. The shepherd, in contrast, must spend whole days with his flock, and the big white dog in front seems to know the job as well as he does. I'd say they're more like colleagues. What's hard? Well, a dog can't tell you where it hurts, so the vet has to work it out from tiny clues while her patient's trying to wriggle free. With the sheep, I'd have thought it's the routine that gets to you. They need looking after on Sundays, in the rain, when you've got a cold.",
+      "followUpModel": "It's tempting to say the poodles, since they've clearly been to a better hairdresser than I have. But I'd go for the sheepdog. It's got fresh air, plenty of space and something useful to do all day, and I suspect that dogs, a bit like people, get miserable when nobody needs them."
+    },
+    {
+      "instruction": "Here are your pictures. They show people painting and drawing. I'd like you to compare two of the pictures, and say why these people might have chosen to work in these places, and how they might feel if other people watched them working.",
+      "prompts": [
+        "Why might these people have chosen to work in these places?",
+        "How might they feel if other people watched them working?"
+      ],
+      "photos": [
+        {
+          "file": "wall-painter.jpg",
+          "alt": "A woman painting bright red shapes on a blue wall with a brush.",
+          "author": "Cultureandart",
+          "license": "CC BY-SA 4.0, recortada",
+          "source": "https://commons.wikimedia.org/wiki/File:Alia_Ali,_photo_by_Gillian_Holzer._2020.jpg"
+        },
+        {
+          "file": "studio-painter.jpg",
+          "alt": "A man painting an animal on a large canvas in a dark workshop, with plastic tubs stacked behind him.",
+          "author": "Rwebogora",
+          "license": "CC BY-SA 4.0, recortada",
+          "source": "https://commons.wikimedia.org/wiki/File:A_painter_at_work.jpg"
+        },
+        {
+          "file": "outdoor-sketcher.jpg",
+          "alt": "A woman at an easel in a park, drawing a building, with many people sitting behind her.",
+          "author": "Teohyc",
+          "license": "CC BY-SA 4.0, recortada",
+          "source": "https://commons.wikimedia.org/wiki/File:20190126-asian-civilisation-museum-01.jpg"
+        }
+      ],
+      "followUp": "Which of these people do you think is having the most fun? (Why?)",
+      "model": "I'm choosing the man in the workshop and the woman sketching in the park. They're holding their brushes in almost the same way, but the surroundings couldn't be more different. He's indoors, in a rather dark room with tubs stacked behind him, so I'd guess it's his own studio. He's got everything within reach, nobody's going to move his things, and he can leave a canvas that size to dry overnight. She's outside, with crowds of people sitting around behind her, and since she's drawing a building, she may simply need to have it in front of her. If people came in to watch, I doubt he'd enjoy it much. The painting's only half finished, and I know I'd hate anybody to see mine at that stage. She must be used to it, or else she's learned to ignore it, because in a place like that people are bound to come and look over your shoulder. In fact, she might quite like it when a stranger stops and says something kind.",
+      "followUpModel": "The woman painting the wall, I think. Look at those colours: you couldn't be in a bad mood surrounded by that. She's also working on a big scale, with loose, confident strokes, and it looks as if she's making it up as she goes along. The other two are being much more careful."
+    }
+  ],
+  "part3": {
+    "instruction": "Here are some ways in which people can have contact with animals, and a question for you to discuss. First you have some time to look at the task. Now, talk to each other about how people might benefit from these kinds of contact with animals.",
+    "question": "How might people benefit from these kinds of contact with animals?",
+    "prompts": [
+      "keeping a pet",
+      "visiting a zoo",
+      "helping on a farm",
+      "watching wildlife",
+      "riding a horse"
+    ],
+    "decision": "Now you have about a minute to decide which of these would be best for a child who has grown up in a big city.",
+    "model": [
+      {
+        "who": "A",
+        "t": "Keeping a pet's the obvious one, isn't it? You've got company, and you learn to look after something other than yourself."
+      },
+      {
+        "who": "B",
+        "t": "In theory. In my house it was always my mother who ended up walking the dog."
+      },
+      {
+        "who": "A",
+        "t": "Ha, mine too. All right, so the child gets the fun and the parents get the work. What do you make of zoos?"
+      },
+      {
+        "who": "B",
+        "t": "I'm in two minds about them. You do see animals you'd never come across otherwise, but a tiger behind glass doesn't teach you much about tigers."
+      },
+      {
+        "who": "A",
+        "t": "I wouldn't go that far. I saw my first elephant in a zoo, and I've been fascinated by them ever since."
+      },
+      {
+        "who": "B",
+        "t": "OK, so it can spark an interest. Would watching wildlife do the same, do you think? It's free, for a start."
+      },
+      {
+        "who": "A",
+        "t": "For an adult, yes. An eight-year-old waiting two hours for a fox, though? I can't see it. And riding's wonderful, but it costs a fortune."
+      },
+      {
+        "who": "B",
+        "t": "Which leaves the farm. You'd get your hands dirty, you'd find out where milk comes from, and there's always something going on."
+      },
+      {
+        "who": "A",
+        "t": "Plus you've got several animals at once, so if you're scared of the horses, you can feed the hens. Would a single visit be enough, though?"
+      },
+      {
+        "who": "B",
+        "t": "Probably not. I was imagining a week in the summer."
+      },
+      {
+        "who": "A",
+        "t": "In that case, I'm sold. A week on a farm, and they can decide about the dog afterwards."
+      }
+    ]
+  },
+  "part4": {
+    "questions": [
+      "Do you think people sometimes treat their pets too much like human beings?",
+      "Is it ever right to keep wild animals in captivity? (Why? / Why not?)",
+      "Why do you think some people feel closer to animals than to other people?",
+      "Should the needs of local people come before the protection of wildlife?",
+      "How do you think attitudes to eating meat will change in the future?",
+      "What can human beings learn from animals?"
+    ],
+    "model": {
+      "q": "Do you think people sometimes treat their pets too much like human beings?",
+      "a": "Some do, no question. I saw a dog in a pushchair the other day, and it didn't look terribly happy about it. What bothers me isn't so much the silly coats and the birthday cakes, which are harmless enough; it's when people forget that an animal has needs of its own, such as running about and rolling in something disgusting. On the other hand, I can see why it happens. If you live alone and the cat's the only one who's pleased to see you, it's hardly surprising that she gets her own chair at the table."
+    }
+  },
+  "phrases": [
+    {
+      "use": "Describir una relación",
+      "items": [
+        "I'd say they're more like colleagues.",
+        "There's not much trust between them yet.",
+        "… must spend whole days with…"
+      ]
+    },
+    {
+      "use": "Salir del paso si falta una palabra",
+      "items": [
+        "…, or whatever that instrument is, …",
+        "It's a sort of…",
+        "It's the thing you use to…"
+      ]
+    },
+    {
+      "use": "Expresar dudas",
+      "items": [
+        "I'm in two minds about…",
+        "I can't see it.",
+        "In theory. In my experience, …"
+      ]
+    },
+    {
+      "use": "Discrepar sin brusquedad",
+      "items": [
+        "I wouldn't go that far.",
+        "It's tempting to say …, but I'd go for…",
+        "What bothers me isn't so much …; it's when…"
+      ]
+    },
+    {
+      "use": "Comprender las razones de otros",
+      "items": [
+        "I can see why it happens.",
+        "It's hardly surprising that…",
+        "He might be … or …; either way, …"
+      ]
+    }
+  ]
+}

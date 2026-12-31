@@ -6,6 +6,7 @@ const channel = process.env.NAVEGADOR
 const remote = process.env.URL_APP
 export default defineConfig({
   testDir: 'e2e',
+  testIgnore: 'cuentas/**',
   workers: 1,
   timeout: 90_000,
   expect: { timeout: 15_000 },

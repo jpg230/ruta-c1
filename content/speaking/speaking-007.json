@@ -1,0 +1,204 @@
+{
+  "id": "speaking-007",
+  "title": "Whatever the weather",
+  "part1": {
+    "questions": [
+      "Which season of the year suits you best? (Why?)",
+      "Does the weather have much effect on your mood?",
+      "Do you prefer the sea or the mountains?",
+      "What do people where you live complain about more: the heat or the cold?",
+      "Have you ever tried to grow anything?",
+      "What's the most beautiful place you've ever seen?"
+    ],
+    "model": {
+      "q": "Have you ever tried to grow anything?",
+      "a": "Tomatoes, on a balcony about the size of a doormat. I watered them religiously for three months and ended up with four, which works out at roughly ten euros each. They were delicious, though, or at least that's what I told everybody. This year I've lowered my ambitions and I'm sticking to basil."
+    }
+  },
+  "part2": [
+    {
+      "instruction": "Here are your pictures. They show people outdoors in different kinds of weather. I'd like you to compare two of the pictures, and say why these people might have gone out, and how the weather might be affecting their mood.",
+      "prompts": [
+        "Why might these people have gone out?",
+        "How might the weather be affecting their mood?"
+      ],
+      "photos": [
+        {
+          "file": "heavy-rain.jpg",
+          "alt": "A person with a blue umbrella striding across a street in pouring rain.",
+          "author": "Emmanuel Kwizera",
+          "license": "CC BY-SA 4.0, recortada",
+          "source": "https://commons.wikimedia.org/wiki/File:A_man_walks_through_heavy_rain_under_an_umbrella_in_Kigali,_Rwanda._Emmanuel_Kwizera.jpg"
+        },
+        {
+          "file": "snowy-avenue.jpg",
+          "alt": "Families and couples walking down the middle of a wide avenue covered in deep snow.",
+          "author": "LBM1948",
+          "license": "CC BY-SA 4.0, recortada",
+          "source": "https://commons.wikimedia.org/wiki/File:Madrid,_Moratalaz,_nevada_2021_08.jpg"
+        },
+        {
+          "file": "kite-in-park.jpg",
+          "alt": "A barefoot woman with a small child in her arms flying a kite in a large city park.",
+          "author": "Jules Verne Times Two",
+          "license": "CC BY-SA 4.0, recortada",
+          "source": "https://commons.wikimedia.org/wiki/File:Jules_and_Gabriel_flying_a_kite_at_Alameda_Afonso_Henriques,_Lisbon,_Portugal_(PPL3-Altered)_julesvernex2.jpg"
+        }
+      ],
+      "followUp": "Which of these situations would you enjoy most? (Why?)",
+      "model": "I'd like to talk about the person in the rain and the people walking down the snowy road. In both cases most of us would probably have stayed indoors, but my guess is that only one of them is out because they have to be. The person with the umbrella is striding along with a bag on their back, so they could be trying to get to work, or to catch a bus. Frankly, that umbrella isn't going to save those shoes. In the other picture, nobody's in any hurry. People are strolling down the middle of the road, as if the whole neighbourhood had come out to have a look. There's a child in a red coat, and it might well be the first real snow they've ever seen. The first person's probably counting the seconds until they're under a roof, whereas the others must feel as if they've been given an unexpected holiday. Ask them again in three days, mind you, when it's all turned to ice.",
+      "followUpModel": "The park, without a second thought. It's warm enough to go barefoot, there's just enough wind to keep a kite up, and other people are sitting about on the grass doing nothing in particular. Snow's magical for an hour or so, I agree, but then your feet get wet and you want to go home."
+    },
+    {
+      "instruction": "Here are your pictures. They show people growing and harvesting food. I'd like you to compare two of the pictures, and say what these people might have to worry about, and how they might feel at the end of the day.",
+      "prompts": [
+        "What might these people have to worry about?",
+        "How might they feel at the end of the day?"
+      ],
+      "photos": [
+        {
+          "file": "grape-pickers.jpg",
+          "alt": "People picking grapes in a vineyard with yellow leaves; the man in front is bending over a vine.",
+          "author": "Johann Jaritz",
+          "license": "CC BY-SA 4.0, recortada",
+          "source": "https://commons.wikimedia.org/wiki/File:Feldkirchen_Briefelsdorf_Hubertusweg_4_TrippelGUT_Weinlese_12102017_1524.jpg"
+        },
+        {
+          "file": "rice-planters.jpg",
+          "alt": "Three people bending down to plant rice by hand in a muddy, flooded field.",
+          "author": "NH53",
+          "license": "CC BY 2.0, recortada",
+          "source": "https://commons.wikimedia.org/wiki/File:Women_planting_rice_(6058884969).jpg"
+        },
+        {
+          "file": "cabbage-harvest.jpg",
+          "alt": "A man in a cap and sunglasses holding two large cabbages beside a row of tall maize.",
+          "author": "Architect of the Capitol",
+          "license": "dominio público",
+          "source": "https://commons.wikimedia.org/wiki/File:Cabbage_Harvest_(37067439991).jpg"
+        }
+      ],
+      "followUp": "Which of these jobs would you find hardest to do? (Why?)",
+      "model": "I'm comparing the grape pickers and the people planting rice. They're at opposite ends of the process, really: in the vineyard they're collecting something that's taken all year to grow, while the others are just beginning, and they'll have to wait months for any result. For the men picking grapes, it's probably time. If the fruit's ready, it's ready, and a heavy storm this week could undo a year's work. The people in the field presumably have a longer list: too much water, too little, insects, the price they'll get in the end. By the evening, I should think they've all got aching backs. But I can imagine the grape pickers feeling rather cheerful, with the buckets full and perhaps a glass of something waiting for them. The rice planters, I don't know. If they've been standing in mud since morning, relief might be nearer the mark. Although there's something hopeful about a field that was empty when you arrived and isn't when you leave.",
+      "followUpModel": "Planting the rice, definitely. I can't touch my toes at the best of times, never mind with my feet in the mud. Holding up a couple of enormous cabbages, like the man in the sunglasses, is much more my level. And he gets to have his photo taken, so somebody obviously appreciates what he does."
+    }
+  ],
+  "part3": {
+    "instruction": "Here are some things that can be affected by the weather, and a question for you to discuss. First you have some time to look at the task. Now, talk to each other about how the weather might affect these things.",
+    "question": "How might the weather affect these things?",
+    "prompts": [
+      "how people feel",
+      "what people eat",
+      "how sociable people are",
+      "what towns look like",
+      "how hard people work"
+    ],
+    "decision": "Now you have about a minute to decide which of these things would change most for somebody who moved to a much colder country.",
+    "model": [
+      {
+        "who": "A",
+        "t": "Shall we imagine somebody from the south of Spain, for instance? How they feel would change straight away, I'd have thought, what with the long dark evenings."
+      },
+      {
+        "who": "B",
+        "t": "I thought so too, until I had a Norwegian flatmate. She loved winter. She said people there go out whatever the weather and just buy a better coat."
+      },
+      {
+        "who": "A",
+        "t": "So it's more a question of habit. OK, what about food? I can't say I fancy gazpacho when it's minus ten."
+      },
+      {
+        "who": "B",
+        "t": "No, you'd be on soup and potatoes by the second week! But that's easy to get used to, don't you think?"
+      },
+      {
+        "who": "A",
+        "t": "Very easy. Being sociable's trickier. Where I live, you bump into people in the square without arranging anything, and I'm not sure where you'd do that in the snow."
+      },
+      {
+        "who": "B",
+        "t": "In people's houses, I suppose. Which means you've got to be invited first, and that could take a while."
+      },
+      {
+        "who": "A",
+        "t": "That's what would worry me. How about work? There's this idea that people work harder in the cold."
+      },
+      {
+        "who": "B",
+        "t": "I've never believed that. Have you seen anyone picking fruit in July? It depends on the job, not the thermometer."
+      },
+      {
+        "who": "A",
+        "t": "Point taken. And towns do look different, with steep roofs and so on, but that's not something that changes for you personally."
+      },
+      {
+        "who": "B",
+        "t": "So we're down to food or social life. Food would change faster, but…"
+      },
+      {
+        "who": "A",
+        "t": "But social life would change more deeply. You'd have to learn a whole new way of making friends."
+      },
+      {
+        "who": "B",
+        "t": "I'm happy with that. Social life."
+      }
+    ]
+  },
+  "part4": {
+    "questions": [
+      "Do you think people in cities have lost touch with nature?",
+      "Why do people enjoy talking about the weather so much?",
+      "Some people dream of moving to a warmer country. Do you think it would make them any happier?",
+      "How much difference can one person make when it comes to looking after the natural world?",
+      "To what extent does the climate shape a country's way of life?",
+      "How might our daily lives change if summers went on getting hotter?"
+    ],
+    "model": {
+      "q": "Why do people enjoy talking about the weather so much?",
+      "a": "Because it's safe, mostly. You can't offend anyone by saying it's chilly, and it gives two strangers in a lift something to agree about. But I think it's more than small talk. Where my grandparents lived, it was the most serious subject there was: a hailstorm in May could mean no cherries and no money. I sometimes wonder whether we've kept the habit and forgotten the reason. Having said that, after the summers we've had lately, I've noticed those conversations in the lift are getting rather less light-hearted."
+    }
+  },
+  "phrases": [
+    {
+      "use": "Arriesgar una hipótesis",
+      "items": [
+        "My guess is that…",
+        "It might well be the first … they've ever seen.",
+        "… might be nearer the mark."
+      ]
+    },
+    {
+      "use": "Cerrar con un giro",
+      "items": [
+        "Ask them again in three days, mind you, when…",
+        "Although there's something hopeful about…",
+        "…, or at least that's what I told everybody."
+      ]
+    },
+    {
+      "use": "Partir de un caso concreto",
+      "items": [
+        "Shall we imagine somebody from …, for instance?",
+        "Where I live, …",
+        "I thought so too, until…"
+      ]
+    },
+    {
+      "use": "Aceptar un argumento",
+      "items": [
+        "Point taken.",
+        "So it's more a question of…",
+        "I'm happy with that."
+      ]
+    },
+    {
+      "use": "Reducir las opciones",
+      "items": [
+        "So we're down to … or…",
+        "… would change faster, but … would change more deeply.",
+        "That's not something that…"
+      ]
+    }
+  ]
+}

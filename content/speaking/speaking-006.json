@@ -1,0 +1,204 @@
+{
+  "id": "speaking-006",
+  "title": "In front of an audience",
+  "part1": {
+    "questions": [
+      "What kind of music do you listen to when you want to relax?",
+      "Have you ever played a musical instrument?",
+      "Do you like being the centre of attention?",
+      "Is there a song that reminds you of a particular time in your life?",
+      "Do you generally arrive early or late when you meet people?",
+      "What's the last book or film you recommended to somebody?"
+    ],
+    "model": {
+      "q": "Is there a song that reminds you of a particular time in your life?",
+      "a": "There's a terrible pop song, and I do mean terrible, that was playing everywhere the summer I worked at a campsite. I must have heard it forty times a day in the kitchen. If it comes on now, I can practically smell the chips, and for some reason it puts me in a wonderful mood."
+    }
+  },
+  "part2": [
+    {
+      "instruction": "Here are your pictures. They show people performing in public. I'd like you to compare two of the pictures, and say what these people might find most difficult about performing in this way, and how the audience might affect them.",
+      "prompts": [
+        "What might these people find most difficult about performing in this way?",
+        "How might the audience affect them?"
+      ],
+      "photos": [
+        {
+          "file": "square-singer.jpg",
+          "alt": "A barefoot woman singing and playing the guitar in a cobbled square, watched by a crowd.",
+          "author": "rs-foto",
+          "license": "CC BY-SA 3.0, recortada",
+          "source": "https://commons.wikimedia.org/wiki/File:Bardentreffen_15_6801.jpg"
+        },
+        {
+          "file": "student-choir.jpg",
+          "alt": "A large choir of young people in white shirts singing from sheet music.",
+          "author": "Universidade de Brasília",
+          "license": "CC BY 2.0, recortada",
+          "source": "https://commons.wikimedia.org/wiki/File:Canto_Coral_1%C2%BA_2018_(42325676734).jpg"
+        },
+        {
+          "file": "tango-couple.jpg",
+          "alt": "A couple dancing on a polished wooden floor while people sit and watch around the edge.",
+          "author": "Gotanero",
+          "license": "CC BY-SA 4.0, recortada",
+          "source": "https://commons.wikimedia.org/wiki/File:Chicho_and_Juana_performing_2016_(6).jpg"
+        }
+      ],
+      "followUp": "Which of these performers do you think feels most nervous? (Why?)",
+      "model": "I'm going to compare the singer in the square and the couple dancing. They've all got an audience just a few metres away, sitting on the ground in some cases, so there's nowhere to hide. The hardest thing for the singer must be that she's completely on her own. She's got a guitar and a microphone, and if she forgets the words, nobody's going to cover for her. On top of that, people in a square haven't bought a ticket. They can wander off whenever they like. The dancers have the opposite problem: they've got to move as one person, and if he hesitates for half a second, she'll feel it, and so will everyone watching. I imagine the audience affects them differently too. The singer can chat to people between songs and win them over, whereas the dancers can't exactly stop and tell a joke. They look so wrapped up in each other that they may have forgotten the room altogether.",
+      "followUpModel": "You'd probably say the singer, because she's alone, but I'd like to put in a word for the choir. They seem to be students, and most of them have got their eyes glued to the music. In a crowd like that, nobody would hear you go wrong, and yet you're convinced that everybody will."
+    },
+    {
+      "instruction": "Here are your pictures. They show people reading. I'd like you to compare two of the pictures, and say why these people might be reading in these places, and how much attention they might be paying to what they are reading.",
+      "prompts": [
+        "Why might these people be reading in these places?",
+        "How much attention might they be paying to what they are reading?"
+      ],
+      "photos": [
+        {
+          "file": "sofa-readers.jpg",
+          "alt": "A couple on a sofa, each holding an old book; the woman is resting her head against the man.",
+          "author": "Shixart1985",
+          "license": "CC BY 2.0, recortada",
+          "source": "https://commons.wikimedia.org/wiki/File:Couple_reads_books_together_closeup.jpg"
+        },
+        {
+          "file": "canal-reader.jpg",
+          "alt": "A woman sitting on a stone bank beside the water with a book open on her lap.",
+          "author": "Friedrich Haag",
+          "license": "CC BY-SA 4.0, recortada",
+          "source": "https://commons.wikimedia.org/wiki/File:002_2014_08_21_Stra%C3%9Fenfotografie.jpg"
+        },
+        {
+          "file": "platform-reader.jpg",
+          "alt": "A line of people in dark coats on an underground platform; the woman nearest the camera is reading.",
+          "author": "Hernán Piñera",
+          "license": "CC BY-SA 2.0, recortada",
+          "source": "https://commons.wikimedia.org/wiki/File:2013_people_wating_on_subway_platform_12677922605.jpg"
+        }
+      ],
+      "followUp": "Which of these places would you find it easiest to read in? (Why?)",
+      "model": "The ones I've chosen are the couple on the sofa and the woman reading on the platform. For the couple, reading seems to be a way of being together without having to talk. They look completely at ease; she's leaning against him, and they've each got a rather old-looking hardback, so perhaps they picked them up second-hand. The woman on the platform is surrounded by strangers in dark coats, and I doubt she chose the place at all. She's just filling the few minutes before the train comes in. How much attention are they paying? You'd expect the couple to be the ones who are really concentrating, but I'm not so sure. The woman looks half asleep to me, and I suspect she's been on the same page for some time. The commuter, on the other hand, might be totally absorbed. I used to read on trains, and having only ten minutes made me concentrate harder. So the quietest place isn't necessarily the one where people read best.",
+      "followUpModel": "Next to the water, like the woman in the blue shirt. There's nobody talking, the light's good, and you can look up from time to time and rest your eyes. The stone would get uncomfortable after half an hour, I expect, but that'd stop me from spending the whole afternoon there."
+    }
+  ],
+  "part3": {
+    "instruction": "Here are some things that might help people who are going to perform in public, and a question for you to discuss. First you have some time to look at the task. Now, talk to each other about how these things might help someone who is about to perform in public.",
+    "question": "How might these things help someone who is about to perform in public?",
+    "prompts": [
+      "practising in front of friends",
+      "knowing the audience",
+      "having a good night's sleep",
+      "performing with other people",
+      "feeling a little nervous"
+    ],
+    "decision": "Now you have about a minute to decide which of these things would be least useful to somebody performing for the first time.",
+    "model": [
+      {
+        "who": "A",
+        "t": "Can I start with the last one? It sounds like a contradiction, being helped by nerves, but I think there's something in it."
+      },
+      {
+        "who": "B",
+        "t": "Do you? I'm a wreck before I speak in public. I can't see how that improves anything."
+      },
+      {
+        "who": "A",
+        "t": "Being a wreck's no good, obviously. But if you feel nothing at all, you end up sounding flat. A bit of adrenalin wakes you up."
+      },
+      {
+        "who": "B",
+        "t": "A bit, then. I'd be happier if I'd tried it out on my friends first. At least you'd discover which parts don't work."
+      },
+      {
+        "who": "A",
+        "t": "Provided they're honest with you! Mine would just clap."
+      },
+      {
+        "who": "B",
+        "t": "Then you need ruder friends. What about knowing the audience? I can imagine that going either way."
+      },
+      {
+        "who": "A",
+        "t": "Me too. Seeing your mother in the front row could calm you down or finish you off completely."
+      },
+      {
+        "who": "B",
+        "t": "Exactly, whereas performing with others always helps, surely. If you forget your lines, someone else carries on."
+      },
+      {
+        "who": "A",
+        "t": "Unless they're the ones who forget. No, I'm being difficult; on the whole, I agree. So what's the least useful for a first-timer? Sleep?"
+      },
+      {
+        "who": "B",
+        "t": "It can't do any harm, but who sleeps the night before? It's good advice that nobody can follow."
+      },
+      {
+        "who": "A",
+        "t": "That's a brilliant argument, actually. Useless because it's impossible. Shall we say sleep, then?"
+      },
+      {
+        "who": "B",
+        "t": "Go on, yes. They can always have a nap afterwards."
+      }
+    ]
+  },
+  "part4": {
+    "questions": [
+      "Is live music always better than recorded music?",
+      "Should children be made to perform in front of others at school? (Why? / Why not?)",
+      "Why do you think so many people are frightened of speaking in public?",
+      "Do street performers make a city better, or are they a nuisance?",
+      "Should public money be spent on the arts?",
+      "Can someone be a great artist without an audience?"
+    ],
+    "model": {
+      "q": "Can someone be a great artist without an audience?",
+      "a": "That's a lovely question. My instinct is to say yes, because the work's the same whether anyone sees it or not. There must be drawers full of wonderful poems that nobody's ever read. But then I think of a musician friend of mine who says a song isn't finished until someone's heard it, and I know what she means. With a painting, you can wait a hundred years for your public; with a play, or a concert, you can't. So it depends on the art, I suppose, though I'd feel rather sorry for the artist either way."
+    }
+  },
+  "phrases": [
+    {
+      "use": "Reforzar un argumento",
+      "items": [
+        "On top of that, …",
+        "I'd like to put in a word for…",
+        "The hardest thing for … must be that…"
+      ]
+    },
+    {
+      "use": "Cuestionar lo que cabría esperar",
+      "items": [
+        "You'd expect …, but I'm not so sure.",
+        "I doubt she chose … at all.",
+        "… isn't necessarily the one where…"
+      ]
+    },
+    {
+      "use": "Poner condiciones",
+      "items": [
+        "Provided they're honest with you.",
+        "Unless they're the ones who…",
+        "I can imagine that going either way."
+      ]
+    },
+    {
+      "use": "Buscar el acuerdo tras discutir",
+      "items": [
+        "There's something in it.",
+        "I'm being difficult; on the whole, I agree.",
+        "Shall we say …, then?"
+      ]
+    },
+    {
+      "use": "Abordar una pregunta difícil",
+      "items": [
+        "My instinct is to say yes, because…",
+        "But then I think of…",
+        "So it depends on …, I suppose, though…"
+      ]
+    }
+  ]
+}

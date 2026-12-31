@@ -1,0 +1,200 @@
+{
+  "id": "speaking-004",
+  "title": "Worth the wait",
+  "part1": {
+    "questions": [
+      "Are you a patient person, would you say?",
+      "What do you tend to do when a friend is late?",
+      "What's the longest you've ever had to queue for something?",
+      "Is there anything you're looking forward to at the moment?",
+      "What kind of thing makes you lose your temper?",
+      "Do you find it easy to make decisions?"
+    ],
+    "model": {
+      "q": "Are you a patient person, would you say?",
+      "a": "With people, yes; with machines, not remotely. I taught my mother to drive a few years ago and never raised my voice, not even when she hit the neighbour's gate. But if a web page takes more than five seconds to load, I start clicking on everything in sight, which obviously makes it worse."
+    }
+  },
+  "part2": [
+    {
+      "instruction": "Here are your pictures. They show people waiting. I'd like you to compare two of the pictures, and say why these people might be having to wait, and what might be going through their minds.",
+      "prompts": [
+        "Why might these people be having to wait?",
+        "What might be going through their minds?"
+      ],
+      "photos": [
+        {
+          "file": "metro-platform-crowd.jpg",
+          "alt": "A long crowd of people, some with suitcases, standing on an underground platform beside an empty track.",
+          "author": "Mike Steele",
+          "license": "CC BY 2.0, recortada",
+          "source": "https://commons.wikimedia.org/wiki/File:Fools_Errand_Trying_to_visit_(27399647357).jpg"
+        },
+        {
+          "file": "angler-by-lake.jpg",
+          "alt": "A person in a sun hat leaning on a railing by a lake, next to a fishing rod.",
+          "author": "Luciano Lima",
+          "license": "CC BY 3.0, recortada",
+          "source": "https://commons.wikimedia.org/wiki/File:Canada_(133875469).jpeg"
+        },
+        {
+          "file": "diner-waitresses.jpg",
+          "alt": "Two waitresses leaning on the counter of a diner and looking in the same direction.",
+          "author": "Ildar Sagdejev",
+          "license": "CC BY-SA 4.0, recortada",
+          "source": "https://commons.wikimedia.org/wiki/File:2008-10-23_Sharee_and_Emily_at_Elmo%27s_Diner.jpg"
+        }
+      ],
+      "followUp": "Which of these people do you think minds waiting the least? (Why?)",
+      "model": "I've gone for the people on the platform and the two waitresses. In both cases there's nothing anyone can do except wait, but they're hoping for different things. The platform's packed, so there may have been some kind of delay, or it might just be the rush hour, and one or two people have got suitcases, which probably means they've got a plane to catch. I'd imagine they're working out how late they're going to be, and whether they'll even fit into the first train. The waitresses are standing at an empty counter, so presumably it's that dead hour between lunch and dinner. One of them's got her hands on a cloth, as though she's wiped that tray three times already. They're both looking at something to the right; it might be the door, it might be the clock. Perhaps they're wondering whether it's better to be bored or rushed off their feet. Personally, I'd take rushed: the hours go faster.",
+      "followUpModel": "The person fishing, by a long way. Waiting's basically the whole activity, isn't it? If you caught something the minute you arrived, you'd almost feel cheated. Although, judging by the way they're leaning on that railing, it's been a slow afternoon. But at least there's a nice view to look at."
+    },
+    {
+      "instruction": "Here are your pictures. They show people moving things from one place to another. I'd like you to compare two of the pictures, and say why these people might be transporting things in this way, and what problems they might have on the way.",
+      "prompts": [
+        "Why might these people be transporting things in this way?",
+        "What problems might they have on the way?"
+      ],
+      "photos": [
+        {
+          "file": "harp-carrier.jpg",
+          "alt": "A muscular man carrying a large harp behind a woman in a long black dress, who is holding sheet music and looking at the camera.",
+          "author": "Cydanval",
+          "license": "CC BY-SA 4.0, recortada",
+          "source": "https://commons.wikimedia.org/wiki/File:Hugo-girard-harpe.jpg"
+        },
+        {
+          "file": "candyfloss-cyclist.jpg",
+          "alt": "A man cycling along a country road with a tall bunch of pink candyfloss on the back of his bike.",
+          "author": "Jagadeesh. S",
+          "license": "CC BY-SA 3.0, recortada",
+          "source": "https://commons.wikimedia.org/wiki/File:Candy_man.jpg"
+        },
+        {
+          "file": "garden-bench.jpg",
+          "alt": "Two men in blue shirts moving a wooden bench along a path in front of a glass door.",
+          "author": "Architect of the Capitol",
+          "license": "dominio público",
+          "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_USCapitol_-_Hurricane_Irene.jpg"
+        }
+      ],
+      "followUp": "Which of these people do you think could most do with some help? (Why?)",
+      "model": "Let me compare the photo with the harp and the man on the bicycle. Both loads look slightly absurd, though for opposite reasons. The harp must weigh a ton, or thirty-odd kilos at any rate, while the candyfloss weighs practically nothing and just takes up an enormous amount of room. The woman's in a long dress with some sheet music in her hand, so I assume she's the musician. They may be on their way to a concert, possibly somewhere a van can't reach, although it's such a stylish picture that it could have been posed for an album cover. The man on the bike is probably off to sell his sweets in the next village, and a bicycle costs nothing to run. On the way, the man with the harp has to watch every step, because one stumble would be extremely expensive. For the cyclist, the enemy's the wind. With that great pink cloud behind him, he wouldn't stand a chance if a lorry came past.",
+      "followUpModel": "Not the two men with the bench; they've got each other, and it can't be far. I'd say the man with the harp. He looks strong enough, but it's such an awkward shape that a second pair of hands would make all the difference. I notice the woman isn't offering, by the way."
+    }
+  ],
+  "part3": {
+    "instruction": "Here are some situations in which people need to be patient, and a question for you to discuss. First you have some time to look at the task. Now, talk to each other about how being patient might help people in these situations.",
+    "question": "How might being patient help people in these situations?",
+    "prompts": [
+      "learning a language",
+      "bringing up children",
+      "recovering from an injury",
+      "making a complaint",
+      "growing vegetables"
+    ],
+    "decision": "Now you have about a minute to decide in which of these situations it is hardest to be patient.",
+    "model": [
+      {
+        "who": "A",
+        "t": "I'm going to start with the injury, if you don't mind, because I broke my ankle last year and I was hopeless."
+      },
+      {
+        "who": "B",
+        "t": "Did you go back to running too soon?"
+      },
+      {
+        "who": "A",
+        "t": "Two weeks too soon, and it cost me another month. So the benefit's pretty obvious there: be patient and you'll actually heal."
+      },
+      {
+        "who": "B",
+        "t": "Right. With a language it's less obvious, isn't it? You put in hours and hours, and for ages you can't see any progress at all."
+      },
+      {
+        "who": "A",
+        "t": "True, but nobody's shouting at you. Children are a different story. If you lose your patience with them, they learn to do the same."
+      },
+      {
+        "who": "B",
+        "t": "They do copy everything. My nephew sighs exactly like his father! And complaints? Suppose somebody's been rude to you over the phone."
+      },
+      {
+        "who": "A",
+        "t": "Well, staying calm gets you a better result, I'm convinced of that. The person on the other end usually wants to help, if you let them."
+      },
+      {
+        "who": "B",
+        "t": "Usually. Vegetables, on the other hand, I'd leave out altogether. You plant them and wait; there isn't much temptation to do anything else."
+      },
+      {
+        "who": "A",
+        "t": "You'd be surprised. I know people who dig up their carrots to see how they're getting on. But fine, let's leave them out. So which is hardest, children or an injury?"
+      },
+      {
+        "who": "B",
+        "t": "I'd have to say children, simply because it never stops. An injury's over in a few months."
+      },
+      {
+        "who": "A",
+        "t": "I was going to argue for my ankle, but no, eighteen years beats six weeks. Children."
+      }
+    ]
+  },
+  "part4": {
+    "questions": [
+      "Do you think people are less patient than they used to be?",
+      "Is patience something that can be taught?",
+      "Can you think of situations in which it's better to be impatient?",
+      "Some people say that anything worth having takes time. How far do you agree?",
+      "Why do you think people get so angry when they have to queue?",
+      "Is it ever fair to let some people go to the front of a queue? (Why? / Why not?)"
+    ],
+    "model": {
+      "q": "Can you think of situations in which it's better to be impatient?",
+      "a": "Oh, plenty. If nobody had ever been impatient, I suppose we'd still be waiting for all sorts of rights that we now take for granted. People in power are very fond of telling you that it isn't the right moment. On a smaller scale, I think impatience gets things moving: we had a broken lift in my building for nearly a year, and it was the one neighbour who rang every single morning who got it mended. The skill lies in being impatient with the problem and not with whoever happens to answer the phone."
+    }
+  },
+  "phrases": [
+    {
+      "use": "Imaginar qué piensa alguien",
+      "items": [
+        "I'd imagine they're working out…",
+        "Perhaps they're wondering whether…",
+        "…, as though she's … three times already."
+      ]
+    },
+    {
+      "use": "Ofrecer dos explicaciones",
+      "items": [
+        "There may have been some kind of…, or it might just be…",
+        "It might be …, it might be…",
+        "…, although it could have been…"
+      ]
+    },
+    {
+      "use": "Aportar una experiencia",
+      "items": [
+        "I'm going to start with …, if you don't mind, because…",
+        "I know people who…",
+        "It cost me another…"
+      ]
+    },
+    {
+      "use": "Apartar una opción",
+      "items": [
+        "I'd leave … out altogether.",
+        "… are a different story.",
+        "Fine, let's leave them out."
+      ]
+    },
+    {
+      "use": "Dejarte convencer",
+      "items": [
+        "I was going to argue for …, but no, …",
+        "You'd be surprised. … But fine, …",
+        "I'd have to say …, simply because…"
+      ]
+    }
+  ]
+}
