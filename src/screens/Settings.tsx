@@ -59,7 +59,7 @@ export default function Settings() {
         <AccountSection />
         <section className="stack"><h2>Lectura</h2>
           <Choice name="theme" label="Aspecto" options={[['auto', 'Automático'], ['light', 'Claro'], ['dark', 'Oscuro']]} />
-          <Choice name="size" label="Tamaño de letra" options={[['s', 'Pequeña'], ['m', 'Media'], ['l', 'Grande'], ['xl', 'Muy grande']]} />
+          <Choice name="size" label="Tamaño de letra" options={[['s', 'Pequeña'], ['m', 'Media'], ['l', 'Grande'], ['xl', 'Máxima']]} />
         </section>
         {inst !== 'installed' && <section className="stack tight"><h2>Instalar la app</h2>
           {canInstall() ? <button type="button" className="btn primary" style={{ justifySelf: 'start' }} onClick={() => void install()}><Download />Instalar Ruta C1</button>
