@@ -43,8 +43,8 @@ Para continuar en otro ordenador: clonar `https://github.com/jpg230/ruta-c1`, co
 | Gramática: 19 temas, 363 ejercicios | hecho, los 15 nuevos resueltos a ciegas y corregidos |
 | Listas: verbos, phrasal verbs, collocations, familias, palabras confusas, conectores y vocabulario por temas | hecho, revisadas entrada a entrada |
 | Reading y Use of English: 12 ejercicios de cada una de las partes 1 a 4 y 8 de cada una de las partes 5 a 8 | hecho, los 64 nuevos resueltos a ciegas y corregidos |
-| Voces más expresivas | comparación en marcha en GitHub Actions |
-| Opciones de Listening 1 y 3 y Reading 5: se adivinaban sin texto ni audio | rehaciéndose |
+| Voces más expresivas | método elegido; preparando la muestra alegre y la molesta de cada voz en GitHub Actions («Emocion») |
+| Opciones de Listening 1 y 3 y Reading 5: se adivinaban sin texto ni audio | rehechas y medidas de nuevo (`CALIDAD.md`) |
 | Listening: 24 ejercicios nuevos | escritos y revisados; faltan los audios |
 | Writing: 20 tareas con modelo | hecho, revisado y publicado |
 | Speaking: 15 juegos con 90 fotografías | hecho y revisado |

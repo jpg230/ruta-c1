@@ -1,0 +1,180 @@
+{
+  "id": "lis4-m3",
+  "part": "lis4",
+  "level": "examen",
+  "mock": true,
+  "title": "Just for a month",
+  "topic": "Renunciar a algo",
+  "intro": "You will hear five short extracts in which people are talking about giving something up for a month.",
+  "audio": "lis4-m3",
+  "speakers": {
+    "1": {
+      "name": "Speaker 1",
+      "voice": "p231"
+    },
+    "2": {
+      "name": "Speaker 2",
+      "voice": "p274"
+    },
+    "3": {
+      "name": "Speaker 3",
+      "voice": "p257"
+    },
+    "4": {
+      "name": "Speaker 4",
+      "voice": "p227"
+    },
+    "5": {
+      "name": "Speaker 5",
+      "voice": "p236"
+    }
+  },
+  "script": [
+    {
+      "s": "1",
+      "t": "The doctor had told my husband, no more coffee, and he looked so pathetic, sitting there with his cup of hot water. So I said, right, we'll both stop, for a month. Poor man! He sailed through it. And I was sleeping beautifully, for all the good it did anybody, because the minute I woke up, I was a monster! I shouted at the toaster. I shouted at a parking machine! My daughter started having breakfast at her friend's house. On the last night, my husband put a bag of coffee on my pillow, with a ribbon round it, and begged me.",
+      "mood": "divertido"
+    },
+    {
+      "s": "2",
+      "t": "My daughter's five, and she'd drawn the family. There was Mummy, there was the dog, and there was Daddy with a man in a cap. Who's that, I said. That's your friend, she said, the one who brings the boxes. The delivery driver. I was mortified! So that was it, nothing new for a month. I suppose we saved a bit, I've never worked it out. Then the lamp broke, and I couldn't replace it, so I took it to pieces on the kitchen table. And I was lost to the world for three hours. I've done the radio since then, and two clocks. I have started buying things again, I'm no saint. It's mostly screwdrivers."
+    },
+    {
+      "s": "3",
+      "t": "A whole month without sugar, and eleven people sponsoring me, because the village hall needed a new roof. Nobody would do it with me, the cowards! My doctor was thrilled, she's been on at me for years. And everybody had a story. Oh, you'll have so much energy! Your skin will glow! You won't even want cake by the end! So I looked in the mirror every morning. And there I was, exactly the same person, only without a biscuit! I said to my husband, am I glowing? No, he said. We got the roof, so I'm delighted about that. And the next day I had one slice of lemon cake, and very nice it was too.",
+      "mood": "alegre"
+    },
+    {
+      "s": "4",
+      "t": "I'd been lying awake till three, night after night, with that wretched phone. The news, the cricket, a man in Ohio who builds sheds. I'd read an article that said it was the light that did it. Mind you, I'd read it on my phone, in bed! So for a month it lived in a kitchen drawer. And I can't say I dropped off any faster, not at first. But Margaret and I started talking, in the dark, the way we used to when we were first married. Forty-four years, and I'd no idea she'd once wanted to be a pilot! The phone's crept back since. But it goes off at ten, and then it's just us."
+    },
+    {
+      "s": "5",
+      "t": "My brother says I've been complaining since I could talk. So he put fifty pounds on the table and said, one month, not a single moan. Easy money! And honestly, I was wonderful. My train was cancelled, and I smiled. It rained all over my birthday, and I said, how refreshing! My friends at work kept asking if I was ill. And I'd got to day twenty-six. Twenty-six! And then, seven o'clock on a Sunday morning, the man next door started cutting his hedge with some sort of machine. Well, I opened that window, and I gave him the lot. The whole month's worth! And then I went and found my purse.",
+      "mood": "molesto"
+    }
+  ],
+  "tasks": [
+    {
+      "title": "For questions 1 – 5, choose the reason each speaker gives for giving something up for a month.",
+      "options": [
+        "to raise money for a cause",
+        "to save up for something expensive",
+        "to win a bet",
+        "to sleep better",
+        "to follow medical advice",
+        "to support another person",
+        "to satisfy their curiosity",
+        "to respond to a child's remark"
+      ]
+    },
+    {
+      "title": "For questions 6 – 10, choose what each speaker says about the experience.",
+      "options": [
+        "They were difficult to live with.",
+        "They failed to last the whole month.",
+        "They noticed no benefit to themselves.",
+        "They decided to give the thing up for good.",
+        "They became closer to somebody.",
+        "They discovered a new interest.",
+        "They ended up doing the thing more than before.",
+        "They persuaded others to join in."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "answer": "F",
+      "evidence": [
+        "he looked so pathetic, sitting there with his cup of hot water. So I said, right, we'll both stop, for a month."
+      ],
+      "why": "Dejó el café para acompañar a su marido, que daba mucha pena con su taza de agua caliente.",
+      "others": "El médico (E) se lo prohibió a él, no a ella. Durmió de maravilla (D), pero no era lo que buscaba."
+    },
+    {
+      "n": 2,
+      "answer": "H",
+      "evidence": [
+        "That's your friend, she said, the one who brings the boxes.",
+        "I was mortified! So that was it, nothing new for a month."
+      ],
+      "why": "Su hija dibujó al repartidor como si fuera de la familia, y a él le dio tanta vergüenza que dejó de comprar.",
+      "others": "Algo ahorraron (B), pero ni ha hecho la cuenta: no era el motivo."
+    },
+    {
+      "n": 3,
+      "answer": "A",
+      "evidence": [
+        "eleven people sponsoring me, because the village hall needed a new roof"
+      ],
+      "why": "Once personas la patrocinaron para pagar el tejado nuevo del salón del pueblo.",
+      "others": "Su médica (E) se alegró muchísimo, pero lleva años insistiéndole y nunca le había hecho caso."
+    },
+    {
+      "n": 4,
+      "answer": "D",
+      "evidence": [
+        "I'd been lying awake till three, night after night, with that wretched phone."
+      ],
+      "why": "No pegaba ojo hasta las tres por culpa del móvil, así que lo sacó del dormitorio.",
+      "others": "Leyó un artículo sobre la luz de la pantalla, pero no lo hizo por curiosidad (G): lo que quería era arreglar un problema que ya tenía."
+    },
+    {
+      "n": 5,
+      "answer": "C",
+      "evidence": [
+        "he put fifty pounds on the table and said, one month, not a single moan. Easy money!"
+      ],
+      "why": "Su hermano se apostó cincuenta libras a que no aguantaba un mes sin quejarse.",
+      "others": "Habla de dinero, pero no estaba ahorrando para nada (B) ni recaudando para una causa (A): era una apuesta."
+    },
+    {
+      "n": 6,
+      "answer": "A",
+      "evidence": [
+        "the minute I woke up, I was a monster!",
+        "My daughter started having breakfast at her friend's house."
+      ],
+      "why": "Sin café se ponía hecha una fiera, hasta el punto de que su hija se iba a desayunar a otra casa.",
+      "others": "Aguantó hasta la última noche (B). El que lo llevó de maravilla fue su marido: «He sailed through it»."
+    },
+    {
+      "n": 7,
+      "answer": "F",
+      "evidence": [
+        "I was lost to the world for three hours. I've done the radio since then, and two clocks."
+      ],
+      "why": "Como no podía comprar otra lámpara, la desmontó, y desde entonces le ha cogido el gusto a arreglar cosas.",
+      "others": "No ha dejado de comprar para siempre (D): «I'm no saint». Compra sobre todo destornilladores, pero no dice que compre más que antes (G)."
+    },
+    {
+      "n": 8,
+      "answer": "C",
+      "evidence": [
+        "And there I was, exactly the same person, only without a biscuit!"
+      ],
+      "why": "Le prometieron energía y una piel radiante, y ella se vio exactamente igual que siempre.",
+      "others": "Nadie quiso hacerlo con ella (H): «the cowards!». Después se tomó un trozo de tarta, uno solo, así que ni lo dejó para siempre (D) ni se lanzó a por el dulce (G)."
+    },
+    {
+      "n": 9,
+      "answer": "E",
+      "evidence": [
+        "Margaret and I started talking, in the dark, the way we used to when we were first married"
+      ],
+      "why": "Sin el móvil, su mujer y él volvieron a hablar por las noches, y se enteró de que ella había querido ser piloto.",
+      "others": "Al principio no se dormía antes, pero no fue en balde (C): recuperó esas charlas. El móvil ha vuelto, así que no lo dejó del todo (D)."
+    },
+    {
+      "n": 10,
+      "answer": "B",
+      "evidence": [
+        "And I'd got to day twenty-six. Twenty-six!",
+        "I opened that window, and I gave him the lot."
+      ],
+      "why": "Aguantó veintiséis días, hasta que el vecino se puso a cortar el seto un domingo a las siete de la mañana. Entonces le soltó todas las quejas del mes y pagó la apuesta.",
+      "others": "Durante esos días no fue difícil convivir con ella (A): estaba tan amable que en el trabajo le preguntaban si estaba enferma."
+    }
+  ]
+}

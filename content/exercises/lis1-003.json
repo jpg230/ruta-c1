@@ -19,15 +19,15 @@
       ],
       "questions": [
         { "n": 1, "stem": "What annoyed the woman most about the party?",
-          "options": ["the number of people who turned up", "the fact that nobody had warned her", "the damage caused to people's property"],
-          "answer": "B", "evidence": ["Somebody put it on the town website, with a map, if you please, and never breathed a word to me. That's what I can't get over."],
+          "options": ["having to apologise for other people's behaviour", "having to do most of the work by herself", "finding out too late that it had been advertised"],
+          "answer": "C", "evidence": ["Somebody put it on the town website, with a map, if you please, and never breathed a word to me. That's what I can't get over."],
           "why": "Lo que no se le pasa («what I can't get over») es que alguien lo anunciara en la web sin decirle ni una palabra. De haberlo sabido, se habría organizado.",
-          "others": { "A": "Lo de las trescientas personas la impresiona, pero aclara que con tanta gente habría podido («I could've coped with the numbers»).", "C": "Lamenta lo de la valla de Gerald y le pide perdón, pero él le quita importancia y ella no vuelve al tema." } },
-        { "n": 2, "stem": "How does the woman feel about organising another party?",
-          "options": ["willing, as long as she has some help", "determined to leave it to other people", "keen to restrict it to local residents"],
-          "answer": "A", "evidence": ["Well, not me on my own, anyway. If there were four or five of us, and somebody else was dealing with the council, then, yes, I could be talked into it."],
-          "why": "Primero dice que nunca más, pero se corrige: «not me on my own». Con cuatro o cinco personas y alguien que se ocupe del ayuntamiento, se dejaría convencer («I could be talked into it»).",
-          "others": { "B": "Es lo que parece con «never again with me running it!», pero rectifica en la frase siguiente.", "C": "La idea de cerrar la calle con una cuerda es del hombre. A ella le parecería horrible echar a la gente." } }
+          "others": { "A": "Le pide perdón a Gerald por la valla que tiraron los que bailaban, pero no es eso lo que la indigna.", "B": "Para otra vez quiere que la ayuden («not me on my own»), pero no se queja de haber trabajado sola en esta." } },
+        { "n": 2, "stem": "What did the man enjoy most about the party?",
+          "options": ["the variety of people that it attracted", "the chance to get to know his neighbours better", "the music that had been chosen for it"],
+          "answer": "B", "evidence": ["I had a marvellous time. I talked to people I've been nodding at for ten years!"],
+          "why": "Por fin habló con gente a la que llevaba diez años saludando solo con la cabeza («nodding at»), o sea, sus vecinos.",
+          "others": { "A": "Acudieron trescientas personas, pero él no destaca lo distintas que eran: para el año que viene propone que sea solo su calle.", "C": "Dice que la banda atrajo a la gente y se ofrece a encargarse de la música («Put me down for the music»), pero no es lo que cuenta como lo mejor." } }
       ]
     },
     {
@@ -46,15 +46,15 @@
       ],
       "questions": [
         { "n": 3, "stem": "What impressed the woman about the escape room?",
-          "options": ["how challenging the puzzles were", "how entertaining the staff were", "how convincing the surroundings were"],
-          "answer": "C", "evidence": ["The dust, the clock, even the smell, all old books and candles. I completely forgot there was a car park outside."],
-          "why": "Se olvidó de que fuera había un aparcamiento gracias al polvo, el reloj y hasta el olor a libros viejos y velas. Es decir, la ambientación la metió de lleno en la historia.",
-          "others": { "A": "Al contrario: dice que en el periódico salen pasatiempos más difíciles («you see harder ones in the paper»). La que es el doble de difícil es la del submarino.", "B": "El estudiante aburrido con capa es lo que se temía antes de ir, no lo que encontró." } },
-        { "n": 4, "stem": "What does the man want to do next?",
-          "options": ["test himself with something more difficult", "watch another person attempt the same game", "play again with the woman's colleagues"],
+          "options": ["how convincing the setting was", "how clever the puzzles were", "how well the players worked together"],
+          "answer": "A", "evidence": ["But the rest of it! The dust, the clock, even the smell, all old books and candles. I completely forgot there was a car park outside."],
+          "why": "El polvo, el reloj y hasta el olor la metieron tanto en la historia que se olvidó del aparcamiento que había fuera.",
+          "others": { "B": "Les quita mérito: «you see harder ones in the paper», en el periódico salen más difíciles.", "C": "Él se pasó el rato gritando a los compañeros de ella, que lo pasaron muy bien, pero ella no alaba el trabajo en equipo." } },
+        { "n": 4, "stem": "Why does the man want to bring his sister to the escape room?",
+          "options": ["to show her how good he is at it", "to have fun watching her struggle", "to get her to help him with a harder game"],
           "answer": "B", "evidence": ["I want to bring my sister here, to this one, and just sit in the corner and not say a word.", "I want to see how long it takes her to get past that door."],
-          "why": "Quiere llevar a su hermana a esa misma sala y quedarse en un rincón, callado, viendo cuánto tarda en descubrir lo de la puerta pintada.",
-          "others": { "A": "Es la propuesta de Martin, la sala del submarino. Él la oye, duda y responde «No, do you know what I'd really like?».", "C": "A ellos les encantó y Martin quiere repetir, pero él prefiere ir con su hermana." } }
+          "why": "Quiere quedarse callado en un rincón y ver cuánto tarda en descubrir lo de la puerta pintada. Él mismo admite que tiene mala idea: «extremely mean».",
+          "others": { "A": "Su hermana se cree muy lista, pero él no piensa lucirse: se quedará sentado sin decir nada.", "C": "La sala más difícil, la del submarino, es la propuesta de Martin. Él prefiere llevar a su hermana a esta misma." } }
       ]
     },
     {
@@ -71,16 +71,16 @@
         { "s": "W", "t": "Look at him! The day he doesn't race me to the car, we'll stop." }
       ],
       "questions": [
-        { "n": 5, "stem": "What does the woman say about visiting offices?",
-          "options": ["She finds it less worthwhile than her other work.", "She has trouble getting the staff to respond.", "She had been wrong to have doubts about it."],
-          "answer": "C", "evidence": ["That's exactly what I thought! A law firm rang me, and I very nearly said no.", "Well, I went home and thought, right, Ruth, that's you told."],
-          "why": "Creía que en un bufete no pintaban nada, hasta que vio a aquel hombre acariciando al perro en silencio. «That's you told» equivale a «toma lección, Ruth».",
-          "others": { "A": "Eso pensaba antes de ir («what do they want with my old spaniel?»). La visita le hizo cambiar de idea.", "B": "El hombre del traje no dijo ni una palabra, pero se pasó diez minutos con el perro: esa fue su forma de responder." } },
-        { "n": 6, "stem": "Why did the woman refuse a recent request from a care home?",
-          "options": ["It would not have led to regular contact.", "It would have taken up too much of her time.", "It would have been too tiring for the dog."],
-          "answer": "A", "evidence": ["And then never go back, you see. No. I want the same chairs, the same faces, every single Tuesday"],
-          "why": "Querían una visita de veinte minutos y no volver a verla. Ella busca ir todos los martes y ver siempre a las mismas personas.",
-          "others": { "B": "Es al revés: los veinte minutos la indignan por escasos.", "C": "Dejará las visitas cuando el perro pierda las ganas, pero eso lo dice después, sobre el futuro, y ahora está encantado." } }
+        { "n": 5, "stem": "What surprised the woman on her first visit to an office?",
+          "options": ["how calmly the dog behaved in a strange place", "how openly the staff talked to her", "how much one person enjoyed being with the dog"],
+          "answer": "C", "evidence": ["And then a man in a beautiful suit got down on the carpet and stroked his ears for ten minutes, and he never said a word."],
+          "why": "Creía que su perro no pintaba nada en un bufete, hasta que vio a un hombre trajeado tirarse en la moqueta y acariciarlo diez minutos.",
+          "others": { "A": "Del comportamiento del perro habla al principio, porque se está comiendo las notas del entrevistador. Del bufete solo cuenta lo de aquel hombre.", "B": "Fue al contrario: el hombre «never said a word», no abrió la boca." } },
+        { "n": 6, "stem": "Why did the woman turn down a request from a care home last week?",
+          "options": ["It was for one short visit and nothing more.", "It was for a day when she visits another home.", "It was likely to be tiring for the dog."],
+          "answer": "A", "evidence": ["Could we pop in for twenty minutes, so they could get some nice photos?", "And then never go back, you see. No. I want the same chairs, the same faces, every single Tuesday"],
+          "why": "Querían veinte minutos y no volver a verla. Ella busca ir todas las semanas y ver siempre a las mismas personas.",
+          "others": { "B": "Los martes («every single Tuesday») son un ejemplo de la regularidad que busca, no un día que tenga ocupado.", "C": "Dejará las visitas cuando el perro pierda las ganas, pero eso lo dice después, sobre el futuro, y ahora está encantado." } }
       ]
     }
   ]

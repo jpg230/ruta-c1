@@ -1,0 +1,259 @@
+{
+  "id": "lis3-m2",
+  "part": "lis3",
+  "level": "examen",
+  "mock": true,
+  "title": "Somewhere to sit",
+  "topic": "Ciudad y diseño",
+  "intro": "You will hear a radio interview with Yasmin Farrow and Conrad Pike, who redesigned the main square of a town called Marbeck.",
+  "audio": "lis3-m2",
+  "speakers": {
+    "I": {
+      "name": "Interviewer",
+      "voice": "p236"
+    },
+    "Y": {
+      "name": "Yasmin",
+      "voice": "p257"
+    },
+    "C": {
+      "name": "Conrad",
+      "voice": "p227"
+    }
+  },
+  "script": [
+    {
+      "s": "I",
+      "t": "When Weaver Square reopened in Marbeck, there were people who swore they'd never set foot in it. Now you can hardly find a seat! Its designers are with me, Yasmin Farrow and Conrad Pike. Yasmin, where do you begin with a job like that?"
+    },
+    {
+      "s": "Y",
+      "t": "On a folding stool, with a flask! I sat in that square for three weeks, just watching. Grey slabs, two dead trees, everybody rushing across with their heads down. But over by the bank there was this wall. A horrible concrete thing, it was top of the list to be knocked down. And there was always somebody sitting on it! So I went and sat on it myself, and, well, of course. It's out of the wind, and you can see everybody coming."
+    },
+    {
+      "s": "I",
+      "t": "So the wall stayed?"
+    },
+    {
+      "s": "Y",
+      "t": "The wall stayed. It's the only thing that did!"
+    },
+    {
+      "s": "I",
+      "t": "And Conrad, you'd already drawn up a plan by then."
+    },
+    {
+      "s": "C",
+      "t": "Oh, I had! It had a fountain in it. Fourteen jets of water, with coloured lights! My wife said it looked like a car wash. I'd been carrying that fountain about in my head for twenty years, you see, just waiting for a square to put it in. And then this young woman lays a photograph of a concrete wall on my desk.",
+      "mood": "divertido"
+    },
+    {
+      "s": "Y",
+      "t": "You didn't speak to me for two days!"
+    },
+    {
+      "s": "C",
+      "t": "I sulked, I freely admit it. And on the Monday I took a clean sheet of paper, and do you know, it was like getting out of a pair of shoes that were too small! I hadn't noticed how much they'd been pinching. I've never drawn so fast in my life."
+    },
+    {
+      "s": "I",
+      "t": "And then came the public meetings. I gather they got quite lively."
+    },
+    {
+      "s": "Y",
+      "t": "Lively? Somebody threw a bun! I'd got my slides, I'd got my little model with the tiny trees, and for an hour they just shouted at me. And there was one lady in the front row, arms folded, absolutely furious, because we were moving a bench.",
+      "mood": "divertido"
+    },
+    {
+      "s": "Y",
+      "t": "So I asked her, which one? And she went very quiet, and she said, the one by the phone box. That's where he asked me to marry him."
+    },
+    {
+      "s": "C",
+      "t": "You could have heard a pin drop."
+    },
+    {
+      "s": "Y",
+      "t": "So I stopped showing slides, and I just asked people what had happened to them there. And out it all came! First kisses, fights, somebody's dad selling fish. They'd never really been arguing with my drawings at all. The bench is back, by the way. In exactly the same place."
+    },
+    {
+      "s": "I",
+      "t": "The square's won a national award, and the shops say business is up. That must feel like success."
+    },
+    {
+      "s": "C",
+      "t": "Well, the award's in my downstairs lavatory. It makes a very good doorstop. I'm pleased for the shops, though, I really am."
+    },
+    {
+      "s": "Y",
+      "t": "I like the award! It makes the phone ring. It's the shops I'm not so sure about. We've had two glorious summers. Anybody can sell ice cream in a heatwave! No, if you want to know whether it works, go along on a grey morning in November, and see who's sitting there doing nothing at all."
+    },
+    {
+      "s": "C",
+      "t": "Yes! There's an old boy who comes every single day, and he brings his own chair! We put in two hundred seats, and he brings a chair! He doesn't buy anything, he isn't waiting for anybody. I'd sooner have him than any award.",
+      "mood": "alegre"
+    },
+    {
+      "s": "I",
+      "t": "And has anything gone wrong?"
+    },
+    {
+      "s": "C",
+      "t": "The skateboards! Nobody warned us! We'd put in these long, low steps, beautiful pale stone, I'd chosen every piece myself. And within a week there were black marks from one end to the other! I was beside myself! The council offered to put metal studs along the edges, to keep them off, and I very nearly signed the form.",
+      "mood": "molesto"
+    },
+    {
+      "s": "Y",
+      "t": "I'd hidden his pen."
+    },
+    {
+      "s": "C",
+      "t": "She had! But then the lady from the chemist's stopped me. She locks up at nine, and she used to walk home the long way round, because there was never a soul about. And now there are a dozen youngsters there every night, showing off, and they all say good evening to her. Well, what's a bit of stone? We clean it twice a year, and I grumble, and that's that."
+    },
+    {
+      "s": "I",
+      "t": "And Yasmin, do you ever go back?"
+    },
+    {
+      "s": "Y",
+      "t": "I try not to! I'm dreadful company. Everybody else is eating their sandwiches, and I'm staring at a drain that's two centimetres out of line. But last month there was this little girl on the wall, swinging her legs. And I said to her, very proud of myself, I helped to make this square. And she looked at me as if I was mad! No, you didn't, she said. It's always been here."
+    },
+    {
+      "s": "I",
+      "t": "Oh dear!"
+    },
+    {
+      "s": "Y",
+      "t": "No, it was wonderful! I could have hugged her! You can spend your whole life in this job and never hear anybody say that.",
+      "mood": "alegre"
+    },
+    {
+      "s": "I",
+      "t": "Yasmin Farrow, Conrad Pike, thank you."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "What does Yasmin say about the wall that was kept?",
+      "options": [
+        "She grew to like the look of it.",
+        "It meant a great deal to older residents.",
+        "People had campaigned to save it.",
+        "It offers some protection from the weather."
+      ],
+      "answer": "D",
+      "evidence": [
+        "So I went and sat on it myself, and, well, of course. It's out of the wind, and you can see everybody coming."
+      ],
+      "why": "Siempre había alguien sentado en él, y al probarlo entendió por qué: está resguardado del viento («out of the wind») y se ve llegar a la gente.",
+      "others": {
+        "A": "Lo llama «a horrible concrete thing». Lo que aprecia es que sirve, no su aspecto.",
+        "B": "Los recuerdos salen en las reuniones, y tienen que ver con un banco y con la plaza, no con el muro.",
+        "C": "Las protestas llegaron más tarde y por otras cosas. Lo del muro lo descubrió ella observando la plaza."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "What does Conrad say about the fountain in his first plan?",
+      "options": [
+        "He had designed it with this square in mind.",
+        "He was talked out of it by his wife.",
+        "He had had the idea for a long time.",
+        "He hopes to build it somewhere else."
+      ],
+      "answer": "C",
+      "evidence": [
+        "I'd been carrying that fountain about in my head for twenty years, you see, just waiting for a square to put it in."
+      ],
+      "why": "Llevaba veinte años con la fuente en la cabeza, a la espera de una plaza donde ponerla.",
+      "others": {
+        "A": "La idea era muy anterior: solo le faltaba una plaza donde colocarla.",
+        "B": "Su mujer dijo que parecía un túnel de lavado, pero lo que lo hizo cambiar fue la foto del muro que le llevó Yasmin.",
+        "D": "Esperó años a tener dónde ponerla, pero ya no la echa de menos: dejarla fue como quitarse unos zapatos que le apretaban."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "What did Yasmin come to realise after speaking to the woman in the front row?",
+      "options": [
+        "People's objections had little to do with the design.",
+        "The new square would have too few places to sit.",
+        "A public meeting was a poor way to learn people's views.",
+        "Her slides and model were hard for people to follow."
+      ],
+      "answer": "A",
+      "evidence": [
+        "So I stopped showing slides, and I just asked people what had happened to them there.",
+        "They'd never really been arguing with my drawings at all."
+      ],
+      "why": "La mujer estaba furiosa por un banco porque allí le pidieron matrimonio. Yasmin entendió que la gente no discutía sus dibujos: defendía sus recuerdos de la plaza.",
+      "others": {
+        "B": "La mujer no se quejaba del número de asientos, sino de que movieran un banco concreto.",
+        "C": "Durante una hora solo le gritaron, pero en esa misma reunión, en cuanto preguntó por sus recuerdos, «out it all came».",
+        "D": "Dejó las diapositivas para preguntar a la gente por su vida, no porque no se entendieran."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Yasmin and Conrad have different opinions about",
+      "options": [
+        "whether the square has enough seats.",
+        "whether the award is of much value.",
+        "what kind of visitor the square is for.",
+        "which season is the real test of the square."
+      ],
+      "answer": "B",
+      "evidence": [
+        "Well, the award's in my downstairs lavatory. It makes a very good doorstop.",
+        "I like the award! It makes the phone ring."
+      ],
+      "why": "Conrad usa el premio para sujetar la puerta del baño. A Yasmin le gusta, porque gracias a él la llaman para encargarle trabajos.",
+      "others": {
+        "A": "Conrad cuenta que un señor se trae su silla aunque ellos pusieron doscientos asientos, pero ninguno dice que falten.",
+        "C": "Aquí coinciden: a los dos les alegra ver a quien se sienta allí sin comprar ni hacer nada.",
+        "D": "Yasmin propone ir una mañana gris de noviembre, y Conrad le da la razón con un «Yes!»."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "What does Conrad say about the skateboarders?",
+      "options": [
+        "He ought to have known that they would come.",
+        "They have learned to look after the stone.",
+        "They are friendly to a woman who works nearby.",
+        "They should be given a place of their own."
+      ],
+      "answer": "C",
+      "evidence": [
+        "And now there are a dozen youngsters there every night, showing off, and they all say good evening to her."
+      ],
+      "why": "La señora de la farmacia ya no tiene que dar un rodeo de noche: los chicos están allí y todos le dan las buenas noches.",
+      "others": {
+        "A": "No se culpa a sí mismo. Se queja de que nadie los avisara: «Nobody warned us!».",
+        "B": "Siguen manchándola: la limpian dos veces al año y él refunfuña.",
+        "D": "Estuvo a punto de firmar para echarlos de los escalones, pero no propone llevarlos a otro sitio. Al final acepta que se queden."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "What does Yasmin say about going back to the square?",
+      "options": [
+        "She goes to see how people are using it.",
+        "She is bothered by a small fault in it.",
+        "She was hurt by what a child said to her.",
+        "She likes to sit there without being recognised."
+      ],
+      "answer": "B",
+      "evidence": [
+        "Everybody else is eating their sandwiches, and I'm staring at a drain that's two centimetres out of line."
+      ],
+      "why": "Mientras los demás comen tranquilos, ella no aparta la vista de un desagüe desviado dos centímetros.",
+      "others": {
+        "A": "Eso lo hizo durante tres semanas antes de diseñarla. Ahora procura no ir: «I try not to!».",
+        "C": "El presentador lo entiende así («Oh dear!»), pero ella lo corrige: «No, it was wonderful!».",
+        "D": "Al contrario: le contó a una niña, muy orgullosa, que ella había ayudado a hacer la plaza."
+      }
+    }
+  ]
+}

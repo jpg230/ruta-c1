@@ -16,16 +16,16 @@
         { "s": "W", "t": "Two pages. I feel much better." }
       ],
       "questions": [
-        { "n": 1, "stem": "What does the man think about the lack of information?",
-          "options": ["It has its merits if details are quickly available.", "It prevented him from connecting with the works.", "It made him aware of how little he knows about art."],
-          "answer": "A", "evidence": ["I must have stood there for ten minutes, and I'd never have done that.", "No, let me look first, by all means, but then let me lift up a little flap or something, there and then."],
-          "why": "Reconoce que sin carteles miró un cuadro diez minutos, cosa que nunca habría hecho. Pero quiere poder levantar una solapa allí mismo («there and then»), no esperar a la salida.",
-          "others": { "B": "Empieza protestando, pero el cuadro azul lo atrapó precisamente porque no había nada que leer.", "C": "No sabe quién pintó nada porque no lo ponía, y le fastidia no poder averiguarlo. No habla de su cultura artística." } },
-        { "n": 2, "stem": "What does the woman object to about the sign?",
-          "options": ["It discourages people from learning more.", "It tells visitors how they ought to respond.", "It conceals the influence of the organisers."],
+        { "n": 1, "stem": "What effect did the lack of labels have on the man?",
+          "options": ["It made him trust his own taste more.", "It made him spend longer over one painting.", "It made him leave sooner than he had planned."],
+          "answer": "B", "evidence": ["there was a blue one, by the stairs. I must have stood there for ten minutes, and I'd never have done that."],
+          "why": "Se quedó diez minutos delante de un cuadro azul, algo que nunca habría hecho («I'd never have done that»).",
+          "others": { "A": "El cuadro lo atrapó, pero no se conformó con su propia opinión: se moría por saber quién lo había pintado.", "C": "Salió pensando en la comida, pero después de una hora dentro, y no dice que se marchara antes de lo previsto." } },
+        { "n": 2, "stem": "What does the woman object to about the sign at the entrance?",
+          "options": ["It suggests that experts are of no use.", "It tells visitors how they ought to react.", "It makes a claim that is simply not true."],
           "answer": "C", "evidence": ["They were steering us round that room from start to finish! Which is fine, that's their job. Just don't stand there and tell me you're not doing it!"],
-          "why": "Alguien eligió los cuadros y decidió cuál iba junto a cuál: los estaban guiando («steering us») de principio a fin. Eso le parece bien. Lo que le molesta es que lo nieguen.",
-          "others": { "A": "El cartel dice que te olvides de los expertos, pero quien echa de menos la información es el hombre. A ella le fastidia otra cosa: que escondan que alguien ha decidido por ti.", "B": "El cartel dice justo lo contrario, que no hay una forma correcta de mirar. Y que los guíen le parece bien: «that's their job»." } }
+          "why": "El cartel dice que no hay una forma correcta de mirar, pero alguien eligió los cuadros y su orden para guiar al público («steering us»). Que los guíen le parece bien. Que lo nieguen, no.",
+          "others": { "A": "El cartel dice «Forget the experts», pero ella no sale en defensa de los expertos: protesta porque alguien ha decidido por el visitante y no lo reconoce.", "B": "El cartel dice justo lo contrario, que no hay una forma correcta de mirar." } }
       ]
     },
     {
@@ -45,16 +45,16 @@
         { "s": "W", "t": "I wouldn't ask if I wasn't. You're good with people." }
       ],
       "questions": [
-        { "n": 3, "stem": "Why does the woman mention the flour bin?",
-          "options": ["to illustrate a drawback of learning by example", "to suggest that he should have read the manual", "to hint that he is not ready to teach other people"],
-          "answer": "A", "evidence": ["And who else leaves the flour bin open all night?", "put somebody next to Frank and you get another Frank"],
-          "why": "Él presume de haberlo aprendido todo al lado de Frank, y ella le hace ver que también se le pegó una mala costumbre: «put somebody next to Frank and you get another Frank».",
-          "others": { "B": "El manual acaba de terminarlo; él no ha podido usarlo. Lo menciona para explicar por qué lo ha escrito.", "C": "Al final le encarga a la chica nueva y le dice que se le da bien la gente." } },
-        { "n": 4, "stem": "What change does the man recommend?",
-          "options": ["altering the stage at which the manual is used", "reducing the manual to the most essential points", "replacing the manual with practical experience"],
-          "answer": "A", "evidence": ["But what if they didn't get it until the second week?", "Then when they do open it, they'll be going, oh, so that's why we do that!"],
-          "why": "Propone darlo en la segunda semana, cuando ya se hayan equivocado unos días y entiendan el porqué de cada cosa.",
-          "others": { "B": "Su «very, um, thorough» y lo de la página treinta y uno apuntan ahí, pero aclara que no quitaría ni una palabra («I wouldn't cut a word»).", "C": "Defiende aprender al lado de alguien, pero durante unos días y antes del manual, no en su lugar." } }
+        { "n": 3, "stem": "What does the man say about the manual?",
+          "options": ["Some parts of it should be taken out.", "It includes everything that it should.", "The staff should have helped to write it."],
+          "answer": "B", "evidence": ["No, it's all in there! I wouldn't cut a word."],
+          "why": "No falta nada («it's all in there») ni sobra una palabra. Lo que le preocupa es cuándo se va a leer.",
+          "others": { "A": "Parece que va por ahí con «very, um, thorough» y lo de la página treinta y uno, pero aclara que no quitaría ni una palabra.", "C": "Cuenta que él lo aprendió todo al lado de Frank, pero no se queja de que ella lo escribiera sola." } },
+        { "n": 4, "stem": "What does the woman ask the man to do?",
+          "options": ["take charge of a new member of staff", "make a shorter version of the manual", "talk to Frank about his bad habits"],
+          "answer": "A", "evidence": ["Do you want to try it with the girl who's starting on Monday?", "You're good with people."],
+          "why": "Le propone probar su idea con la chica que empieza el lunes, porque se le da bien la gente.",
+          "others": { "B": "Lo de abreviarlo no lo pide nadie. Él propone cambiar el momento de entregarlo y ella acepta la idea.", "C": "Se ríen de que Frank deje abierto el cubo de la harina y de que se le haya pegado a él, pero ella no le pide que hable con Frank." } }
       ]
     },
     {
@@ -69,16 +69,16 @@
         { "s": "W", "t": "I'd always assumed it was the chicks. Who doesn't love a chick? And then a lorry driver wrote to us. He does twenty pictures every night before bed. And one of his nests had been empty for three days, and was everything all right? His nests! That stopped me in my tracks. I'd gone looking for some free help, to be blunt. And there were all these people out there, keeping an eye on them for me." }
       ],
       "questions": [
-        { "n": 5, "stem": "What did the scientist discover about the volunteers' counts?",
-          "options": ["They need to be checked by a trained person.", "They become less accurate as the week goes on.", "They are dependable when taken as a whole."],
-          "answer": "C", "evidence": ["one person can be miles out", "once you put their answers together, well, they beat me"],
-          "why": "Una persona sola puede equivocarse muchísimo, pero al juntar las respuestas de un grupo el resultado era mejor que el de ella («they beat me»).",
-          "others": { "A": "Los comprobó en secreto porque no se fiaba, y descubrió que acertaban más que ella.", "B": "La que empeoraba el viernes por la tarde era ella: «they were thrashing me», le daban una paliza." } },
-        { "n": 6, "stem": "What did the lorry driver's message make the scientist realise?",
-          "options": ["The volunteers were giving up too much of their time.", "The volunteers felt a sense of responsibility.", "The volunteers were mainly attracted by the chicks."],
-          "answer": "B", "evidence": ["one of his nests had been empty for three days, and was everything all right? His nests! That stopped me in my tracks.", "And there were all these people out there, keeping an eye on them for me."],
-          "why": "El camionero hablaba de «sus» nidos y se preocupó al ver uno vacío. Ella buscaba ayuda gratis y se encontró con gente que cuidaba de los pingüinos («keeping an eye on them»).",
-          "others": { "A": "Cuenta que el camionero mira veinte fotos cada noche, pero no le parece demasiado. Lo que la deja parada es que hable de «sus» nidos («His nests!»).", "C": "Eso es lo que siempre había supuesto («I'd always assumed») y lo que el mensaje desmiente." } }
+        { "n": 5, "stem": "What does the scientist say about the volunteers as individuals?",
+          "options": ["They are capable of serious mistakes.", "They tend to be more accurate than she is.", "They do worse as the week goes on."],
+          "answer": "A", "evidence": ["And, yes, one person can be miles out. We had a chap who was counting the rocks!"],
+          "why": "Una persona sola puede equivocarse muchísimo («miles out»): uno contaba las rocas. Lo fiable es el conjunto de todas las respuestas.",
+          "others": { "B": "La superan, pero solo cuando se juntan las respuestas de muchos: «once you put their answers together».", "C": "La que empeoraba el viernes por la tarde era ella: «they were thrashing me», le daban una paliza." } },
+        { "n": 6, "stem": "What effect did the lorry driver's letter have on the scientist?",
+          "options": ["It confirmed her ideas about the volunteers.", "It made her worry about some of the birds.", "It gave her more respect for the volunteers."],
+          "answer": "C", "evidence": ["That stopped me in my tracks. I'd gone looking for some free help, to be blunt. And there were all these people out there, keeping an eye on them for me."],
+          "why": "Buscaba ayuda gratis, pero el camionero hablaba de los nidos como si fueran suyos («His nests!»). La carta la dejó parada («stopped me in my tracks»): aquella gente cuidaba de los pingüinos con ella.",
+          "others": { "A": "Al contrario: creía que participaban porque los polluelos son monos, y la carta le mostró que había algo más.", "B": "El preocupado por el nido vacío era el camionero. Ella habla de lo que descubrió sobre los voluntarios." } }
       ]
     }
   ]

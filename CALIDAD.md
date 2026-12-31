@@ -97,6 +97,23 @@ Fotos más flojas, que se han mantenido: `harp-carrier` (posada) y `night-laptop
 
 Con el emulador de Firebase y las reglas puestas: 11 pruebas de reglas y sincronización y 4 en el navegador, con la ventana de Google del emulador. Cubren dos personas que no pueden leer, listar, escribir ni borrar lo del otro; la misma persona en dos dispositivos, también sin conexión y con un corte a mitad; el cambio de cuenta en un dispositivo compartido y el borrado total. No se ha probado con un proyecto real de Firebase.
 
+## Preguntas que se adivinaban sin leer ni oír
+
+Las revisiones a ciegas comprueban que la clave es correcta, pero no que haga falta el texto. Para medirlo, un agente contestó las 198 preguntas de opción múltiple de Reading 5 y Listening 1 y 3 viendo solo el enunciado y las opciones. Acertó 186: la respuesta correcta era siempre la más matizada o sorprendente. Se rehicieron casi todas las opciones y se volvió a medir con agentes que no las habían visto.
+
+| | Al azar | Antes | Ahora |
+|---|---|---|---|
+| Reading 5 | 25 % | 98 % | 82 % |
+| Listening 1 | 33 % | 94 % | 67 % |
+| Listening 3 | 25 % | 89 % | 73 % |
+
+- **Con el texto o el guion delante,** la versión final se resolvió a ciegas: 198 de 198. Las pocas opciones que el último revisor vio defendibles se cambiaron después y no han tenido otra pasada: `rue5-m3` 6, `rue5-005` 6, `rue5-007` 1 y 6, `rue5-006` 5, `lis3-m3` 3, `lis3-002` 4 y `lis3-m1` 3.
+- **Límite:** siguen siendo más adivinables de lo deseable, sobre todo en Reading 5. No hay una cifra comparable de los exámenes reales: un modelo puede haberlos visto antes, así que la medida no valdría.
+
+## Listening de los simulacros
+
+12 ejercicios nuevos, 90 preguntas. Aciertos a ciegas sobre el guion: 90 de 90. Se corrigieron 10 de los 12, sobre todo por preguntas previsibles.
+
 ## Gramática y listas
 
 Los 15 temas de la segunda entrega los escribieron unos agentes y los revisaron otros: primero resolvieron los 298 ejercicios sin ver la clave y después leyeron la teoría y las explicaciones.

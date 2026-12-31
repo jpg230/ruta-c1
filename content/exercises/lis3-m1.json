@@ -1,0 +1,262 @@
+{
+  "id": "lis3-m1",
+  "part": "lis3",
+  "level": "examen",
+  "mock": true,
+  "title": "One town at a time",
+  "topic": "Viajes y libros",
+  "intro": "You will hear a radio interview with Duncan Shaw and Abby Kessler, who run a small company that publishes travel guides.",
+  "audio": "lis3-m1",
+  "speakers": {
+    "I": {
+      "name": "Interviewer",
+      "voice": "p236"
+    },
+    "D": {
+      "name": "Duncan",
+      "voice": "p274"
+    },
+    "A": {
+      "name": "Abby",
+      "voice": "p294"
+    }
+  },
+  "script": [
+    {
+      "s": "I",
+      "t": "My guests publish travel guides, and very odd ones. Each book covers one small town. Duncan Shaw, Abby Kessler, welcome. Duncan, you used to write for one of the big names."
+    },
+    {
+      "s": "D",
+      "t": "I did, for nine years. The money was a joke, but I'd have done it for sandwiches! I loved it, living out of a bag, a different bed every night. And then one day my editor rang, charming man, and said, could you do us two hundred words on this little island, by Friday? I said, I've never been there. And he said, well, who's going to know?"
+    },
+    {
+      "s": "I",
+      "t": "And did you do it?"
+    },
+    {
+      "s": "D",
+      "t": "I did it! That's the awful part. I looked at some photographs, and I wrote about the smell of the harbour. The smell! And a lady wrote in to say how much she'd enjoyed it. After that, I couldn't look at my own name on the cover."
+    },
+    {
+      "s": "I",
+      "t": "Abby, you were an accountant at the time."
+    },
+    {
+      "s": "A",
+      "t": "I was a very happy accountant! I'd moved over here from Boston, I had a great job, and I was not looking for an adventure. Duncan was a friend of a friend, and he needed somebody to check his numbers. One town per book! No advertising! Nobody else was doing it, and I could see why! I told him it was the worst business plan I'd ever seen in my life.",
+      "mood": "divertido"
+    },
+    {
+      "s": "D",
+      "t": "She did. She underlined it."
+    },
+    {
+      "s": "A",
+      "t": "But he'd stuck a few sample pages in the back, about a bench outside a railroad station. That's all it was, who sits on this bench. And I was reading it on the bus, and when I looked up, I was four miles past my house! I don't do that. I'm a numbers person! So I figured, if he can do that to me, maybe there's something here."
+    },
+    {
+      "s": "I",
+      "t": "And the readers? Are they always happy?"
+    },
+    {
+      "s": "D",
+      "t": "Not always! We had a letter from a man who'd walked two miles to a café we'd recommended, and it was shut. Four pages, he wrote. He was livid! But by page two it's pouring with rain, and he's sheltering in a boat shed with a fisherman. By page three they're sharing a crab. By page four he's been invited to the daughter's wedding! And then he signs off, yours, deeply disappointed.",
+      "mood": "divertido"
+    },
+    {
+      "s": "I",
+      "t": "Did you apologise?"
+    },
+    {
+      "s": "D",
+      "t": "I sent him a thank-you card! I've got that letter framed, over my desk. Because that's it, isn't it? Nobody ever told their grandchildren about a nice café that was open."
+    },
+    {
+      "s": "I",
+      "t": "But why do I need a book at all? I've got a phone, and a thousand reviews."
+    },
+    {
+      "s": "A",
+      "t": "Oh, I use them! Duncan pretends he doesn't know me, but if it's nine at night and my kids are starving, I want that phone."
+    },
+    {
+      "s": "D",
+      "t": "I can't bear the things! One star, the sea was too cold! Who are these people? I wouldn't trust them to choose me a pair of socks!",
+      "mood": "molesto"
+    },
+    {
+      "s": "A",
+      "t": "They're just folks, Duncan. Most of them are pretty sensible. What bugs me is, everybody's looking at the same list. So you've got this whole beautiful city, and two hundred people standing in line for the same pancake."
+    },
+    {
+      "s": "D",
+      "t": "Ah, well, now you're talking. And three streets away there's not a soul! You could lie down in the road."
+    },
+    {
+      "s": "I",
+      "t": "But haven't you drawn a few crowds yourselves? I'm thinking of a certain village."
+    },
+    {
+      "s": "A",
+      "t": "Ouch! Yes. So, a lady wrote us that since our book came out, she couldn't get into her own bakery. And I thought, come on, we've sold four hundred copies, it can't be us! So I drove down there on a Saturday, and there were nine people sitting on the churchyard wall, and every one of them had our book."
+    },
+    {
+      "s": "I",
+      "t": "What did you do?"
+    },
+    {
+      "s": "A",
+      "t": "I bought everybody a cup of tea, and I asked them what we should change. And what they wanted out was the beach. My beach! It was the best page in the book! I argued for about a week. And then it hit me, they've been looking after that beach for two hundred years, and I'd been there twice. So it's gone, and I don't lose any sleep over it."
+    },
+    {
+      "s": "I",
+      "t": "And what's next?"
+    },
+    {
+      "s": "D",
+      "t": "My own town! I've lived there for thirty-one years, and I've been putting it off since we started. Everybody says, oh, lovely, that one'll write itself. Well, it won't! I went down the high street with a notebook, and when I got home I'd written, shop, shop, bank, shop."
+    },
+    {
+      "s": "A",
+      "t": "He showed it to me. It was very accurate.",
+      "mood": "divertido"
+    },
+    {
+      "s": "D",
+      "t": "And it's full of marvellous things, people keep telling me so! But I must have walked past that town hall ten thousand times, and I couldn't tell you what colour the door is. So Abby's going to write it, and I'm going to carry her bag. I've told her, if she wants to be rude about my garden, she can."
+    },
+    {
+      "s": "A",
+      "t": "Oh, I've already started."
+    },
+    {
+      "s": "I",
+      "t": "Duncan Shaw, Abby Kessler, thank you both."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "What does Duncan say about the piece he wrote on an island?",
+      "options": [
+        "He asked for his name to be left off it.",
+        "A reader guessed that it was not genuine.",
+        "One of his readers was pleased with it.",
+        "He agreed to it because he needed the money."
+      ],
+      "answer": "C",
+      "evidence": [
+        "And a lady wrote in to say how much she'd enjoyed it."
+      ],
+      "why": "Una lectora escribió para decir cuánto le había gustado, y eso le hizo sentirse peor, porque Duncan nunca había estado en la isla.",
+      "others": {
+        "A": "Dejó de soportar ver su nombre en la portada, señal de que allí estaba. No cuenta que pidiera quitarlo.",
+        "B": "Es lo que cabría temer, pero la lectora que escribió no sospechó nada: había disfrutado con el texto.",
+        "D": "Le pagaban una miseria («The money was a joke») y habría trabajado por unos bocadillos. El dinero no fue el motivo."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "What made Abby take Duncan's idea seriously?",
+      "options": [
+        "the quality of some of his writing",
+        "the fact that it had not been tried before",
+        "a visit to one of the places he described",
+        "the good humour he showed when she criticised it"
+      ],
+      "answer": "A",
+      "evidence": [
+        "when I looked up, I was four miles past my house!",
+        "So I figured, if he can do that to me, maybe there's something here."
+      ],
+      "why": "Las páginas de muestra sobre un banco de la estación la engancharon tanto que se pasó cuatro millas de su casa.",
+      "others": {
+        "B": "Que nadie más lo hiciera le parecía una mala señal: «I could see why!».",
+        "C": "Leyó sobre el banco de una estación, pero iba en el autobús camino de su casa. No fue a verlo.",
+        "D": "Duncan cuenta con gracia que ella subrayó su crítica, pero lo que la convenció fue lo que leyó."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "What does Duncan say about the man who wrote to complain about a café?",
+      "options": [
+        "He wanted the café to be taken out of the guide.",
+        "He was treated kindly by people that he met.",
+        "He received an apology for the mistake.",
+        "He made Duncan check his facts more carefully."
+      ],
+      "answer": "B",
+      "evidence": [
+        "By page three they're sharing a crab. By page four he's been invited to the daughter's wedding!"
+      ],
+      "why": "Encontró el café cerrado, pero un pescador compartió con él un cangrejo y acabó invitado a la boda de su hija.",
+      "others": {
+        "A": "Escribió cuatro páginas, furioso porque el café estaba cerrado, pero Duncan no cuenta que pidiera quitarlo de la guía.",
+        "C": "Cuando le preguntan si se disculpó, Duncan responde que le mandó una tarjeta de agradecimiento.",
+        "D": "La información falló, pero Duncan no lo lamenta: tiene la carta enmarcada y no habla de revisar nada."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "How does Abby's view of online reviews differ from Duncan's?",
+      "options": [
+        "She believes that they are bad for some cities.",
+        "She consults them when working on the guides.",
+        "She sees them as competition for the books.",
+        "She has more respect for the people who write them."
+      ],
+      "answer": "D",
+      "evidence": [
+        "I can't bear the things! One star, the sea was too cold! Who are these people?",
+        "They're just folks, Duncan. Most of them are pretty sensible."
+      ],
+      "why": "Duncan no se fiaría de esa gente ni para comprar unos calcetines. Abby los defiende: casi todos son bastante sensatos («pretty sensible»).",
+      "others": {
+        "A": "Le molesta que todos acaben en la misma cola, pero en eso Duncan le da la razón: «now you're talking».",
+        "B": "Las mira cuando es tarde y sus hijos tienen hambre, no para preparar las guías.",
+        "C": "Es el presentador quien pregunta para qué hace falta un libro. Abby no las ve como rivales: las usa."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "How did Abby respond when villagers asked her to take out the beach?",
+      "options": [
+        "She refused for several days to accept the idea.",
+        "She saw immediately that they were right.",
+        "She offered to take out something else.",
+        "She said the book had not sold enough to matter."
+      ],
+      "answer": "A",
+      "evidence": [
+        "It was the best page in the book! I argued for about a week."
+      ],
+      "why": "Era su página favorita y estuvo una semana discutiendo, hasta que comprendió que los vecinos llevaban dos siglos cuidando aquella playa.",
+      "others": {
+        "B": "Acabó dándoles la razón, pero después de una semana de discusión.",
+        "C": "Les preguntó qué debían cambiar, pero no propuso quitar otra cosa a cambio.",
+        "D": "Lo de los cuatrocientos ejemplares lo pensó antes de ir, y allí vio que todos llevaban su libro."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "What does Duncan say about the book on his own town?",
+      "options": [
+        "He is too fond of the place to be fair to it.",
+        "He has been put off by how dull the town is.",
+        "He expected it to be the easiest one to write.",
+        "He made an attempt at it that did not go well."
+      ],
+      "answer": "D",
+      "evidence": [
+        "I went down the high street with a notebook, and when I got home I'd written, shop, shop, bank, shop."
+      ],
+      "why": "Salió con un cuaderno y volvió con «shop, shop, bank, shop». Ha pasado tantas veces por allí que ya no ve nada, así que lo escribirá Abby.",
+      "others": {
+        "A": "Deja que Abby critique su jardín si quiere, pero no dice que el cariño le impida ser justo. El problema es que ya no se fija.",
+        "B": "Reconoce que está lleno de cosas estupendas («full of marvellous things»).",
+        "C": "Eso se lo dicen los demás («that one'll write itself»). Él lleva aplazándolo desde que empezaron."
+      }
+    }
+  ]
+}

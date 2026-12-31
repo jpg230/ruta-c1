@@ -1,0 +1,293 @@
+{
+  "id": "lis1-m2",
+  "part": "lis1",
+  "level": "examen",
+  "mock": true,
+  "title": "Una casa, unas prácticas y una voz",
+  "topic": "Vivienda, estudios y profesiones",
+  "extracts": [
+    {
+      "audio": "lis1-m2-1",
+      "context": "You hear a couple talking about a house they have just been to see.",
+      "speakers": {
+        "W": {
+          "name": "Woman",
+          "voice": "p236"
+        },
+        "M": {
+          "name": "Man",
+          "voice": "p254"
+        }
+      },
+      "script": [
+        {
+          "s": "W",
+          "t": "Well, I could move in this afternoon! Did you see that kitchen? The light!",
+          "mood": "alegre"
+        },
+        {
+          "s": "M",
+          "t": "I saw the bus stop. Right under the bedroom window!"
+        },
+        {
+          "s": "W",
+          "t": "Oh, you'd stop hearing it after a week. We used to live above a chip shop, for heaven's sake!"
+        },
+        {
+          "s": "M",
+          "t": "No, that's true. And the damp upstairs, well, that's only paint and patience. It was the chap himself I didn't like. I asked him why they were leaving, perfectly friendly, and he started telling me about the boiler! So I asked him again, and he showed me the boiler!"
+        },
+        {
+          "s": "W",
+          "t": "It was a very nice boiler.",
+          "mood": "divertido"
+        },
+        {
+          "s": "M",
+          "t": "Nobody's that fond of a boiler! He's hiding something, I'm telling you."
+        },
+        {
+          "s": "W",
+          "t": "Hm. The agent says there's another couple going round tomorrow, with cash."
+        },
+        {
+          "s": "M",
+          "t": "Agents always say that!"
+        },
+        {
+          "s": "W",
+          "t": "I know, I know, and I won't be rushed. But I'd hate to lose it. Look, did you see the lady next door, pulling up weeds? She was dying to talk to us! I'm going to pop back with a box of biscuits and see what she's got to say about the place."
+        },
+        {
+          "s": "M",
+          "t": "You can't bribe the neighbours!"
+        },
+        {
+          "s": "W",
+          "t": "Watch me! And if it's all fine, we ring the agent on Monday, and you never say the word boiler again.",
+          "mood": "divertido"
+        }
+      ],
+      "questions": [
+        {
+          "n": 1,
+          "stem": "What do the couple agree about?",
+          "options": [
+            "The noise outside would not bother them for long.",
+            "The owner was trying to hide something.",
+            "They will have to make a decision quickly."
+          ],
+          "answer": "A",
+          "evidence": [
+            "Oh, you'd stop hearing it after a week.",
+            "No, that's true."
+          ],
+          "why": "Ella dice que en una semana dejarían de oír el autobús, porque ya vivieron encima de una freiduría, y él le da la razón: «No, that's true».",
+          "others": {
+            "B": "Lo sospecha él. Ella bromea con que la caldera («boiler») era muy bonita y no se pronuncia.",
+            "C": "La agencia habla de otra pareja interesada, pero él no se lo cree y ella no quiere que le metan prisa: «I won't be rushed»."
+          }
+        },
+        {
+          "n": 2,
+          "stem": "What does the woman decide to do next?",
+          "options": [
+            "put some more questions to the owner",
+            "ring the agent about the other buyers",
+            "speak to someone who lives nearby"
+          ],
+          "answer": "C",
+          "evidence": [
+            "I'm going to pop back with a box of biscuits and see what she's got to say about the place."
+          ],
+          "why": "Va a volver con unas galletas para sonsacar a la vecina, que tenía muchas ganas de hablar.",
+          "others": {
+            "A": "Él ya le preguntó dos veces al dueño y solo le habló de la caldera. Ella prefiere acudir a otra persona.",
+            "B": "A la agencia llamará el lunes, si todo está bien, y para seguir adelante con la casa."
+          }
+        }
+      ]
+    },
+    {
+      "audio": "lis1-m2-2",
+      "context": "You hear two students talking about a period of work experience that the man has just done at a local newspaper.",
+      "speakers": {
+        "W": {
+          "name": "Woman",
+          "voice": "p276"
+        },
+        "M": {
+          "name": "Man",
+          "voice": "p243"
+        }
+      },
+      "script": [
+        {
+          "s": "W",
+          "t": "You're back! How was the paper? Did they let you write anything?"
+        },
+        {
+          "s": "M",
+          "t": "Did they! By the Wednesday I was covering a council meeting, all on my own! And I'd thought I'd be making the tea for three weeks!",
+          "mood": "alegre"
+        },
+        {
+          "s": "W",
+          "t": "That's brilliant! So you're going to be a journalist, then?"
+        },
+        {
+          "s": "M",
+          "t": "Well, you'd think so, wouldn't you? I loved the writing, and the people were great. But there was this man who'd lost his shop in a fire, and I had to ring him up. That same morning! And he told me everything, and they all said how good I was at it, and I put the phone down and I felt like a thief.",
+          "mood": "triste"
+        },
+        {
+          "s": "W",
+          "t": "Oh, I'd have cried."
+        },
+        {
+          "s": "M",
+          "t": "I did, a bit."
+        },
+        {
+          "s": "W",
+          "t": "No, but hang on. He did talk to you. When my grandad died, the only person who asked my gran about him properly was a girl from the local paper. Everybody else changed the subject! She's still got the article on her fridge."
+        },
+        {
+          "s": "M",
+          "t": "Really? She didn't mind?"
+        },
+        {
+          "s": "W",
+          "t": "Mind? They send each other Christmas cards!"
+        },
+        {
+          "s": "M",
+          "t": "Huh. I've still got his number, you know. I might ring him, just to see how he's getting on."
+        },
+        {
+          "s": "W",
+          "t": "You should. He might be glad of it."
+        }
+      ],
+      "questions": [
+        {
+          "n": 3,
+          "stem": "What did the man enjoy about his work experience?",
+          "options": [
+            "finding that strangers were willing to talk to him",
+            "being trusted to work by himself so soon",
+            "helping people to tell their own stories"
+          ],
+          "answer": "B",
+          "evidence": [
+            "By the Wednesday I was covering a council meeting, all on my own! And I'd thought I'd be making the tea for three weeks!"
+          ],
+          "why": "Está orgulloso de que lo mandaran solo a un pleno del ayuntamiento a los pocos días, cuando creía que iba a pasarse tres semanas haciendo té.",
+          "others": {
+            "A": "El hombre que perdió la tienda se lo contó todo, pero él se sintió como un ladrón («I felt like a thief»).",
+            "C": "Es más bien lo que sugiere ella con la historia de su abuela. Él no lo había visto así."
+          }
+        },
+        {
+          "n": 4,
+          "stem": "What does the woman say about her grandmother?",
+          "options": [
+            "She has kept in touch with a reporter she met.",
+            "She was unwilling to talk to the press at first.",
+            "She was upset by an article about her husband."
+          ],
+          "answer": "A",
+          "evidence": [
+            "the only person who asked my gran about him properly was a girl from the local paper",
+            "They send each other Christmas cards!"
+          ],
+          "why": "La chica del periódico local que le preguntó por su marido y ella todavía se felicitan la Navidad.",
+          "others": {
+            "B": "Los que evitaban el tema eran los demás («Everybody else changed the subject!»). No dice que a su abuela le costara hablar.",
+            "C": "Al contrario: todavía tiene el artículo en la nevera. Es él quien se teme que le sentara mal («She didn't mind?»)."
+          }
+        }
+      ]
+    },
+    {
+      "audio": "lis1-m2-3",
+      "context": "You hear part of an interview with an actor who records audiobooks.",
+      "speakers": {
+        "W": {
+          "name": "Interviewer",
+          "voice": "p240"
+        },
+        "M": {
+          "name": "Actor",
+          "voice": "p226"
+        }
+      },
+      "script": [
+        {
+          "s": "W",
+          "t": "Three hundred audiobooks! Don't you ever get tired of your own voice?"
+        },
+        {
+          "s": "M",
+          "t": "Constantly! My wife won't let me read the menu out in restaurants!",
+          "mood": "divertido"
+        },
+        {
+          "s": "W",
+          "t": "And what's the hardest part? All those characters, I imagine."
+        },
+        {
+          "s": "M",
+          "t": "Everyone thinks that! No, the characters are a treat. Give me a dragon and I'm happy all week! It's when you open the thing and, oh dear, it isn't very good. Because you can't skip a page, and you mustn't let on. If I sound bored for one second, I've lost you. So I sit there in my little box, and for four days I've got to be madly in love with it. Every single sentence!"
+        },
+        {
+          "s": "W",
+          "t": "And now computers are doing it. That must make you furious."
+        },
+        {
+          "s": "M",
+          "t": "People always hope I will be! I've listened to a few, and, well, if it's the instructions for a dishwasher, they're welcome to it! It's perfectly clear, and it never needs a glass of water. But I had a letter from a nurse once, who'd missed her stop on the night bus. It was the end of a love story, and she could hear I had a lump in my throat. And I did! I don't think you'll get that from a machine."
+        }
+      ],
+      "questions": [
+        {
+          "n": 5,
+          "stem": "What does the man find most difficult about his work?",
+          "options": [
+            "giving each character a different voice",
+            "not knowing how listeners will react",
+            "having to read books that he doesn't like"
+          ],
+          "answer": "C",
+          "evidence": [
+            "It's when you open the thing and, oh dear, it isn't very good. Because you can't skip a page, and you mustn't let on.",
+            "for four days I've got to be madly in love with it"
+          ],
+          "why": "Lo peor es que el libro sea malo, porque no puede saltarse páginas ni dejar que se le note («you mustn't let on»).",
+          "others": {
+            "A": "Es lo que cree todo el mundo. Para él, los personajes son un regalo («a treat»).",
+            "B": "Sabe que, si suena aburrido, pierde al oyente, pero lo que le cuesta es fingir que le encanta un libro malo."
+          }
+        },
+        {
+          "n": 6,
+          "stem": "What did a nurse tell the man in a letter?",
+          "options": [
+            "His voice helped her to relax after work.",
+            "She could tell that a story had moved him.",
+            "She preferred him to a computer."
+          ],
+          "answer": "B",
+          "evidence": [
+            "It was the end of a love story, and she could hear I had a lump in my throat."
+          ],
+          "why": "La enfermera notó que él tenía un nudo en la garganta («a lump in my throat») al leer el final de una historia de amor.",
+          "others": {
+            "A": "Lo escuchaba en el autobús nocturno, pero no para relajarse: estaba tan metida en la historia que se le pasó la parada.",
+            "C": "La comparación con las máquinas la hace él al contar la anécdota. La carta no hablaba de eso."
+          }
+        }
+      ]
+    }
+  ]
+}

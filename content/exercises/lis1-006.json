@@ -18,16 +18,16 @@
         { "s": "W", "t": "A year? It says June in the contract!" }
       ],
       "questions": [
-        { "n": 1, "stem": "How did the woman react to the changes made to her story?",
-          "options": ["She felt that losing a key character was a mistake.", "She was surprised at how little they bothered her.", "She hid her disappointment from those around her."],
-          "answer": "B", "evidence": ["I sat there with my arms folded, all ready to be outraged. And I waited. And it just didn't come."],
-          "why": "Estaba de brazos cruzados, lista para indignarse, y la indignación no llegó («it just didn't come»). Hasta pensó que la idea tendría que habérsele ocurrido a ella.",
-          "others": { "A": "Exclama que el hermano es medio libro, pero al verlo le pareció un acierto («that's neat»).", "C": "Los demás la tratan con pinzas porque suponen que está dolida. Ella no lo está, y lo que le extraña es que se lo pregunten así." } },
-        { "n": 2, "stem": "What problem does the woman have as a result of the series?",
-          "options": ["She has been asked to finish her next book early.", "She has lost some of her freedom to imagine a character.", "She has doubts about the choice of actress for a main role."],
-          "answer": "B", "evidence": ["I'd never really decided what she looked like, I'd left that nice and vague.", "it's her! It's that face! I can't write her any other way."],
-          "why": "Había dejado vago el aspecto de Anna. Ahora, al escribir el libro nuevo, solo le sale con la cara de la actriz: «I can't write her any other way».",
-          "others": { "A": "Tiene que entregar en junio y le agobia porque la cara de Anna tardará en borrarse, pero esa fecha ya figuraba en el contrato: nadie se la ha adelantado.", "C": "La actriz le parece maravillosa: «I wouldn't change a hair on her head», no le tocaría ni un pelo." } }
+        { "n": 1, "stem": "How did the man react when his own book was adapted for television?",
+          "options": ["He complained at length about what had been altered.", "He was too upset to watch how it ended.", "He tried to keep his disappointment to himself."],
+          "answer": "A", "evidence": ["When they did mine, I made a list of the changes.", "You read it to me. Over dinner. All of it."],
+          "why": "Hizo una lista de los cambios y se la leyó entera a la mujer durante una cena.",
+          "others": { "B": "Sí vio el final, y lo que más le dolió fue que era mejor que el suyo («their ending was better than mine»).", "C": "Se ha olvidado de que se lo contó, pero ella le recuerda que le leyó la lista completa: «All of it»." } },
+        { "n": 2, "stem": "What does the woman say about the actress who plays Anna?",
+          "options": ["She does not look as the woman had imagined.", "She brings out something in Anna that the book missed.", "She is an excellent choice for the part of Anna."],
+          "answer": "C", "evidence": ["And that actress is wonderful, I wouldn't change a hair on her head."],
+          "why": "Le parece maravillosa: «I wouldn't change a hair on her head», no le tocaría ni un pelo. Lo malo es que ahora no se la quita de la cabeza al escribir.",
+          "others": { "A": "Nunca había decidido cómo era Anna: «I'd left that nice and vague».", "B": "El cambio que mejora el libro, según ella, es la eliminación del hermano. De la actriz habla por su cara, no por lo que descubre del personaje." } }
       ]
     },
     {
@@ -46,16 +46,16 @@
         { "s": "M", "t": "Right. Maths. I'll take biscuits." }
       ],
       "questions": [
-        { "n": 3, "stem": "What concerns the man about the plan?",
-          "options": ["It may prove difficult to put into practice.", "It may be introduced before parents are ready.", "It may leave the real problem unsolved."],
-          "answer": "C", "evidence": ["We'll all pat each other on the back, job done, and at one minute past four they're walking into lampposts again. What have they learned? Nothing!"],
-          "why": "En clase funciona, pero teme que todos se feliciten («pat each other on the back») y que a las cuatro y un minuto los alumnos vuelvan a lo mismo sin haber aprendido nada.",
-          "others": { "A": "La prueba fue estupenda: por fin pudo terminar una frase. Lo que le preocupa es lo que pasa fuera del horario escolar.", "B": "Es la directora quien habla de los padres, y porque la llaman a diario pidiendo medidas." } },
-        { "n": 4, "stem": "How does the head teacher respond to the man's suggestion?",
-          "options": ["She rejects it because she needs quicker results.", "She thinks that it should be extended to the staff.", "She leaves it to him to overcome an obstacle."],
-          "answer": "C", "evidence": ["But I'm not the one who's going to tell the maths department. You go and find me that hour, and it's yours."],
-          "why": "La idea le gusta, pero alguien tiene que ceder esa hora y no va a ser ella quien se lo diga a los de matemáticas. Si él la consigue, es suya.",
-          "others": { "A": "Al principio dice que a los padres no puede contarles que se lo están pensando, pero de la clase semanal dice «I'm not saying no! I like it».", "B": "Bromea con sentarse al fondo porque a ella también le hace falta. No propone que la clase sea para profesores." } }
+        { "n": 3, "stem": "What does the man say about the trial?",
+          "options": ["It was too short to prove anything.", "It made his lessons run more smoothly.", "It was more popular with pupils than he had expected."],
+          "answer": "B", "evidence": ["No, the trial was lovely! I finished a sentence! I finished several!"],
+          "why": "Sin móviles en clase pudo terminar una frase, y hasta varias, sin interrupciones.",
+          "others": { "A": "No critica cuánto duró. Lo que le preocupa es que, al salir a las cuatro, los alumnos vuelvan a lo mismo.", "C": "A quien le encantó fue a él. De los alumnos solo dice que no habrán aprendido nada." } },
+        { "n": 4, "stem": "How does the head teacher respond to the man's idea of a weekly lesson?",
+          "options": ["She wants to see first whether the lockers work.", "She leaves it to him to make the arrangements.", "She suggests that parents should attend it too."],
+          "answer": "B", "evidence": ["But I'm not the one who's going to tell the maths department. You go and find me that hour, and it's yours."],
+          "why": "La idea le gusta, pero es él quien tiene que conseguir la hora y convencer a los de matemáticas.",
+          "others": { "A": "Tiene prisa por poner las taquillas, pero no hace depender la clase de su resultado: «I'm not saying no! I like it».", "C": "Los padres la llaman a diario para pedir medidas. Quien asistiría a la clase es ella: «I'd come and sit at the back myself»." } }
       ]
     },
     {
@@ -76,16 +76,16 @@
         { "s": "M", "t": "One weekend. All right, you're on." }
       ],
       "questions": [
-        { "n": 5, "stem": "What was the woman's reservation about the holiday?",
-          "options": ["Everything went according to plan.", "The route was too demanding for her.", "The food was of disappointing quality."],
-          "answer": "A", "evidence": ["The thing is, I can't fault it.", "And by Thursday I'd have given anything for a wrong turning."],
-          "why": "No le encuentra un solo fallo («I can't fault it»), y ahí está la pega: habría dado cualquier cosa por equivocarse de camino, porque los viajes que se recuerdan son los accidentados.",
-          "others": { "B": "Le duelen las piernas y baja la escalera de espaldas, pero no se queja de que fuera duro.", "C": "La sopa caliente es uno de los aciertos. La empanada terrible es de Norfolk, y la recuerda con cariño." } },
-        { "n": 6, "stem": "What point does the man make about organised holidays?",
-          "options": ["They are worth paying for because of the scenery.", "They make sense for a person in his position.", "They leave him with better memories than other trips."],
-          "answer": "B", "evidence": ["I've got two small children and one week a year. I'm not spending half of it in a ditch. If somebody else wants to hold the map, wonderful, here's my money."],
-          "why": "Tiene dos hijos pequeños y una semana al año. Por eso paga encantado para que otro lleve el mapa y no perder la mitad de los días.",
-          "others": { "A": "Las vistas de la costa le entusiasmaron, pero lo que dice que paga es que otro se ocupe de la ruta.", "C": "Reconoce que Norfolk también le encantó, aunque «afterwards», cuando ya había pasado." } }
+        { "n": 5, "stem": "What was the woman's criticism of the cycling holiday?",
+          "options": ["It was spoiled by other people in the group.", "It was harder than she had been told.", "It gave them little to look back on."],
+          "answer": "C", "evidence": ["And that's the one we still talk about, isn't it? The farmer, the tractor, that terrible pie. What'll we say about last week? Nice soup?"],
+          "why": "Del desastre de Norfolk todavía hablan. De esta semana, en la que todo fue perfecto, no les quedará nada que contar: «Nice soup?».",
+          "others": { "A": "Se burla de que él fuera cantando («We all heard»), pero no se queja de la gente.", "B": "Le duelen las piernas y baja la escalera de espaldas, pero no le echa la culpa a la organización: «I can't fault it»." } },
+        { "n": 6, "stem": "Why does the man prefer organised holidays?",
+          "options": ["He gets too little time off to waste any.", "He is less adventurous than he used to be.", "He enjoys being part of a larger group."],
+          "answer": "A", "evidence": ["I've got two small children and one week a year. I'm not spending half of it in a ditch."],
+          "why": "Solo dispone de una semana al año y no quiere perder la mitad en una zanja. Por eso paga para que otro lleve el mapa.",
+          "others": { "B": "Dice que Norfolk también le encantó, aunque fuera «afterwards», y acepta repetir un fin de semana sin organización. Lo que le falta es tiempo.", "C": "Subió la última cuesta cantando delante de todos, pero no menciona al grupo como razón." } }
       ]
     }
   ]

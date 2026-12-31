@@ -1,0 +1,294 @@
+{
+  "id": "lis1-m1",
+  "part": "lis1",
+  "level": "examen",
+  "mock": true,
+  "title": "Un mentor, un extra y el tiempo",
+  "topic": "Trabajo, cine y televisión",
+  "extracts": [
+    {
+      "audio": "lis1-m1-1",
+      "context": "You hear two colleagues talking about a scheme in which junior staff give advice to senior managers.",
+      "speakers": {
+        "W": {
+          "name": "Woman",
+          "voice": "p257"
+        },
+        "M": {
+          "name": "Man",
+          "voice": "p227"
+        }
+      },
+      "script": [
+        {
+          "s": "W",
+          "t": "So, how was it? Your first session with your, what do we call her, your mentor?"
+        },
+        {
+          "s": "M",
+          "t": "Priya. She's twenty-three. I've got jumpers older than that!",
+          "mood": "divertido"
+        },
+        {
+          "s": "W",
+          "t": "And did she teach you all about social media?"
+        },
+        {
+          "s": "M",
+          "t": "Well, that's what I'd braced myself for. I'd even, er, charged my phone. But no, she asked me how I run my Monday meeting, so I told her, and she said, and when do the rest of us get to speak? And I opened my mouth, and there wasn't an answer! Thirty years I've been running that meeting!"
+        },
+        {
+          "s": "W",
+          "t": "Ouch!"
+        },
+        {
+          "s": "M",
+          "t": "No, no, I was delighted! I've been on courses in very smart hotels that did me less good than that. What about you? You've got young Tom, haven't you?",
+          "mood": "alegre"
+        },
+        {
+          "s": "W",
+          "t": "On Thursday. And I'm all for it, I voted for the thing! And he's as sharp as anything. It's just, well, I'm the one who signs off his pay rise in the spring. Is he honestly going to sit there and tell me what I'm doing wrong? I wouldn't, in his shoes!"
+        },
+        {
+          "s": "M",
+          "t": "Hm. You could always swap. Get somebody from another department."
+        },
+        {
+          "s": "W",
+          "t": "Do you know, that hadn't even crossed my mind. Who do I ask, is it still Karen?"
+        },
+        {
+          "s": "M",
+          "t": "Second floor. Catch her before lunch."
+        }
+      ],
+      "questions": [
+        {
+          "n": 1,
+          "stem": "What does the man suggest about the question his mentor asked him?",
+          "options": [
+            "It was one that other staff had asked before.",
+            "It was too direct for a first meeting.",
+            "It was about something he had overlooked."
+          ],
+          "answer": "C",
+          "evidence": [
+            "And I opened my mouth, and there wasn't an answer! Thirty years I've been running that meeting!"
+          ],
+          "why": "Priya quiso saber cuándo hablan los demás en su reunión. En treinta años no se lo había planteado, y por eso se quedó sin respuesta.",
+          "others": {
+            "A": "Priya habla en nombre de todos («the rest of us»), pero a él la pregunta lo pilla por sorpresa: no tenía respuesta.",
+            "B": "La mujer cree que le dolió («Ouch!»), y él la corrige: «No, no, I was delighted!»."
+          }
+        },
+        {
+          "n": 2,
+          "stem": "What is the woman probably going to do?",
+          "options": [
+            "ask about changing her mentor",
+            "talk to Tom about her concerns",
+            "see how her first session goes"
+          ],
+          "answer": "A",
+          "evidence": [
+            "Do you know, that hadn't even crossed my mind. Who do I ask, is it still Karen?"
+          ],
+          "why": "Él le sugiere que le asignen a alguien de otro departamento. A ella no se le había ocurrido y pregunta enseguida con quién tiene que hablar.",
+          "others": {
+            "B": "Teme que Tom no se atreva a criticarla, porque ella le firma el aumento, pero no piensa planteárselo a él.",
+            "C": "La sesión está prevista para el jueves, pero en cuanto oye que puede cambiar se interesa por hacerlo."
+          }
+        }
+      ]
+    },
+    {
+      "audio": "lis1-m1-2",
+      "context": "You hear two friends talking about a day the man spent as an extra in a film.",
+      "speakers": {
+        "W": {
+          "name": "Woman",
+          "voice": "p240"
+        },
+        "M": {
+          "name": "Man",
+          "voice": "p274"
+        }
+      },
+      "script": [
+        {
+          "s": "W",
+          "t": "Here he is, the film star! Go on, who did you meet?",
+          "mood": "alegre"
+        },
+        {
+          "s": "M",
+          "t": "I met a goat. We walked across a bridge together. Eleven times!",
+          "mood": "divertido"
+        },
+        {
+          "s": "W",
+          "t": "A goat!"
+        },
+        {
+          "s": "M",
+          "t": "She was a professional. She'd done more films than I have. No, it was great. There's a lot of standing about, but I'd been told, so I'd taken a book. I knew I'd only be a dot in the distance. But I wasn't ready for the bread! There was this market stall, piled with lovely loaves, and I'd been up since four, so I reached out, and it was painted foam! It all was! You could've pushed the church over with one finger!"
+        },
+        {
+          "s": "W",
+          "t": "Oh, I'm so jealous!"
+        },
+        {
+          "s": "M",
+          "t": "Well, sign up! They need two hundred people for a battle in March."
+        },
+        {
+          "s": "W",
+          "t": "With my knee? No, I was thinking of Dad. Ever since he retired, he's sat in front of those costume dramas, shouting. They didn't have buttons like that! That's the wrong sort of hat! He'd be in heaven! And Mum would get the sofa back."
+        },
+        {
+          "s": "M",
+          "t": "He'd be a nightmare! He'd have them filming the whole thing again.",
+          "mood": "divertido"
+        },
+        {
+          "s": "W",
+          "t": "He would! Have you still got the form? I'll take it round tonight and leave it next to his tea."
+        }
+      ],
+      "questions": [
+        {
+          "n": 3,
+          "stem": "What surprised the man about being in the film?",
+          "options": [
+            "how many times one scene was repeated",
+            "how little of what he saw on the set was real",
+            "how experienced some of the other extras were"
+          ],
+          "answer": "B",
+          "evidence": [
+            "But I wasn't ready for the bread!",
+            "it was painted foam! It all was! You could've pushed the church over with one finger!"
+          ],
+          "why": "Quiso coger un pan y era espuma pintada, igual que todo lo demás: hasta la iglesia se habría caído con un dedo. «I wasn't ready for» indica que no se lo esperaba.",
+          "others": {
+            "A": "Cruzó el puente once veces y lo cuenta con gracia, pero de lo pesado del rodaje ya lo habían avisado («I'd been told»).",
+            "C": "La que tenía más películas que él era la cabra, y es una broma. De los demás extras no dice nada."
+          }
+        },
+        {
+          "n": 4,
+          "stem": "What does the woman intend to do?",
+          "options": [
+            "sign up for a day's filming in March",
+            "get a relative interested in being an extra",
+            "suggest her father as an adviser on costumes"
+          ],
+          "answer": "B",
+          "evidence": [
+            "Have you still got the form? I'll take it round tonight and leave it next to his tea."
+          ],
+          "why": "Le pide el formulario a su amigo para dejárselo a su padre junto a la cena, porque cree que salir en una película le encantaría («He'd be in heaven!»).",
+          "others": {
+            "A": "Él la anima a salir en la batalla de marzo, pero ella dice que no, por la rodilla.",
+            "C": "Su padre protesta por los botones y los sombreros que ve en la tele, pero ella lo quiere de extra. Lo de que corregiría el rodaje es una broma."
+          }
+        }
+      ]
+    },
+    {
+      "audio": "lis1-m1-3",
+      "context": "You hear part of a radio interview with a woman who presents the weather forecast on television.",
+      "speakers": {
+        "M": {
+          "name": "Interviewer",
+          "voice": "p254"
+        },
+        "W": {
+          "name": "Weather presenter",
+          "voice": "p276"
+        }
+      },
+      "script": [
+        {
+          "s": "M",
+          "t": "You've been telling us to take an umbrella for twenty years. Do people stop you in the street?"
+        },
+        {
+          "s": "W",
+          "t": "Stop me? They blame me! A man in the butcher's told me I'd ruined his daughter's wedding! As if I'd been up there with a bucket!",
+          "mood": "divertido"
+        },
+        {
+          "s": "M",
+          "t": "Doesn't that wear you down?"
+        },
+        {
+          "s": "W",
+          "t": "Not a bit! He'd planned that whole day around what I'd said, do you see? You don't get cross with somebody you've stopped listening to. No, if they ever start shrugging their shoulders at me, that's when I'll worry."
+        },
+        {
+          "s": "M",
+          "t": "And the science has moved on, of course."
+        },
+        {
+          "s": "W",
+          "t": "Oh, enormously. I can tell you about next Thursday now and keep a straight face. And the maps are gorgeous.",
+          "mood": "alegre"
+        },
+        {
+          "s": "W",
+          "t": "But I still only get ninety seconds! Ninety! And everybody wants a yes or a no. Will it rain on my barbecue? Well, the honest answer is, probably not, but it might, and here's why. And there's a man behind the camera waving at me to stop! So I say, mostly dry. And I go home thinking, that isn't really what I know.",
+          "mood": "molesto"
+        },
+        {
+          "s": "M",
+          "t": "I am actually having a barbecue on Saturday."
+        },
+        {
+          "s": "W",
+          "t": "Are you? Lovely! Probably not. But it might!",
+          "mood": "divertido"
+        }
+      ],
+      "questions": [
+        {
+          "n": 5,
+          "stem": "What does the woman say about the man who complained about his daughter's wedding?",
+          "options": [
+            "He had misunderstood her forecast.",
+            "He had upset her more than she showed.",
+            "He had taken her forecast seriously."
+          ],
+          "answer": "C",
+          "evidence": [
+            "He'd planned that whole day around what I'd said, do you see? You don't get cross with somebody you've stopped listening to."
+          ],
+          "why": "Había organizado todo el día según lo que ella dijo. Si se enfadó, es porque le hace caso, y a ella eso le parece buena señal.",
+          "others": {
+            "A": "La culpaba del mal tiempo, pero ella no dice que hubiera entendido mal el pronóstico.",
+            "B": "Le preguntan si estas cosas la desaniman y contesta «Not a bit!», ni lo más mínimo."
+          }
+        },
+        {
+          "n": 6,
+          "stem": "What does the woman say about the progress made in forecasting?",
+          "options": [
+            "It allows her to look further ahead.",
+            "It has made viewers less forgiving.",
+            "It has left her with less to explain."
+          ],
+          "answer": "A",
+          "evidence": [
+            "Oh, enormously. I can tell you about next Thursday now and keep a straight face."
+          ],
+          "why": "Ahora puede hablar del jueves de la semana que viene sin que le dé la risa («keep a straight face»), es decir, con seguridad.",
+          "others": {
+            "B": "Los espectadores se quejan y quieren un sí o un no, pero no lo relaciona con los avances.",
+            "C": "Es al revés: tiene mucho que explicar («and here's why») y solo noventa segundos."
+          }
+        }
+      ]
+    }
+  ]
+}

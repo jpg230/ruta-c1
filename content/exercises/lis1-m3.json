@@ -1,0 +1,293 @@
+{
+  "id": "lis1-m3",
+  "part": "lis1",
+  "level": "examen",
+  "mock": true,
+  "title": "Una granja, una novela y un silbato",
+  "topic": "Escuela, lectura y deporte",
+  "extracts": [
+    {
+      "audio": "lis1-m3-1",
+      "context": "You hear two primary school teachers talking after a class trip to a farm.",
+      "speakers": {
+        "W": {
+          "name": "Woman",
+          "voice": "p231"
+        },
+        "M": {
+          "name": "Man",
+          "voice": "p243"
+        }
+      },
+      "script": [
+        {
+          "s": "W",
+          "t": "Thirty out, and thirty back! I've counted them twice!",
+          "mood": "alegre"
+        },
+        {
+          "s": "M",
+          "t": "Thirty and a chicken.",
+          "mood": "divertido"
+        },
+        {
+          "s": "W",
+          "t": "Don't! How did she get it into that lunch box? And did you hear them, asking which cow does the chocolate milk?"
+        },
+        {
+          "s": "M",
+          "t": "Oh, they ask that every year. No, I was watching Liam. That boy hasn't sat still since September! And he stood next to that sheep for forty minutes, holding a bucket, and he never made a sound. I kept looking round to see what was wrong!"
+        },
+        {
+          "s": "W",
+          "t": "Bless him. You know what I'd get rid of? That wretched worksheet! There's a lamb being born, right in front of them, and somebody says, what's question six? And down go all the heads!"
+        },
+        {
+          "s": "M",
+          "t": "I know! How many gates can you see? Who on earth wrote that?"
+        },
+        {
+          "s": "W",
+          "t": "You did!"
+        },
+        {
+          "s": "M",
+          "t": "Did I? Well, I'm an idiot. Put it in the bin!",
+          "mood": "divertido"
+        },
+        {
+          "s": "W",
+          "t": "And I'd want a few more adults next time. Four of us, with all those tractors about!"
+        },
+        {
+          "s": "M",
+          "t": "Oh, I thought four was plenty. More grown-ups just means more chatting. Now, another hour, that I would like. We'd only just got our boots muddy!"
+        },
+        {
+          "s": "W",
+          "t": "Another hour? I'd have been asleep in the straw!"
+        }
+      ],
+      "questions": [
+        {
+          "n": 1,
+          "stem": "What did the man notice about Liam?",
+          "options": [
+            "He knew more about animals than the others.",
+            "He was much calmer than he usually is.",
+            "He was upset by something that he saw."
+          ],
+          "answer": "B",
+          "evidence": [
+            "That boy hasn't sat still since September! And he stood next to that sheep for forty minutes, holding a bucket, and he never made a sound."
+          ],
+          "why": "Liam no para quieto en clase y se pasó cuarenta minutos callado junto a una oveja.",
+          "others": {
+            "A": "Los niños preguntaban qué vaca da el batido de chocolate, pero de Liam no dice que supiera más que nadie.",
+            "C": "Al profesor le extrañó tanto silencio que miraba por si pasaba algo («to see what was wrong»), pero no pasaba nada: estaba tranquilo."
+          }
+        },
+        {
+          "n": 2,
+          "stem": "The two teachers agree that next time",
+          "options": [
+            "the worksheet should have better questions.",
+            "the visit should last longer.",
+            "there should be no written work."
+          ],
+          "answer": "C",
+          "evidence": [
+            "You know what I'd get rid of? That wretched worksheet!",
+            "Well, I'm an idiot. Put it in the bin!"
+          ],
+          "why": "Ella quiere quitar la ficha («worksheet») porque distraía a los niños, y él, al enterarse de que la escribió él mismo, pide que la tiren a la basura.",
+          "others": {
+            "A": "Se ríen de la pregunta de las verjas, pero no quieren mejorar la ficha, sino eliminarla.",
+            "B": "Lo dice él. Ella estaba agotada: se habría quedado dormida en la paja."
+          }
+        }
+      ]
+    },
+    {
+      "audio": "lis1-m3-2",
+      "context": "You hear two friends talking about a novel they have both read for their book club.",
+      "speakers": {
+        "M": {
+          "name": "Man",
+          "voice": "p226"
+        },
+        "W": {
+          "name": "Woman",
+          "voice": "p276"
+        }
+      },
+      "script": [
+        {
+          "s": "M",
+          "t": "Well? Did you finish it?"
+        },
+        {
+          "s": "W",
+          "t": "At three o'clock this morning! I was reading in the bath until the water went cold!",
+          "mood": "alegre"
+        },
+        {
+          "s": "M",
+          "t": "Really? A woman goes home to an island and paints a gate!"
+        },
+        {
+          "s": "W",
+          "t": "Oh, come on! It isn't about the gate!"
+        },
+        {
+          "s": "M",
+          "t": "No, I know, and I don't mind a slow book. It's beautifully written, too, I'll give her that. It was the sister who spoiled it for me. Everybody keeps saying how cruel she was, and what does she actually do? She makes soup! Show me her being horrible! Just once! Otherwise I've only got their word for it."
+        },
+        {
+          "s": "W",
+          "t": "But that's exactly what kept me awake! What if they've all got it wrong? What if she wasn't cruel at all, and it's just what that family likes to say? I went back and looked, and the book never tells you. It's up to you!"
+        },
+        {
+          "s": "M",
+          "t": "Oh. Oh, that's rather clever."
+        },
+        {
+          "s": "W",
+          "t": "Isn't it? I mean, I'd guessed about the letter by page ten, but I didn't care."
+        },
+        {
+          "s": "M",
+          "t": "I hadn't guessed about the letter."
+        },
+        {
+          "s": "W",
+          "t": "You must have been asleep!",
+          "mood": "divertido"
+        },
+        {
+          "s": "M",
+          "t": "Possibly. Look, don't say any of this on Friday, will you? I'd like to say it myself."
+        }
+      ],
+      "questions": [
+        {
+          "n": 3,
+          "stem": "What spoiled the novel for the man?",
+          "options": [
+            "It accuses a character without giving any proof.",
+            "It expects readers to like an unpleasant character.",
+            "It takes too long to reveal an important secret."
+          ],
+          "answer": "A",
+          "evidence": [
+            "Everybody keeps saying how cruel she was, and what does she actually do? She makes soup!",
+            "Otherwise I've only got their word for it."
+          ],
+          "why": "Todos dicen que la hermana era cruel, pero el libro no lo enseña en ningún momento: solo la vemos haciendo sopa.",
+          "others": {
+            "B": "De la hermana se dice que era cruel, pero su queja no es que tenga que caerle bien, sino que nada demuestra que fuera así.",
+            "C": "Aclara que no le molesta un libro lento, y ni siquiera se había dado cuenta de lo de la carta."
+          }
+        },
+        {
+          "n": 4,
+          "stem": "What does the man want the woman to do at the book club?",
+          "options": [
+            "avoid mentioning the idea she has told him",
+            "explain her theory to the other members",
+            "support him when he criticises the book"
+          ],
+          "answer": "A",
+          "evidence": [
+            "Look, don't say any of this on Friday, will you? I'd like to say it myself."
+          ],
+          "why": "La interpretación de ella le parece muy ingeniosa («rather clever») y quiere presentarla él el viernes, así que le pide que no diga nada.",
+          "others": {
+            "B": "Quiere que el grupo la oiga, pero de su boca: «I'd like to say it myself».",
+            "C": "Empezó criticando la novela, pero la idea de ella le ha hecho verla de otra manera, y no le pide apoyo."
+          }
+        }
+      ]
+    },
+    {
+      "audio": "lis1-m3-3",
+      "context": "You hear part of an interview with a woman who is a football referee.",
+      "speakers": {
+        "M": {
+          "name": "Interviewer",
+          "voice": "p274"
+        },
+        "W": {
+          "name": "Referee",
+          "voice": "p257"
+        }
+      },
+      "script": [
+        {
+          "s": "M",
+          "t": "Every Saturday, a few hundred people tell you that you're blind. Why on earth do you do it?"
+        },
+        {
+          "s": "W",
+          "t": "My mother would like to know that too! Well, I used to play, and I was never terribly good, I was always on the bench. And then a friend said, you argue with every referee you meet, have a go yourself! I thought I'd hate it. But I'm right there! I can hear their boots, I can hear them breathing. When I was a player, I had a blanket round my knees!",
+          "mood": "divertido"
+        },
+        {
+          "s": "M",
+          "t": "And the shouting doesn't get to you?"
+        },
+        {
+          "s": "W",
+          "t": "Oh, that's just weather. You put your collar up. No, it was a match in November. I gave a penalty, and I knew. As soon as I'd blown the whistle, I knew. And nobody said a word! They'd all missed it! The other team just thought they'd been unlucky. And I drove home for two hours with that. In the end I rang their captain."
+        },
+        {
+          "s": "M",
+          "t": "You rang him up? What did he say?"
+        },
+        {
+          "s": "W",
+          "t": "He was terribly sweet. He said they'd have lost anyway. And I still wake up at night and see it! I'd honestly rather have had the whole crowd screaming at me."
+        }
+      ],
+      "questions": [
+        {
+          "n": 5,
+          "stem": "What does the woman enjoy about being a referee?",
+          "options": [
+            "being the one who makes the decisions",
+            "showing that she can do better than others",
+            "feeling more involved than when she played"
+          ],
+          "answer": "C",
+          "evidence": [
+            "But I'm right there! I can hear their boots, I can hear them breathing. When I was a player, I had a blanket round my knees!"
+          ],
+          "why": "Ahora está en medio del partido y oye hasta la respiración de los jugadores. Cuando jugaba, lo veía desde el banquillo, con una manta en las rodillas.",
+          "others": {
+            "A": "No dice que disfrute decidiendo. De hecho, la decisión que recuerda, la de noviembre, todavía le quita el sueño.",
+            "B": "Antes discutía con todos los árbitros, y por eso la animaron a probar, pero no presume de hacerlo mejor."
+          }
+        },
+        {
+          "n": 6,
+          "stem": "What still troubles the woman about the match in November?",
+          "options": [
+            "how angrily the players reacted to a decision",
+            "the fact that her error went unnoticed",
+            "how coldly the captain took her apology"
+          ],
+          "answer": "B",
+          "evidence": [
+            "And nobody said a word! They'd all missed it!",
+            "I'd honestly rather have had the whole crowd screaming at me."
+          ],
+          "why": "Supo enseguida que el penalti no era, pero nadie se dio cuenta. Cargar ella sola con el fallo le pesa más que los gritos de todo el campo.",
+          "others": {
+            "A": "Nadie protestó: el otro equipo creyó que había tenido mala suerte. Ella habría preferido que le gritaran.",
+            "C": "El capitán fue encantador («terribly sweet») y le dijo que habrían perdido de todas formas."
+          }
+        }
+      ]
+    }
+  ]
+}

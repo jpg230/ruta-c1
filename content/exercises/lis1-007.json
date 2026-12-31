@@ -19,11 +19,11 @@
         { "s": "W", "t": "My sister can wait till spring. She's got my piano, she's doing very nicely out of this." }
       ],
       "questions": [
-        { "n": 1, "stem": "What has surprised the woman about living on the barge?",
-          "options": ["how much physical work there is to do", "how close she feels to the natural world", "how easily she manages without her possessions"],
-          "answer": "C", "evidence": ["what I can't get over is all our stuff. Remember me sobbing over those boxes, when we put them in my sister's loft? I haven't given them a thought."],
-          "why": "Lloró al guardar las cajas en casa de su hermana y ahora ni se acuerda de ellas («I haven't given them a thought»). Eso es lo que no se acaba de creer.",
-          "others": { "A": "Eso le ha sorprendido a él. Ella ya lo sabía y se lo había leído en un blog.", "B": "El de la garza en la ventana, entusiasmado, es él." } },
+        { "n": 1, "stem": "What does the man say about life on the boat?",
+          "options": ["It has taught him to enjoy doing nothing.", "It is much busier than he had imagined.", "It makes him miss what he used to have."],
+          "answer": "B", "evidence": ["But I did think I'd be lying on the roof with a book. Nobody told me about the jobs!"],
+          "why": "Se imaginaba tumbado en el techo con un libro y se ha encontrado con el agua, el gas y la leña: cuando acaba, ya es lunes otra vez.",
+          "others": { "A": "Eso es lo que esperaba, no lo que ha encontrado: no para de hacer tareas.", "C": "A la pregunta de si volvería responde «Never!», y hasta quiere vender lo que guardaron." } },
         { "n": 2, "stem": "What does the woman want to do about the things in the loft?",
           "options": ["postpone making a decision", "get rid of them without delay", "give some of them to her sister"],
           "answer": "A", "evidence": ["Let's get a winter behind us, and then we'll see."],
@@ -48,15 +48,15 @@
       ],
       "questions": [
         { "n": 3, "stem": "Why does the woman think the product failed?",
-          "options": ["The product was too expensive for most people.", "The company overlooked a lack of real demand.", "The initial research was not detailed enough."],
-          "answer": "B", "evidence": ["not one of them, not one, says, I'd buy it. It was staring us in the face! We just didn't want to see it."],
+          "options": ["The interviews asked people the wrong questions.", "The marketing team had never believed in it.", "The company took no notice of what people had said."],
+          "answer": "C", "evidence": ["not one of them, not one, says, I'd buy it. It was staring us in the face! We just didn't want to see it."],
           "why": "En las entrevistas iniciales a todos les hacía gracia, pero nadie decía que lo compraría. Lo tenían delante («staring us in the face») y no quisieron verlo.",
-          "others": { "A": "Esa es la versión de marketing. Ella la rechaza: hay quien paga el doble por una tostadora.", "C": "Dice que las entrevistas eran muy completas («ever so thorough»). El fallo fue no hacerles caso." } },
+          "others": { "A": "Las entrevistas eran muy completas («ever so thorough») y la respuesta estaba en ellas. El fallo fue no hacerles caso.", "B": "Los de marketing le echan la culpa al precio, y ella no está de acuerdo. No dice que no creyeran en el hervidor." } },
         { "n": 4, "stem": "What does the man intend to do at Thursday's meeting?",
-          "options": ["request more time to improve the product", "defend the decisions that were taken", "propose a new use for part of the design"],
-          "answer": "C", "evidence": ["It's just in the wrong object. Put it in something for people who can't see very well, a cooker, say, and they'd be queuing up for it. That's what I want to talk about."],
-          "why": "Quiere hablar del módulo de voz, que le parece lo mejor que han hecho, y de ponerlo en aparatos para personas que ven mal.",
-          "others": { "A": "Lo pregunta ella, y él dice que no, que el hervidor ya ha tenido su oportunidad.", "B": "Descarta ir a poner excusas («I'm not going in there to make excuses»)." } }
+          "options": ["suggest selling the kettle to different customers", "propose using part of it in another product", "take the blame for what went wrong"],
+          "answer": "B", "evidence": ["It's just in the wrong object. Put it in something for people who can't see very well, a cooker, say, and they'd be queuing up for it. That's what I want to talk about."],
+          "why": "Quiere hablar del módulo de voz, que le parece lo mejor que han hecho, y de ponerlo en otro aparato, como una cocina.",
+          "others": { "A": "Piensa en otros clientes, las personas que ven mal, pero con otro producto. El hervidor ya ha tenido su oportunidad («it's had its chance»).", "C": "No va a poner excusas, pero tampoco dice que vaya a cargar con la culpa. Quien se siente culpable en voz alta es ella: «I'm as guilty as anyone»." } }
       ]
     },
     {
@@ -73,16 +73,16 @@
         { "s": "W", "t": "They used to. But they got smart. They'd say, oh, Mommy, it's beautiful, and then they'd ask for ice cream! So now I go to a preschool, and I sit on one of those tiny chairs, and I keep my mouth shut. And if they've wandered off after five minutes, that's it, it goes in the trash. I've thrown out some gorgeous things, believe me. It hurts every time." }
       ],
       "questions": [
-        { "n": 5, "stem": "Why does the woman mention her previous job?",
-          "options": ["to correct a false idea that people have of her", "to explain why she has turned against technology", "to show how much she has had to learn since then"],
-          "answer": "A", "evidence": ["They think I live in a cabin in the woods, carving spoons. I spent nine years making video games! I loved it!"],
-          "why": "Los padres se la imaginan en una cabaña tallando cucharas y ella se siente una farsante («such a fraud»): hizo videojuegos nueve años y le encantaba.",
-          "others": { "B": "No está en contra: sus hijos tienen tabletas y dice que no va de cruzada («I'm not on a mission here»).", "C": "Dice lo contrario: todo lo que sabe del juego lo aprendió allí." } },
-        { "n": 6, "stem": "How does the woman decide whether a toy is good enough?",
-          "options": ["by asking young children for their views", "by seeing if it holds children's attention", "by considering how attractive it looks"],
-          "answer": "B", "evidence": ["if they've wandered off after five minutes, that's it, it goes in the trash"],
+        { "n": 5, "stem": "What does the woman say about her previous job?",
+          "options": ["It was good preparation for what she does now.", "It made her worry about children using screens.", "It gave her little chance to be creative."],
+          "answer": "A", "evidence": ["I spent nine years making video games! I loved it! Everything I know about play, I learned right there."],
+          "why": "Hizo videojuegos nueve años y todo lo que sabe del juego lo aprendió allí, así que le sirve para diseñar juguetes.",
+          "others": { "B": "Los padres se la imaginan contraria a las pantallas, pero sus hijos tienen tabletas y ella dice que no va de cruzada («I'm not on a mission here»).", "C": "Le encantaba («I loved it!»). Si ahora usa madera es porque le gusta, no porque antes no pudiera crear." } },
+        { "n": 6, "stem": "How does the woman now decide whether a toy is good enough?",
+          "options": ["by asking her own children what they think", "by counting the different ways children use it", "by seeing how long it keeps children interested"],
+          "answer": "C", "evidence": ["if they've wandered off after five minutes, that's it, it goes in the trash"],
           "why": "Se sienta callada en una escuela infantil y observa. Si a los cinco minutos se han ido a otra cosa, el juguete va a la basura.",
-          "others": { "A": "Lo hacía con sus hijos, pero le decían lo que quería oír a cambio de un helado. Ahora no pregunta: «I keep my mouth shut».", "C": "Ha tirado cosas preciosas («gorgeous things»), así que la belleza no los salva." } }
+          "others": { "A": "Lo hacía antes («They used to»), hasta que empezaron a decirle lo que quería oír para que les diera helado.", "B": "Le encantó que una niña convirtiera la pieza en teléfono, queso y hospital, pero no es así como decide qué se queda." } }
       ]
     }
   ]

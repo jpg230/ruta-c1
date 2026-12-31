@@ -1,0 +1,189 @@
+{
+  "id": "lis2-m2",
+  "part": "lis2",
+  "level": "examen",
+  "mock": true,
+  "title": "A light in the grass",
+  "topic": "Naturaleza de noche",
+  "intro": "You will hear a guide called Joel Baines talking to a group of visitors before a night walk to see glow-worms, insects that produce their own light.",
+  "heading": "A NIGHT WALK TO SEE GLOW-WORMS",
+  "audio": "lis2-m2",
+  "speakers": {
+    "J": {
+      "name": "Joel Baines",
+      "voice": "p254"
+    }
+  },
+  "script": [
+    {
+      "s": "J",
+      "t": "Evening, everyone! I'm Joel Baines, and when it's properly dark, I'm going to show you some insects with a lamp in their tails. They're called glow-worms. They aren't worms, they're beetles, and I'm afraid I've been boring people about them for sixteen years.",
+      "mood": "alegre"
+    },
+    {
+      "s": "J",
+      "gap": 0.8,
+      "t": "I'm not a biologist, by the way. I was studying history, and in the holidays I was a waiter, at the hotel up the road. So one night I'm walking home, and there's a little green light in the grass. Well, it was too green for a cigarette. I thought, somebody's dropped a watch, one of those that shine in the dark. So down I went, in my good trousers, and it was alive!",
+      "mood": "divertido"
+    },
+    {
+      "s": "J",
+      "gap": 0.8,
+      "t": "So where do you find them? Everybody heads for the woods, because it's nice and dark, and they come home with nothing but scratches. The meadow by the river used to be wonderful, but it gets cut too early these days. No, round here, the place to go is the old railway line. There hasn't been a train for fifty years, and it's full of snails, which is what the young ones eat."
+    },
+    {
+      "s": "J",
+      "gap": 0.8,
+      "t": "Now, a few rules. Wear whatever you like. Torches are fine on the path, as long as they're pointing at your feet. But if you've got insect spray in your bag, please, I beg you, leave it there! One gentleman put on half a can. We didn't see a thing, and I could still taste it at breakfast!"
+    },
+    {
+      "s": "J",
+      "gap": 0.8,
+      "t": "The ones that shine are nearly all females. They can't fly, so they climb up a stem, light up, and wait for a male. And the males are hopeless! They'll fall for anything green! So when I want to count them, I cover up my torch. I tried a leaf, but it was too dark. I tried my sister's nail varnish, and she hasn't forgotten it. What works beautifully is a sweet wrapper. Lime flavour! I've had eleven of them on my sleeve!",
+      "mood": "divertido"
+    },
+    {
+      "s": "J",
+      "gap": 0.8,
+      "t": "So why are there fewer than there used to be? People always point at the farmers. Well, the farmers here have been terrific. Somebody even wrote in about cats! And street lamps don't help, I grant you, but we've only got the two. No, if you ask me, it's tidy gardens. Out comes the mower, every single Sunday, and there isn't a stem left to climb! And then the very same people ring me up and ask where all the glow-worms have gone!",
+      "mood": "molesto"
+    },
+    {
+      "s": "J",
+      "gap": 0.8,
+      "t": "What do they look like? Children nearly always say stars. My own boy said a Christmas tree, lying down. But I had a lady last summer, well over eighty, and her sight was nearly gone. She stood there, ever so quiet, and then she said, oh, it's like a harbour, when you're coming in at night. Well, I couldn't speak."
+    },
+    {
+      "s": "J",
+      "gap": 0.8,
+      "t": "One last thing. If you ever find some near your own home, let me know! Don't bother with photographs, they never come out. And my emails are a disgrace, nobody gets an answer. Just send me a postcard, where you were, what date it was, how many you counted. My kitchen wall's covered in them. Right, stay close, and mind the gate."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "before": "Joel was working as a",
+      "after": "when he saw a glow-worm for the first time.",
+      "answers": [
+        "waiter",
+        "hotel waiter"
+      ],
+      "evidence": [
+        "in the holidays I was a waiter, at the hotel up the road"
+      ],
+      "why": "Era camarero en un hotel durante las vacaciones y volvía a casa por la noche.",
+      "others": "«Biologist» lo niega él mismo. «History» es lo que estudiaba, no su trabajo."
+    },
+    {
+      "n": 2,
+      "before": "At first, Joel thought that the light he saw came from a",
+      "after": ".",
+      "answers": [
+        "watch",
+        "wristwatch",
+        "somebody's watch"
+      ],
+      "evidence": [
+        "I thought, somebody's dropped a watch, one of those that shine in the dark."
+      ],
+      "why": "Creyó que a alguien se le había caído un reloj de los que brillan en la oscuridad.",
+      "others": "«A cigarette» lo descarta porque la luz era demasiado verde («too green for a cigarette»)."
+    },
+    {
+      "n": 3,
+      "before": "Joel says that the best place in the area to look for glow-worms is the",
+      "after": ".",
+      "answers": [
+        "old railway line",
+        "railway line",
+        "old railway",
+        "railway",
+        "disused railway line"
+      ],
+      "evidence": [
+        "round here, the place to go is the old railway line"
+      ],
+      "why": "Hace cincuenta años que no pasa un tren y la vía está llena de caracoles, que es lo que comen las crías.",
+      "others": "A «the woods» va todo el mundo y no encuentra nada. «The meadow», el prado, era estupendo, pero ahora lo siegan demasiado pronto."
+    },
+    {
+      "n": 4,
+      "before": "Joel asks the visitors not to use any",
+      "after": "during the walk.",
+      "answers": [
+        "insect spray",
+        "insect repellent",
+        "bug spray",
+        "spray"
+      ],
+      "evidence": [
+        "if you've got insect spray in your bag, please, I beg you, leave it there!"
+      ],
+      "why": "Les ruega que dejen el repelente en la bolsa: un señor se echó medio bote y no vieron nada.",
+      "others": "«Torches», las linternas, sí las permite en el camino, si apuntan al suelo. La ropa también es cosa suya."
+    },
+    {
+      "n": 5,
+      "before": "In order to attract male glow-worms, Joel covers his torch with a",
+      "after": ".",
+      "answers": [
+        "sweet wrapper",
+        "green sweet wrapper",
+        "sweet-wrapper",
+        "candy wrapper",
+        "sweet paper",
+        "wrapper",
+        "lime sweet wrapper"
+      ],
+      "evidence": [
+        "What works beautifully is a sweet wrapper."
+      ],
+      "why": "Lo que mejor le funciona es el envoltorio verde de un caramelo de lima.",
+      "others": "«A leaf» dejaba pasar poca luz. «Nail varnish», el pintaúñas de su hermana, también lo probó, pero no es lo que usa."
+    },
+    {
+      "n": 6,
+      "before": "In Joel's opinion,",
+      "after": "are the main reason why there are now fewer glow-worms.",
+      "answers": [
+        "tidy gardens",
+        "very tidy gardens",
+        "over-tidy gardens"
+      ],
+      "evidence": [
+        "No, if you ask me, it's tidy gardens.",
+        "there isn't a stem left to climb!"
+      ],
+      "why": "Culpa a los jardines demasiado cuidados: se corta el césped cada domingo y las hembras se quedan sin tallos a los que subirse para brillar.",
+      "others": "A «the farmers» los señala la gente, pero él los defiende. Lo de «cats» se lo escribió alguien y le parece un disparate. «Street lamps», las farolas, algo influyen, pero allí solo hay dos."
+    },
+    {
+      "n": 7,
+      "before": "One elderly visitor said that the glow-worms reminded her of a",
+      "after": ".",
+      "answers": [
+        "harbour",
+        "harbor",
+        "harbour at night"
+      ],
+      "evidence": [
+        "she said, oh, it's like a harbour, when you're coming in at night"
+      ],
+      "why": "A la señora, que casi no veía, le recordaron un puerto cuando llegas de noche en barco.",
+      "others": "«Stars» es lo que dicen casi todos los niños, y «a Christmas tree», lo que dijo su hijo."
+    },
+    {
+      "n": 8,
+      "before": "Joel would like people who find glow-worms near their homes to send him a",
+      "after": ".",
+      "answers": [
+        "postcard"
+      ],
+      "evidence": [
+        "Just send me a postcard, where you were, what date it was, how many you counted."
+      ],
+      "why": "Quiere una postal con el lugar, la fecha y cuántas has contado.",
+      "others": "«Photographs» no quiere, porque nunca salen bien. Los «emails» no los contesta."
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "id": "lis2-m1",
+  "part": "lis2",
+  "level": "examen",
+  "mock": true,
+  "title": "Telling the time by the sun",
+  "topic": "Oficios y patrimonio",
+  "intro": "You will hear a woman called Harriet Voss talking to members of a local club about her work repairing sundials.",
+  "heading": "REPAIRING OLD SUNDIALS",
+  "audio": "lis2-m1",
+  "speakers": {
+    "H": {
+      "name": "Harriet Voss",
+      "voice": "p236"
+    }
+  },
+  "script": [
+    {
+      "s": "H",
+      "t": "Good evening, everybody! I'm Harriet Voss, and I mend sundials. Well, somebody has to! People take one look at my hands and decide I must have been a clockmaker, and my mother was rather hoping for an artist. Well, I was a dentist! Eleven years of it. And honestly, it's not such a leap. It's the same little picks, and you're still telling people they should have called you sooner.",
+      "mood": "divertido"
+    },
+    {
+      "s": "H",
+      "gap": 0.8,
+      "t": "So, what goes wrong with a sundial? I'm always asked about frost, and it does crack the odd one. Ivy looks dreadful, but it comes off. No, what's finished off more sundials than anything else is paint. Somebody's uncle has half a tin left over, and he thinks he'll just brighten up the numbers. Oh, I could weep!",
+      "mood": "molesto"
+    },
+    {
+      "s": "H",
+      "gap": 0.8,
+      "t": "Now, a sundial has to be made for one particular place. I had a couple in Cornwall who'd bought a beautiful one at an auction, and it was never right! They even propped it up on bricks. The auction people had sworn it came from a castle, just along the coast. Well, I looked underneath, and there, in tiny letters, was the name of a hospital. In the north of Scotland! Poor thing!"
+    },
+    {
+      "s": "H",
+      "gap": 0.8,
+      "t": "Cleaning. Please, don't believe what you read about vinegar! It's marvellous on a kettle, but it'll eat limestone for breakfast. And a wire brush is just as bad. I use a soft one, plenty of water, and a drop of baby shampoo. The stone comes up like new, and it smells like a nursery for a week."
+    },
+    {
+      "s": "H",
+      "gap": 0.8,
+      "t": "Then there's the metal bit that sticks up and throws the shadow. It's always the first thing to go missing. And people do improvise! I've seen a ruler, which was quite sensible, and a garden fork, which wasn't. But last spring I walked into a churchyard in Devon, and for two years the whole village had been telling the time by a bread knife!",
+      "mood": "divertido"
+    },
+    {
+      "s": "H",
+      "gap": 0.8,
+      "t": "Most sundials have a few words on them, too, and oh, they're a gloomy lot! It's death, mainly. Say your prayers, you're next! But there's a farm I go to where some sensible person has carved, it's later than you think, and your soup is getting cold. That's the one I'd have."
+    },
+    {
+      "s": "H",
+      "gap": 0.8,
+      "t": "If you've got grandchildren, make one with them. We tried clay at my local school, and the caretaker's only just forgiven me. Cardboard goes soft the minute it's damp. What you want is paper plates. Push a pencil through the middle, put it out on the grass, and mark the shadow, every hour. They can't believe it moves! Grown men can't believe it moves!",
+      "mood": "alegre"
+    },
+    {
+      "s": "H",
+      "gap": 0.8,
+      "t": "And what's next for me? Well, I did have my eye on the library, but that wall faces north, so it barely gets any sun. And the town hall told me they'd already got a clock, thank you. So from April you'll find me up a ladder at the swimming pool, the outdoor one. I have warned them that it only works in nice weather. They said, so do we! Right, who's got a question?"
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "before": "Before she started repairing sundials, Harriet worked as a",
+      "after": ".",
+      "answers": [
+        "dentist"
+      ],
+      "evidence": [
+        "Well, I was a dentist! Eleven years of it."
+      ],
+      "why": "Fue dentista once años, y dice que las herramientas se parecen bastante.",
+      "others": "«Clockmaker», relojera, es lo que supone la gente. «Artist» es lo que habría querido su madre."
+    },
+    {
+      "n": 2,
+      "before": "According to Harriet,",
+      "after": "is the most common cause of serious damage to sundials.",
+      "answers": [
+        "paint"
+      ],
+      "evidence": [
+        "what's finished off more sundials than anything else is paint"
+      ],
+      "why": "Lo que más relojes de sol ha estropeado es la pintura de quien quiere «alegrar» los números. «Finish off» es aquí «acabar con».",
+      "others": "«Frost», la helada, solo raja alguno que otro. «Ivy», la hiedra, queda fatal, pero se quita."
+    },
+    {
+      "n": 3,
+      "before": "A sundial in Cornwall gave the wrong time because it had been made for a",
+      "after": "in another part of the country.",
+      "answers": [
+        "hospital",
+        "Scottish hospital"
+      ],
+      "evidence": [
+        "there, in tiny letters, was the name of a hospital. In the north of Scotland!"
+      ],
+      "why": "Por debajo llevaba el nombre de un hospital del norte de Escocia, y un reloj de sol solo funciona bien en el sitio para el que se hizo.",
+      "others": "«Castle» es lo que les aseguraron en la subasta, y además habría estado allí cerca, en la costa."
+    },
+    {
+      "n": 4,
+      "before": "Harriet cleans sundials with a soft brush, water and a little",
+      "after": ".",
+      "answers": [
+        "baby shampoo",
+        "shampoo"
+      ],
+      "evidence": [
+        "I use a soft one, plenty of water, and a drop of baby shampoo."
+      ],
+      "why": "Usa un poco de champú infantil, y por eso la piedra se queda oliendo a cuarto de bebé («nursery»).",
+      "others": "«Vinegar» va muy bien para el hervidor, pero se come la piedra caliza. El cepillo de alambre («wire brush») es igual de malo."
+    },
+    {
+      "n": 5,
+      "before": "In a churchyard in Devon, a",
+      "after": "was being used in place of a missing part.",
+      "answers": [
+        "bread knife",
+        "breadknife",
+        "knife"
+      ],
+      "evidence": [
+        "for two years the whole village had been telling the time by a bread knife!"
+      ],
+      "why": "Habían sustituido la pieza que da la sombra por un cuchillo del pan.",
+      "others": "«A ruler» y «a garden fork» los ha visto en otros sitios, no en Devon."
+    },
+    {
+      "n": 6,
+      "before": "The inscription that Harriet likes best reminds people about their",
+      "after": ".",
+      "answers": [
+        "soup",
+        "cold soup",
+        "soup getting cold"
+      ],
+      "evidence": [
+        "it's later than you think, and your soup is getting cold. That's the one I'd have."
+      ],
+      "why": "Su preferida avisa de que se te está enfriando la sopa.",
+      "others": "«Prayers» sale en las inscripciones de siempre, las que hablan de la muerte («death») y le parecen muy tristonas («a gloomy lot»)."
+    },
+    {
+      "n": 7,
+      "before": "Harriet recommends using",
+      "after": "to make simple sundials with children.",
+      "answers": [
+        "paper plates",
+        "a paper plate",
+        "paper plate",
+        "paper plates and a pencil",
+        "a paper plate and a pencil"
+      ],
+      "evidence": [
+        "What you want is paper plates."
+      ],
+      "why": "Aconseja platos de papel con un lápiz clavado en el centro.",
+      "others": "«Clay», la arcilla, acabó en desastre en el colegio. «Cardboard», el cartón, se ablanda con la humedad."
+    },
+    {
+      "n": 8,
+      "before": "Harriet's next sundial will be on a wall at the",
+      "after": ".",
+      "answers": [
+        "swimming pool",
+        "outdoor swimming pool",
+        "outdoor pool",
+        "pool"
+      ],
+      "evidence": [
+        "from April you'll find me up a ladder at the swimming pool, the outdoor one"
+      ],
+      "why": "A partir de abril trabajará en la piscina al aire libre.",
+      "others": "La pared de «the library» da al norte y casi no le toca el sol. En «the town hall» le dijeron que ya tenían reloj."
+    }
+  ]
+}

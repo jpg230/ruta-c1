@@ -1,0 +1,184 @@
+{
+  "id": "lis4-m1",
+  "part": "lis4",
+  "level": "examen",
+  "mock": true,
+  "title": "Behind the wheel",
+  "topic": "Conducir por primera vez",
+  "intro": "You will hear five short extracts in which people are talking about learning to drive as an adult.",
+  "audio": "lis4-m1",
+  "speakers": {
+    "1": {
+      "name": "Speaker 1",
+      "voice": "p276"
+    },
+    "2": {
+      "name": "Speaker 2",
+      "voice": "p227"
+    },
+    "3": {
+      "name": "Speaker 3",
+      "voice": "p240"
+    },
+    "4": {
+      "name": "Speaker 4",
+      "voice": "p274"
+    },
+    "5": {
+      "name": "Speaker 5",
+      "voice": "p231"
+    }
+  },
+  "script": [
+    {
+      "s": "1",
+      "t": "My boss had offered me a lift home after the Christmas dinner, and I'd said no, I'm sorted. And then my mother pulled up. In front of the entire sales team! She wound the window down and shouted that I'd forgotten my scarf. I was forty-one years old! Well, I booked a lesson on the Monday. I'd never needed it for the job, so I'd never bothered. And I thought I'd be a bag of nerves. But that car's the only place where nobody wants anything from me. It costs a fortune to run, and I couldn't care less. Some evenings I get home, switch the engine off, and just sit there.",
+      "mood": "divertido"
+    },
+    {
+      "s": "2",
+      "t": "My wife always did the driving. She loved it, and if I was on my own, well, there's a perfectly good bus. People assume we must have quarrelled about it. Never! But last spring the optician sat her down and told her she had to stop. Just like that. So I learned, at sixty-three, and I passed first time, and you should have heard the fuss they all made! I can't enjoy it, though. I keep remembering her at midnight, in the pouring rain, four hours from her sister's, and me next to her, snoring. Thirty years! I could have been sharing it with her all along. It just never entered my head.",
+      "mood": "triste"
+    },
+    {
+      "s": "3",
+      "t": "The old lady upstairs was going off to live with her niece in Canada. She rang my bell, put a key in my hand and said, it's blue, it's outside, be nice to it. A car! All I'd ever done was water her plants! My sister had just had twins, so everyone thought that was why I was taking lessons. No, it was that poor little thing, sitting there in the rain, looking at me. And it's a darling, it runs on next to nothing. But I used to walk everywhere. I knew every cat between here and the market. Now I drive to the postbox, for heaven's sake, and, oh, I do miss those cats.",
+      "mood": "alegre"
+    },
+    {
+      "s": "4",
+      "t": "They took our bus away! The forty-two. It had been going past my gate since before I was born, and they gave us two weeks' notice. And these are the people who tell us to think of the planet! My office said, don't worry, work from home, and we did look at flats in town. But I was so cross that I went and got a licence. And I'm not bad. In daylight, I'll take you anywhere. But put me on a wet road after dark, with all those lights coming at me, and my hands are soaking. I crawled home last Friday with a dozen cars behind me, hooting. I can't say I blame them.",
+      "mood": "molesto"
+    },
+    {
+      "s": "5",
+      "t": "I'm a vet, and I'd only ever looked after cats and dogs, so my patients came to me. Then the same practice needed somebody for the farms. Cows! I'd dreamed of it. And they said, it's yours, but you can't visit a cow by bus. Fair enough! It took me four goes to pass, so I shan't be boasting about that. Snow, mud, tractors, I've got used to the lot. But people! What happens to them when they get in a car? A man overtook me yesterday, on a bend, shaking his fist, and thirty seconds later, there he was, right in front of me, at a red light. It makes my blood boil!",
+      "mood": "molesto"
+    }
+  ],
+  "tasks": [
+    {
+      "title": "For questions 1 – 5, choose what made each speaker decide to learn to drive.",
+      "options": [
+        "a change in public transport",
+        "the arrival of a new baby in the family",
+        "a move to a more isolated area",
+        "the requirements of a job",
+        "a disagreement with somebody",
+        "an unexpected gift",
+        "an embarrassing experience",
+        "a relative's inability to continue driving"
+      ]
+    },
+    {
+      "title": "For questions 6 – 10, choose how each speaker feels about driving now.",
+      "options": [
+        "proud of having passed the test",
+        "sorry not to have learned earlier",
+        "angry about the way others behave",
+        "guilty about its effect on the environment",
+        "nervous in certain conditions",
+        "worried about the expense",
+        "sad to have lost an old habit",
+        "glad to have some time alone"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "answer": "G",
+      "evidence": [
+        "And then my mother pulled up. In front of the entire sales team!",
+        "I was forty-one years old! Well, I booked a lesson on the Monday."
+      ],
+      "why": "Con cuarenta y un años, su madre fue a recogerla y le gritó lo de la bufanda delante de todos sus compañeros. El lunes ya había reservado una clase.",
+      "others": "Había compañeros y jefe delante, pero el trabajo no se lo exigía (D): «I'd never needed it for the job». Con su madre no discutió (E)."
+    },
+    {
+      "n": 2,
+      "answer": "H",
+      "evidence": [
+        "last spring the optician sat her down and told her she had to stop"
+      ],
+      "why": "Siempre había conducido su mujer, hasta que el óptico le dijo que tenía que dejarlo.",
+      "others": "La gente cree que discutieron (E), pero él lo niega: «Never!». El autobús sigue funcionando bien (A)."
+    },
+    {
+      "n": 3,
+      "answer": "F",
+      "evidence": [
+        "put a key in my hand and said, it's blue, it's outside, be nice to it. A car! All I'd ever done was water her plants!"
+      ],
+      "why": "La vecina de arriba le regaló el coche antes de irse a Canadá, y a ella le dio pena verlo parado bajo la lluvia.",
+      "others": "Todos pensaron que era por los gemelos de su hermana (B), pero lo desmiente con un «No». Quien se mudó fue la vecina, no ella (C)."
+    },
+    {
+      "n": 4,
+      "answer": "A",
+      "evidence": [
+        "They took our bus away!",
+        "But I was so cross that I went and got a licence."
+      ],
+      "why": "Quitaron el autobús que pasaba por delante de su casa y se enfadó tanto que se sacó el carné.",
+      "others": "En el trabajo no se lo pidieron (D): le ofrecieron trabajar desde casa. Miraron pisos en la ciudad, pero no se mudaron (C)."
+    },
+    {
+      "n": 5,
+      "answer": "D",
+      "evidence": [
+        "And they said, it's yours, but you can't visit a cow by bus."
+      ],
+      "why": "Para llevar las granjas tenía que conducir: a una vaca no se la visita en autobús.",
+      "others": "Sigue en la misma clínica («the same practice»), así que no se ha mudado (C). Lo del autobús es una broma de sus jefes, no un cambio en el transporte (A)."
+    },
+    {
+      "n": 6,
+      "answer": "H",
+      "evidence": [
+        "that car's the only place where nobody wants anything from me.",
+        "Some evenings I get home, switch the engine off, and just sit there."
+      ],
+      "why": "En el coche nadie le pide nada, y a veces se queda dentro un rato aunque ya haya llegado.",
+      "others": "Creía que estaría hecha un manojo de nervios (E), pero no fue así. El coche le cuesta un dineral (F) y le da igual: «I couldn't care less»."
+    },
+    {
+      "n": 7,
+      "answer": "B",
+      "evidence": [
+        "I could have been sharing it with her all along. It just never entered my head."
+      ],
+      "why": "Le pesa haber dejado que su mujer condujera sola treinta años, cuando podían haberse turnado.",
+      "others": "Aprobó a la primera y los demás lo celebraron (A), pero él no lo disfruta. La lluvia y la noche (E) son de los viajes en que conducía ella."
+    },
+    {
+      "n": 8,
+      "answer": "G",
+      "evidence": [
+        "But I used to walk everywhere. I knew every cat between here and the market.",
+        "oh, I do miss those cats"
+      ],
+      "why": "Antes iba a pie a todas partes y conocía a todos los gatos del barrio. Ahora coge el coche hasta para echar una carta, y lo echa de menos.",
+      "others": "El coche gasta poquísimo, «next to nothing», así que no le preocupa el dinero (F). Tampoco habla de contaminación (D)."
+    },
+    {
+      "n": 9,
+      "answer": "E",
+      "evidence": [
+        "put me on a wet road after dark, with all those lights coming at me, and my hands are soaking"
+      ],
+      "why": "De día se maneja bien, pero de noche y con la carretera mojada le sudan las manos.",
+      "others": "Los de atrás le pitaban, pero no se lo reprocha: «I can't say I blame them» (C). Lo del planeta (D) se lo echa en cara a los que quitaron el autobús; no se siente culpable él."
+    },
+    {
+      "n": 10,
+      "answer": "C",
+      "evidence": [
+        "What happens to them when they get in a car?",
+        "It makes my blood boil!"
+      ],
+      "why": "Le hierve la sangre con la gente al volante, como el que la adelantó en una curva amenazándola con el puño.",
+      "others": "Suspendió tres veces, así que no presume de haber aprobado (A). A la nieve y al barro ya se ha acostumbrado (E)."
+    }
+  ]
+}

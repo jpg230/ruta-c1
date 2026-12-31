@@ -16,8 +16,8 @@
         { "s": "W", "t": "They do, a bit. That's mostly homework, to be honest, and I'm hopeless at homework." },
         { "s": "M", "t": "So when's the big show? I'm bringing the whole office." },
         { "s": "W", "t": "You are not! Saturday week, and you're banned." },
-        { "s": "M", "t": "Banned? What have I done?" },
-        { "s": "W", "t": "Nothing! It's not nerves, before you say it. It's that you'd be in fits before I'd opened my mouth, just to be sweet. And then how would I know if any of it works? I want strangers. Grumpy ones." }
+        { "s": "M", "t": "Banned? Why, am I in it?" },
+        { "s": "W", "t": "No, you're not! And it's not nerves, before you say it. It's that you'd be in fits before I'd opened my mouth, just to be sweet. And then how would I know if any of it works? I want strangers. Grumpy ones." }
       ],
       "questions": [
         { "n": 1, "stem": "What does the woman particularly like about the course?",
@@ -26,10 +26,10 @@
           "why": "Lo que le daba miedo era el papel y equivocarse con palabras ajenas. En el curso no pueden escribir nada y, si sale distinto, no pasa nada: «such a relief» (¡qué alivio!).",
           "others": { "B": "Suena lógico por lo de la boda, pero ella lo niega: «I was never scared of the people».", "C": "Es lo que él se imaginaba. Ella dice que lo ven un poco, como deberes, y que se le da fatal." } },
         { "n": 2, "stem": "Why doesn't the woman want the man to attend the show?",
-          "options": ["His presence would make her more anxious.", "His colleagues would be too big a group.", "His reaction would not be a reliable guide."],
-          "answer": "C", "evidence": ["you'd be in fits before I'd opened my mouth, just to be sweet. And then how would I know if any of it works?"],
+          "options": ["Some of her jokes are about him.", "He would laugh whether she was funny or not.", "His presence would make her more nervous."],
+          "answer": "B", "evidence": ["you'd be in fits before I'd opened my mouth, just to be sweet. And then how would I know if any of it works?"],
           "why": "Él se partiría de risa («in fits») antes de que ella abriera la boca, solo por cariño, y así no sabría si el número funciona.",
-          "others": { "A": "Ella se adelanta a esa idea y la descarta: «It's not nerves, before you say it».", "B": "Él quiere llevar a toda la oficina y ella le corta («You are not!»), pero al explicarse no habla de cuántos serían, sino de cómo reaccionaría él." } }
+          "others": { "A": "Es lo que él sospecha («Why, am I in it?»), y ella le dice que no.", "C": "Ella se adelanta a esa idea y la descarta: «It's not nerves, before you say it»." } }
       ]
     },
     {
@@ -50,16 +50,16 @@
         { "s": "W", "t": "No, no. Put him in twenty, it's the same view, and dinner's on us tonight. That's the least we can do. You've handled it very nicely, by the way. And then find me that builder's number, would you? I'd like a word with him." }
       ],
       "questions": [
-        { "n": 3, "stem": "What does the man think of the guest's complaint?",
-          "options": ["It was an attempt to avoid paying the bill.", "It was more reasonable than it had seemed.", "It came from a man who is never satisfied."],
-          "answer": "B", "evidence": ["But then I went up there, and, well, the window doesn't shut.", "I'd have been awake all night too."],
-          "why": "Al principio le hizo gracia y creyó que el cliente tenía mucha cara. Al ver que la ventana no cerraba cambió de opinión: él tampoco habría pegado ojo.",
-          "others": { "A": "Lo pensó («he's just trying it on», es decir, a ver si cuela), pero solo hasta que subió a la habitación.", "C": "El cliente rechazó la habitación de atrás, y eso les hace gracia, pero el empleado acaba poniéndose en su lugar." } },
-        { "n": 4, "stem": "What is the manager annoyed about?",
-          "options": ["a job that was not done properly", "the cost of keeping the guest happy", "the way her employee dealt with the guest"],
-          "answer": "A", "evidence": ["I had that window mended in March! They stood there and told me it was as good as new!"],
-          "why": "En marzo pagó por arreglar esa ventana y le aseguraron que había quedado como nueva. Por eso quiere «tener unas palabras» con quien hizo la reparación.",
-          "others": { "B": "Ofrece la cena de buena gana («That's the least we can do»). El dinero que le duele es el que pagó por la reparación.", "C": "Lo felicita: «You've handled it very nicely»." } }
+        { "n": 3, "stem": "What was the man proud of in the way he dealt with the guest?",
+          "options": ["persuading him to move to another room", "not letting him see that he was amused", "guessing that he wanted to avoid paying"],
+          "answer": "B", "evidence": ["I kept a straight face, I was rather proud of that."],
+          "why": "Un cliente de un hotel de playa se quejaba del ruido del mar y él consiguió no reírse: «I kept a straight face».",
+          "others": { "A": "Le ofreció una habitación en la parte de atrás, pero el cliente la rechazó porque no se ve el mar.", "C": "Pensó que era un caradura («he's just trying it on»), pero al subir vio que la ventana no cerraba y que se había equivocado." } },
+        { "n": 4, "stem": "Why does the manager get angry?",
+          "options": ["She was not told about a fault sooner.", "The guest is asking for more than he deserves.", "She paid for a repair that was badly done."],
+          "answer": "C", "evidence": ["I had that window mended in March! They stood there and told me it was as good as new! I paid them on the spot, like an idiot!"],
+          "why": "En marzo pagó por arreglar esa ventana y le aseguraron que había quedado como nueva. Por eso quiere decirle cuatro cosas a quien la reparó («I'd like a word with him»).",
+          "others": { "A": "Se entera ahora de que la ventana no cierra, pero no se lo reprocha a nadie del hotel. Al empleado lo felicita: «You've handled it very nicely».", "B": "Lo del mar le hace gracia, y al saber lo de la ventana le ofrece otra habitación y la cena: «That's the least we can do»." } }
       ]
     },
     {
@@ -77,16 +77,16 @@
         { "s": "M", "t": "On Thursday. I still get butterflies, you know, every time. I'd be worried if I didn't." }
       ],
       "questions": [
-        { "n": 5, "stem": "What is the man's opinion of tourism on volcanoes?",
-          "options": ["Access should be limited to those with the right equipment.", "Visitors should be told clearly what the risks are.", "The most dangerous sites should be closed to the public."],
-          "answer": "B", "evidence": ["What I can't stand is when it's sold as a nice day out, as if somebody had switched the danger off. Tell people the truth."],
-          "why": "No soporta que se venda como una excursión agradable, como si alguien hubiera desconectado el peligro. Pide que se diga la verdad y que cada uno decida.",
-          "others": { "A": "Se escandaliza con el del cochecito, pero después dice «let them come, whoever they are»: que vaya quien quiera.", "C": "Cerrarlos lo plantea la entrevistadora, y él contesta «Heavens, no!»." } },
+        { "n": 5, "stem": "What is the man's view of tourists who visit volcanoes?",
+          "options": ["They should be free to go if they want to.", "They should only go with a trained guide.", "They should have to be properly equipped."],
+          "answer": "A", "evidence": ["No, let them come, whoever they are.", "Tell people the truth. Then let them make up their own minds."],
+          "why": "Quiere que vaya quien quiera («let them come, whoever they are»). Solo pide que se les diga la verdad y que cada uno decida.",
+          "others": { "B": "Menciona a un guía, pero para contar que tranquilizaba al grupo con una idea falsa. No propone que sea obligatorio llevar uno.", "C": "Se escandaliza con las chanclas y el cochecito, pero no pide que se exija ningún equipo: que vengan, «whoever they are»." } },
         { "n": 6, "stem": "Why does the man mention something he heard a guide say?",
-          "options": ["to complain that experts' advice is being ignored", "to illustrate how far monitoring has progressed", "to show that people expect too much of science"],
+          "options": ["to complain that guides exaggerate the dangers", "to admit that scientists should communicate better", "to show that people expect too much of science"],
           "answer": "C", "evidence": ["don't you worry, the experts are watching it. My blood ran cold!", "Watching is all we can do!"],
           "why": "El guía tranquilizaba al grupo diciendo que los expertos vigilan. A él se le heló la sangre («My blood ran cold»), porque vigilar no significa poder avisar siempre a tiempo.",
-          "others": { "A": "El guía no desoye a los expertos: se fía demasiado de ellos.", "B": "Reconoce que los instrumentos son estupendos, pero lo del guía lo cuenta para señalar su límite." } }
+          "others": { "A": "Hacía lo contrario: les decía que no se preocuparan («don't you worry»).", "B": "No critica cómo se explican los científicos. El problema es que el guía da por hecho que vigilar basta para estar a salvo." } }
       ]
     }
   ]

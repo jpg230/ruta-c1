@@ -20,15 +20,15 @@
       ],
       "questions": [
         { "n": 1, "stem": "What do the two students agree about?",
-          "options": ["how boring they had expected the talk to be", "how confusing the section on notation was", "how refreshing the lecturer's honesty was"],
-          "answer": "C", "evidence": ["he just shrugged and said, we haven't a clue", "Yes! When does anyone in this place ever say that? I'd have hugged him."],
-          "why": "A ella le encantó que reconociera que no tienen ni idea («we haven't a clue») de a qué velocidad se cantaba, y él responde con entusiasmo que en la universidad nadie dice nunca eso.",
-          "others": { "A": "Solo él se temía una hora de diapositivas polvorientas. Ella ya lo había oído antes y no lo esperaba («Oh, I wasn't»).", "B": "Ella se perdió, pero a él le pareció clarísimo («beautifully clear»)." } },
-        { "n": 2, "stem": "What is the man going to do?",
-          "options": ["enrol on the lecturer's course", "try to join in a performance", "learn to play an old instrument"],
-          "answer": "B", "evidence": ["he's putting on a concert in June, and they're desperate for singers. So I'm going to go along and see if they'll have me."],
-          "why": "En el concierto de junio faltan cantantes y va a presentarse a ver si lo admiten («see if they'll have me»).",
-          "others": { "A": "Era su intención («I was all set to»), pero coincide con sus prácticas de los miércoles.", "C": "Pensó en apuntarse a clases de zanfona («hurdy-gurdy»), hasta que vio lo que cuestan." } }
+          "options": ["how much better the talk was than they had expected", "how entertaining one of the instruments was", "how clearly a difficult subject was explained"],
+          "answer": "B", "evidence": ["When he got that thing with the handle out of its case, I nearly stood up and cheered!", "The hurdy-gurdy! What a glorious racket!"],
+          "why": "Él casi se levanta a aplaudir cuando sacó la zanfona («hurdy-gurdy»), y a ella su estruendo le pareció glorioso («What a glorious racket!»).",
+          "others": { "A": "Solo él se temía una hora de diapositivas polvorientas. Ella ya había oído antes al profesor y no lo esperaba («Oh, I wasn't»).", "C": "A él la notación le pareció clarísima («beautifully clear»), pero ella se perdió: «he did lose me in the middle»." } },
+        { "n": 2, "stem": "How does the man feel about the lecturer's course?",
+          "options": ["worried that it might be too difficult for him", "put off by how much it would cost", "frustrated that he cannot fit it in"],
+          "answer": "C", "evidence": ["I was all set to, but it's on Wednesdays, and I've got teaching practice. Typical!"],
+          "why": "Estaba decidido a apuntarse («all set to»), pero coincide con sus prácticas de profesor. Ese «Typical!» es de fastidio: siempre igual.",
+          "others": { "A": "Llevaba desde primero fingiendo que entendía la notación, pero en la charla la vio clarísima y no dice que el curso le dé miedo.", "B": "Lo que le pareció caro fueron las clases de zanfona, no el curso." } }
       ]
     },
     {
@@ -49,11 +49,11 @@
         { "s": "M", "t": "Yes. Yes, that could work." }
       ],
       "questions": [
-        { "n": 3, "stem": "Why does the man mention his father's sixtieth birthday?",
-          "options": ["to point out a weakness in their plan", "to argue in favour of inviting fewer guests", "to cheer his sister up with a funny memory"],
-          "answer": "A", "evidence": ["have you thought about Dad? I mean, actual Dad? On his sixtieth he hid in the garage!", "Well, now picture him opening that door, and eighty people all yelling at him."],
-          "why": "Aquel día el padre se escondió en el garaje. Con ese recuerdo avisa de que lo va a pasar mal si ochenta personas le gritan de golpe.",
-          "others": { "B": "Es lo que ella entiende, pero él lo aclara: «let them all come». Lo que le preocupa es el susto.", "C": "Ella se ríe al recordarlo, pero él lo dice preocupado y vuelve enseguida al asunto («Well, now picture him…»)." } },
+        { "n": 3, "stem": "What does the man say about the guests?",
+          "options": ["Some of them should be told not to come.", "They should be warned how his father might react.", "They would all be welcome company for his father."],
+          "answer": "C", "evidence": ["No, no, let them all come. He'd be thrilled to see them."],
+          "why": "Aclara que vengan todos, porque al padre le haría mucha ilusión («He'd be thrilled»). Lo que le preocupa es el susto, no la gente.",
+          "others": { "A": "Es lo que entiende ella cuando contesta que no puede tachar a nadie de la lista. Él la corrige: «let them all come».", "B": "A quien quiere avisar es a su padre («Couldn't we just tell him?»), no a los invitados." } },
         { "n": 4, "stem": "What does the woman finally decide to do?",
           "options": ["reveal the secret at the last moment", "let her father help with the preparations", "hold a meal for the immediate family instead"],
           "answer": "A", "evidence": ["when we're in the car, on the way, I'll turn round and tell him the lot"],
@@ -75,16 +75,16 @@
         { "s": "M", "t": "It's allowed, you know! But no. I'd like to run one with my brother, back home. Slowly, talking the whole way." }
       ],
       "questions": [
-        { "n": 5, "stem": "How does the man feel about not winning races himself?",
-          "options": ["He admits that it can be painful at times.", "He thinks he could have been a champion.", "He sees others' success as partly his own."],
-          "answer": "C", "evidence": ["when somebody has the day of their life, and I know I set that up for them? Oh, man! I'm yelling louder than their coach!"],
-          "why": "Cuando alguien tiene el día de su vida y sabe que él se lo ha preparado («I set that up for them»), grita más que el entrenador.",
-          "others": { "A": "Es lo que sugiere la periodista («just a little») y lo que todos esperan oír, según él. Pero no lo admite.", "B": "Menciona lo de ser campeón para descartarlo: «I was never going to be a champion». Se ve como un corredor bastante bueno, sin más." } },
-        { "n": 6, "stem": "What does the man find hardest about his job?",
-          "options": ["coping with difficult weather", "resisting the urge to speed up", "staying interested during the race"],
-          "answer": "B", "evidence": ["your legs feel amazing, and everything in you just wants to fly. And you can't!"],
-          "why": "Con el público entregado y las piernas a tope, el cuerpo le pide volar («everything in you just wants to fly») y tiene que contenerse.",
-          "others": { "A": "Empieza diciendo que el viento, pero lo retira: «I take that back, you can deal with wind».", "C": "Dice que él tiene que ser aburrido, o sea, regular, no que se aburra corriendo." } }
+        { "n": 5, "stem": "What does the man say about himself as a runner?",
+          "options": ["He was not good enough to reach the very top.", "He still dreams of winning a race one day.", "He gave up his own ambitions to help others."],
+          "answer": "A", "evidence": ["But I was never going to be a champion. I was a pretty good runner with a really good clock in his head."],
+          "why": "Se ve como un corredor bastante bueno, con mucho sentido del ritmo, que nunca habría llegado a campeón.",
+          "others": { "B": "Cuando le preguntan si lo veremos ganar, responde que está permitido, «But no».", "C": "Disfruta ayudando a otros, pero no renunció a nada para hacerlo: tenía claro que no iba a ser campeón." } },
+        { "n": 6, "stem": "What does the man find hardest about his work?",
+          "options": ["running in windy conditions", "ignoring the excitement around him", "letting other people cross the line first"],
+          "answer": "B", "evidence": ["It's when the crowd's going crazy, and your legs feel amazing, and everything in you just wants to fly. And you can't!"],
+          "why": "Lo más duro es no dejarse llevar cuando el público enloquece: si sale demasiado rápido, estropea la carrera de los que van detrás.",
+          "others": { "A": "Primero menciona el viento, pero se corrige enseguida: «I take that back, you can deal with wind».", "C": "Es lo que sugiere la periodista. Él disfruta tanto cuando gana otro que grita más que su entrenador." } }
       ]
     }
   ]

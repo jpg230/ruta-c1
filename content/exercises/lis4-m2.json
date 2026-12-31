@@ -1,0 +1,183 @@
+{
+  "id": "lis4-m2",
+  "part": "lis4",
+  "level": "examen",
+  "mock": true,
+  "title": "A year somewhere else",
+  "topic": "Vivir en el extranjero",
+  "intro": "You will hear five short extracts in which people are talking about a period they spent living abroad.",
+  "audio": "lis4-m2",
+  "speakers": {
+    "1": {
+      "name": "Speaker 1",
+      "voice": "p345"
+    },
+    "2": {
+      "name": "Speaker 2",
+      "voice": "p257"
+    },
+    "3": {
+      "name": "Speaker 3",
+      "voice": "p243"
+    },
+    "4": {
+      "name": "Speaker 4",
+      "voice": "p236"
+    },
+    "5": {
+      "name": "Speaker 5",
+      "voice": "p226"
+    }
+  },
+  "script": [
+    {
+      "s": "1",
+      "t": "I spent a year in a village in Wales. Everybody in Chicago warned me about the rain, and I love rain. And it was so quiet, I slept like a baby. But oh my goodness, those people knew everything! Two days in, a lady I'd never met stops me outside the post office and asks if my cough's any better. I'd coughed once! In my own kitchen! It drove me crazy for months. Now, back home, I'd had the same neighbors for nine years and never learned one name. Last week the guy across the hall was coughing, so I left some of my wife's soup at his door! He thinks I've lost my mind. I'd go back tomorrow, but my wife says once was plenty.",
+      "mood": "divertido"
+    },
+    {
+      "s": "2",
+      "t": "On my first day in Amsterdam, I gave a little presentation, and a man I'd only just met said, well, that was boring. Just like that! Boring! I went home on my new bike, which I adored, and I cried all over a cheese sandwich. And they were like that about everything. I never did toughen up, and my Dutch never got beyond the bakery. But one lunchtime, the same man looked at me and said, you don't like marketing, do you? Eleven years I'd been doing it. And nobody had ever asked me. So I came home and handed in my notice, and these days I train guide dogs. They're ever so polite."
+    },
+    {
+      "s": "3",
+      "t": "I was a student in Seville, and I'd been told all about the heat. Close the shutters, do nothing till six. Fine, I was born for that! And what came out of my landlady's kitchen was glorious. But it came out at half past ten at night! At home, we ate at six. I'd be sitting there eating crisps in the wardrobe so she wouldn't hear. I never got the hang of it. People imagine I came back a marvellous cook. I can burn an egg. But every Thursday, twenty years later, I ring Carmen up, and for an hour she corrects my verbs. I've still got a notebook. I've still got homework! And she's eighty-four.",
+      "mood": "alegre"
+    },
+    {
+      "s": "4",
+      "t": "We took a little house on a Greek island, miles from anybody, which was bliss. And I ordered a fridge. Tomorrow, the man said. Well, there's tomorrow, and there's tomorrow on that island! Seven weeks! The boat was late, and then it was somebody's birthday, and nobody minded except me. And you'd think I'd have learned to wait. Ask my children, I'm worse than ever. But we'd managed all that time with two pans and four plates, and I came home and opened my wardrobe, and I was horrified. Nineteen pairs of boots! I gave away eleven bags that weekend. My sister's wearing most of it.",
+      "mood": "molesto"
+    },
+    {
+      "s": "5",
+      "t": "I worked on an island in the north of Norway, and what people always ask about is the winter. Well, you buy a decent coat, and the fish soup's magnificent. No, I grew up above a pub in Birmingham! And there I was at three in the morning, listening to nothing at all. Not a car, not a voice. I ended up playing myself recordings of traffic. They wanted me to stay on for two more years, and I did think about it. But my first night home, somebody dropped a crate of bottles under my window, and I lay there grinning. I used to moan about that street. You'd never get me out of it now.",
+      "mood": "divertido"
+    }
+  ],
+  "tasks": [
+    {
+      "title": "For questions 1 – 5, choose what each speaker found hardest to get used to while living abroad.",
+      "options": [
+        "the slow pace of life",
+        "the kind of food people ate",
+        "people's direct way of speaking",
+        "the neighbours' curiosity",
+        "the climate",
+        "the absence of noise",
+        "the means of transport",
+        "the timing of meals"
+      ]
+    },
+    {
+      "title": "For questions 6 – 10, choose what is true of each speaker since returning home.",
+      "options": [
+        "They own fewer things than before.",
+        "They have become more patient.",
+        "They have continued to study a language.",
+        "They have grown fonder of the place where they live.",
+        "They have changed the way they cook.",
+        "They are friendlier to the people around them.",
+        "They are planning to live abroad again.",
+        "They have taken up a different occupation."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "answer": "D",
+      "evidence": [
+        "those people knew everything!",
+        "a lady I'd never met stops me outside the post office and asks if my cough's any better"
+      ],
+      "why": "En el pueblo todo el mundo estaba al tanto de su vida: una desconocida le preguntó por una tos que solo había tenido en su cocina.",
+      "others": "Lo avisaron de la lluvia (E), pero le encanta. El silencio de la noche (F) le venía muy bien: dormía como un bebé."
+    },
+    {
+      "n": 2,
+      "answer": "C",
+      "evidence": [
+        "a man I'd only just met said, well, that was boring",
+        "And they were like that about everything. I never did toughen up"
+      ],
+      "why": "Le soltaron en la cara que su presentación era aburrida, y a esa franqueza no se acostumbró nunca. «Toughen up» es «curtirse».",
+      "others": "La bicicleta (G) le encantó. Lloró encima de un bocadillo de queso, pero no por la comida (B)."
+    },
+    {
+      "n": 3,
+      "answer": "H",
+      "evidence": [
+        "But it came out at half past ten at night! At home, we ate at six.",
+        "I never got the hang of it."
+      ],
+      "why": "La cena llegaba a las diez y media y él, acostumbrado a cenar a las seis, comía patatas a escondidas en el armario.",
+      "others": "La comida en sí (B) le parecía «glorious». Para el calor (E) iba preparado: «I was born for that!»."
+    },
+    {
+      "n": 4,
+      "answer": "A",
+      "evidence": [
+        "there's tomorrow, and there's tomorrow on that island! Seven weeks!",
+        "nobody minded except me."
+      ],
+      "why": "La nevera que iba a llegar «mañana» tardó siete semanas, y la única que se desesperaba era ella.",
+      "others": "El barco se retrasó (G), pero es solo un ejemplo de que allí nadie tenía prisa. Vivir lejos de todo, sin ruido (F), le pareció una delicia: «bliss»."
+    },
+    {
+      "n": 5,
+      "answer": "F",
+      "evidence": [
+        "listening to nothing at all. Not a car, not a voice. I ended up playing myself recordings of traffic."
+      ],
+      "why": "Se crio encima de un pub y el silencio no lo dejaba dormir, así que se ponía grabaciones de tráfico.",
+      "others": "El invierno (E) es por lo que todos preguntan, pero se arregla con un buen abrigo. La sopa de pescado (B) le parecía buenísima."
+    },
+    {
+      "n": 6,
+      "answer": "F",
+      "evidence": [
+        "I'd had the same neighbors for nine years and never learned one name",
+        "the guy across the hall was coughing, so I left some of my wife's soup at his door!"
+      ],
+      "why": "En nueve años no se había aprendido el nombre de ningún vecino. Ahora oye toser al de enfrente y le deja sopa en la puerta: se le ha pegado algo del pueblo.",
+      "others": "La sopa es de su mujer, así que él no ha cambiado de forma de cocinar (E). Volvería mañana mismo (G), pero ella no quiere, y no hay ningún plan."
+    },
+    {
+      "n": 7,
+      "answer": "H",
+      "evidence": [
+        "So I came home and handed in my notice, and these days I train guide dogs."
+      ],
+      "why": "Dejó el marketing después de once años y ahora adiestra perros guía.",
+      "others": "Su neerlandés (C) no pasó de lo justo para la panadería, y no dice que siga estudiándolo."
+    },
+    {
+      "n": 8,
+      "answer": "C",
+      "evidence": [
+        "for an hour she corrects my verbs. I've still got a notebook. I've still got homework!"
+      ],
+      "why": "Veinte años después sigue dando clase de español cada jueves, por teléfono, con su antigua casera.",
+      "others": "La gente cree que volvió cocinando de maravilla (E), pero se le quema hasta un huevo."
+    },
+    {
+      "n": 9,
+      "answer": "A",
+      "evidence": [
+        "Nineteen pairs of boots! I gave away eleven bags that weekend."
+      ],
+      "why": "Después de apañarse con dos sartenes y cuatro platos, se horrorizó al ver su armario y regaló once bolsas de ropa.",
+      "others": "Lo lógico sería que hubiera aprendido a esperar (B), pero sus hijos dirían que está peor que nunca."
+    },
+    {
+      "n": 10,
+      "answer": "D",
+      "evidence": [
+        "I used to moan about that street. You'd never get me out of it now."
+      ],
+      "why": "Antes se quejaba de su calle. Desde que volvió, hasta el estruendo de unas botellas lo hace sonreír, y no la cambiaría por nada.",
+      "others": "Le ofrecieron quedarse dos años más y se lo pensó, pero ahora no se iría a ningún sitio (G)."
+    }
+  ]
+}

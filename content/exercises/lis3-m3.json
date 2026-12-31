@@ -1,0 +1,270 @@
+{
+  "id": "lis3-m3",
+  "part": "lis3",
+  "level": "examen",
+  "mock": true,
+  "title": "Two left feet",
+  "topic": "Baile y enseñanza",
+  "intro": "You will hear a radio interview with Paula Denning and Stuart Keane, who teach dancing to complete beginners.",
+  "audio": "lis3-m3",
+  "speakers": {
+    "I": {
+      "name": "Interviewer",
+      "voice": "p254"
+    },
+    "P": {
+      "name": "Paula",
+      "voice": "p240"
+    },
+    "S": {
+      "name": "Stuart",
+      "voice": "p243"
+    }
+  },
+  "script": [
+    {
+      "s": "I",
+      "t": "Have you ever hidden in the kitchen at a party because somebody put some music on? My guests say there's hope for you. Paula Denning and Stuart Keane teach dancing to complete beginners. Paula, who comes to a class like yours?"
+    },
+    {
+      "s": "P",
+      "t": "Oh, everybody! Nurses, plumbers, a retired judge. And if you ask them on the first night, it's always for a wedding. You wouldn't believe how many weddings there are! Or it's to get fit. And then, about the third week, over a cup of tea, out it comes. They've been the one looking after the coats at every party for thirty years, and they've had enough of it! Nobody ever puts that on the form."
+    },
+    {
+      "s": "I",
+      "t": "And do they stick at it?"
+    },
+    {
+      "s": "P",
+      "t": "Nearly all of them! Even the ones who come without a partner, and that's most of them, actually."
+    },
+    {
+      "s": "I",
+      "t": "Stuart, I gather you weren't exactly a natural yourself."
+    },
+    {
+      "s": "S",
+      "t": "A natural? It took me four months to learn the waltz! Four months! There are six-year-olds who pick it up in an afternoon. My teacher was a gorgeous dancer, and ever so patient, and she'd float past me and say, don't think, Stuart, just feel it. Feel what? I felt sick!",
+      "mood": "divertido"
+    },
+    {
+      "s": "P",
+      "t": "I've said that to people."
+    },
+    {
+      "s": "S",
+      "t": "I know you have. I've had to cheer them up afterwards! No, but it's turned out to be the most useful thing about me. Somebody gets stuck on that second turn, and I can say, it's your left knee, isn't it? And they look at me as if I'm a magician. I'm not! I just spent one entire February stuck in exactly the same place."
+    },
+    {
+      "s": "I",
+      "t": "Now, I came to see your studio last week, and there's something missing. Where are the mirrors?"
+    },
+    {
+      "s": "P",
+      "t": "In my garage! We took them down, and the landlord thought we'd gone mad. A dance studio without mirrors. Stuart had been on at me for ages, because he thought people were shy of them, they didn't want to look at their own tummies. And I said, don't be silly. But then I started watching. They'd be going along beautifully, and they'd glance up, just to check, and bang! On somebody's toe! They were so busy looking that they'd stopped hearing the tune.",
+      "mood": "divertido"
+    },
+    {
+      "s": "S",
+      "t": "So I was right."
+    },
+    {
+      "s": "P",
+      "t": "You were right by accident."
+    },
+    {
+      "s": "I",
+      "t": "Be honest with me, though. Is there such a thing as a person who simply can't dance?"
+    },
+    {
+      "s": "P",
+      "t": "No, absolutely not! If you can walk down the road and chat to a friend, you've got all the rhythm you need."
+    },
+    {
+      "s": "S",
+      "t": "Hm. I'd love to agree with you. But there was Leonard."
+    },
+    {
+      "s": "P",
+      "t": "Oh, Leonard!",
+      "mood": "alegre"
+    },
+    {
+      "s": "S",
+      "t": "Eleven months, he came, and I don't think his foot and the beat ever met. Not once! But I'd look round the room and he'd be beaming, and so would whoever he was with. The ladies used to queue for him!"
+    },
+    {
+      "s": "P",
+      "t": "Because he looked after you! He'd ask about your day, he'd steer you round the pillar. I was in competitions for years, and I've danced with champions who couldn't have told you my name. Give me Leonard any time!"
+    },
+    {
+      "s": "S",
+      "t": "Oh, me too. I never managed to teach him a thing, and I'd have him back tomorrow."
+    },
+    {
+      "s": "I",
+      "t": "What about the dance shows on television? Are they good for business?"
+    },
+    {
+      "s": "P",
+      "t": "Every autumn, the phone never stops! I'm very grateful to them."
+    },
+    {
+      "s": "S",
+      "t": "So am I. And people come along expecting to be thrown in the air by Christmas, which is fine, we have a laugh about it."
+    },
+    {
+      "s": "S",
+      "t": "No, it's the scores that drive me up the wall! It's a wet Monday, and two people finish a waltz, a perfectly nice waltz, and they don't look at each other. They look at me! They stand there waiting, as if I'd got a number behind my back. I'm not a judge! Did you have a nice time?",
+      "mood": "molesto"
+    },
+    {
+      "s": "I",
+      "t": "Paula, you mentioned competitions. Do you miss all that?"
+    },
+    {
+      "s": "P",
+      "t": "Everyone thinks I must. The frocks, the lights. And I was happy, I'm not going to pretend I wasn't. I've got a whole cupboard full of cups. But I went back last spring, just to watch, and I was looking at their faces, and you could see them counting. And I thought, that was me, for twelve years! I could tell you where I came in every single one of them. And I can't remember a tune. Not one!"
+    },
+    {
+      "s": "I",
+      "t": "And these days?"
+    },
+    {
+      "s": "P",
+      "t": "Well, last Monday we'd finished, I'd turned half the lights off, and something lovely came on the radio. So I danced with the caretaker! He'd still got the broom in one hand. And I could hum you every note of it.",
+      "mood": "alegre"
+    },
+    {
+      "s": "S",
+      "t": "She has been humming it. All week."
+    },
+    {
+      "s": "I",
+      "t": "Then I'd better go and find some shoes. Paula Denning, Stuart Keane, thank you very much."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "What does Paula say about the people who join her classes?",
+      "options": [
+        "Most of them arrive without a partner.",
+        "Their main reason for coming is a wedding.",
+        "The shy ones often give up within weeks.",
+        "They soon feel ready to dance at parties."
+      ],
+      "answer": "A",
+      "evidence": [
+        "Even the ones who come without a partner, and that's most of them, actually."
+      ],
+      "why": "Lo dice de pasada al hablar de quién sigue viniendo: la mayoría llega sin pareja de baile.",
+      "others": {
+        "B": "Es lo que cuentan la primera noche. Hacia la tercera semana sale el motivo de verdad: están hartos de quedarse guardando los abrigos.",
+        "C": "En la tercera semana se sinceran, no se marchan. Siguen casi todos («Nearly all of them!»).",
+        "D": "Quieren dejar de quedarse al margen en las fiestas, pero no dice que lo consigan tan pronto."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "What does Stuart say about the woman who taught him to dance?",
+      "options": [
+        "She lost patience with his slow progress.",
+        "Her advice made no sense to him as a beginner.",
+        "He admired her too much to ask for help.",
+        "He repeats her words to his own pupils."
+      ],
+      "answer": "B",
+      "evidence": [
+        "say, don't think, Stuart, just feel it. Feel what? I felt sick!"
+      ],
+      "why": "Le decía que no pensara y que lo sintiera, y él no sabía qué tenía que sentir. Tardó cuatro meses en aprender el vals.",
+      "others": {
+        "A": "Tardó muchísimo, pero dice que ella era «ever so patient».",
+        "C": "Dice que bailaba de maravilla, pero no que le diera apuro preguntarle.",
+        "D": "Quien les dice eso a los alumnos es Paula, y luego él tiene que animarlos."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "What does Paula say about the decision to take the mirrors down?",
+      "options": [
+        "She hoped that it would help shy pupils.",
+        "She gave in because Stuart kept asking her to do it.",
+        "She had to persuade the landlord to agree to it.",
+        "She reached it after watching people dance."
+      ],
+      "answer": "D",
+      "evidence": [
+        "But then I started watching. They'd be going along beautifully, and they'd glance up, just to check, and bang!"
+      ],
+      "why": "Se puso a observar y vio que, cada vez que se miraban en el espejo, perdían el paso y dejaban de oír la música.",
+      "others": {
+        "A": "Ese era el motivo de Stuart, y a ella le pareció una tontería: «don't be silly».",
+        "B": "Stuart llevaba mucho tiempo insistiendo («on at me for ages»), pero ella no cedió por eso: lo decidió al ver lo que les pasaba a los alumnos.",
+        "C": "El casero pensó que se habían vuelto locos, pero no cuenta que tuviera que convencerlo."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "What do Paula and Stuart agree about Leonard?",
+      "options": [
+        "His progress was slow but it came in the end.",
+        "He came to the class because he was lonely.",
+        "He would be welcome to come back.",
+        "He had no idea how badly he danced."
+      ],
+      "answer": "C",
+      "evidence": [
+        "Give me Leonard any time!",
+        "I never managed to teach him a thing, and I'd have him back tomorrow."
+      ],
+      "why": "Paula lo prefiere a los campeones con los que bailó, y Stuart lo volvería a admitir mañana mismo.",
+      "others": {
+        "A": "En once meses su pie y la música no coincidieron ni una vez, y Stuart admite que no logró enseñarle nada.",
+        "B": "Se interesaba por sus parejas y les preguntaba qué tal el día, pero nadie dice que se sintiera solo.",
+        "D": "Se le veía radiante («beaming»), pero ninguno comenta si sabía lo mal que bailaba."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "What effect of television dance shows annoys Stuart?",
+      "options": [
+        "Pupils want his opinion at the end of a dance.",
+        "Pupils measure themselves against professionals.",
+        "Pupils hope to learn spectacular moves too soon.",
+        "Pupils lose interest once the series is over."
+      ],
+      "answer": "A",
+      "evidence": [
+        "They look at me! They stand there waiting, as if I'd got a number behind my back. I'm not a judge!"
+      ],
+      "why": "Al terminar un vals, en vez de mirarse entre ellos lo miran a él, como si fuera a sacar un cartel con la nota.",
+      "others": {
+        "B": "Esperan que los puntúe él. No dice que se comparen con los de la tele.",
+        "C": "Llegan queriendo volar por los aires antes de Navidad, pero eso no le molesta: «which is fine, we have a laugh about it».",
+        "D": "Paula cuenta que cada otoño no para de sonar el teléfono, pero nadie dice que después se cansen."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "What does Paula say about her years in competitions?",
+      "options": [
+        "The music was what she enjoyed most.",
+        "She gave up when she stopped enjoying them.",
+        "She misses them more than she expected.",
+        "She can still remember all her results."
+      ],
+      "answer": "D",
+      "evidence": [
+        "I could tell you where I came in every single one of them."
+      ],
+      "why": "Sabe en qué puesto quedó en todas y cada una. Lo que no recuerda es ni una sola melodía.",
+      "others": {
+        "A": "No recuerda ninguna canción: «I can't remember a tune. Not one!». Estaba demasiado pendiente de contar.",
+        "B": "Dice que entonces era feliz («I was happy») y no explica por qué lo dejó.",
+        "C": "Los demás dan por hecho que lo echa de menos («Everyone thinks I must»), pero ella no lo confirma."
+      }
+    }
+  ]
+}

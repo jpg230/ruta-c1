@@ -1,0 +1,184 @@
+{
+  "id": "lis2-m3",
+  "part": "lis2",
+  "level": "examen",
+  "mock": true,
+  "title": "Left on the bus",
+  "topic": "Transporte y trabajo",
+  "intro": "You will hear a woman called Bernadette Coyle talking to a local club about her job running the lost property office of a city bus company.",
+  "heading": "LOST PROPERTY ON THE BUSES",
+  "audio": "lis2-m3",
+  "speakers": {
+    "B": {
+      "name": "Bernadette Coyle",
+      "voice": "p276"
+    }
+  },
+  "script": [
+    {
+      "s": "B",
+      "t": "Hello, everyone! I'm Bernadette Coyle, and if you've ever left something on a bus, I've probably had it on my desk. People picture an enormous warehouse, don't they, with ladders? I wish! When I started, we were in a cupboard behind the ticket office. These days we've got the old canteen, which is heaven, except that on a warm day every coat in there smells of bacon.",
+      "mood": "alegre"
+    },
+    {
+      "s": "B",
+      "gap": 0.8,
+      "t": "So, what do we get? Umbrellas, you're all thinking. Well, twenty years ago, yes, I could have opened a shop! Phones? No, people miss a phone within a minute, and they come running after the bus. What pours in these days is water bottles. Forty a week! They're all blue, and nobody ever, ever comes back for them."
+    },
+    {
+      "s": "B",
+      "gap": 0.8,
+      "t": "And then you get the ones that keep me in this job. We've had false teeth, more than once. We've had a cello, and a very cross tortoise. But the heaviest, and it took two of us to shift it, was a front door! Painted red, with the number still on! Now, somebody carried that onto a bus. And at no point did they think, hang on, have I forgotten something?",
+      "mood": "divertido"
+    },
+    {
+      "s": "B",
+      "gap": 0.8,
+      "t": "The real fun is finding the owner. We're allowed to look inside a bag, and I feel like a detective every time! You'd think a phone would tell you everything, but they're all locked. A bank card? The bank won't tell me a thing. What I'm praying for is a library card. One call, and it's all sorted out by lunchtime."
+    },
+    {
+      "s": "B",
+      "gap": 0.8,
+      "t": "After three months, if nobody's claimed it, it has to go. And we don't hold auctions, whatever you may have heard! The glasses go abroad, and the toys go to a charity shop. But the coats, and I love this, all go to the drama school in Mill Street. So if you see a murder mystery there this winter, have a good look at the detective. He may well be wearing your jacket!",
+      "mood": "alegre"
+    },
+    {
+      "s": "B",
+      "gap": 0.8,
+      "t": "August is dead. And you'd expect Christmas to be a nightmare, but people hang on to their presents, they've paid for them! No, it's exam time that finishes us off. Those poor students haven't slept, their heads are full of chemistry, and they leave everything behind. Laptops! Shoes! How do you get home without shoes?"
+    },
+    {
+      "s": "B",
+      "gap": 0.8,
+      "t": "It isn't all laughs, mind you. A few years ago, a gentleman came in, grey in the face. He'd lost his late wife's ring. And we found it! It was down the side of a seat. Now, people are very kind, I get chocolates, I get flowers. But he turns up every summer with a bag of tomatoes he's grown himself.",
+      "mood": "triste"
+    },
+    {
+      "s": "B",
+      "gap": 0.8,
+      "t": "So, a bit of advice. Everybody pats their pockets, I've watched them do it. And you look at the seat, of course you do. But things slide! So before you get off, check the floor. It takes two seconds! And if you do have to ring me, don't just say it's a bag and it's black. They're all bags, and they're all black! Now, has anybody got any questions?"
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "before": "The lost property office is now in what used to be a",
+      "after": ".",
+      "answers": [
+        "canteen",
+        "staff canteen"
+      ],
+      "evidence": [
+        "These days we've got the old canteen"
+      ],
+      "why": "Ahora ocupan la antigua cantina, y por eso los abrigos huelen a beicon.",
+      "others": "«Warehouse» es el almacén enorme que se imagina la gente. «A cupboard behind the ticket office» es donde estaban al principio."
+    },
+    {
+      "n": 2,
+      "before": "Nowadays, the items that are handed in most often are",
+      "after": ".",
+      "answers": [
+        "water bottles",
+        "bottles",
+        "blue water bottles"
+      ],
+      "evidence": [
+        "What pours in these days is water bottles."
+      ],
+      "why": "Les llegan cuarenta botellas de agua a la semana, y nadie va a buscarlas. «Pour in» es «llegar a montones».",
+      "others": "«Umbrellas» era la respuesta hace veinte años. Los «phones» se echan en falta enseguida y el dueño corre detrás del autobús."
+    },
+    {
+      "n": 3,
+      "before": "The heaviest thing that Bernadette has dealt with was a",
+      "after": ".",
+      "answers": [
+        "front door",
+        "door",
+        "red front door",
+        "red door"
+      ],
+      "evidence": [
+        "the heaviest, and it took two of us to shift it, was a front door!"
+      ],
+      "why": "Alguien se dejó en el autobús la puerta de una casa, pintada de rojo y con el número puesto.",
+      "others": "«Cello», «false teeth» y «tortoise» son otras rarezas que han llegado, pero no lo más pesado."
+    },
+    {
+      "n": 4,
+      "before": "If Bernadette is trying to trace the owner of a bag, she hopes to find a",
+      "after": "inside it.",
+      "answers": [
+        "library card"
+      ],
+      "evidence": [
+        "What I'm praying for is a library card."
+      ],
+      "why": "Reza por encontrar un carné de la biblioteca: hace una llamada y a mediodía está resuelto.",
+      "others": "«A phone» no sirve porque está bloqueado. Con «a bank card», el banco no le cuenta nada."
+    },
+    {
+      "n": 5,
+      "before": "Any coats that nobody claims are given to a",
+      "after": ".",
+      "answers": [
+        "drama school",
+        "local drama school"
+      ],
+      "evidence": [
+        "the coats, and I love this, all go to the drama school in Mill Street"
+      ],
+      "why": "Los abrigos van a la escuela de teatro, que los usa en sus obras.",
+      "others": "A «a charity shop» van los juguetes, no los abrigos. Lo de las subastas («auctions») lo desmiente."
+    },
+    {
+      "n": 6,
+      "before": "The most difficult period of the year for Bernadette and her team is",
+      "after": ".",
+      "answers": [
+        "exam time",
+        "exam season",
+        "the exam period",
+        "exam period",
+        "exams",
+        "the exams",
+        "student exams",
+        "the exam season"
+      ],
+      "evidence": [
+        "it's exam time that finishes us off"
+      ],
+      "why": "En época de exámenes los estudiantes van sin dormir y se lo dejan todo. «Finish us off» es «rematarnos».",
+      "others": "«Christmas» parece lo lógico, pero la gente no suelta los regalos. «August» es muy tranquilo («dead»)."
+    },
+    {
+      "n": 7,
+      "before": "Every year, a man gives Bernadette some",
+      "after": "to thank her for finding a ring.",
+      "answers": [
+        "tomatoes",
+        "home-grown tomatoes",
+        "homegrown tomatoes"
+      ],
+      "evidence": [
+        "he turns up every summer with a bag of tomatoes he's grown himself"
+      ],
+      "why": "El señor que perdió el anillo le lleva cada verano una bolsa de tomates de su huerto.",
+      "others": "«Chocolates» y «flowers» se los regalan otras personas."
+    },
+    {
+      "n": 8,
+      "before": "Bernadette advises passengers to look at the",
+      "after": "before they leave the bus.",
+      "answers": [
+        "floor"
+      ],
+      "evidence": [
+        "So before you get off, check the floor."
+      ],
+      "why": "Las cosas resbalan, así que hay que mirar el suelo antes de bajar.",
+      "others": "«Pockets» y «the seat» es lo que ya comprueba todo el mundo, y no basta."
+    }
+  ]
+}
