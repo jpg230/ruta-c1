@@ -1,0 +1,91 @@
+{
+  "id": "rue2-m2",
+  "part": "rue2",
+  "level": "examen",
+  "mock": true,
+  "title": "Back on the rails",
+  "topic": "Ciudad y transporte",
+  "text": [
+    "When the last of London's old trams ran in July 1952, crowds turned out to say goodbye, and some people put pennies on the rails so {{0}} the wheels would flatten them. By the early sixties almost every British city had {{1}} away with its trams, which were accused of holding up the traffic. Buses were cheaper, and with no rails to follow they could go {{2}} there was a road.",
+    "Sixty years {{3}}, trams are running again in several of those cities. The new lines are far from cheap. Streets are dug up for months, and shopkeepers complain that customers are staying away. Once the trams start running, {{4}}, many of those customers return, together with motorists who would never {{5}} seen dead on a bus. Much of the trams' appeal boils {{6}} to the rails themselves. Even a stranger can see where a tram is going, and when there is one {{7}} few minutes nobody has to bother with a timetable.",
+    "Critics point out that the same money would pay for a great many buses, and in smaller towns they may well be right. All {{8}} same, hardly any of the places that have brought trams back seem to regret it."
+  ],
+  "example": "that",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "done"
+      ],
+      "why": "«Do away with something» significa eliminar, suprimir. Tras «had» hace falta el participio.",
+      "others": "«Got away with» existe, pero es salirse con la suya, y las ciudades no se salieron con la suya con sus tranvías."
+    },
+    {
+      "n": 2,
+      "answers": [
+        "wherever",
+        "where",
+        "anywhere",
+        "everywhere"
+      ],
+      "why": "«Wherever» significa a cualquier sitio donde. Sin raíles, los autobuses podían ir por cualquier calle. También valen «where», «anywhere» y «everywhere».",
+      "others": "«Whenever» hablaría de tiempo, pero la frase trata de lugares: «there was a road».",
+      "grammar": "relatives"
+    },
+    {
+      "n": 3,
+      "answers": [
+        "on",
+        "later"
+      ],
+      "why": "«Sixty years on» significa sesenta años después, visto desde ese momento. «Later» dice lo mismo.",
+      "others": "«Ago» no encaja con el presente «are running»; situaría la acción en el pasado. «After» necesitaría algo detrás.",
+      "grammar": "prepositions"
+    },
+    {
+      "n": 4,
+      "answers": [
+        "though",
+        "however"
+      ],
+      "why": "Entre comas hace falta un adverbio de contraste: los clientes se van durante las obras, pero luego vuelven. «Though» puede ir en esa posición.",
+      "others": "«Although» y «but» unen oraciones y no pueden ir aislados entre comas.",
+      "grammar": "linkers"
+    },
+    {
+      "n": 5,
+      "answers": [
+        "be"
+      ],
+      "why": "«Wouldn't be seen dead» es una expresión coloquial: no hacer algo ni muerto. Es una pasiva, y tras «would» va el infinitivo «be».",
+      "others": "«Have» daría «would never have seen dead», sin sentido. «Been» necesitaría «have» delante.",
+      "grammar": "passive"
+    },
+    {
+      "n": 6,
+      "answers": [
+        "down"
+      ],
+      "why": "«Boil down to something» significa reducirse a algo, ser en el fondo cuestión de algo: buena parte del atractivo está en los propios raíles.",
+      "others": "«Boil over» es salirse un líquido al hervir o estallar una situación, y no lleva «to». «Up» daría «boil up», calentar algo hasta que hierva."
+    },
+    {
+      "n": 7,
+      "answers": [
+        "every"
+      ],
+      "why": "«Every few minutes» significa cada pocos minutos. «Every» admite un plural cuando va con un número o con «few».",
+      "others": "«Each» no puede ir delante de «few minutes». «In a few minutes» necesitaría «a» y significaría dentro de unos minutos.",
+      "grammar": "articles-quantifiers"
+    },
+    {
+      "n": 8,
+      "answers": [
+        "the"
+      ],
+      "why": "«All the same» es un conector de contraste: aun así, de todos modos. Los críticos tienen parte de razón, pero las ciudades no se arrepienten.",
+      "others": "No lo confundas con «all of the same», que hablaría de cosas idénticas.",
+      "grammar": "linkers"
+    }
+  ]
+}

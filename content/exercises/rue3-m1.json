@@ -1,0 +1,100 @@
+{
+  "id": "rue3-m1",
+  "part": "rue3",
+  "level": "examen",
+  "mock": true,
+  "title": "A river on the move",
+  "topic": "Naturaleza y paisaje",
+  "text": [
+    "On a map, a river looks like one of the most {{0}} features of the landscape. In flat country, however, it never keeps still. Water eats into the outside of a bend and drops its mud on the inside. The curve grows until, during a flood, the {{1}} of the current is enough to break through the narrow strip of land that remains.",
+    "This can be awkward when a river serves as the {{2}} between two farms. My grandfather spent years arguing with a neighbour over the {{3}} of a field that had once been on his side of the water. Each of them had an old map, and both maps had become hopelessly {{4}}.",
+    "Engineers have often tried to hold rivers still with walls of stone and concrete. Such defences are costly and may in the end prove {{5}}. Forced into a narrow channel, the water simply moves faster, which {{6}} the flooding in towns further down the valley. In some places, therefore, old banks have been {{7}} broken to give the river more room. Local {{8}} took some persuading, but the fields that lie under water in January make excellent grazing by May."
+  ],
+  "example": {
+    "stem": "DEPEND",
+    "answer": "dependable"
+  },
+  "questions": [
+    {
+      "n": 1,
+      "stem": "STRONG",
+      "answers": [
+        "strength"
+      ],
+      "grammar": "word-formation",
+      "why": "Entre «the» y «of» hace falta un sustantivo: «strength», fuerza. Fíjate en el cambio de «o» a «e», como en «long» y «length».",
+      "others": "«Strongness» no existe. «Stronghold» es un bastión, sin relación con la corriente."
+    },
+    {
+      "n": 2,
+      "stem": "BOUND",
+      "answers": [
+        "boundary"
+      ],
+      "grammar": "word-formation",
+      "why": "Sustantivo con el sufijo «-ary»: «boundary» es el límite entre dos terrenos. «Serve as the … between» pide el nombre de algo que separa.",
+      "others": "«Bounds» solo se usa en expresiones como «out of bounds» (zona prohibida) y es plural, así que no va con «the … between two farms»."
+    },
+    {
+      "n": 3,
+      "stem": "OWN",
+      "answers": [
+        "ownership"
+      ],
+      "grammar": "word-formation",
+      "why": "Discutían por la propiedad del campo: el sustantivo abstracto es «ownership», con el sufijo «-ship».",
+      "others": "«Owner» es la persona, el propietario. «Arguing over the owner of a field» no expresa bien por qué discutían."
+    },
+    {
+      "n": 4,
+      "stem": "ACCURATE",
+      "answers": [
+        "inaccurate"
+      ],
+      "grammar": "word-formation",
+      "why": "El río se había movido, así que los mapas ya no eran exactos: «inaccurate». «Hopelessly» también anuncia algo negativo.",
+      "others": "«Accurate» contradice el sentido, y «inaccurately» es adverbio: tras «become» va un adjetivo."
+    },
+    {
+      "n": 5,
+      "stem": "EFFECT",
+      "answers": [
+        "ineffective",
+        "ineffectual"
+      ],
+      "grammar": "word-formation",
+      "why": "Tras «prove» hace falta un adjetivo. «Costly and may in the end…» suma un segundo inconveniente, así que tiene que ser negativo: «ineffective», ineficaz.",
+      "others": "«Effective» presentaría una ventaja, y para eso la frase diría «but». «Uneffective» no existe."
+    },
+    {
+      "n": 6,
+      "stem": "WORSE",
+      "answers": [
+        "worsens"
+      ],
+      "grammar": "word-formation",
+      "why": "Falta el verbo de la oración de relativo: «worsen», empeorar. «Which» se refiere a todo lo anterior, por eso va en singular: «worsens».",
+      "others": "«Worse» es adjetivo o adverbio y dejaría la oración sin verbo. «Worsen» sin «-s» no concuerda."
+    },
+    {
+      "n": 7,
+      "stem": "DELIBERATE",
+      "answers": [
+        "deliberately"
+      ],
+      "grammar": "word-formation",
+      "why": "Entre «have been» y el participio «broken» cabe un adverbio: «deliberately», a propósito. Las orillas no se rompieron solas.",
+      "others": "«Deliberate» es adjetivo y no puede modificar a «broken». «Deliberation» es la reflexión previa a una decisión."
+    },
+    {
+      "n": 8,
+      "stem": "INHABIT",
+      "answers": [
+        "inhabitants"
+      ],
+      "grammar": "word-formation",
+      "why": "«Took some persuading» se dice de personas a las que costó convencer: «inhabitants», habitantes. Sin artículo ni determinante, tiene que ir en plural.",
+      "others": "«Inhabitant» en singular necesitaría un artículo. «Habitat» es el entorno de un animal o una planta."
+    }
+  ]
+}

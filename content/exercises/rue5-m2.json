@@ -1,0 +1,139 @@
+{
+  "id": "rue5-m2",
+  "part": "rue5",
+  "level": "examen",
+  "mock": true,
+  "title": "A hand with the mattress",
+  "topic": "Psicología y vida cotidiana",
+  "intro": "You are going to read an article about why people find it hard to ask for help.",
+  "text": [
+    "Last spring I carried a double mattress up four flights of stairs by myself. It took forty minutes. On the second landing it folded itself over my head, and for some time we stood there together, the mattress and I, outside the door of a neighbour who could be heard listening to the cricket. I have since learned that he used to be a removal man. It would be convenient to say that it never occurred to me to knock. It occurred to me at once. I stood in the dark composing the sentence, trying it first with an apology at the beginning and then with a joke, until I came to the conclusion that the stairs would be less trouble.",
+    "The usual explanation for this sort of thing is pride, and I was happy to accept it for years, pride being a fault that one can own up to without much pain. I no longer find it convincing. Proud people, in my experience, ask for things all day long; they merely call it delegating. What held me back on the landing was closer to arithmetic. I was working out what a knock on the door would cost the man: his armchair, his evening, conceivably his back. I set this against what it would save me, and the answer came out against knocking, as it always does, because there was one item that I had left out of the sum. I had not asked myself what he might get out of it.",
+    "We are, it turns out, bad at this calculation. Psychologists have more than once sent volunteers out to ask small favours of strangers, having first got them to guess how many people they would have to try, and the guesses are generally much too gloomy. The volunteers think about the size of the favour. The strangers, it seems, think about how awkward it would be to say no. I was tempted to leave that last detail out, since it is not quite the tribute to human nature that I had been hoping for. But I doubt whether embarrassment is the whole story. Think of the last time somebody stopped you in the street to ask the way, and you happened to know it. Did you not walk on a little taller?",
+    "Benjamin Franklin would have understood. Faced with a rival who disliked him, he did not do the man a kindness; he asked to borrow a rare book from his library, returned it in about a week with a warm note of thanks, and by his own account the two were friends from then on. Business manuals are fond of this story, which they present as a technique, and in their hands it makes me uneasy, because a favour that is requested in order to be liked is a kind of small fraud. Take away the scheming, though, and something true is left. My aunt Sylvia, the most generous woman I have known, sent every visitor home with a cake, and in thirty years never let one of us so much as dry a plate. We adored her. We also, I am sorry to say, went to see her rather less often than we might have done.",
+    "Those of us who cannot ask have, of course, developed a substitute, and it is worse. We hint. We sigh over the instructions; we observe, to nobody in particular, that it is quite a heavy box; and when somebody offers us a hand we say that we are fine, honestly, in a voice that is meant to be disbelieved. My wife, who grew up in a family of seven, where anything you did not ask for went to somebody else, refuses to join in. I used to think this a little hard of her. She has no objection to helping, she told me eventually. What she could not stand was being set a test that nobody had mentioned, and then being given her marks.",
+    "In September there was a wardrobe. This time I went down two flights, knocked, and made a request that contained, by my count, three apologies. The man who likes cricket came up, inspected it and informed me, with every sign of delight, that I had been about to do it all wrong. The doors had to come off first. It was in place within a quarter of an hour, and for weeks afterwards he greeted me on the stairs as though I had been the one to do him a good turn. I would like to be able to report that I am cured. I am not; I had to stand outside his door for a minute or two before I knocked. But it was a minute or two, and not forty."
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "How does the writer look back on his struggle with the mattress?",
+      "options": [
+        "He is proud of having managed without help.",
+        "He can see the funny side of it.",
+        "He is annoyed that his neighbour did not come out.",
+        "He is ashamed of having been too proud to knock."
+      ],
+      "answer": "B",
+      "evidence": [
+        "On the second landing it folded itself over my head, and for some time we stood there together, the mattress and I"
+      ],
+      "why": "Lo cuenta con humor: el colchón se le dobla encima de la cabeza y se quedan un rato los dos juntos («the mattress and I»), como si fuera un compañero.",
+      "others": {
+        "A": "No presume de haberlo conseguido: insiste en que tardó cuarenta minutos y en que se quedó atascado a oscuras.",
+        "C": "El vecino estaba escuchando el críquet y no sabía nada. El autor no le reprocha que no saliera.",
+        "D": "El orgullo es la explicación habitual, y él ya no se la cree («I no longer find it convincing»). Lo que lo frenó fue el cálculo de lo que costaría la molestia."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Why was the writer content for years to believe that pride stopped him from asking for help?",
+      "options": [
+        "He had noticed that proud people seldom ask for anything.",
+        "He thought of it as a sign of independence.",
+        "It was not too uncomfortable a thing to confess to.",
+        "It gave him an excuse not to change."
+      ],
+      "answer": "C",
+      "evidence": [
+        "I was happy to accept it for years, pride being a fault that one can own up to without much pain"
+      ],
+      "why": "El orgullo es un defecto que se reconoce sin que duela mucho («without much pain»). Por eso le resultaba una explicación cómoda.",
+      "others": {
+        "A": "Ha observado lo contrario: los orgullosos piden cosas todo el día («ask for things all day long»), aunque lo llamen delegar.",
+        "B": "No lo ve como una virtud: lo llama defecto («a fault»).",
+        "D": "Habla de lo poco que cuesta confesarlo, no de que le sirviera para seguir igual."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Why was the writer tempted to leave out one detail of the research?",
+      "options": [
+        "It made his own behaviour harder to excuse.",
+        "It had been found in only one of the studies.",
+        "It made the volunteers look foolish.",
+        "It was less flattering to people than he had wished."
+      ],
+      "answer": "D",
+      "evidence": [
+        "The strangers, it seems, think about how awkward it would be to say no. I was tempted to leave that last detail out, since it is not quite the tribute to human nature that I had been hoping for."
+      ],
+      "why": "Los desconocidos ayudan, en parte, porque les da apuro decir que no. Al autor le habría gustado un motivo más generoso, y por eso estuvo a punto de callárselo.",
+      "others": {
+        "A": "No lo relaciona con lo que hizo él en la escalera. Le importa la imagen que da de la gente en general.",
+        "B": "Dice que el experimento se ha hecho más de una vez, pero no que ese detalle saliera en un solo estudio.",
+        "C": "Los voluntarios se equivocan en sus cálculos, pero el detalle que quería omitir trata de los desconocidos que los ayudan."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "What makes the writer uneasy about the way business manuals use the story about Franklin?",
+      "options": [
+        "It encourages people to be insincere.",
+        "It makes too much of a very small favour.",
+        "It leaves out what the rival thought about it.",
+        "It makes asking for help seem easier than it is."
+      ],
+      "answer": "A",
+      "evidence": [
+        "a favour that is requested in order to be liked is a kind of small fraud"
+      ],
+      "why": "Los manuales presentan la historia como una técnica para caer bien. Para él, pedir un favor con esa intención es «a kind of small fraud», un pequeño engaño.",
+      "others": {
+        "B": "El favor era pequeño, pero eso no le molesta. Lo que critica es pedirlo con segundas intenciones.",
+        "C": "Cuenta que se hicieron amigos según el propio Franklin («by his own account»), pero no les reprocha a los manuales que falte la otra versión.",
+        "D": "A él le cuesta pedir ayuda, pero aquí no habla de la dificultad, sino de la intención («the scheming»)."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "What did the writer use to think about his wife's reaction when he dropped hints?",
+      "options": [
+        "She had not understood what he wanted.",
+        "She was trying to teach him a lesson.",
+        "She was being rather unsympathetic.",
+        "She found the habit amusing."
+      ],
+      "answer": "C",
+      "evidence": [
+        "refuses to join in. I used to think this a little hard of her."
+      ],
+      "why": "Su mujer se negaba a responder a las indirectas, y a él le parecía un poco dura («a little hard of her»). Lo entendió cuando ella le explicó cómo lo vivía.",
+      "others": {
+        "A": "Sabía que las captaba: «refuses to join in» indica que se negaba a seguir el juego, no que no se enterase.",
+        "B": "Lo del examen y las notas es la queja de ella: era él quien la ponía a prueba. No creía que ella quisiera enseñarle nada.",
+        "D": "A ella no le hacían gracia: no las soportaba («What she could not stand»). Tampoco dice que él creyera lo contrario."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "How did the neighbour behave when he came up to look at the wardrobe?",
+      "options": [
+        "He was delighted to put the writer right.",
+        "He insisted that it was no trouble at all.",
+        "He wondered why the writer had not asked him sooner.",
+        "He let the writer think that he had solved the problem himself."
+      ],
+      "answer": "A",
+      "evidence": [
+        "informed me, with every sign of delight, that I had been about to do it all wrong"
+      ],
+      "why": "Le dice, encantado («with every sign of delight»), que estaba a punto de hacerlo todo mal. Disfruta de poder enseñarle cómo se hace.",
+      "others": {
+        "B": "Es lo que se suele decir en estos casos, y el autor se había disculpado tres veces, pero el vecino no contesta eso: se pone a corregirlo.",
+        "C": "No menciona otras ocasiones, y no se dice que supiera lo del colchón.",
+        "D": "Todo lo contrario: le deja claro que lo iba a hacer mal y que había que quitar antes las puertas."
+      }
+    }
+  ]
+}

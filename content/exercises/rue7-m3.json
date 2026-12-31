@@ -1,0 +1,129 @@
+{
+  "id": "rue7-m3",
+  "part": "rue7",
+  "level": "examen",
+  "mock": true,
+  "title": "Going after the swifts",
+  "topic": "Naturaleza y viajes",
+  "intro": "You are going to read an article by a woman who tried to follow a group of migrating birds. Six paragraphs have been removed.",
+  "text": [
+    "They arrive in my street in the first week of May and they leave in the first week of August, and in between I do very little work. Eleven pairs of swifts nest under the roof tiles of the houses opposite. On summer evenings they race between the chimneys in a screaming black pack, and I stand at the window with a cup of cold tea. Then one morning there is simply nobody there.",
+    1,
+    "Nor did it. What I found there instead was a retired dentist called Monsieur Aubert, who had been sitting on the sea wall since dawn with a telescope and a clicker of the kind that nightclub doormen use. He had counted seven hundred since breakfast. They came in off the water in loose handfuls, hardly higher than the waves, and were over the rooftops and away before I could get my binoculars out.",
+    2,
+    "I took him at his word. For a week I let the weather map choose my trains. It sent me not south but east, then a long way west, and twice back to a place that I had only just left. But on four evenings out of the seven, somewhere above the station, there they were.",
+    3,
+    "It was he, too, who told me that I must not miss Valdormo, a small town in the middle of Spain, where several hundred pairs nested in the medieval wall. I got there on the eleventh of August, at the hour when they ought to have been screaming round the towers. The sky was perfectly empty.",
+    4,
+    "She had stood in front of it, she told me, until they took their cement away again. After that there had been a petition, and in the end the architect was made to mark two hundred and twelve holes on his drawings. I have seen them. They hang in the town hall, next to the portraits of the mayors.",
+    5,
+    "I looked up for three days. On the last evening a dozen swifts came over the harbour without making a sound, and went out across the water with no change of speed. Africa was a brown line on which a few lights were coming on. I kept my binoculars on them until I could no longer tell whether I was seeing birds or only the place where they had been.",
+    6,
+    "This year they were back on the fourth of May: two of them at first, then seven, then the whole gang. I was at the window. The people opposite are having their roofs repaired in the autumn, and I have been across to see them about it, with a photograph of a drawing from a Spanish town hall."
+  ],
+  "options": [
+    {
+      "id": "A",
+      "body": "There was no reason to suppose that they were the ones from my street, and by then I had stopped minding. The youngest had probably been out of the nest for a matter of weeks. It might be two years or more before it touched anything solid again. I tried to imagine that, and could not, and went to find some dinner."
+    },
+    {
+      "id": "B",
+      "body": "None of this was as eccentric as it felt. A young researcher I met on one of those platforms had fitted swifts with tiny tracking devices, and he told me that they think nothing of flying hundreds of kilometres out of their way to get round a storm. There is no straight line on their map. What the birds follow is their supper."
+    },
+    {
+      "id": "C",
+      "body": "Cheered by this, I gave up any idea of catching up with them, and took a slow train down to the Strait of Gibraltar, where Europe runs out. People go there to see the storks and the eagles, which gather in their thousands and wait for the right wind. Swifts do not wait, said the man who sold me a coffee. You had to be looking up at the right moment."
+    },
+    {
+      "id": "D",
+      "body": "I asked him how many of these might be mine. Half the swifts of northern Europe were on the move, he said, and one looks very much like another. But they all wanted flying insects, and insects want warm, still air. If I was serious, I should stop looking for birds, and start looking at the forecast."
+    },
+    {
+      "id": "E",
+      "body": "That they had gone was hardly a surprise. What shocked me was how quickly everybody else got used to it. By the second evening the café had moved its tables back under the towers, where for three months nobody had been able to hear themselves speak. I seemed to be the only person who still looked up from time to time."
+    },
+    {
+      "id": "F",
+      "body": "I had missed them by two days. It was a woman watering her geraniums who broke this to me. They had left on the Thursday, all together, as they always did. Then she took me up to her attic to show me where some of them lived: a hole in the stonework no wider than three fingers, which the builders restoring the wall had wanted to fill."
+    },
+    {
+      "id": "G",
+      "body": "Last year, when this happened, I decided to do something about it. I told my family that I would be away for a fortnight and set off for the French coast. It was not, I knew, a scientific undertaking. A bird that weighs no more than a small bar of chocolate, and that eats, drinks and even sleeps in the air, was unlikely to wait for me at Dieppe."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "answer": "G",
+      "grammar": "inversion",
+      "evidence": [
+        "Then one morning there is simply nobody there.",
+        "Last year, when this happened",
+        "was unlikely to wait for me at Dieppe",
+        "Nor did it. What I found there instead"
+      ],
+      "why": "«When this happened» es la marcha de los vencejos. «Nor did it» confirma la previsión anterior: el pájaro no la esperaba en Dieppe, que es también el «there» siguiente.",
+      "others": "E también reacciona a que se hayan ido, pero los cafés bajo las torres no son la calle de la autora, y «Nor did it» se quedaría sin nada que continuar."
+    },
+    {
+      "n": 2,
+      "answer": "D",
+      "evidence": [
+        "He had counted seven hundred since breakfast.",
+        "I asked him how many of these might be mine.",
+        "start looking at the forecast",
+        "I took him at his word."
+      ],
+      "why": "«Him» es Monsieur Aubert y «these», los vencejos que ha contado. Le aconseja mirar el tiempo, y ella le hace caso: deja que el mapa del tiempo elija los trenes.",
+      "others": "B también contiene una conversación con un entendido, pero «one of those platforms» necesita que ya se haya hablado de trenes o estaciones."
+    },
+    {
+      "n": 3,
+      "answer": "B",
+      "evidence": [
+        "somewhere above the station, there they were",
+        "None of this was as eccentric as it felt.",
+        "A young researcher I met on one of those platforms",
+        "It was he, too, who told me that I must not miss Valdormo"
+      ],
+      "why": "«None of this» es el recorrido absurdo de estación en estación. «It was he, too» es el investigador, que ya le había hablado de los rodeos de los vencejos.",
+      "others": "F tiene como única persona a una mujer, así que «It was he» no encajaría. A parece posible tras «there they were», pero tampoco presenta a ningún hombre que dé consejos."
+    },
+    {
+      "n": 4,
+      "answer": "F",
+      "evidence": [
+        "The sky was perfectly empty.",
+        "I had missed them by two days.",
+        "a hole in the stonework no wider than three fingers, which the builders restoring the wall had wanted to fill",
+        "She had stood in front of it, she told me, until they took their cement away again."
+      ],
+      "why": "Explica por qué el cielo está vacío. Después, «She» es la mujer de los geranios, «it», el agujero, y «they», los albañiles que querían taparlo.",
+      "others": "E tienta mucho, porque habla de su marcha y de las torres, pero no menciona a ninguna mujer ni ningún agujero, y «She had stood in front of it» quedaría colgado."
+    },
+    {
+      "n": 5,
+      "answer": "C",
+      "evidence": [
+        "They hang in the town hall",
+        "Cheered by this, I gave up any idea of catching up with them",
+        "You had to be looking up at the right moment.",
+        "I looked up for three days."
+      ],
+      "why": "«Cheered by this» es la alegría de saber que se salvaron los agujeros. «I looked up for three days» sigue el consejo del vendedor de café.",
+      "others": "A habla de los pájaros que ve pasar, pero «they were the ones from my street» necesita que haya visto alguno, y en Valdormo no vio ninguno."
+    },
+    {
+      "n": 6,
+      "answer": "A",
+      "evidence": [
+        "a dozen swifts came over the harbour",
+        "There was no reason to suppose that they were the ones from my street",
+        "This year they were back on the fourth of May"
+      ],
+      "why": "«They» son los doce vencejos que cruzan el Estrecho. Al mencionar los de su calle, el párrafo prepara «This year they were back», que se refiere a ellos.",
+      "others": "E también habla de cuando ya se han ido, pero su escena es un café bajo unas torres, y aquí estamos en un puerto."
+    }
+  ],
+  "spare": "Sobra el párrafo E. Tienta en Valdormo, con el cielo vacío y las torres, pero lo que sigue habla de una mujer y de un agujero que él no menciona. Tampoco vale para la calle de la autora, donde no hay ni torres ni cafés."
+}

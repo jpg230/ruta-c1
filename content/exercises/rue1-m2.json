@@ -1,0 +1,155 @@
+{
+  "id": "rue1-m2",
+  "part": "rue1",
+  "level": "examen",
+  "mock": true,
+  "title": "What did I come in here for?",
+  "topic": "Psicología",
+  "text": [
+    "You walk briskly into the kitchen, open a cupboard and realise that you have no {{0}} why you came. It happens to almost everybody and is seldom a {{1}} for alarm. As a {{2}}, such moments have less to do with a failing memory than with attention. If you are rehearsing a difficult phone call while you put down your keys, your brain never records where you left them, so there is nothing to look up later. Distraction of this kind probably {{3}} for most of the small searches that go on in any household.",
+    "Names are quite another {{4}}. We may know a face perfectly well and still {{5}} our brains for what goes with it, largely because a name, unlike a job, tells us nothing about its owner. Trying harder seldom helps. An hour later, when we are thinking about dinner, the answer turns up uninvited.",
+    "We are less patient with other people's lapses. When a friend fails to ring on our birthday, we {{6}} to the conclusion that she no longer cares, although the date has probably just {{7}} her mind. There is little to be done about any of this, {{8}} from writing things down, and many people with excellent memories do exactly that."
+  ],
+  "example": {
+    "options": [
+      "view",
+      "thought",
+      "opinion",
+      "idea"
+    ],
+    "answer": "D"
+  },
+  "questions": [
+    {
+      "n": 1,
+      "options": [
+        "source",
+        "cause",
+        "root",
+        "motive"
+      ],
+      "answer": "B",
+      "why": "«Cause for alarm» es una collocation: motivo para alarmarse. Se usa sobre todo en frases negativas, como «there is no cause for alarm».",
+      "others": {
+        "A": "«Source» va con «of», no con «for»: «a source of worry».",
+        "C": "«Root» es la raíz u origen de un problema y también lleva «of»: «the root of the problem».",
+        "D": "«Motive» es la intención que lleva a alguien a actuar, sobre todo a cometer un delito. Es un falso amigo parcial de «motivo»."
+      },
+      "grammar": "prepositions"
+    },
+    {
+      "n": 2,
+      "options": [
+        "custom",
+        "habit",
+        "norm",
+        "rule"
+      ],
+      "answer": "D",
+      "why": "«As a rule» significa por regla general. Introduce lo que ocurre casi siempre.",
+      "others": {
+        "A": "«Custom» es una costumbre social. No existe «as a custom» con el sentido de normalmente.",
+        "B": "«Habit» es un hábito personal; se dice «out of habit» (por costumbre), con otro significado.",
+        "C": "«Norm» se usa en «be the norm» (ser lo habitual), pero la expresión fija es «as a rule»."
+      }
+    },
+    {
+      "n": 3,
+      "options": [
+        "accounts",
+        "explains",
+        "justifies",
+        "clarifies"
+      ],
+      "answer": "A",
+      "why": "«Account for» significa explicar algo, ser la causa. La pista es «for»: ninguno de los otros verbos lo lleva.",
+      "others": {
+        "B": "Tiene el significado que buscas, pero lleva objeto directo: «distraction explains most of the searches».",
+        "C": "«Justify» es demostrar que algo está bien hecho y tampoco lleva «for».",
+        "D": "«Clarify» es aclarar algo confuso y se construye con objeto directo."
+      },
+      "grammar": "prepositions"
+    },
+    {
+      "n": 4,
+      "options": [
+        "fact",
+        "event",
+        "matter",
+        "point"
+      ],
+      "answer": "C",
+      "why": "«(Quite) another matter» significa otra cosa muy distinta, otro cantar. Marca el paso de los objetos perdidos a los nombres.",
+      "others": {
+        "A": "«Fact» es un dato comprobado. Un nombre no es «another fact» en comparación con unas llaves.",
+        "B": "«Event» es un suceso, y los nombres no suceden.",
+        "D": "«Another point» sería otro argumento dentro de una discusión, no un caso diferente."
+      }
+    },
+    {
+      "n": 5,
+      "options": [
+        "rack",
+        "stretch",
+        "pick",
+        "push"
+      ],
+      "answer": "A",
+      "why": "«Rack your brains» es devanarse los sesos: esforzarse mucho por recordar o resolver algo.",
+      "others": {
+        "B": "«Stretch» puede ser exigir un esfuerzo («a job that stretches you»), pero no forma esta expresión.",
+        "C": "Existe «pick somebody's brains», que es aprovechar lo que sabe otra persona haciéndole preguntas. Aquí buscamos en nuestra propia cabeza.",
+        "D": "«Push» se usa con uno mismo («push yourself»), no con «brains»."
+      }
+    },
+    {
+      "n": 6,
+      "options": [
+        "fly",
+        "skip",
+        "run",
+        "jump"
+      ],
+      "answer": "D",
+      "why": "«Jump to the conclusion that…» es sacar una conclusión precipitada. El texto la corrige enseguida: lo más probable es un simple olvido.",
+      "others": {
+        "A": "«Fly» aparece en «fly into a rage» (montar en cólera), pero no con «conclusion».",
+        "B": "«Skip» es saltarse algo («skip breakfast»). En español usamos el mismo verbo, pero en inglés sería omitir la conclusión.",
+        "C": "«Run to» puede ser llegar a una cantidad o acudir a alguien; no se combina con «conclusion»."
+      }
+    },
+    {
+      "n": 7,
+      "options": [
+        "crossed",
+        "missed",
+        "slipped",
+        "skipped"
+      ],
+      "answer": "C",
+      "why": "«Something slips your mind» significa que se te olvida, que se te va de la cabeza.",
+      "others": {
+        "A": "«Cross your mind» es justo lo contrario: que algo se te ocurra, se te pase por la cabeza.",
+        "B": "«Miss» es no acertar o perderse algo («she missed the date»), pero no lleva «her mind» como objeto.",
+        "D": "«Skip» se parece en forma y significa saltarse algo, pero no entra en esta expresión."
+      }
+    },
+    {
+      "n": 8,
+      "options": [
+        "apart",
+        "except",
+        "away",
+        "besides"
+      ],
+      "answer": "A",
+      "why": "«Apart from» significa aparte de, excepto. Es la única de las cuatro que se combina con «from» para expresar una excepción.",
+      "others": {
+        "B": "«Except» tiene el sentido correcto, pero va con «for» o sola: «except for writing things down».",
+        "C": "«Away from» indica distancia o alejamiento, no una excepción.",
+        "D": "«Besides» (además de, aparte de) no lleva preposición detrás: «besides writing things down»."
+      },
+      "grammar": "linkers"
+    }
+  ]
+}

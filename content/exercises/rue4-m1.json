@@ -1,0 +1,179 @@
+{
+  "id": "rue4-m1",
+  "part": "rue4",
+  "level": "examen",
+  "mock": true,
+  "title": "Transformaciones, simulacro 1",
+  "topic": "Gramática y léxico",
+  "questions": [
+    {
+      "n": 1,
+      "lead": "We were forced to cancel the match because of the rain.",
+      "key": "CALL",
+      "before": "We had no",
+      "after": "the match because of the rain.",
+      "sets": [
+        {
+          "first": [
+            "choice but to",
+            "alternative but to",
+            "option but to",
+            "other choice but to",
+            "other option but to",
+            "other alternative but to",
+            "choice other than to",
+            "option other than to",
+            "choice except to",
+            "option except to"
+          ],
+          "second": [
+            "call off"
+          ]
+        }
+      ],
+      "why": "«Have no choice but to + infinitivo» significa no tener más remedio que. «Call off» es cancelar algo que estaba previsto.",
+      "others": "Tras «but» va infinitivo con «to», no «-ing»: «no choice but calling off» es incorrecto. «Call up» y «call in» existen, pero no significan cancelar.",
+      "grammar": "verb-patterns"
+    },
+    {
+      "n": 2,
+      "lead": "Sarah had no idea that her friends were planning a party.",
+      "key": "REALISE",
+      "before": "Little",
+      "after": "her friends were planning a party.",
+      "sets": [
+        {
+          "first": [
+            "did Sarah"
+          ],
+          "second": [
+            "realise",
+            "realise that"
+          ]
+        }
+      ],
+      "why": "Cuando «little» abre la frase con sentido negativo, el sujeto y el auxiliar se invierten: «little did Sarah realise», poco se imaginaba Sarah.",
+      "others": "«Little Sarah realised» no lleva la inversión y además parecería que Sarah es pequeña. Tras «did» el verbo va en infinitivo: «did Sarah realised» es incorrecto.",
+      "grammar": "inversion"
+    },
+    {
+      "n": 3,
+      "lead": "'I'm not going to answer any questions about my private life,' the actor said.",
+      "key": "COMMENT",
+      "before": "The actor",
+      "after": "his private life.",
+      "sets": [
+        {
+          "first": [
+            "refused to",
+            "declined to",
+            "was not prepared to",
+            "was not willing to",
+            "was unwilling to",
+            "said he would not",
+            "would not",
+            "was not going to"
+          ],
+          "second": [
+            "comment on"
+          ]
+        },
+        {
+          "first": [
+            "refused to",
+            "declined to"
+          ],
+          "second": [
+            "make any comment on",
+            "make any comment about",
+            "make a comment on",
+            "make a comment about"
+          ]
+        }
+      ],
+      "why": "«Refuse to + infinitivo» resume en estilo indirecto la negativa del actor. «Comment on something» es hacer comentarios sobre algo, y siempre lleva «on».",
+      "others": "«Refused commenting» es incorrecto: «refuse» pide infinitivo con «to». «Comment his private life», sin «on», calca el español.",
+      "grammar": "reported-speech"
+    },
+    {
+      "n": 4,
+      "lead": "I don't think the accident was the driver's fault.",
+      "key": "BLAME",
+      "before": "In my opinion, the driver",
+      "after": "the accident.",
+      "sets": [
+        {
+          "first": [
+            "was not",
+            "is not"
+          ],
+          "second": [
+            "to blame for"
+          ]
+        }
+      ],
+      "why": "«Be to blame for something» significa tener la culpa de algo. Es infinitivo activo aunque el sentido sea pasivo. La negación de «I don't think» pasa a la segunda frase.",
+      "others": "«Was not blamed for» cambia la palabra dada y significa que nadie lo culpó. La preposición es «for», no «of».",
+      "grammar": "prepositions"
+    },
+    {
+      "n": 5,
+      "lead": "No other city in the country is nearly as expensive as the capital.",
+      "key": "FAR",
+      "before": "The capital is",
+      "after": "city in the country.",
+      "sets": [
+        {
+          "first": [
+            "by far the",
+            "far and away the"
+          ],
+          "second": [
+            "most expensive",
+            "dearest",
+            "costliest",
+            "priciest",
+            "most costly"
+          ]
+        },
+        {
+          "first": [
+            "far more expensive",
+            "far dearer",
+            "far costlier",
+            "far pricier",
+            "far more costly"
+          ],
+          "second": [
+            "than any other"
+          ]
+        }
+      ],
+      "why": "«By far the + superlativo» significa con mucha diferencia. «Nearly» indicaba que las demás ni se acercan, y esa distancia la recoge «by far». También vale el comparativo: «far more expensive than any other».",
+      "others": "«Far the most expensive» olvida «by». «Far more expensive» solo es correcto si añades «than any other».",
+      "grammar": "comparatives"
+    },
+    {
+      "n": 6,
+      "lead": "It annoys me that Leo is always interrupting people.",
+      "key": "KEEP",
+      "before": "I wish Leo",
+      "after": "people.",
+      "sets": [
+        {
+          "first": [
+            "would not",
+            "did not"
+          ],
+          "second": [
+            "keep interrupting",
+            "keep on interrupting"
+          ]
+        }
+      ],
+      "why": "«Wish + would» expresa una queja sobre lo que hace otra persona. «Keep + -ing» recoge la repetición de «is always interrupting». También vale «did not keep».",
+      "others": "«I wish Leo doesn't keep» es incorrecto: «wish» pide «would» o pasado. Tampoco se dice «keep to interrupt».",
+      "grammar": "wish"
+    }
+  ]
+}

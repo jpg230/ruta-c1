@@ -1,0 +1,154 @@
+{
+  "id": "rue1-m3",
+  "part": "rue1",
+  "level": "examen",
+  "mock": true,
+  "title": "The name on the corner",
+  "topic": "Ciudad e historia",
+  "text": [
+    "Medieval street names {{0}} to be wonderfully literal. Bread was sold in Bread Street and milk in Milk Street, both of which can still be found in the City of London. Nobody sat down to invent such names. They {{1}} a practical purpose at a time when few people had ever seen a map, and many have {{2}} the trades they describe by several hundred years.",
+    "Today the task usually {{3}} to the local council. In my own town, builders put forward a list of suggestions and residents have three weeks in which to {{4}} objections. Names that sound alike are turned down, for {{5}} that an ambulance might be sent to the wrong address. Flowers, trees and birds upset nobody, which explains why there are so many of them.",
+    "Using people's names is riskier. A street named in {{6}} of a local hero seems a charming idea until the hero ends up in court, and in countries where governments have been overthrown, whole lists of generals have fallen out of {{7}} and vanished from the walls. Feelings can {{8}} high over such changes, and not only for political reasons. Anyone whose street is renamed has to inform the bank, the doctor and the electricity company."
+  ],
+  "example": {
+    "options": [
+      "use",
+      "tend",
+      "lean",
+      "keep"
+    ],
+    "answer": "B"
+  },
+  "questions": [
+    {
+      "n": 1,
+      "options": [
+        "met",
+        "held",
+        "gave",
+        "served"
+      ],
+      "answer": "D",
+      "why": "«Serve a purpose» es cumplir una función, ser útil para algo. «Serve» es el verbo que pide «purpose».",
+      "others": {
+        "A": "«Meet» se combina con «a need», «a demand» o «a deadline», no con «a purpose».",
+        "B": "«Hold» se usa con «a view» o «a position»; con «purpose» no funciona.",
+        "C": "«Give» necesitaría otra construcción («gave the street a purpose») y significaría aportar un sentido, no cumplir una función."
+      }
+    },
+    {
+      "n": 2,
+      "options": [
+        "outgrown",
+        "outlived",
+        "overtaken",
+        "outdone"
+      ],
+      "answer": "B",
+      "why": "«Outlive» es vivir o durar más que otro. «By several hundred years» mide esa diferencia: los oficios desaparecieron y los nombres siguen ahí.",
+      "others": {
+        "A": "«Outgrow» es dejar algo atrás al crecer, como la ropa o una afición. No se mide en años.",
+        "C": "«Overtake» es adelantar o superar a alguien que va por delante; los nombres y los oficios no compiten.",
+        "D": "«Outdo» es hacer algo mejor que otro, sin relación con la duración."
+      }
+    },
+    {
+      "n": 3,
+      "options": [
+        "drops",
+        "lies",
+        "falls",
+        "lands"
+      ],
+      "answer": "C",
+      "why": "«Fall to somebody» significa corresponderle a alguien una tarea o responsabilidad: hoy le toca al ayuntamiento.",
+      "others": {
+        "A": "«Drop» es caer en sentido físico o bajar una cantidad. No se usa para repartir tareas.",
+        "B": "Tiene un sentido parecido con otra preposición: «the responsibility lies with the council».",
+        "D": "«Land» puede ser caerle algo a alguien, pero se construye de otro modo: «the task landed on the council's desk»."
+      },
+      "grammar": "prepositions"
+    },
+    {
+      "n": 4,
+      "options": [
+        "raise",
+        "lift",
+        "throw",
+        "set"
+      ],
+      "answer": "A",
+      "why": "«Raise an objection» es poner una objeción. «Raise» también se combina con «doubts», «questions» y «concerns».",
+      "others": {
+        "B": "«Lift» es levantar un objeto o retirar una prohibición («lift a ban»), no plantear nada.",
+        "C": "«Throw» aparece en «throw doubt on something», pero no va con «objections».",
+        "D": "«Set» se usa con «a limit», «a date» o «an example», no con «objections»."
+      }
+    },
+    {
+      "n": 5,
+      "options": [
+        "risk",
+        "fear",
+        "danger",
+        "threat"
+      ],
+      "answer": "B",
+      "why": "«For fear that» significa por miedo a que. Explica qué se quiere evitar al rechazar nombres parecidos.",
+      "others": {
+        "A": "«Risk» forma «at the risk of + -ing» (a riesgo de), pero no «for risk that».",
+        "C": "Se dice «there is a danger that…», no «for danger that».",
+        "D": "«Threat» es una amenaza y forma «under threat of». Con «for … that» no existe."
+      },
+      "grammar": "linkers"
+    },
+    {
+      "n": 6,
+      "options": [
+        "respect",
+        "regard",
+        "credit",
+        "honour"
+      ],
+      "answer": "D",
+      "why": "«In honour of» significa en honor de. Es la fórmula habitual para calles, edificios o fiestas dedicados a alguien.",
+      "others": {
+        "A": "«In respect of» existe, pero significa con respecto a, en lo relativo a. Es un falso amigo muy tentador.",
+        "B": "«In regard to» también quiere decir en cuanto a, y ni siquiera lleva «of».",
+        "C": "«Credit» es el mérito que se reconoce a alguien: «to her credit», «give somebody credit for». No forma «in credit of»."
+      }
+    },
+    {
+      "n": 7,
+      "options": [
+        "esteem",
+        "favour",
+        "liking",
+        "approval"
+      ],
+      "answer": "B",
+      "why": "«Fall out of favour» es caer en desgracia, dejar de estar bien visto. Por eso desaparecieron sus nombres de las paredes.",
+      "others": {
+        "A": "«Esteem» es la estima en que se tiene a alguien: «hold somebody in high esteem». No se combina con «fall out of».",
+        "C": "«Liking» se usa en «take a liking to» o «to your liking», pero no detrás de «fall out of».",
+        "D": "«Approval» tiene un sentido cercano, pero se gana o se pierde («lose somebody's approval»); no se cae de ella."
+      }
+    },
+    {
+      "n": 8,
+      "options": [
+        "run",
+        "fly",
+        "climb",
+        "stand"
+      ],
+      "answer": "A",
+      "why": "«Feelings run high» es una expresión fija: los ánimos se caldean, hay mucha tensión.",
+      "others": {
+        "B": "«Fly» va con «tempers»: «tempers flew». No se dice «feelings fly high».",
+        "C": "«Climb» se usa con temperaturas, precios o cifras que suben, no con «feelings».",
+        "D": "«Stand high» se diría de la reputación de alguien, no de los ánimos."
+      }
+    }
+  ]
+}

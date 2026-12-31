@@ -1,0 +1,86 @@
+{
+  "id": "rue6-m1",
+  "part": "rue6",
+  "level": "examen",
+  "mock": true,
+  "title": "Designing the new library",
+  "topic": "Arquitectura y cultura",
+  "intro": "You are going to read four extracts in which writers discuss the design of new public libraries.",
+  "sections": [
+    {
+      "id": "A",
+      "body": "The library that opened in my town two years ago has a staircase that appears in architecture magazines and a roof that leaks. The two are connected: a building that is designed to be photographed is seldom cheap to look after, and the repairs are now being paid for out of the money for books. Visitors are greeted by beanbags and screens, and have to ask where the shelves are. A library may offer many things, but once its collection has shrunk to a display stand, it is hard to see why it should be called one. None of this would have got past the people who actually borrow from it, had anybody thought to show them the plans. They would also have pointed out that a student who shares a bedroom with two brothers has nowhere else to go for an hour's peace, and that an open hall with a coffee machine in the middle does not provide it."
+    },
+    {
+      "id": "B",
+      "body": "Those who mourn the disappearance of the shelves should look at what has taken their place. In the branch I know best, half the stock went into a store, from which any title can be fetched within a day, and the space now holds a toddlers' group, a job club and a small recording studio. Loans fell slightly; visits doubled. The credit belongs to the residents, who were asked at the outset what they lacked, and who mentioned nothing that the council had been planning to give them. Nobody, incidentally, asked for hush. The sound of other people doing things is exactly what persuades a nervous newcomer that he is allowed in. Nor did anybody ask for a landmark. That is generally the wish of mayors, and an expensive one: for the price of a single celebrated façade, a city could have plain, well-lit rooms in every one of its districts."
+    },
+    {
+      "id": "C",
+      "body": "It has become the custom to invite the public to help design its own library. I have sat through a good many of these sessions. They are attended by the same dozen people, who ask for a larger version of what they already have. An architect who spent a week watching how the old building was used would learn far more. What he or she would see is people wandering. They come in for one thing and leave with another because it happened to be on the next shelf, and that sort of accident requires books, in their thousands, out where they can be found. They also chat as they wander, and I am sorry whenever a new building puts up signs to forbid it; anyone who cannot work without silence has had headphones for years. As for the architect, a little modesty would help. The great curved halls that win prizes tend to be cold in January, and they date quickly."
+    },
+    {
+      "id": "D",
+      "body": "A library competes with the phone, the sofa and the shopping centre, and it will not win by looking like a tax office. When a city near mine put up an extravagant golden building, the newspapers sneered at the cost; three years on, people who had never held a library card bring their visiting relatives to see it, and then stay. There are fewer books on view than there used to be, and I cannot say that I miss those yards of faded spines that nobody had touched in a decade. What I would defend to the last is the reading room, with its heavy door and its ban on conversation, since there are few other places where one is protected from people's noise. We have it because the first drawings were put on show in the market hall, and several hundred shoppers wrote 'Where's the quiet bit?' across them. Every scheme should begin in the same way."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Which writer has a different view from the others on whether libraries should have eye-catching architecture?",
+      "answer": "D",
+      "evidence": [
+        "it will not win by looking like a tax office",
+        "people who had never held a library card bring their visiting relatives to see it, and then stay"
+      ],
+      "why": "D es el único que defiende el edificio espectacular: atrae a gente que nunca había pisado una biblioteca y que luego se queda.",
+      "others": {
+        "A": "En contra: un edificio pensado para salir en las fotos es caro de mantener, y lo paga el presupuesto de los libros.",
+        "B": "En contra: con lo que cuesta una fachada célebre habría salas sencillas en todos los barrios.",
+        "C": "En contra: pide «a little modesty». Las grandes salas premiadas son frías y pasan de moda."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Which writer shares C's opinion on whether a large number of books should be on display?",
+      "answer": "A",
+      "evidence": [
+        "once its collection has shrunk to a display stand, it is hard to see why it should be called one",
+        "that sort of accident requires books, in their thousands, out where they can be found"
+      ],
+      "why": "C quiere miles de libros a la vista para que el lector tropiece con alguno. A se queja de que haya tan pocos y de tener que preguntar dónde están las estanterías.",
+      "others": {
+        "B": "Le parece bien que la mitad de los libros fuera a un almacén, a cambio de otros usos.",
+        "D": "No echa de menos aquellos metros de lomos descoloridos («I cannot say that I miss…»)."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Which writer takes a different view from B on the usefulness of consulting local people about the design?",
+      "answer": "C",
+      "evidence": [
+        "They are attended by the same dozen people, who ask for a larger version of what they already have.",
+        "The credit belongs to the residents, who were asked at the outset what they lacked"
+      ],
+      "why": "B atribuye el éxito a haber preguntado a los vecinos. C ha asistido a muchas de esas sesiones y cree que se aprende más observando cómo se usa el edificio.",
+      "others": {
+        "A": "Coincide con B: los usuarios habrían evitado los errores si alguien les hubiera enseñado los planos.",
+        "D": "Coincide con B: la sala de lectura existe porque el público la pidió, y todo proyecto debería empezar así."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Which writer shares D's view on the need for a place where silence is guaranteed?",
+      "answer": "A",
+      "evidence": [
+        "a student who shares a bedroom with two brothers has nowhere else to go for an hour's peace",
+        "What I would defend to the last is the reading room, with its heavy door and its ban on conversation"
+      ],
+      "why": "D defiende a toda costa la sala de lectura donde no se habla. A lamenta que el edificio nuevo no ofrezca una hora de tranquilidad a quien no la tiene en casa.",
+      "others": {
+        "B": "Ve bien el ruido: anima a entrar a los recién llegados, y nadie pidió silencio.",
+        "C": "Le disgustan los carteles que prohíben hablar. Quien necesite silencio, dice, tiene auriculares."
+      }
+    }
+  ]
+}

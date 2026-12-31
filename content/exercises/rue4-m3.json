@@ -1,0 +1,167 @@
+{
+  "id": "rue4-m3",
+  "part": "rue4",
+  "level": "examen",
+  "mock": true,
+  "title": "Transformaciones, simulacro 3",
+  "topic": "Gramática y léxico",
+  "questions": [
+    {
+      "n": 1,
+      "lead": "I strongly dislike people treating me like a child.",
+      "key": "OBJECT",
+      "before": "I strongly",
+      "after": "like a child.",
+      "sets": [
+        {
+          "first": [
+            "object to"
+          ],
+          "second": [
+            "being treated",
+            "people treating me",
+            "anyone treating me",
+            "anybody treating me",
+            "others treating me",
+            "having people treat me"
+          ]
+        },
+        {
+          "first": [
+            "object when"
+          ],
+          "second": [
+            "people treat me"
+          ]
+        }
+      ],
+      "why": "«Object to» significa oponerse a algo, y ese «to» es preposición: lo sigue una forma en «-ing». Como quien habla recibe la acción, la solución más natural es la pasiva «being treated».",
+      "others": "«Object to be treated» trata «to» como parte de un infinitivo, y es el error más común. «Object being treated» olvida la preposición.",
+      "grammar": "verb-patterns"
+    },
+    {
+      "n": 2,
+      "lead": "I changed my mind because of what you said.",
+      "key": "MADE",
+      "before": "It was what you said",
+      "after": "my mind.",
+      "sets": [
+        {
+          "first": [
+            "that made",
+            "which made"
+          ],
+          "second": [
+            "me change"
+          ]
+        }
+      ],
+      "why": "La estructura «it was … that» destaca la causa. Después, «make somebody do something» lleva infinitivo sin «to»: «made me change».",
+      "others": "«Made me to change» añade un «to» que en activa no va. Sin «that», la frase queda mal unida, porque es el sujeto de «made».",
+      "grammar": "emphasis"
+    },
+    {
+      "n": 3,
+      "lead": "I don't mind whether we eat in or go out.",
+      "key": "DIFFERENCE",
+      "before": "It",
+      "after": "whether we eat in or go out.",
+      "sets": [
+        {
+          "first": [
+            "makes no",
+            "will make no",
+            "would make no",
+            "makes absolutely no",
+            "makes not the slightest",
+            "does not make any",
+            "will not make any"
+          ],
+          "second": [
+            "difference to me"
+          ]
+        }
+      ],
+      "why": "«It makes no difference to me» significa me da igual. El verbo es «make» y la persona va detrás de «to».",
+      "others": "«Does no difference» es un error de collocation: se dice «make a difference». «Makes difference» sin «no» diría lo contrario y le faltaría el artículo."
+    },
+    {
+      "n": 4,
+      "lead": "Although I'm very fond of Tom, I couldn't share a flat with him.",
+      "key": "MUCH",
+      "before": "",
+      "after": "Tom, I couldn't share a flat with him.",
+      "sets": [
+        {
+          "first": [
+            "Much as",
+            "Much though",
+            "As much as"
+          ],
+          "second": [
+            "I like",
+            "I am fond of",
+            "I may like"
+          ]
+        },
+        {
+          "first": [
+            "However much",
+            "No matter how much",
+            "Despite how much"
+          ],
+          "second": [
+            "I like",
+            "I may like"
+          ]
+        }
+      ],
+      "why": "«Much as + sujeto + verbo» expresa concesión: por mucho que me caiga bien. Equivale a «although I like Tom a lot».",
+      "others": "«Much I like Tom» necesita «as» para unir las dos oraciones. «However much I like Tom» también es correcto. «Despite I like Tom» no: tras «despite» no va directamente una oración.",
+      "grammar": "linkers"
+    },
+    {
+      "n": 5,
+      "lead": "We won't have any milk left by tomorrow.",
+      "key": "RUN",
+      "before": "By tomorrow",
+      "after": "milk.",
+      "sets": [
+        {
+          "first": [
+            "we will have",
+            "we shall have"
+          ],
+          "second": [
+            "run out of"
+          ]
+        }
+      ],
+      "why": "«By + momento futuro» pide future perfect: antes de mañana ya habrá ocurrido. «Run out of something» es quedarse sin algo.",
+      "others": "«We will have run out milk» olvida «of», obligatorio cuando se dice qué se acaba. «We have run out of» significaría que ya no queda ahora.",
+      "grammar": "tenses"
+    },
+    {
+      "n": 6,
+      "lead": "He never helped us when we were decorating the flat.",
+      "key": "HAND",
+      "before": "Not once",
+      "after": "when we were decorating the flat.",
+      "sets": [
+        {
+          "first": [
+            "did he"
+          ],
+          "second": [
+            "give us a hand",
+            "lend us a hand",
+            "lend a hand"
+          ]
+        }
+      ],
+      "why": "«Not once» al principio obliga a invertir: «did he give». «Give / lend somebody a hand» es echar una mano a alguien.",
+      "others": "«Not once he gave us a hand» no lleva la inversión. «Give us the hand» se entendería como dar la mano, no como ayudar.",
+      "grammar": "inversion"
+    }
+  ]
+}

@@ -48,7 +48,7 @@ Para continuar en otro ordenador: clonar `https://github.com/jpg230/ruta-c1`, co
 | Listening: 24 ejercicios nuevos | escritos y revisados; faltan los audios |
 | Writing: 20 tareas con modelo | hecho, revisado y publicado |
 | Speaking: 15 juegos con 90 fotografías | hecho y revisado |
-| Simulacros de Reading y Use of English (3) | hechos y resueltos a ciegas |
+| Simulacros de Reading y Use of English (3) | hechos, resueltos a ciegas y publicados |
 | Simulacros de Listening (3) y prueba de nivel | escritos y revisados; faltan los audios |
 | Cuentas y sincronización | hecho y probado con el emulador; ocultas hasta tener la configuración (`CUENTAS.md`) |
 | Revisión final | pendiente |

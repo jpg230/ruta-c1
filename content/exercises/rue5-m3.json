@@ -1,0 +1,138 @@
+{
+  "id": "rue5-m3",
+  "part": "rue5",
+  "level": "examen",
+  "mock": true,
+  "title": "No trouble at all",
+  "topic": "Libros y sociedad",
+  "intro": "You are going to read a review of a book about politeness.",
+  "text": [
+    "Books about manners tend to be written by people who believe that there used to be more of them, and I opened Isobel Tranter's After You fully expecting to be told off. The cover, on which a gentleman is raising his hat, did nothing to reassure me. I am glad that I persevered. Tranter, who teaches philosophy, and who paid for her studies by working nights on a hotel reception desk, has no interest in hats, or forks, or who should go first through a door. Nor does she think that we are ruder than our grandparents were. She follows that complaint back through one century after another, with such obvious enjoyment that the reader begins to wonder when the golden age can have been. What she wants to know is why we should bother to be polite at all, when so much of politeness consists in saying things that we do not mean.",
+    "The charge is a serious one, and she takes it seriously. We thank people for scarves that we shall never wear; we assure our hosts that we had no idea it was so late. On the usual view, this is lying, if only of a harmless kind. Tranter replies that a lie requires somebody to be taken in, and that here nobody is. When a receptionist says that it was no trouble at all, both parties know perfectly well that it was trouble, and the words are doing another job: they announce that the matter will not be held against you. To protest that they are untrue, she says, is like complaining that a handshake contains no information. I spent a fortnight looking for the hole in this argument, and I have had to settle for a very small one. My mother-in-law believes every word that is said to her.",
+    "The best chapter concerns a single night at the hotel. At three in the morning a guest came down to complain about a dripping tap, which he did at great length and in the most insulting terms. Tranter, who was twenty, remained courteous throughout, and for years she looked back on this with shame, as the night on which she had let herself be walked over. She has changed her mind. Her manners, as she now sees it, were the one thing in that exchange over which the man had no power. He could not provoke her into dropping them, nor could he flatter himself that he had earned them. This is a long way from the servility with which courtesy is so often confused, and she is excellent on the difference between the two. Servile people are polite to those above them. The real test, for Tranter, is how you speak to somebody who can do nothing for you, and nothing to you.",
+    "I was less happy with what follows. It has always been a convenient answer to people with a grievance that they ought to have expressed it more nicely. Tranter is well aware of this. She gives it a page and a half, in the course of which she assures us, warmly, that good manners and justice have never been enemies. That may be so, but it needs to be argued, and an author who can devote eleven pages to the history of the word 'sorry' could surely have found the room. It was the only point in the book at which I felt like the man with the tap: I had been listened to with perfect courtesy, and nothing was going to be done.",
+    "None of this spoils a book that is as good company as any I have read this year. Tranter is funny at her own expense, and she includes a long footnote on the morning when, hurrying to give a lecture on consideration for others, she took somebody else's taxi. She is also careful not to promise too much. According to the publisher, After You will 'heal a divided society'. Tranter herself says only that most of the people we meet we shall never meet again, and that the few seconds we spend with them are therefore all that they will ever know of us. It is not a large claim, but it is one that I have found myself testing, at bus stops and in shops, ever since, and I expect to be doing so long after the books that promised to change my life have gone to the charity shop. I would give a copy to anyone who is about to start work behind a counter, and to anyone who is on the way to complain at one."
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "What did the reviewer expect when she picked up 'After You'?",
+      "options": [
+        "that it would be based on the author's experience",
+        "that it would be too academic for her taste",
+        "that it would make her feel criticised",
+        "that it would take a humorous view of the past"
+      ],
+      "answer": "C",
+      "evidence": [
+        "I opened Isobel Tranter's After You fully expecting to be told off"
+      ],
+      "why": "Abrió el libro convencida de que la iban a regañar: eso significa «to be told off». Los libros sobre modales suelen escribirlos quienes creen que antes había más.",
+      "others": {
+        "A": "Lo del hotel lo cuenta después, al presentar a la autora. No es algo que esperase al abrirlo.",
+        "B": "Que Tranter enseña filosofía lo cuenta después, al presentarla. No habla de un libro demasiado teórico.",
+        "D": "El caballero del sombrero de la portada no la tranquilizó («did nothing to reassure me»): se temía un sermón, no una broma."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "In Tranter's view, what is a receptionist really telling a guest with the words 'no trouble at all'?",
+      "options": [
+        "that she bears him no ill will",
+        "that he is welcome to ask again",
+        "that she was only doing her job",
+        "that the conversation is now over"
+      ],
+      "answer": "A",
+      "evidence": [
+        "the words are doing another job: they announce that the matter will not be held against you"
+      ],
+      "why": "Los dos saben que sí fue una molestia. Lo que anuncian esas palabras es que no se le guardará rencor («will not be held against you»).",
+      "others": {
+        "B": "Suena amable, pero la frase se refiere a lo que ya ha pasado, no a lo que pueda pedir después.",
+        "C": "«Another job» se refiere a la función de las palabras, no al trabajo de la recepcionista.",
+        "D": "Tranter no dice que sirva para cortar la conversación, sino para quitarle importancia a la molestia."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Why does the reviewer mention her mother-in-law?",
+      "options": [
+        "to give an example of somebody who values honesty",
+        "to explain why she was slow to accept the argument",
+        "to show how politeness helps within a family",
+        "to point out an exception to what Tranter says"
+      ],
+      "answer": "D",
+      "evidence": [
+        "I have had to settle for a very small one. My mother-in-law believes every word that is said to her."
+      ],
+      "why": "Tranter sostiene que las fórmulas de cortesía no engañan a nadie. La reseñista busca un fallo en el argumento y solo encuentra uno muy pequeño: su suegra, que se lo cree todo.",
+      "others": {
+        "A": "Dice que se cree lo que oye, no que ella sea sincera ni que lo exija a los demás.",
+        "B": "Pasó dos semanas buscándole un fallo al argumento, pero la suegra es lo que encontró al final, no la causa de la tardanza.",
+        "C": "No cuenta que la cortesía haya mejorado nada en su familia. Es una broma sobre alguien demasiado crédulo."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "For years after the incident with the tap, Tranter felt that she had",
+      "options": [
+        "been less polite than she should have been.",
+        "let the guest treat her badly.",
+        "been wrong to take his complaint personally.",
+        "failed to deal with a genuine problem."
+      ],
+      "answer": "B",
+      "evidence": [
+        "for years she looked back on this with shame, as the night on which she had let herself be walked over"
+      ],
+      "why": "Lo recordaba con vergüenza, como la noche en que se había dejado pisotear: eso es «let herself be walked over». Ahora lo ve de otra manera.",
+      "others": {
+        "A": "Fue cortés todo el rato («remained courteous throughout»). Lo que le avergonzaba era precisamente haberlo sido.",
+        "C": "Él se quejó de forma insultante, pero no se dice que ella se lo tomara como algo personal ni que lo lamentara.",
+        "D": "El grifo goteaba de verdad, pero lo que le pesaba era cómo se había dejado tratar, no la avería."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "Why does the reviewer mention the history of the word 'sorry'?",
+      "options": [
+        "to give an example of the author's sense of humour",
+        "to suggest that some space could have been better used",
+        "to praise the research that has gone into the book",
+        "to show how ideas about politeness have changed"
+      ],
+      "answer": "B",
+      "evidence": [
+        "it needs to be argued, and an author who can devote eleven pages to the history of the word 'sorry' could surely have found the room"
+      ],
+      "why": "Tranter dedica once páginas a «sorry» y solo página y media a los modales y la justicia. Si había sitio para lo primero, podía haber argumentado mejor lo segundo.",
+      "others": {
+        "A": "Del humor de Tranter habla en el último párrafo. Aquí está criticando.",
+        "C": "Las once páginas no son un elogio: las compara con la página y media que recibe un asunto más serio.",
+        "D": "No cuenta qué dice esa historia ni qué ha cambiado. Solo le interesa cuántas páginas ocupa."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "Why does the reviewer mention a taxi in the final paragraph?",
+      "options": [
+        "to complain about a common form of rudeness",
+        "to explain what led Tranter to write about manners",
+        "to show how a small courtesy can make a difference",
+        "to give an example of what makes the book enjoyable"
+      ],
+      "answer": "D",
+      "evidence": [
+        "None of this spoils a book that is as good company as any I have read this year. Tranter is funny at her own expense"
+      ],
+      "why": "Tranter cuenta que, camino de una conferencia sobre la consideración, le quitó el taxi a otra persona. Es un ejemplo de cómo se ríe de sí misma, una de las razones por las que el libro es tan buena compañía.",
+      "others": {
+        "A": "No se queja de nadie: la que se llevó el taxi ajeno fue la propia Tranter, y lo cuenta como una gracia.",
+        "B": "No se dice que el libro naciera de ahí: aquel día Tranter ya iba a dar una conferencia sobre la consideración. La anécdota es una nota a pie de página, contada para reírse de sí misma («at her own expense»).",
+        "C": "En la anécdota no hay ningún gesto amable. Es justo lo contrario de una cortesía."
+      }
+    }
+  ]
+}

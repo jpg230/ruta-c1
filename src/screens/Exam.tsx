@@ -15,8 +15,8 @@ export function ExamHome() {
       <Bar title="Práctica de examen" back={false} />
       <div className="stack" style={{ gap: '1.6rem' }}>
       <nav className="big" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 16rem), 1fr))' }}>
-        <Link to="/examen/reading"><BookOpenText /><strong>Reading and Use of English</strong><span className="soft small">Ocho partes, 56 preguntas</span></Link>
-        {practice.some((e) => e.part.startsWith('lis')) && <Link to="/examen/listening"><Headphones /><strong>Listening</strong><span className="soft small">Cuatro partes, 30 preguntas</span></Link>}
+        <Link to="/examen/reading"><BookOpenText /><span><strong>Reading and Use of English</strong><br /><span className="soft small">Ocho partes, 56 preguntas</span></span></Link>
+        {practice.some((e) => e.part.startsWith('lis')) && <Link to="/examen/listening"><Headphones /><span><strong>Listening</strong><br /><span className="soft small">Cuatro partes, 30 preguntas</span></span></Link>}
       </nav>
       <MockList />
       {index.levelTest && <Link className="card entry" to="/nivel"><Compass /><span className="grow"><strong>Prueba de nivel</strong><br /><span className="soft small">20 minutos para saber por dónde empezar</span></span><ChevronRight className="chev" /></Link>}

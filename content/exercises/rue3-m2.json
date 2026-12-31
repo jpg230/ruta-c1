@@ -1,0 +1,100 @@
+{
+  "id": "rue3-m2",
+  "part": "rue3",
+  "level": "examen",
+  "mock": true,
+  "title": "Up before the birds",
+  "topic": "Ciencia y vida cotidiana",
+  "text": [
+    "Most offices have somebody who manages {{0}} on five hours' sleep, or claims to. In the vast {{1}} of cases the claim is mistaken. People who regularly cut back on sleep soon feel perfectly normal, but the feeling is {{2}}: tests show that their reactions are slower and that they make more errors.",
+    "Genuine short sleepers do exist, although they are {{3}} rare, and the trait seems to run in families. Such people wake early without an alarm, even on Sundays. Anyone who regularly sleeps until noon at the weekend is probably making up for {{4}} rest during the week.",
+    "My aunt Delia is the real thing. As a child she was often punished for {{5}}, because she would get up at four in the morning when she had been told to stay in bed. These days she uses the time to paint, but she is tired of all the {{6}} that people make about her, such as that she must be very ambitious or terribly worried. She certainly does not advise anyone else to {{7}} their nights in order to get more done. Needing little sleep, in her view, is no more of an {{8}} than having large feet."
+  ],
+  "example": {
+    "stem": "HAPPY",
+    "answer": "happily"
+  },
+  "questions": [
+    {
+      "n": 1,
+      "stem": "MAJOR",
+      "answers": [
+        "majority"
+      ],
+      "grammar": "word-formation",
+      "why": "«In the vast majority of cases» significa en la inmensa mayoría de los casos. Tras el adjetivo «vast» hace falta un sustantivo.",
+      "others": "«Major» como sustantivo es un comandante o, en Estados Unidos, la especialidad universitaria."
+    },
+    {
+      "n": 2,
+      "stem": "LEAD",
+      "answers": [
+        "misleading"
+      ],
+      "grammar": "word-formation",
+      "why": "La sensación de normalidad engaña, porque las pruebas dicen otra cosa: «misleading», engañoso. El prefijo «mis-» indica error.",
+      "others": "«Leading» significa principal o destacado, y no encaja con «but» ni con lo que muestran las pruebas."
+    },
+    {
+      "n": 3,
+      "stem": "EXCEPT",
+      "answers": [
+        "exceptionally"
+      ],
+      "grammar": "word-formation",
+      "why": "Delante del adjetivo «rare» va un adverbio: «exceptionally», extraordinariamente.",
+      "others": "«Exceptional» es adjetivo y no puede modificar a otro adjetivo. «Exceptionable» significa criticable, objetable."
+    },
+    {
+      "n": 4,
+      "stem": "SUFFICIENT",
+      "answers": [
+        "insufficient"
+      ],
+      "grammar": "word-formation",
+      "why": "Si alguien tiene que compensar algo («make up for»), es porque ha descansado poco: «insufficient rest», descanso insuficiente.",
+      "others": "«Sufficient» contradice el sentido: nadie necesita compensar un descanso suficiente. «Unsufficient» no existe."
+    },
+    {
+      "n": 5,
+      "stem": "OBEY",
+      "answers": [
+        "disobedience",
+        "disobeying"
+      ],
+      "grammar": "word-formation",
+      "why": "La castigaban por levantarse cuando le habían dicho que no: «disobedience», desobediencia. Hay dos cambios, el prefijo «dis-» y el paso de «obey» a «obedience».",
+      "others": "«Obedience» es lo contrario, y nadie castiga por obedecer. «Disobedient» es adjetivo, y tras «for» hace falta un sustantivo o una forma en «-ing»."
+    },
+    {
+      "n": 6,
+      "stem": "ASSUME",
+      "answers": [
+        "assumptions"
+      ],
+      "grammar": "word-formation",
+      "why": "«Make an assumption» es dar algo por hecho, suponer. Va en plural por «all the» y porque se dan dos ejemplos.",
+      "others": "«Assumption» en singular no va con «all the». El cambio de «-ume» a «-umption» se repite en «consume» y «consumption»."
+    },
+    {
+      "n": 7,
+      "stem": "SHORT",
+      "answers": [
+        "shorten"
+      ],
+      "grammar": "word-formation",
+      "why": "Tras «advise somebody to» hace falta un verbo: «shorten», acortar. El sufijo «-en» forma verbos a partir de adjetivos.",
+      "others": "«Short» como verbo existe en electricidad (hacer un cortocircuito), pero no significa acortar. «Shortened» no puede ir tras «to»."
+    },
+    {
+      "n": 8,
+      "stem": "ACHIEVE",
+      "answers": [
+        "achievement"
+      ],
+      "grammar": "word-formation",
+      "why": "Tras «an» hace falta un sustantivo: «achievement», logro. Para ella, dormir poco no tiene ningún mérito.",
+      "others": "«Achiever» es la persona que logra cosas, y aquí se habla de una característica, no de una persona."
+    }
+  ]
+}

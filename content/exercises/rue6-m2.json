@@ -1,0 +1,85 @@
+{
+  "id": "rue6-m2",
+  "part": "rue6",
+  "level": "examen",
+  "mock": true,
+  "title": "Paying to get in",
+  "topic": "Museos y dinero público",
+  "intro": "You are going to read four extracts in which people who work in museums discuss whether visitors should pay to enter.",
+  "sections": [
+    {
+      "id": "A",
+      "body": "When my museum abolished its entrance fee, the number of visits rose by a third and a minister came to be photographed. Our own surveys told a duller story: the same families, from the same three districts, were simply dropping in more often. I do not regret the change, since the fee had never brought in much, once we had paid for the ticket desk and the people to run it. But something went with it. Visitors who have handed over ten pounds read the labels; they go round twice, and put questions to the staff. Those who have handed over nothing glance in on their way to the café. If anyone is to pay, let it be people from abroad. They have contributed nothing through their taxes to the roof above their heads, and, having just spent several hundred pounds on a flight, they are hardly going to be deterred by the price of a sandwich."
+    },
+    {
+      "id": "B",
+      "body": "In the street where I grew up nobody went to museums. I went because it was raining, and because there was no one on the door asking for money. I am often told that I am an exception. The children I take round in school groups, who are back on Saturday with cousins who have never set foot in the place, suggest otherwise. It is said, too, that we do not appreciate what we get for nothing, an argument that I have never heard applied to public parks; a bored teenager with a ticket in his pocket is still a bored teenager. And what, in any case, would the ticket buy? Wherever I have worked, the takings were swallowed up by the cost of collecting them. Nor am I attracted by the compromise of sending the bill to tourists. I should not like to be the attendant who has to decide, from an accent, which of the people in front of her belongs there."
+    },
+    {
+      "id": "C",
+      "body": "Both sides in this debate make too much of money. Charging does not save museums: in the accounts that I have seen, ticket sales cover a few per cent of what it costs to keep the doors open. Nor does free entry open those doors to the whole of society, as its supporters promise. People who feel that a museum is not for the likes of them were never kept out by a sign saying 'Adults £8', and they are not brought in by its removal. I am equally unmoved by the theory that a ticket concentrates the mind. In thirty years of watching people look at pictures, I have seen them give each one the same few seconds, whether they had paid or not. I would make one exception to my general indifference. In cities where the residents cannot get near their own treasures for coach parties from overseas, it seems only fair to ask the latter for a contribution."
+    },
+    {
+      "id": "D",
+      "body": "The director of a free museum spends half her week asking rich people for donations and the other half being polite to them. I know, because I was one. When we introduced a charge, it paid within two years for a new roof and longer opening hours, and I was able to stop naming rooms after property developers. We were warned that we would lose our poorer visitors. We had none to lose: that half of the city had stayed away when we were free, and it stayed away afterwards. What did alter was the atmosphere. People stood in front of things, and they were in no hurry to leave. I would insist, however, on a single price. Some of my foreign colleagues ask to see a passport and charge accordingly, and I can think of no worse way to welcome somebody who has crossed a continent in order to admire what you have."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Which writer has a different opinion from the others on whether free entry attracts people who do not normally go to museums?",
+      "answer": "B",
+      "evidence": [
+        "who are back on Saturday with cousins who have never set foot in the place, suggest otherwise"
+      ],
+      "why": "B cree que la entrada gratis atrae a público nuevo: le pasó en su propia infancia y les pasa a los escolares que vuelven con primos que nunca habían entrado.",
+      "others": {
+        "A": "Las visitas subieron, pero eran las mismas familias, que iban más a menudo.",
+        "C": "Quien siente que el museo no es para él no entra porque quiten el precio.",
+        "D": "La mitad más pobre de la ciudad tampoco iba cuando era gratis."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Which writer shares B's view on whether paying makes visitors more attentive?",
+      "answer": "C",
+      "evidence": [
+        "I am equally unmoved by the theory that a ticket concentrates the mind.",
+        "a bored teenager with a ticket in his pocket is still a bored teenager"
+      ],
+      "why": "Para B, un adolescente aburrido lo sigue estando con entrada o sin ella. C ha visto que todos dedican a cada cuadro los mismos segundos, hayan pagado o no.",
+      "others": {
+        "A": "Piensa lo contrario: quien paga lee los carteles, da dos vueltas y pregunta.",
+        "D": "También ve diferencia: desde que se cobra, la gente se para delante de las obras y no tiene prisa."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Which writer disagrees with C about the financial benefits of charging for admission?",
+      "answer": "D",
+      "evidence": [
+        "it paid within two years for a new roof and longer opening hours",
+        "ticket sales cover a few per cent of what it costs to keep the doors open"
+      ],
+      "why": "Para C, las entradas apenas cubren una pequeña parte de los gastos. D cuenta que en dos años pagaron un tejado nuevo y la ampliación del horario.",
+      "others": {
+        "A": "Coincide con C: la entrada nunca dejó gran cosa, descontados los gastos de cobrarla.",
+        "B": "Coincide con C: la recaudación se la comía el coste de cobrar."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Which writer shares D's opinion on charging visitors from other countries?",
+      "answer": "B",
+      "evidence": [
+        "Nor am I attracted by the compromise of sending the bill to tourists.",
+        "I would insist, however, on a single price."
+      ],
+      "why": "D quiere un precio único y rechaza pedir el pasaporte. A B tampoco le convence pasar la factura a los turistas, porque alguien tendría que decidir por el acento quién es de allí.",
+      "others": {
+        "A": "A favor de cobrarles: no han contribuido con sus impuestos y el precio no los va a frenar.",
+        "C": "A favor: donde los grupos extranjeros no dejan sitio a los vecinos, le parece justo que contribuyan."
+      }
+    }
+  ]
+}

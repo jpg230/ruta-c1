@@ -1,0 +1,92 @@
+{
+  "id": "rue2-m1",
+  "part": "rue2",
+  "level": "examen",
+  "mock": true,
+  "title": "Stuck on repeat",
+  "topic": "Música y mente",
+  "text": [
+    "It usually starts with a line or two. You hear a song in a shop and, {{0}} you know it, the same few bars have been going round your head all afternoon. There is often no obvious reason {{1}} it should be that song rather than another.",
+    "What makes a tune stick has surprisingly {{2}} to do with taste. The worst offenders tend to be fairly fast and easy to sing, and an advertisement for cat food will serve just as {{3}} as a great hit. There are a good many musicians {{4}} the most frequent sufferers, perhaps because they spend so much of the day surrounded by melodies.",
+    "What can be done about it? Some people swear {{5}} chewing gum. Others claim that the only cure is to listen to the song all the way {{6}}, on the theory that the brain is troubled by anything left unfinished. Failing {{7}}, you could try a crossword, or any other task that keeps the mind busy without exhausting it. My sister prefers to hum the tune to a colleague, which she says gets rid of it {{8}} and for all. Most of the time, however, the song will fade by itself within a day or two."
+  ],
+  "example": "before",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "why",
+        "that"
+      ],
+      "why": "«Reason» va seguido de «why» más una oración: el motivo por el que. También se admite «that», menos frecuente.",
+      "others": "«For» y «of» no sirven, porque detrás hay una oración completa («it should be»), no un sustantivo.",
+      "grammar": "relatives"
+    },
+    {
+      "n": 2,
+      "answers": [
+        "little"
+      ],
+      "why": "«Have little to do with» significa tener poco que ver con. La continuación lo confirma: hasta un anuncio de comida para gatos se pega.",
+      "others": "«Nothing» y «something» también forman esta expresión, pero no admiten «surprisingly» delante. «Much» solo iría en frase negativa o interrogativa.",
+      "grammar": "articles-quantifiers"
+    },
+    {
+      "n": 3,
+      "answers": [
+        "well"
+      ],
+      "why": "«Serve just as well» es servir igual de bien. Modifica a un verbo, así que hace falta el adverbio.",
+      "others": "«Good» es adjetivo y no puede modificar a «serve».",
+      "grammar": "adjectives-adverbs"
+    },
+    {
+      "n": 4,
+      "answers": [
+        "among",
+        "amongst"
+      ],
+      "why": "«Among» más un superlativo en plural sitúa a alguien dentro de un grupo: hay bastantes músicos entre quienes más lo sufren.",
+      "others": "«Between» se usa con dos elementos o con elementos separados, no para situar a alguien dentro de un grupo.",
+      "grammar": "prepositions"
+    },
+    {
+      "n": 5,
+      "answers": [
+        "by"
+      ],
+      "why": "«Swear by something» es confiar plenamente en algo, tenerlo por infalible: hay quien asegura que el chicle funciona.",
+      "others": "«Swear at» es insultar a alguien, y «swear on» se usa para jurar por algo sagrado o muy querido.",
+      "grammar": "prepositions"
+    },
+    {
+      "n": 6,
+      "answers": [
+        "through"
+      ],
+      "why": "«All the way through» significa de principio a fin. La explicación sobre lo que queda sin terminar da la pista.",
+      "others": "«All the way» sin partícula hablaría de una distancia, y «to» necesitaría algo detrás («to the end»)."
+    },
+    {
+      "n": 7,
+      "answers": [
+        "that",
+        "this",
+        "these",
+        "those",
+        "both"
+      ],
+      "why": "«Failing that» significa si eso no funciona, en su defecto. Remite a los remedios anteriores e introduce una alternativa. Como son dos, también se admiten «these», «those» y «both».",
+      "others": "«Failing it» no se usa, aunque «it» también remita a algo ya dicho: la expresión fija lleva «that».",
+      "grammar": "linkers"
+    },
+    {
+      "n": 8,
+      "answers": [
+        "once"
+      ],
+      "why": "«Once and for all» es una expresión fija: de una vez por todas.",
+      "others": "«Now and for all» no existe; se dice «now and for ever», con otro significado."
+    }
+  ]
+}

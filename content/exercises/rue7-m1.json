@@ -1,0 +1,128 @@
+{
+  "id": "rue7-m1",
+  "part": "rue7",
+  "level": "examen",
+  "mock": true,
+  "title": "At the pace of a donkey",
+  "topic": "Viajes a pie",
+  "intro": "You are going to read an article about a man who crosses a range of hills on foot with a donkey. Six paragraphs have been removed.",
+  "text": [
+    "The man I hired the donkey from asked only two questions: how much I weighed, and whether I was in a hurry. To the first I replied truthfully. To the second I said that I had nine days in which to cross the Harrow Hills from east to west, a distance of a hundred and forty kilometres, and that this seemed to me quite generous.",
+    1,
+    "It was advice that I had cause to remember before we were out of the village. We had covered rather less than a kilometre when she came to a halt in front of a perfectly ordinary puddle. I pulled. I pushed. I tried to reason with her. A boy on a bicycle stopped to watch, and finished an apple.",
+    2,
+    "Once I had grasped this, we got on a good deal better. I gave up looking at the map to see how far we still had to go, and began looking at whatever she was looking at. Plank bridges had to be inspected. So did a white plastic bag in a hedge. By the third evening I could usually tell what was going to interest her, and I had noticed that my feet no longer hurt.",
+    3,
+    "One of those who came out to us in this way, a retired postwoman called Mrs Tolley, kept us company for a whole morning. She showed me how deep the path had been worn. Everything that these hills had ever produced or needed, she said, had once come along it on the backs of animals like mine: wool, salt, coal, and on occasion the doctor.",
+    4,
+    "It had been converted into holiday flats. It was raining by now, and nearly dark, and the next village was two hours further on. The young couple who were cleaning the windows explained that they could not take animals or, strictly speaking, anybody without a booking. Then the woman looked past me at Juno, and her expression changed.",
+    5,
+    "I thought about those rings a good deal over the next few days, which were the finest of the whole journey. We climbed to the highest point and saw the sea. I no longer led her. She walked at my shoulder, and when I stopped, she stopped. On the ninth afternoon we came down into Port Ellis, where her owner was waiting in the car park with his trailer.",
+    6,
+    "She went up the ramp as if she had been thinking of nothing else since breakfast. The train home covered in under two hours the distance that had taken us nine days. I had meant to read. Instead I kept my face to the glass, looking for the path, and twice I was almost sure that I could see it."
+  ],
+  "options": [
+    {
+      "id": "A",
+      "body": "That traffic had come to an end with the railway, and the inns that lived off it had closed one by one. Of the eleven that her grandfather could name, only the Packhorse was left. She had not been up that way for some years, but it was there, on her recommendation, that I planned to spend the night."
+    },
+    {
+      "id": "B",
+      "body": "He looked her over before he so much as glanced at me, running a hand down each of her legs in turn. She had lost no weight, he said. He wanted to know what she had eaten, and whether she had ever lain down with the bags on. When I was able to tell him that she had not, not once, I was ridiculously proud."
+    },
+    {
+      "id": "C",
+      "body": "It took twenty minutes, and then, for no reason that I could detect, she walked straight through it. I have since read that a horse that is uneasy will run away, whereas a donkey stands still until it has made up its mind. People call this stubbornness. It would be fairer to call it thinking."
+    },
+    {
+      "id": "D",
+      "body": "The next morning she refused to leave. There was grass there, and shelter, and it took the pair of them and most of a bag of carrots to get her out on to the road. They stood at the gate and waved until we were round the corner, and I have left good hotels with less regret."
+    },
+    {
+      "id": "E",
+      "body": "He received this information in silence, and went to fetch her. Her name was Juno, she was eleven years old, and she looked at me like somebody who has been asked to work on a Sunday. He demonstrated how to spread the load, how to clean her feet, and what I should do if she declined to move. 'Wait,' he said. That was all."
+    },
+    {
+      "id": "F",
+      "body": "So it was that the two of us slept in the old stable, among the residents' bicycles. She brought out a towel for each of us, the donkey's being the larger. There were still iron rings in the wall, and when I tied Juno to one of these, she lowered her head and sighed, as though she had been doing it every night of her life."
+    },
+    {
+      "id": "G",
+      "body": "There was another benefit, which I had not foreseen at all. A man who walks by himself with a rucksack is somebody to be watched from behind a curtain. Give the same man a donkey, and doors open. I was offered eggs, directions and a great deal of family history, and at one farm three generations were lined up to have their photograph taken with her."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "answer": "E",
+      "evidence": [
+        "this seemed to me quite generous",
+        "He received this information in silence, and went to fetch her.",
+        "'Wait,' he said. That was all.",
+        "It was advice that I had cause to remember"
+      ],
+      "why": "«This information» es la respuesta sobre los nueve días. Y «It was advice» solo se entiende si antes alguien ha dado un consejo: el escueto «Wait».",
+      "others": "B también habla del dueño, pero ahí la burra ya ha hecho el viaje: «She had lost no weight» no tiene sentido antes de salir. En los demás no hay ningún consejo que recordar."
+    },
+    {
+      "n": 2,
+      "answer": "C",
+      "evidence": [
+        "in front of a perfectly ordinary puddle",
+        "she walked straight through it",
+        "a donkey stands still until it has made up its mind",
+        "Once I had grasped this"
+      ],
+      "why": "«Walked straight through it» se refiere al charco. Lo que el autor comprende («Once I had grasped this») es que la burra no es terca, sino que se para a pensar.",
+      "others": "D también presenta a una burra que no quiere andar, pero «The next morning» y «the pair of them» piden una noche y dos personas que aún no han aparecido."
+    },
+    {
+      "n": 3,
+      "answer": "G",
+      "grammar": "linkers",
+      "evidence": [
+        "my feet no longer hurt",
+        "There was another benefit, which I had not foreseen at all.",
+        "One of those who came out to us in this way"
+      ],
+      "why": "«Another benefit» se suma a la ventaja anterior: ya no le dolían los pies. Y «those who came out to us in this way» son los vecinos que abren la puerta al ver a la burra.",
+      "others": "A habla de «that traffic», y todavía no se ha mencionado ningún transporte. D necesita que se haya pasado la noche con una pareja."
+    },
+    {
+      "n": 4,
+      "answer": "A",
+      "evidence": [
+        "on the backs of animals like mine",
+        "That traffic had come to an end with the railway",
+        "only the Packhorse was left",
+        "It had been converted into holiday flats."
+      ],
+      "why": "«That traffic» recoge la lana, la sal y el carbón que pasaban por el camino. Después, «It had been converted» se refiere a la posada donde pensaba dormir.",
+      "others": "F menciona un establo antiguo, pero «She brought out a towel» no puede ser la cartera jubilada, y el «It» siguiente se quedaría sin la posada."
+    },
+    {
+      "n": 5,
+      "answer": "F",
+      "evidence": [
+        "the woman looked past me at Juno, and her expression changed",
+        "So it was that the two of us slept in the old stable",
+        "There were still iron rings in the wall",
+        "I thought about those rings a good deal"
+      ],
+      "why": "La mujer se ablanda al ver a la burra y los deja dormir en el establo. «Those rings», en el párrafo siguiente, son las argollas de hierro de la pared.",
+      "others": "D tienta mucho, porque habla de la misma pareja y de la mañana siguiente, pero no menciona ninguna argolla y saltaría de la puerta a la despedida sin contar la noche."
+    },
+    {
+      "n": 6,
+      "answer": "B",
+      "evidence": [
+        "her owner was waiting in the car park with his trailer",
+        "He looked her over before he so much as glanced at me",
+        "She went up the ramp"
+      ],
+      "why": "«He» es el dueño, que examina a la burra tras el viaje. A continuación ella sube la rampa del remolque.",
+      "others": "D habla de una burra que no quiere irse, lo contrario de subir la rampa «as if she had been thinking of nothing else since breakfast», y «the pair of them» no tendría a quién referirse."
+    }
+  ],
+  "spare": "Sobra el párrafo D. Encaja por el tema tras la noche en el Packhorse, pero en ese hueco hacen falta las argollas a las que se refiere «those rings». En los demás huecos no hay dos personas («the pair of them») de las que despedirse."
+}

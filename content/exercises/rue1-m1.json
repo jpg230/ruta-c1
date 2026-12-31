@@ -1,0 +1,155 @@
+{
+  "id": "rue1-m1",
+  "part": "rue1",
+  "level": "examen",
+  "mock": true,
+  "title": "Under cover",
+  "topic": "Historia de los objetos",
+  "text": [
+    "The umbrella {{0}} back several thousand years, but it was not always meant for wet weather. In ancient Egypt it was a sunshade, held by servants over the heads of the powerful as a {{1}} of rank. When parasols later became fashionable in Europe, they were generally considered suitable only for women.",
+    "That was still the case in the middle of the eighteenth century, when a merchant called Jonas Hanway began walking around London under an umbrella. Strangers {{2}} at him. Coachmen were particularly hostile, since they did a {{3}} trade in wet weather and had no wish to see people staying dry for nothing. Hanway took no notice, and over the next thirty years the habit slowly {{4}} on. By the time he died, in 1786, umbrellas were becoming a familiar {{5}} on the city's pavements.",
+    "The early ones were heavy, awkward things, covered in oiled cloth that was {{6}} to leaking. Then, in 1852, a Yorkshire manufacturer named Samuel Fox introduced a light frame made of steel. His idea has stood the {{7}} of time. In {{8}} of all the improved versions that have been patented since, most umbrellas still open in much the same way."
+  ],
+  "example": {
+    "options": [
+      "starts",
+      "dates",
+      "ages",
+      "lasts"
+    ],
+    "answer": "B"
+  },
+  "questions": [
+    {
+      "n": 1,
+      "options": [
+        "label",
+        "trace",
+        "mark",
+        "print"
+      ],
+      "answer": "C",
+      "why": "«A mark of something» es una señal que demuestra una cualidad o una posición: «a mark of rank», «a mark of respect». Que los criados te llevaran la sombrilla indicaba que eras alguien importante.",
+      "others": {
+        "A": "«Label» es una etiqueta que se pone a un producto o a una persona; no se usa con «of rank» para hablar de un signo de categoría.",
+        "B": "«Trace» es un rastro o una cantidad mínima («a trace of salt»), no un símbolo visible.",
+        "D": "«Print» es una huella física, como en «footprint» o «fingerprint»."
+      }
+    },
+    {
+      "n": 2,
+      "options": [
+        "jeered",
+        "teased",
+        "insulted",
+        "offended"
+      ],
+      "answer": "A",
+      "why": "«Jeer at somebody» es burlarse de alguien a gritos, abuchearlo. De los cuatro verbos, es el único que se construye con «at».",
+      "others": {
+        "B": "«Tease» (tomar el pelo) lleva objeto directo: «strangers teased him».",
+        "C": "«Insult» también es transitivo: «strangers insulted him», sin preposición.",
+        "D": "«Offend» significa ofender y lleva objeto directo. Además, aquí el ofendido sería él, no los desconocidos."
+      },
+      "grammar": "prepositions"
+    },
+    {
+      "n": 3,
+      "options": [
+        "shouting",
+        "howling",
+        "screaming",
+        "roaring"
+      ],
+      "answer": "D",
+      "why": "«Do a roaring trade» es una expresión fija: vender muchísimo, hacer el agosto. Cuando llovía, todo el mundo quería un coche.",
+      "others": {
+        "A": "«Shout» es gritar, pero no se combina con «trade». La expresión solo existe con «roaring».",
+        "B": "«Howling» se usa con el viento («a howling wind») o en «a howling success», pero no con «trade».",
+        "C": "«Screaming» describe a quien chilla o un color muy llamativo; «a screaming trade» no se dice."
+      }
+    },
+    {
+      "n": 4,
+      "options": [
+        "took",
+        "caught",
+        "held",
+        "moved"
+      ],
+      "answer": "B",
+      "why": "«Catch on» significa ponerse de moda, cuajar. Encaja con «slowly» y con el resultado que se cuenta después: cada vez se veían más paraguas.",
+      "others": {
+        "A": "«Take on» es asumir una tarea o contratar a alguien y necesita objeto. Lo que podría funcionar es «took off», con otra partícula.",
+        "C": "«Hold on» es agarrarse, esperar o resistir. La costumbre no resistía, sino que se extendía.",
+        "D": "«Move on» es pasar a otra cosa o seguir adelante; no indica que algo se haga popular."
+      }
+    },
+    {
+      "n": 5,
+      "options": [
+        "view",
+        "vision",
+        "look",
+        "sight"
+      ],
+      "answer": "D",
+      "why": "«A familiar sight» es algo que se ve a menudo en un lugar. «Sight» es la palabra para lo que uno ve, sea una cosa o una persona.",
+      "others": {
+        "A": "«View» es la vista desde un sitio («a view of the river») o una opinión, no un objeto que te encuentras por la calle.",
+        "B": "«Vision» es la capacidad de ver o una imagen mental del futuro.",
+        "C": "«Look» es una mirada o un aspecto: «a familiar look» sería una expresión conocida en la cara de alguien."
+      }
+    },
+    {
+      "n": 6,
+      "options": [
+        "prone",
+        "likely",
+        "bound",
+        "apt"
+      ],
+      "answer": "A",
+      "why": "«Prone to» significa propenso a algo malo, y ese «to» es preposición: por eso admite «leaking». Los otros tres adjetivos necesitan infinitivo.",
+      "others": {
+        "B": "«Likely» exige infinitivo: «likely to leak».",
+        "C": "En el sentido de algo seguro, «bound» lleva infinitivo: «bound to leak».",
+        "D": "«Apt» se acerca mucho en significado, pero también va con infinitivo: «apt to leak»."
+      },
+      "grammar": "verb-patterns"
+    },
+    {
+      "n": 7,
+      "options": [
+        "trial",
+        "test",
+        "proof",
+        "exam"
+      ],
+      "answer": "B",
+      "why": "«Stand the test of time» es una expresión fija: resistir el paso del tiempo, seguir siendo válido años después.",
+      "others": {
+        "A": "«Trial» es un juicio o un periodo de prueba, pero no entra en esta expresión.",
+        "C": "«Proof» es la prueba que demuestra algo. Se parece en español, pero no en inglés.",
+        "D": "«Exam» es solo el examen académico o médico."
+      }
+    },
+    {
+      "n": 8,
+      "options": [
+        "view",
+        "place",
+        "spite",
+        "light"
+      ],
+      "answer": "C",
+      "why": "«In spite of» introduce un contraste: ha habido muchas versiones mejoradas y, aun así, casi todos los paraguas se abren igual. La pista es «still».",
+      "others": {
+        "A": "«In view of» (en vista de) presenta una causa, y aquí las versiones nuevas no explican que nada haya cambiado.",
+        "B": "«In place of» (en lugar de) indicaría una sustitución, y la frase no habla de cambiar una cosa por otra.",
+        "D": "«In (the) light of» (a la luz de) también presenta una razón, no un contraste."
+      },
+      "grammar": "linkers"
+    }
+  ]
+}

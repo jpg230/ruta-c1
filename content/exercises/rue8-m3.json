@@ -1,0 +1,139 @@
+{
+  "id": "rue8-m3",
+  "part": "rue8",
+  "level": "examen",
+  "mock": true,
+  "title": "Four streets",
+  "topic": "Barrios y vecinos",
+  "intro": "You are going to read an article in which residents of four streets in the same town talk about where they live.",
+  "lead": "Which resident",
+  "sections": [
+    {
+      "id": "A",
+      "title": "Lorna, Tanner's Row",
+      "body": "The estate agent told me that Tanner's Row was up and coming, and it has been up and coming for twenty-two years. I've seen three lots of people arrive to save it. We've had a poetry café, a shop that sold nothing but olive oil, and a man who wanted to put a windmill on top of the old laundry. They were all perfectly pleasant, they've all gone, and the launderette is still here. I used to chair the residents' association. I gave it up when it dawned on me that every meeting began with parking and ended with parking, and that the person who kept putting it on the agenda was me. What I love is the back of the street, not the front. From my kitchen you can see into nine yards, and I know whose washing is whose. My daughter used to say that this was spying. Then one Monday Mr Osei's shirts didn't go out, so I went round, and found him at the foot of his stairs with a broken hip. She hasn't said it since."
+    },
+    {
+      "id": "B",
+      "title": "Hamid, Station Parade",
+      "body": "I've got the corner shop, so I know everybody on the Parade by name, and a good deal else about them that I keep to myself. People assume that it must be hard to live here, with the trains going by until midnight. I stopped hearing them within a month. It was when there was a strike on that I lay awake. What nobody had warned me about was the coming and going. It's nearly all rented flats, and no sooner have I learned how somebody takes their coffee than they're in here with a box under their arm to say goodbye. I took that rather hard in the beginning. These days there's a board behind the till for the postcards they send me, and the new ones read it while they're waiting to pay. The council wants to plant trees along the kerb, and there's a petition against it, because of the deliveries. I've been asked for my signature four times. I say that I haven't got my glasses on me."
+    },
+    {
+      "id": "C",
+      "title": "Philippa, Orchard Close",
+      "body": "There's no orchard, and it isn't close to anything. It's sixteen houses round a circle of grass, put up in 1994, and when we came I told everyone that it was only until we could afford something with a bit of character. That was eleven years ago. I was a snob about it, I'm afraid. I thought that people who all had the same front door would all have the same opinions, and then I met them. What did it was the snow. We were cut off for four days with the electricity down, and somebody dragged a barbecue into the middle of the circle so that we could all have something hot. We've done it every February since, whatever the weather. I won't pretend it's paradise. If your hedge hasn't been cut by the end of May, somebody will very kindly offer to lend you the shears, and you'd be wise to say yes. But my brother lives on a beautiful old square and couldn't tell you who's next door, and I wouldn't change places with him."
+    },
+    {
+      "id": "D",
+      "title": "Joe, Quay Street",
+      "body": "My grandfather unloaded boats on Quay Street, and I cook breakfasts there. Every second house is a holiday let now. You can tell them by the anchor on the wall. In August I can hardly get to my own front door, and in January I've counted five lighted windows from one end to the other. I'd be a hypocrite if I complained too loudly, though, since it's the visitors who pay for my roof. What I can't forgive is the plaque. The council put one up in honour of the dock workers, all very noble, with a man on it gazing out to sea. My grandfather loathed every minute he spent out there, and wore himself out getting his sons into offices. He'd have laughed until he choked. I did think of selling. I had a man round to value the place, and he named a figure that would have set me up for life, and I heard myself asking him to leave. I've no idea why, so it's no good asking me."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "feels that a tribute gives a false impression of the past?",
+      "answer": "D",
+      "evidence": [
+        "The council put one up in honour of the dock workers, all very noble",
+        "My grandfather loathed every minute he spent out there"
+      ],
+      "why": "La placa presenta como algo noble un trabajo que el abuelo de Joe odiaba y del que quiso librar a sus hijos.",
+      "others": "C señala que el nombre de su calle engaña, porque no hay ningún huerto, pero ni es un homenaje ni habla de historia."
+    },
+    {
+      "n": 2,
+      "stem": "avoids making their position on a local issue clear?",
+      "answer": "B",
+      "evidence": [
+        "I've been asked for my signature four times. I say that I haven't got my glasses on me."
+      ],
+      "why": "A Hamid le han pedido cuatro veces que firme contra los árboles y siempre pone la excusa de las gafas, en lugar de decir lo que piensa.",
+      "others": "D evita quejarse demasiado de los turistas, pero dice abiertamente por qué: vive de ellos."
+    },
+    {
+      "n": 3,
+      "stem": "realised that they were partly to blame for something tiresome?",
+      "answer": "A",
+      "evidence": [
+        "the person who kept putting it on the agenda was me"
+      ],
+      "why": "En todas las reuniones se hablaba de aparcamiento, y Lorna cayó en la cuenta de que era ella quien sacaba siempre el tema.",
+      "others": "C reconoce que fue una esnob y D, que sería un hipócrita, pero ninguno dice haber causado un problema del que estuviera harto."
+    },
+    {
+      "n": 4,
+      "stem": "explains how a response to an emergency turned into a tradition?",
+      "answer": "C",
+      "evidence": [
+        "We were cut off for four days with the electricity down",
+        "We've done it every February since, whatever the weather."
+      ],
+      "why": "La barbacoa surgió porque la nieve los dejó sin luz. Desde entonces la repiten cada febrero.",
+      "others": "A también cuenta una emergencia, la caída de Mr Osei, pero no dio lugar a ninguna costumbre."
+    },
+    {
+      "n": 5,
+      "stem": "cannot account for their own behaviour on one occasion?",
+      "answer": "D",
+      "evidence": [
+        "I heard myself asking him to leave",
+        "I've no idea why, so it's no good asking me."
+      ],
+      "why": "Le ofrecían una fortuna por la casa y Joe echó al tasador. No sabe por qué lo hizo.",
+      "others": "C ha cambiado de idea sobre su calle, pero explica muy bien el motivo."
+    },
+    {
+      "n": 6,
+      "stem": "was wrong to assume that their neighbours would be alike?",
+      "answer": "C",
+      "evidence": [
+        "I thought that people who all had the same front door would all have the same opinions, and then I met them."
+      ],
+      "why": "Philippa creía que en casas idénticas viviría gente que pensaba igual, hasta que conoció a los vecinos.",
+      "others": "A agrupa a los recién llegados («three lots of people»), pero no dice que se equivocara con ellos. En B son los demás quienes se equivocan al suponer que vivir allí es duro."
+    },
+    {
+      "n": 7,
+      "stem": "says that events caused a relative to drop a criticism?",
+      "answer": "A",
+      "evidence": [
+        "My daughter used to say that this was spying.",
+        "She hasn't said it since."
+      ],
+      "why": "Su hija la acusaba de espiar. Dejó de hacerlo cuando esa costumbre permitió encontrar a Mr Osei con la cadera rota.",
+      "others": "D habla de su abuelo y C de su hermano, pero ninguno de los dos los criticaba."
+    },
+    {
+      "n": 8,
+      "stem": "acknowledges that they profit from something that inconveniences them?",
+      "answer": "D",
+      "evidence": [
+        "In August I can hardly get to my own front door",
+        "I'd be a hypocrite if I complained too loudly, though, since it's the visitors who pay for my roof."
+      ],
+      "why": "Los turistas casi no lo dejan llegar a su puerta, pero Joe vive de servirles desayunos.",
+      "others": "B también tiene un negocio en la calle y le apena que los clientes se vayan, pero no dice que eso le dé dinero."
+    },
+    {
+      "n": 9,
+      "stem": "mentions a polite form of pressure to keep up standards?",
+      "answer": "C",
+      "evidence": [
+        "If your hedge hasn't been cut by the end of May, somebody will very kindly offer to lend you the shears, and you'd be wise to say yes."
+      ],
+      "why": "El ofrecimiento de las tijeras es muy amable, pero en realidad es una forma de decir que hay que cortar el seto.",
+      "others": "En B también se presiona a un vecino, para que firme, pero no tiene que ver con mantener la calle o las casas presentables."
+    },
+    {
+      "n": 10,
+      "stem": "was more disturbed by the absence of something than by its presence?",
+      "answer": "B",
+      "evidence": [
+        "I stopped hearing them within a month. It was when there was a strike on that I lay awake."
+      ],
+      "why": "Hamid se acostumbró a los trenes en un mes. Lo que le quitaba el sueño era el silencio de los días de huelga.",
+      "others": "D nota lo vacía que está la calle en enero, pero en agosto le molesta igual o más. A se alarmó cuando faltaron unas camisas tendidas, pero su presencia nunca le había molestado."
+    }
+  ]
+}

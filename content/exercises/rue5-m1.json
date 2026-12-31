@@ -1,0 +1,139 @@
+{
+  "id": "rue5-m1",
+  "part": "rue5",
+  "level": "examen",
+  "mock": true,
+  "title": "One crate each",
+  "topic": "Narrativa y trabajo",
+  "intro": "You are going to read an extract from a short story about a firm that is moving to a new office.",
+  "text": [
+    "I was put in charge of the move because, as Mr Sayle told the whole staff, I was the person who knew where things were. This was true, though it was not the compliment he supposed. I knew where things were because, in eleven years, nobody had asked me to do anything that might take me away from them. The firm was leaving its tall, damp house in Canal Street for half a floor of a glass building beyond the station, and each of us was to be allowed one blue crate. I wrote the memo myself. I also had in my bag, and had had for nine days, a letter offering me a post elsewhere, which I had not answered; and I noticed, as I typed the words 'Please be ruthless', that I was rather hoping somebody would object.",
+    "Nobody did. Instead they came to my desk one at a time, lowered their voices, and explained why the rule, which they thought an excellent one, could not have been meant for them. Fiona from claims had her plants to consider. Tariq, who had been with us since August and owned nothing but a mug, wondered whether he might sell his space. Denholm Price, who had run the accounts since before I was born, did not come at all. When I went up to the top floor to see how he was getting on, the blue crate was standing in the exact middle of his carpet, empty, and he was at his desk with his back to it, as you might sit in a room with somebody to whom you were no longer speaking. 'I'm told there's a view,' he said. I said that there was. 'I've never needed one,' said Denholm, 'for adding up.'",
+    "The new landlords had sent us a consultant called Imogen, who wore white trainers and referred to the move as a journey, although it was a mile and a half. I had been looking forward to despising her. On her second visit she asked to be shown over the house, and I took her round, apologising for the buckets on the stairs and the door that had to be kicked, while she said so little that I assumed she was bored. In the old strongroom somebody had pencilled the heights of the office juniors on the wall, year by year, from 1931. Imogen read them all. 'They'll miss this place for about a year,' she said, 'and then they'll start inventing it.' She had seen it happen in forty firms. By the second Christmas there would be no buckets in the story at all. I went back down and emptied one of them, which was full.",
+    "On the last Friday I waited until the others had left, and then climbed the stairs to see what could be done about Denholm. The crate had not moved, but there were things in it. I expected photographs, or the brass adding machine that he was said to have rescued from a skip. What I saw was a lady's umbrella, a pair of reading glasses, a single football boot and a paperback with the corner of page ninety turned down, and to each of them was tied a luggage label, with a name and a date in his small, square writing. It took me a moment to place the names. They were people who had worked for us and gone, a few of them before my time, and these were the things they had forgotten to take with them. 'You never know when they'll be wanted,' said Denholm. I asked if anyone had ever come back for anything. He gave the question some honest thought. 'Twice,' he said.",
+    "I laughed, and then found that I had better look out of the window. Behind me he was tying the last of the knots. 'You've not said a word about that boiler since the week before last,' he remarked. I told him I had been busy. 'Eleven years you've complained about that boiler,' said Denholm. 'They always stop, when they've had a letter.' He did not ask who it was from, or what I meant to do, and if he had a view on the matter he kept it to himself. He took a fresh label from the packet, wrote my name on it, left the space for the date, and put it away in his top pocket. Then he asked me to take the other end of the crate. We had to rest on every landing, and on the second, beside the buckets, I heard myself telling him that they wanted an answer by Monday. 'Do they,' said Denholm, not unkindly, and we went on down."
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "How does the narrator view Mr Sayle's reason for choosing her?",
+      "options": [
+        "It was a fair reward for her years at the firm.",
+        "It was an excuse to give her extra work.",
+        "It would have been truer of somebody else.",
+        "It was a sign that her job had never changed."
+      ],
+      "answer": "D",
+      "evidence": [
+        "I knew where things were because, in eleven years, nobody had asked me to do anything that might take me away from them."
+      ],
+      "why": "Mr Sayle dice que ella es quien sabe dónde está todo. Para ella no es un elogio: lo sabe porque en once años nadie le ha encargado otra cosa.",
+      "others": {
+        "A": "Él lo decía como un elogio, pero ella no lo ve así («it was not the compliment he supposed»).",
+        "B": "No lo acusa de buscar una excusa. Le molesta lo que esa razón dice de su puesto.",
+        "C": "Reconoce que la razón era cierta («This was true»)."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "How did the narrator feel as she typed the memo about the crates?",
+      "options": [
+        "worried that the rule would seem too strict",
+        "keen for somebody to argue with it",
+        "guilty that she might soon be leaving",
+        "pleased to have been trusted with the job"
+      ],
+      "answer": "B",
+      "evidence": [
+        "I noticed, as I typed the words 'Please be ruthless', that I was rather hoping somebody would object"
+      ],
+      "why": "Mientras pide a todos que no se anden con contemplaciones, se da cuenta de que le gustaría que alguien protestara («rather hoping somebody would object»).",
+      "others": {
+        "A": "No teme que la norma parezca dura: quiere que alguien se oponga, que es otra cosa.",
+        "C": "Lleva la carta en el bolso y aún no ha contestado, pero no habla de culpa.",
+        "D": "Sabe que el encargo no es un elogio («not the compliment he supposed»), así que no la enorgullece."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "What does Denholm suggest when he mentions the view from the new office?",
+      "options": [
+        "It is of no importance to him in his work.",
+        "It is a poor reason for the firm to move.",
+        "It would make it hard for him to concentrate.",
+        "It cannot be as good as people say."
+      ],
+      "answer": "A",
+      "evidence": [
+        "'I've never needed one,' said Denholm, 'for adding up.'"
+      ],
+      "why": "Lleva las cuentas y nunca le ha hecho falta una vista para sumar («for adding up»). Es su forma de decir que el edificio nuevo no le ofrece nada.",
+      "others": {
+        "B": "Nadie ha dicho que la empresa se mude por las vistas. Él habla solo de lo que necesita para su trabajo.",
+        "C": "Dice que no la necesita, no que fuera a distraerlo.",
+        "D": "No la pone en duda: comenta que le han hablado de ella («I'm told there's a view») y la narradora se lo confirma."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "What do we learn about Imogen when she is shown over the old house?",
+      "options": [
+        "She disapproved of the condition that it was in.",
+        "She could not see why anybody would miss it.",
+        "She was more interested than the narrator supposed.",
+        "She had once been through a similar move herself."
+      ],
+      "answer": "C",
+      "evidence": [
+        "she said so little that I assumed she was bored",
+        "Imogen read them all."
+      ],
+      "why": "Hablaba tan poco que la narradora creyó que se aburría. Pero se paró a leer todas las estaturas escritas en la pared y luego dijo algo muy certero sobre la gente y la casa.",
+      "others": {
+        "A": "Quien se disculpa por los cubos y por la puerta es la narradora. Imogen no critica nada.",
+        "B": "Dice lo contrario: «They'll miss this place for about a year».",
+        "D": "Lo ha visto en cuarenta empresas («She had seen it happen in forty firms»), pero como consultora."
+      }
+    },
+    {
+      "n": 5,
+      "stem": "How does Denholm respond when the narrator asks if anyone has ever come back?",
+      "options": [
+        "He tries to make a joke of it.",
+        "He hints that he would like her to come back.",
+        "He complains that people soon forget the firm.",
+        "He treats it as a perfectly serious question."
+      ],
+      "answer": "D",
+      "evidence": [
+        "He gave the question some honest thought. 'Twice,' he said."
+      ],
+      "why": "Se para a pensarlo de verdad («some honest thought») y contesta con un número exacto. A ella le hace gracia, pero él lo ha dicho en serio.",
+      "others": {
+        "A": "Se ríe ella («I laughed»), no él. Denholm ha contestado después de pensarlo con honradez.",
+        "B": "Lo de la carta de la narradora sale después. Aquí solo contesta a lo que le ha preguntado.",
+        "C": "Dos veces en tantos años es muy poco, pero no lo cuenta como una queja: sigue guardándolo todo por si acaso."
+      }
+    },
+    {
+      "n": 6,
+      "stem": "How does Denholm behave when he raises the subject of a letter?",
+      "options": [
+        "He pretends to know less than he does.",
+        "He gives no opinion about what she should do.",
+        "He tries to persuade her to stay with the firm.",
+        "He seems hurt that she has not told him before."
+      ],
+      "answer": "B",
+      "evidence": [
+        "He did not ask who it was from, or what I meant to do, and if he had a view on the matter he kept it to himself."
+      ],
+      "why": "Ha adivinado que tiene una oferta, pero no le pregunta de quién es ni qué piensa hacer. Si tenía una opinión, se la guardó («he kept it to himself»).",
+      "others": {
+        "A": "No disimula: le dice claramente que la gente deja de quejarse cuando ha recibido una carta.",
+        "C": "No le pide que se quede. Hasta prepara una etiqueta con su nombre y deja en blanco la fecha.",
+        "D": "No le hace ningún reproche. Cuando ella le cuenta lo del plazo, contesta «not unkindly»."
+      }
+    }
+  ]
+}

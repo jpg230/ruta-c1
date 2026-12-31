@@ -1,0 +1,141 @@
+{
+  "id": "rue8-m2",
+  "part": "rue8",
+  "level": "examen",
+  "mock": true,
+  "title": "Five ways to learn an instrument",
+  "topic": "Música y aprendizaje",
+  "intro": "You are going to read an article in which five adults describe how they are learning to play a musical instrument.",
+  "lead": "Which person",
+  "sections": [
+    {
+      "id": "A",
+      "title": "Gemma",
+      "body": "I haven't got a piano. I've got a keyboard that slides under the bed, and an app that tells me off. It lights up the note I ought to be playing, waits for me, and lets off fireworks when I reach the end of a line without a mistake. I'm forty-six, and it mortified me how much I wanted those fireworks. For eight months I never missed a day. Then I went to stay with my sister, who has a real piano, sat down to show off and couldn't play a bar. With nothing lit up, I had no idea where to start. I haven't given the app up, because it's cheap, and it has never once sighed at me. But every other day I now turn the screen to the wall, and those are the days when I find out what I actually know."
+    },
+    {
+      "id": "B",
+      "title": "Conrad",
+      "body": "Mrs Fenn has taught the violin in the same front room for fifty years, and for my first six weeks she wouldn't let me play it. I just held it. I'm a surgeon, and I'm more used to giving instructions than taking them, so I did think about asking for my money back. What I'm paying for, I've since decided, is a pair of ears. I can't hear what I'm doing, because I'm too busy doing it, and a recording only tells me that it's bad. She tells me that it's my elbow. She has praised me once, in March, and I could tell you what I was playing and what the weather was like. My colleagues say that I'm being bullied by a woman of seventy-nine. I've thought about that, and I can't swear that they're wrong. But I notice that I've never been late for her."
+    },
+    {
+      "id": "C",
+      "title": "Orla",
+      "body": "Nobody teaches you anything at the Thursday session. You take your tin whistle to the pub, sit at the edge and keep quiet until there's a tune you know, and for most of that first winter there were two. I'd played the flute at school, I'd got all the certificates, and I gave myself a fortnight to fit in. I couldn't manage a thing without the notes in front of me. In the end an old fellow called Mick, who can't read music at all, hummed the same eight bars at me every week until they stuck. I've never lost a tune that I got from him, whereas the pieces I took exams in have gone completely. People always say how welcoming it must be. Well, it is and it isn't. They'd been playing together for thirty years, and it was the spring before anybody moved up to make room for me."
+    },
+    {
+      "id": "D",
+      "title": "Ravi",
+      "body": "My teacher lives in Lisbon and I live in Aberdeen, and we've never been in the same room. I'd set my heart on the Portuguese guitar, and there was nobody within three hundred miles who could show me how to hold it. The sound arrives a moment late, so we can't play together. What I do like is that he can have me bring my left hand right up to the camera, a good deal closer than would be polite if I were sitting next to him. I record every lesson, and playing the first few back was a shock. Out of forty minutes I'd spent eleven playing. The rest was me explaining how much better it had gone at home. I've been quieter since then. I've booked a flight for the spring, and I'm oddly nervous about it. We might not get on."
+    },
+    {
+      "id": "E",
+      "title": "Moira",
+      "body": "The town band was short of a tuba, and I was short of an excuse. That's the whole story of how I took up music. There were twelve of us beginners, all over forty, in a school hall on Wednesdays, and I'd pay good money to hear the noise we made that first month again. When you're one of twelve, you can't really please yourself. I once let the practising go for a week, and the entire back row fell to pieces around me, and I've not done it since. I do sometimes wonder where I'd be if I'd had a teacher all to myself. A bit further on, I should think, for as long as it lasted, but I don't see myself having stuck at it past Christmas. In June we played four tunes in the park. My mother's ninety, and a truthful woman, and she said she'd recognised nearly all of them."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "keeps up their efforts out of a sense of responsibility towards others?",
+      "answer": "E",
+      "evidence": [
+        "I once let the practising go for a week, and the entire back row fell to pieces around me, and I've not done it since."
+      ],
+      "why": "Cuando Moira dejó de practicar una semana, toda su fila se vino abajo, y no ha vuelto a hacerlo.",
+      "others": "B nunca llega tarde a clase de Mrs Fenn, pero por el respeto que le impone, no porque otros dependan de lo que ensaya."
+    },
+    {
+      "n": 2,
+      "stem": "was ashamed of responding to a simple form of encouragement?",
+      "answer": "A",
+      "evidence": [
+        "it mortified me how much I wanted those fireworks"
+      ],
+      "why": "A Gemma, con cuarenta y seis años, le daba mucha vergüenza («mortified») desear tanto los fuegos artificiales de la aplicación.",
+      "others": "B recuerda con todo detalle el único elogio que ha recibido, pero no dice que le avergüence."
+    },
+    {
+      "n": 3,
+      "stem": "admits that criticism of their arrangement may be fair?",
+      "answer": "B",
+      "evidence": [
+        "My colleagues say that I'm being bullied by a woman of seventy-nine. I've thought about that, and I can't swear that they're wrong."
+      ],
+      "why": "Sus compañeros dicen que la profesora lo tiene dominado, y Conrad no puede jurar que se equivoquen.",
+      "others": "C matiza un comentario de la gente sobre lo acogedora que es la sesión, pero ese comentario es un elogio, no una crítica."
+    },
+    {
+      "n": 4,
+      "stem": "sees a benefit in not being physically close to the teacher?",
+      "answer": "D",
+      "evidence": [
+        "he can have me bring my left hand right up to the camera, a good deal closer than would be polite if I were sitting next to him"
+      ],
+      "why": "A través de la cámara, el profesor puede ver la mano de Ravi más de cerca de lo que sería correcto en persona.",
+      "others": "A agradece que la aplicación no suspire, pero no tiene profesor, así que no compara estar cerca con estar lejos."
+    },
+    {
+      "n": 5,
+      "stem": "says that what they learned by one method has lasted better than what they learned by another?",
+      "answer": "C",
+      "evidence": [
+        "I've never lost a tune that I got from him, whereas the pieces I took exams in have gone completely."
+      ],
+      "why": "Lo que Orla aprendió de oído con Mick no se le olvida. Las piezas de los exámenes, que estudió con partitura, se le han borrado.",
+      "others": "E compara la banda con las clases particulares, pero en cuanto a progreso y ganas de seguir, no a memoria."
+    },
+    {
+      "n": 6,
+      "stem": "learned something unflattering about themselves by going back over their lessons?",
+      "answer": "D",
+      "evidence": [
+        "playing the first few back was a shock",
+        "Out of forty minutes I'd spent eleven playing."
+      ],
+      "why": "Al escuchar las grabaciones, Ravi descubrió que se pasaba casi toda la clase hablando y poniendo excusas.",
+      "others": "B también menciona las grabaciones, pero para decir que solo le confirman que suena mal. A se llevó el chasco en casa de su hermana, no al repasar una clase."
+    },
+    {
+      "n": 7,
+      "stem": "relies on somebody else to identify what they are doing wrong?",
+      "answer": "B",
+      "evidence": [
+        "I can't hear what I'm doing, because I'm too busy doing it",
+        "She tells me that it's my elbow."
+      ],
+      "why": "Conrad no puede oírse mientras toca. Paga por «a pair of ears», alguien que detecte el fallo y le diga de dónde viene.",
+      "others": "A tiene una aplicación que la corrige, pero no es una persona, y además intenta depender menos de ella. A D el profesor le mira la mano, pero de su mal hábito se dio cuenta él solo."
+    },
+    {
+      "n": 8,
+      "stem": "had overestimated how useful their earlier experience would be?",
+      "answer": "C",
+      "evidence": [
+        "I'd got all the certificates, and I gave myself a fortnight to fit in. I couldn't manage a thing without the notes in front of me."
+      ],
+      "why": "Con sus títulos de flauta, Orla pensaba integrarse en dos semanas, y no fue capaz de tocar nada sin partitura.",
+      "others": "A también se llevó una decepción al sentarse al piano, pero su confianza venía de los meses con la aplicación, que es su método actual, no de una formación anterior."
+    },
+    {
+      "n": 9,
+      "stem": "suspects that they would have given up if they had chosen a different method?",
+      "answer": "E",
+      "evidence": [
+        "I don't see myself having stuck at it past Christmas"
+      ],
+      "why": "Con un profesor particular, Moira cree que habría avanzado algo más, pero que lo habría dejado antes de Navidad.",
+      "others": "B pensó en dejar las clases al principio, pero por el método que eligió, no por otro."
+    },
+    {
+      "n": 10,
+      "stem": "has taken a step to become less dependent on a form of support?",
+      "answer": "A",
+      "evidence": [
+        "every other day I now turn the screen to the wall, and those are the days when I find out what I actually know"
+      ],
+      "why": "Un día sí y otro no, Gemma toca sin mirar la pantalla, para no depender de las luces.",
+      "others": "C tuvo que aprender a tocar sin partitura, pero porque en la sesión no se usa y Mick se empeñó, no por una medida que tomara ella."
+    }
+  ]
+}

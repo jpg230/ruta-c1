@@ -1,0 +1,141 @@
+{
+  "id": "rue8-m1",
+  "part": "rue8",
+  "level": "examen",
+  "mock": true,
+  "title": "Back to the classroom",
+  "topic": "Educación de adultos",
+  "intro": "You are going to read an article in which five people describe returning to education later in life.",
+  "lead": "Which person",
+  "sections": [
+    {
+      "id": "A",
+      "title": "Desmond",
+      "body": "I left school at fifteen with a report that said I would never make a mathematician, and I drove lorries for forty years believing it. What sent me back was my grandson's homework. I couldn't help him with it, so I enrolled on a Monday evening course, meaning to stay a few pages ahead of him. He's long since dropped the subject. I haven't. The teacher was half my age and used to apologise whenever she corrected me, and I had to ask her to stop, because I hadn't gone there to be spared. I turned out to be quick at some of it. Anyone who has worked out how to get eighteen pallets into a space for sixteen has been doing geometry for years without knowing the name. I've still got that report. I keep it where I can see it."
+    },
+    {
+      "id": "B",
+      "title": "Rosalind",
+      "body": "When I say that I did a law degree with three children and a job, people want to hear about the alarm clock going off at five. The truth is that I managed it by doing nearly everything badly. The children ate a lot of toast. I handed in essays that I knew weren't finished, and that was the hard part, since I'd been the kind of girl who copies out a whole page because of one crossing out. What I hadn't foreseen was what it would do to our evenings. All four of us sat round the table with our books, and my eldest, who had never willingly opened one, began testing me on contracts. He's training to be a solicitor now. I never did become one. I was offered a place with a firm and turned it down. Being able to follow a trial in the newspaper was all I'd been after."
+    },
+    {
+      "id": "C",
+      "title": "Yannick",
+      "body": "I was fifty-two, and the next oldest person on the forestry course was nineteen. For the first month they called me 'sir', because they took me for one of the staff. Then we were put in pairs to mend an engine. My partner, a lad named Kyle who hardly ever spoke, saw me reading the manual and took it gently out of my hands. I got more out of him that term than out of all the lecturers put together. I'd sold my restaurant to go there, and at the time I told everybody I was following a dream. I wasn't. I was running away from a kitchen, and the college happened to be having an open day that week. I meet people who are waiting to hear a calling before they'll sign up for anything, and I'm afraid some of them are going to wait for ever."
+    },
+    {
+      "id": "D",
+      "title": "Hester",
+      "body": "Don't let anybody tell you it's like riding a bicycle. I'd been good at chemistry in 1979, and I went back expecting to find it where I'd left it. Half of it had been replaced, and nothing would stay in my head. I failed the first exam outright, and I can honestly say it did me a power of good. I'd been running a department of sixty people, and I don't believe anyone had told me I was wrong since about 1995. After that I went to see the study adviser, who I'd assumed was there for the youngsters, and she had me drawing everything in coloured pencil like a six-year-old. It works, too. My one complaint is about graduation day, when the local paper photographed me as the oldest person in the hall. They put my age in the headline, and nowhere in the article did it say what I'd studied."
+    },
+    {
+      "id": "E",
+      "title": "Len",
+      "body": "I was forty-four when I learned to read. You'd be surprised how good you get at hiding it. I'd have forgotten my glasses; I'd ask the waitress what she recommended. My own wife didn't know until we'd been married six years. She didn't mind about the reading, but she minded very much about the six years, and she was right to. It was she who drove me to the first class, and then sat outside in the car in case I slipped out again. There were eight of us in there, and it struck me that not one of them was stupid. I'd been so sure about myself. These days I help out with the beginners. The first thing I do is tell them about the waitress, and you can see their shoulders come down. At the moment I'm on a thriller. I think I know who did it, and I'm hoping I'm wrong."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "objected to being treated with particular care?",
+      "answer": "A",
+      "evidence": [
+        "I had to ask her to stop, because I hadn't gone there to be spared"
+      ],
+      "why": "La profesora se disculpaba cada vez que lo corregía, y Desmond le pidió que dejara de hacerlo: no había ido a que lo trataran con miramientos.",
+      "others": "A C lo trataban con respeto («sir»), pero porque lo tomaban por profesor, y no cuenta que protestara. E sí agradece el apoyo que recibió."
+    },
+    {
+      "n": 2,
+      "stem": "feels that they gained from a blow to their confidence?",
+      "answer": "D",
+      "evidence": [
+        "I failed the first exam outright, and I can honestly say it did me a power of good."
+      ],
+      "why": "Hester suspendió el primer examen y le vino muy bien («a power of good»), porque hacía años que nadie le decía que se equivocaba.",
+      "others": "B entregaba trabajos sin terminar y le costaba, pero no dice que le sirviera de algo. A partió de un informe escolar demoledor que le pesó durante cuarenta años."
+    },
+    {
+      "n": 3,
+      "stem": "now gives a more honest account of their motives than they once did?",
+      "answer": "C",
+      "evidence": [
+        "at the time I told everybody I was following a dream",
+        "I was running away from a kitchen"
+      ],
+      "why": "Yannick contaba que perseguía un sueño. Ahora admite que huía de la cocina de su restaurante.",
+      "others": "E también ocultó algo, pero era que no sabía leer, no por qué se apuntó. A empezó por su nieto y nunca lo escondió."
+    },
+    {
+      "n": 4,
+      "stem": "noticed that their studies had an influence on a member of their family?",
+      "answer": "B",
+      "evidence": [
+        "my eldest, who had never willingly opened one, began testing me on contracts",
+        "He's training to be a solicitor now."
+      ],
+      "why": "El hijo mayor de Rosalind, que no abría un libro, empezó a preguntarle la lección y ahora se prepara para ser abogado.",
+      "others": "En A ocurre al revés: el nieto lo llevó a estudiar a él, y después dejó la asignatura. En E, es la mujer quien lo anima."
+    },
+    {
+      "n": 5,
+      "stem": "was helped more by a fellow student than by any of the teachers?",
+      "answer": "C",
+      "evidence": [
+        "I got more out of him that term than out of all the lecturers put together."
+      ],
+      "why": "Yannick aprendió más de Kyle, su compañero de prácticas, que de todos los profesores juntos.",
+      "others": "D destaca a la orientadora, que es personal del centro. E menciona a sus compañeros porque le hicieron ver que no era tonto, no porque le enseñaran."
+    },
+    {
+      "n": 6,
+      "stem": "is unhappy with the way in which their achievement was reported?",
+      "answer": "D",
+      "evidence": [
+        "They put my age in the headline, and nowhere in the article did it say what I'd studied."
+      ],
+      "why": "El periódico local destacó la edad de Hester y ni siquiera mencionó qué había estudiado.",
+      "others": "B también cree que la gente se fija en lo que no es (el despertador a las cinco), pero habla de conversaciones, no de una noticia sobre ella."
+    },
+    {
+      "n": 7,
+      "stem": "accepts that someone was justified in being upset with them?",
+      "answer": "E",
+      "evidence": [
+        "she minded very much about the six years, and she was right to"
+      ],
+      "why": "A la mujer de Len le dolió que se lo ocultara durante seis años, y él reconoce que tenía razón.",
+      "others": "B admite que hacía casi todo mal y que sus hijos comían muchas tostadas, pero no dice que nadie se lo reprochara."
+    },
+    {
+      "n": 8,
+      "stem": "realised that a previous job had prepared them for part of the course?",
+      "answer": "A",
+      "evidence": [
+        "Anyone who has worked out how to get eighteen pallets into a space for sixteen has been doing geometry for years without knowing the name."
+      ],
+      "why": "Al colocar palés en el camión, Desmond llevaba años haciendo geometría sin saberlo, y por eso se le daba bien.",
+      "others": "D dirigía un departamento de sesenta personas, pero eso la había acostumbrado a que nadie la corrigiera. C venía de un restaurante, y no dice que eso le sirviera en el curso."
+    },
+    {
+      "n": 9,
+      "stem": "found it difficult to submit work that fell below their own standards?",
+      "answer": "B",
+      "evidence": [
+        "I handed in essays that I knew weren't finished, and that was the hard part"
+      ],
+      "why": "Rosalind era de las que repetían la página entera por un tachón. Entregar trabajos a medias fue lo que más le costó.",
+      "others": "D suspendió un examen, pero no habla de entregar algo que le pareciera insuficiente."
+    },
+    {
+      "n": 10,
+      "stem": "draws on their own past in order to make others feel at ease?",
+      "answer": "E",
+      "evidence": [
+        "The first thing I do is tell them about the waitress, and you can see their shoulders come down."
+      ],
+      "why": "Len cuenta a los principiantes sus trucos para disimular que no leía, y ellos se relajan.",
+      "others": "C también cuenta su caso pensando en otros, pero para que no esperen una vocación, no para tranquilizar a nadie en clase."
+    }
+  ]
+}

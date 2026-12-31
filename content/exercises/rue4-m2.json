@@ -1,0 +1,149 @@
+{
+  "id": "rue4-m2",
+  "part": "rue4",
+  "level": "examen",
+  "mock": true,
+  "title": "Transformaciones, simulacro 2",
+  "topic": "Gramática y léxico",
+  "questions": [
+    {
+      "n": 1,
+      "lead": "They are still investigating the cause of the fire.",
+      "key": "LOOKED",
+      "before": "The cause of the fire",
+      "after": ".",
+      "sets": [
+        {
+          "first": [
+            "is still"
+          ],
+          "second": [
+            "being looked into"
+          ]
+        },
+        {
+          "first": [
+            "continues to be"
+          ],
+          "second": [
+            "looked into"
+          ]
+        }
+      ],
+      "why": "La acción está en curso, así que la pasiva es continua: «is being looked into». «Look into something» es investigar algo, y en pasiva la preposición se queda junto al verbo.",
+      "others": "«Is still looked into» pierde la idea de que ocurre ahora mismo. «Being looked» sin «into» deja el verbo incompleto, y «looked after» sería cuidar.",
+      "grammar": "passive"
+    },
+    {
+      "n": 2,
+      "lead": "Whatever the weather is like on the day, the race will go ahead.",
+      "key": "REGARDLESS",
+      "before": "The race will go ahead",
+      "after": "on the day.",
+      "sets": [
+        {
+          "first": [
+            "regardless of"
+          ],
+          "second": [
+            "the weather",
+            "the weather conditions",
+            "weather conditions",
+            "what the weather is",
+            "how the weather is",
+            "what the weather does"
+          ]
+        }
+      ],
+      "why": "«Regardless of + sustantivo» significa sin tener en cuenta algo, sea cual sea. Resume en un sustantivo la oración con «whatever».",
+      "others": "«Regardless the weather» olvida la preposición. «Regardless to» y «regardless from» tampoco existen.",
+      "grammar": "linkers"
+    },
+    {
+      "n": 3,
+      "lead": "'You've been reading my messages!' Hannah said to her brother.",
+      "key": "ACCUSED",
+      "before": "Hannah",
+      "after": "her messages.",
+      "sets": [
+        {
+          "first": [
+            "accused her brother"
+          ],
+          "second": [
+            "of reading",
+            "of having read"
+          ]
+        }
+      ],
+      "why": "«Accuse somebody of + -ing» es acusar a alguien de algo. El verbo resume las palabras de Hannah, y «my» pasa a «her».",
+      "others": "«Accused her brother for reading» confunde la preposición: «for» va con «blame» o «criticise». «Accused that her brother» es un calco del español.",
+      "grammar": "reported-speech"
+    },
+    {
+      "n": 4,
+      "lead": "The number of complaints has risen sharply this year.",
+      "key": "SHARP",
+      "before": "There",
+      "after": "the number of complaints this year.",
+      "sets": [
+        {
+          "first": [
+            "has been a"
+          ],
+          "second": [
+            "sharp rise in",
+            "sharp increase in",
+            "sharp jump in"
+          ]
+        }
+      ],
+      "why": "El verbo y el adverbio («risen sharply») se convierten en sustantivo y adjetivo: «a sharp rise». «There has been» mantiene el present perfect.",
+      "others": "La preposición es «in», no «of», cuando se dice qué ha subido. «There has a sharp rise» olvida «been».",
+      "grammar": "word-formation"
+    },
+    {
+      "n": 5,
+      "lead": "If you meet Karen by chance, ask her to ring me.",
+      "key": "RUN",
+      "before": "Should",
+      "after": "Karen, ask her to ring me.",
+      "sets": [
+        {
+          "first": [
+            "you happen to",
+            "you"
+          ],
+          "second": [
+            "run into",
+            "run across"
+          ]
+        }
+      ],
+      "why": "«Should you…» al principio sustituye a «if you should…» y deja la condición como algo posible pero no seguro. «Run into somebody» es encontrarse a alguien por casualidad, y «happen to» refuerza esa idea.",
+      "others": "Con «should» delante ya no se usa «if». «Run over» sería atropellar a Karen, y «run after», perseguirla.",
+      "grammar": "conditionals"
+    },
+    {
+      "n": 6,
+      "lead": "Could you watch my suitcase for a minute?",
+      "key": "EYE",
+      "before": "Would you mind",
+      "after": "my suitcase for a minute?",
+      "sets": [
+        {
+          "first": [
+            "keeping an",
+            "keeping your"
+          ],
+          "second": [
+            "eye on"
+          ]
+        }
+      ],
+      "why": "«Would you mind + -ing» es una petición cortés, y «keep an eye on something» significa echarle un ojo, vigilarlo.",
+      "others": "«Would you mind to keep» es un error frecuente: «mind» lleva «-ing». «Keep an eye out for» es estar atento por si aparece algo.",
+      "grammar": "verb-patterns"
+    }
+  ]
+}

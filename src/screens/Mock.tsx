@@ -99,7 +99,7 @@ function Running({ m, list, d, draft }: { m: MockInfo; list: Exercise[]; d: Retu
   return (
     <div className="main runner">
       <div>
-        <Bar title={`Simulacro ${m.number}. ${PARTS[ex.part].name}`} sub={<span className="num">{count - missing}/{count}{!listening && <> · <span className={left < 600 ? 'error' : ''}>{clock(left)}</span></>}</span>}>
+        <Bar title={<><span className="wide">Simulacro {m.number}. </span>Parte {PARTS[ex.part].number}<span className="wide">. {PARTS[ex.part].name}</span></>} sub={<span className="num">{count - missing}/{count}{!listening && <> · <span className={left < 600 ? 'error' : ''}>{clock(left)}</span></>}</span>}>
           <Ico label="Instrucciones de esta parte" onClick={() => setAsk('help')}><Info /></Ico>
           <Ico label="Abandonar el simulacro" onClick={() => setAsk('discard')}><Trash2 /></Ico>
           <button type="button" className="btn primary" onClick={() => setAsk('finish')}><Check />Terminar</button>

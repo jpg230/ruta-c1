@@ -1,0 +1,86 @@
+{
+  "id": "rue6-m3",
+  "part": "rue6",
+  "level": "examen",
+  "mock": true,
+  "title": "History in costume",
+  "topic": "Historia y turismo",
+  "intro": "You are going to read four extracts in which writers discuss historical walking tours led by actors.",
+  "sections": [
+    {
+      "id": "A",
+      "body": "Outside a house on which I have spent four years of research, I once listened to a man in a three-cornered hat inform thirty people that a duchess had thrown herself from the window for love. She died in bed at eighty-one. The company's reply is that everybody knows it is only theatre. Everybody does not; the story has since turned up in a school project and in a local newspaper. This is all the more regrettable because the method works. When I ran into some of the party a year later, they could still tell me, street by street, what they had been shown. I even admired the performer's refusal to admit to any knowledge of the present century, for it is the illusion that holds the attention. Whether the residents admire it is another matter. A murder beneath your bedroom window loses its charm by the third night of the week."
+    },
+    {
+      "id": "B",
+      "body": "Purists are upset because the actors make things up, but an audience that has bought its tickets from a man dressed as a hangman can be trusted not to take him too seriously. What it carries home in exchange is remarkable. My daughters, who recall nothing whatever of the cathedral where we paid for the official tour, can still recite the life story of a seventeenth-century pickpocket. My complaint is a different one. When the younger girl asked this pickpocket a real question, about what children used to eat, he demanded to know what manner of creature she was. Everyone laughed, and she never got her answer. He could surely have dropped the act for ten seconds. And I do feel for those who live in such picturesque lanes, and have to push past us with their shopping while somebody screams."
+    },
+    {
+      "id": "C",
+      "body": "I manage a small company of these performers, and it is to me that the neighbours come. What they say may surprise you. Streets that used to be empty, and faintly alarming, once the offices had shut now have people in them until ten; two cafés have reopened, and several householders lend us their front steps. I am less confident of our value as teachers. Stop anyone at the end of the route and they will describe the wigs, the blood and the wet cobbles, but ask which century they have been in and you will be given a choice of three. This does not keep me awake, and nor does our habit of improving on the facts. Shakespeare took greater liberties with his kings, and we are a good deal cheaper. What I do insist on is that nobody steps out of the part. Answer one question about the car park, and the whole evening comes down like a tent."
+    },
+    {
+      "id": "D",
+      "body": "I went on four of these walks in order to write about them, and enjoyed them all. It was only when I looked through my notes that I saw how little was in them. I had a fine collection of accents and almost no idea of what had happened where, and the friends who came with me had done no better. That many of the details were invented seems to me to matter far less than historians suppose; nobody consults a man with a rubber axe as an authority. What does matter is that he cannot be consulted at all. Anything I asked was met with 'What strange words you speak, sir!', which is amusing once. A good performer ought to be able to put down the axe, reply, and pick it up again. Somebody should also have a word with the organisers about numbers. Sixty of us, at eleven at night, filled a lane of eight cottages, and the faces at the windows were not those of people enjoying a free show."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Which writer has a different view from the others on how the walks affect people who live in the area?",
+      "answer": "C",
+      "evidence": [
+        "Streets that used to be empty, and faintly alarming, once the offices had shut now have people in them until ten",
+        "several householders lend us their front steps"
+      ],
+      "why": "C es la única voz que ve ventajas para el barrio: hay ambiente por la noche, han reabierto dos cafés y algunos vecinos colaboran.",
+      "others": {
+        "A": "Lo ve como una molestia: un asesinato bajo la ventana pierde la gracia a la tercera noche.",
+        "B": "Compadece a los vecinos, que tienen que abrirse paso con la compra.",
+        "D": "Lo ve como una molestia: sesenta personas a las once de la noche, y caras de pocos amigos en las ventanas."
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Which writer shares B's opinion of actors who refuse to stop playing their role?",
+      "answer": "D",
+      "evidence": [
+        "A good performer ought to be able to put down the axe, reply, and pick it up again.",
+        "He could surely have dropped the act for ten seconds."
+      ],
+      "why": "B se queja de que el actor no contestara a la pregunta de su hija. D cree que un buen intérprete debería poder dejar el personaje un momento, responder y retomarlo.",
+      "others": {
+        "A": "Lo admira: la ilusión es lo que mantiene la atención.",
+        "C": "Se lo exige a sus actores: basta una respuesta fuera del papel para que todo se venga abajo."
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Which writer disagrees with D about the importance of historical accuracy on these walks?",
+      "answer": "A",
+      "evidence": [
+        "Everybody does not; the story has since turned up in a school project and in a local newspaper.",
+        "That many of the details were invented seems to me to matter far less than historians suppose"
+      ],
+      "why": "A D no le preocupa que se inventen detalles, porque nadie los toma por ciertos. A sí lo ve grave: la historia falsa de la duquesa acabó en un trabajo escolar y en un periódico.",
+      "others": {
+        "B": "Coincide con D: el público sabe que no debe tomarse muy en serio a un hombre vestido de verdugo.",
+        "C": "Coincide con D: no le quita el sueño que mejoren los hechos."
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Which writer shares A's view on how much people remember of what they are told?",
+      "answer": "B",
+      "evidence": [
+        "can still recite the life story of a seventeenth-century pickpocket",
+        "they could still tell me, street by street, what they had been shown"
+      ],
+      "why": "A comprobó que un año después los asistentes lo recordaban todo calle por calle. Las hijas de B aún recitan la vida del carterista.",
+      "others": {
+        "C": "Opina lo contrario: recuerdan las pelucas y la sangre, pero no saben ni en qué siglo han estado.",
+        "D": "Opina lo contrario: ni quien escribe ni sus amigos sabían qué había pasado en cada sitio."
+      }
+    }
+  ]
+}

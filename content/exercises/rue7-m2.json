@@ -1,0 +1,126 @@
+{
+  "id": "rue7-m2",
+  "part": "rue7",
+  "level": "examen",
+  "mock": true,
+  "title": "Forty-one towers",
+  "topic": "Oficios y patrimonio",
+  "intro": "You are going to read an article about a woman who looks after church bells. Six paragraphs have been removed.",
+  "text": [
+    "There are forty-one churches in the Lanner valley, and between them they own a hundred and eighty-three bells. Some of these weigh less than I do. The largest, at Combe Lacey, weighs as much as a family car, and has been hanging above the heads of the congregation since 1641. All of them are in the care of one person.",
+    1,
+    "By the time I catch up with her, she is on her knees in the half-dark with a torch between her teeth, clearing twigs out of the machinery and dropping them into a sack. She has already filled another. There appear to be enough left for a bonfire.",
+    2,
+    "The bells themselves hardly notice the damp. Bronze, if it is left alone, will last almost for ever, and most of the harm that has been done to it over the centuries was done by people who meant well.",
+    3,
+    "This one was luckier than most. It could be repaired, in a workshop at the other end of the country, and it came home last May on the back of a lorry to find half the village standing in the road. Teresa had expected a few people to turn out. She had not expected them to want to touch it. Children were lifted up to do so, and so, at his own request, was a man of ninety.",
+    4,
+    "Not everybody shares this affection, of course. There are people who buy a cottage because of its view of the church, and who write to the council in their first week there to complain about the noise. Teresa, to my surprise, is rather sorry for them, and always answers their letters herself.",
+    5,
+    "What cannot be solved with a few planks is the question of who will do all this after her. She is fifty-nine. The pay is modest, the hours are decided by other people's weddings, and the last young man she trained left at Easter to install lifts.",
+    6,
+    "'More twigs,' says Kezia. Teresa waits. The girl moves the light slowly along the beam, and back again, and stops at a bolt which looks to me exactly like its neighbours. It has turned, she thinks, since they were here in the spring. Teresa takes out a notebook and writes something down. Then she tells us both to cover our ears, because it is one minute to twelve."
+  ],
+  "options": [
+    {
+      "id": "A",
+      "body": "She points the torch at the second bell to show me what she means. Running up from the rim is a faint line, all that remains of a crack. In the nineteenth century, she says, it became common to sound a bell by pulling on a rope tied to the clapper, instead of swinging the whole thing, because one man could then do the work of six. It saved a great deal of effort, and it ruined bells by the hundred."
+    },
+    {
+      "id": "B",
+      "body": "This was the one part of the job that she refused to do at first. A tower ought to stand still, in her opinion, and when several bells are swinging at once, even the soundest one can be felt to move. She had to be taken up on a practice night and made to stand with her back against the wall until she was used to it. These days, she claims, it sends her to sleep."
+    },
+    {
+      "id": "C",
+      "body": "Her name is Teresa Blunt, and she used to repair aircraft. The two jobs have more in common than you might think, she tells me as we start up the tower, since in each case one is responsible for a large piece of metal that nobody wants to see fall out of the sky. She says all this over her shoulder, and disappears round the next turn of the stairs."
+    },
+    {
+      "id": "D",
+      "body": "His replacement, as it happens, is coming up the ladder while she tells me this. She is nineteen, she answered a card in the window of the supermarket, and she is carrying on one shoulder a coil of rope that I would have had some trouble in lifting off the floor. Teresa hands her the torch, and asks her what she can see."
+    },
+    {
+      "id": "E",
+      "body": "It was this that cured her of the idea that bells belong to those who go to church. Hardly anybody in the crowd that day, the vicar cheerfully admitted, was a member of his congregation. What they had missed, several of them told her, was a sound that they had never listened to: ringing practice on a Tuesday evening, coming in at the kitchen window while they did the washing-up."
+    },
+    {
+      "id": "F",
+      "body": "Jackdaws, she explains, will go on bringing them in for as long as there is a gap that a jackdaw can squeeze through. In one tower, last year, she took out eleven sackfuls. A nest may look harmless, but it holds water like a sponge, and it is water that she is really up here to fight. It rusts the bolts and rots the wooden frame."
+    },
+    {
+      "id": "G",
+      "body": "If they will allow it, she also goes to see them, and takes with her a tape measure instead of an argument. Some boards fixed across an opening on the side that faces the house can halve the sound that reaches a bedroom. In eleven years she has had to admit defeat only twice, and one of the people concerned turned out to be objecting to a different church."
+    }
+  ],
+  "questions": [
+    {
+      "n": 1,
+      "answer": "C",
+      "evidence": [
+        "All of them are in the care of one person.",
+        "Her name is Teresa Blunt, and she used to repair aircraft.",
+        "By the time I catch up with her"
+      ],
+      "why": "Presenta a la «one person» de la que se acaba de hablar. Ella sube las escaleras charlando y desaparece, y por eso el autor tiene que alcanzarla («catch up with her»).",
+      "others": "B también habla de ella y de la torre, pero «This was the one part of the job» necesita una tarea concreta mencionada antes, y aquí aún no sabemos ni quién es."
+    },
+    {
+      "n": 2,
+      "answer": "F",
+      "evidence": [
+        "There appear to be enough left for a bonfire.",
+        "Jackdaws, she explains, will go on bringing them in",
+        "The bells themselves hardly notice the damp."
+      ],
+      "why": "«Bringing them in» se refiere a las ramitas que está sacando. El párrafo pasa de los nidos al agua, y el siguiente continúa: a las campanas, en cambio, la humedad apenas les afecta.",
+      "others": "B parece posible tras ver una tarea desagradable, pero trata del balanceo de la torre: ni explica las ramitas ni lleva a «the damp»."
+    },
+    {
+      "n": 3,
+      "answer": "A",
+      "evidence": [
+        "done by people who meant well",
+        "She points the torch at the second bell to show me what she means.",
+        "This one was luckier than most."
+      ],
+      "why": "La grieta es el ejemplo del daño hecho con buena intención. «This one» es la campana agrietada, que tuvo más suerte que los centenares que se perdieron.",
+      "others": "E empieza con «It was this that cured her», que necesita un suceso anterior, y todavía no se ha contado el regreso de la campana."
+    },
+    {
+      "n": 4,
+      "answer": "E",
+      "grammar": "emphasis",
+      "evidence": [
+        "half the village standing in the road",
+        "It was this that cured her of the idea that bells belong to those who go to church.",
+        "Hardly anybody in the crowd that day",
+        "Not everybody shares this affection"
+      ],
+      "why": "«This» y «the crowd that day» remiten al recibimiento de la campana. «This affection» es el cariño de quienes echaban de menos los ensayos de los martes.",
+      "others": "G empieza con «If they will allow it, she also goes to see them»: habla de visitar a quienes se quejan, y esos aún no han aparecido."
+    },
+    {
+      "n": 5,
+      "answer": "G",
+      "evidence": [
+        "always answers their letters herself",
+        "If they will allow it, she also goes to see them",
+        "Some boards fixed across an opening",
+        "What cannot be solved with a few planks"
+      ],
+      "why": "«Them» son los vecinos que se quejan: además de contestarles, va a verlos. Los tablones que propone explican «What cannot be solved with a few planks».",
+      "others": "B tienta porque «the one part of the job» podría ser atender las quejas, pero enseguida habla del balanceo de la torre, y no menciona ningún tablón."
+    },
+    {
+      "n": 6,
+      "answer": "D",
+      "evidence": [
+        "the last young man she trained left at Easter to install lifts",
+        "His replacement, as it happens, is coming up the ladder",
+        "'More twigs,' says Kezia."
+      ],
+      "why": "«His replacement» sustituye al aprendiz que se fue. Teresa le pregunta qué ve, y la respuesta es «More twigs».",
+      "others": "B no presenta a ninguna chica ni plantea la pregunta a la que contesta Kezia."
+    }
+  ],
+  "spare": "Sobra el párrafo B. Habla de Teresa, de la torre y de un miedo que superó, pero «This was the one part of the job» exige que antes se mencione algo relacionado con el movimiento de la torre, y eso no ocurre en ningún hueco."
+}

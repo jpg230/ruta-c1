@@ -1,0 +1,101 @@
+{
+  "id": "rue3-m3",
+  "part": "rue3",
+  "level": "examen",
+  "mock": true,
+  "title": "Lunch for two hundred",
+  "topic": "Cocina y trabajo en equipo",
+  "text": [
+    "The first time I cooked for two hundred people, I imagined that it would be like cooking for four with larger pans. This {{0}} view did not survive the morning. The lunch was for a village music festival, and I had simply multiplied a favourite recipe by fifty. My {{1}} were perfectly correct. The soup, on the other hand, was {{2}}, because salt and spices cannot be scaled up in that way. Nor can time. A huge pan of rice needs far longer to heat through, and the middle may still be {{3}} when the bottom has begun to burn.",
+    "Nowadays I take my orders from Bernard, who ran a hospital kitchen for thirty years. I used to find his {{4}} on written lists slightly {{5}}, until I saw him at work. He can {{6}} a problem an hour before it arrives, and while everyone else is running about he goes {{7}} through the day's tasks, crossing them off one at a time.",
+    "The menu hardly varies: stew, bread, something with apples. People who have spent hours in a wet field are not looking for elegance. They want hot food, generous {{8}} and somewhere dry to sit, and by two o'clock the pans are usually empty."
+  ],
+  "example": {
+    "stem": "OPTIMIST",
+    "answer": "optimistic"
+  },
+  "questions": [
+    {
+      "n": 1,
+      "stem": "CALCULATE",
+      "answers": [
+        "calculations"
+      ],
+      "grammar": "word-formation",
+      "why": "Tras «my» hace falta un sustantivo, y «were» obliga al plural: «calculations», cálculos.",
+      "others": "«Calculators» son las calculadoras. «Calculation» en singular pediría «was»."
+    },
+    {
+      "n": 2,
+      "stem": "EAT",
+      "answers": [
+        "inedible",
+        "uneatable"
+      ],
+      "grammar": "word-formation",
+      "why": "«On the other hand» opone la sopa a los cálculos, que estaban bien: no había quien se la comiera. «Inedible» es la forma habitual, con otra raíz; «uneatable» también se admite.",
+      "others": "«Edible» y «eatable» dirían lo contrario. «Uneaten» significa que nadie se la comió, no que estuviera mala."
+    },
+    {
+      "n": 3,
+      "stem": "COOK",
+      "answers": [
+        "uncooked",
+        "undercooked"
+      ],
+      "grammar": "word-formation",
+      "why": "El fondo se quema y el centro aún no está hecho: «uncooked» (crudo) o «undercooked» (poco hecho). «Still» indica que falta algo.",
+      "others": "«Overcooked» describiría el fondo, no el centro. «Cooked» eliminaría el contraste."
+    },
+    {
+      "n": 4,
+      "stem": "INSIST",
+      "answers": [
+        "insistence"
+      ],
+      "grammar": "word-formation",
+      "why": "Tras «his» y delante de «on» hace falta un sustantivo: «insistence on something», la insistencia en algo. Termina en «-ence», no en «-ance».",
+      "others": "«Insistent» es adjetivo y no puede ir solo tras «his»."
+    },
+    {
+      "n": 5,
+      "stem": "EXCESS",
+      "answers": [
+        "excessive"
+      ],
+      "grammar": "word-formation",
+      "why": "«Find something + adjetivo»: sus listas me parecían algo exageradas, «excessive».",
+      "others": "«Excess» es sustantivo, o adjetivo solo delante de otro nombre («excess baggage»). «Excessively» es adverbio."
+    },
+    {
+      "n": 6,
+      "stem": "SEE",
+      "answers": [
+        "foresee"
+      ],
+      "grammar": "word-formation",
+      "why": "«Before it arrives» da la pista: Bernard prevé el problema. El prefijo «fore-» significa antes, como en «forecast».",
+      "others": "«Oversee» es supervisar un trabajo o a un equipo, no adelantarse a un problema."
+    },
+    {
+      "n": 7,
+      "stem": "SYSTEM",
+      "answers": [
+        "systematically"
+      ],
+      "grammar": "word-formation",
+      "why": "Modifica a «goes through», así que hace falta un adverbio: «systematically», de forma metódica, tarea por tarea.",
+      "others": "«Systematic» es adjetivo. Cuidado con la ortografía: los adjetivos en «-ic» forman el adverbio en «-ically»."
+    },
+    {
+      "n": 8,
+      "stem": "HELP",
+      "answers": [
+        "helpings"
+      ],
+      "grammar": "word-formation",
+      "why": "«A helping» es la ración que se sirve a cada persona. Va en plural porque «generous» no lleva artículo.",
+      "others": "«Help» es incontable y «generous help» no encaja en una lista de comida y asiento. «Helpers» son los ayudantes."
+    }
+  ]
+}

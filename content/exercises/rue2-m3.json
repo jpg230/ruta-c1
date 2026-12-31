@@ -1,0 +1,88 @@
+{
+  "id": "rue2-m3",
+  "part": "rue2",
+  "level": "examen",
+  "mock": true,
+  "title": "Bringing the page into focus",
+  "topic": "Historia de los inventos",
+  "text": [
+    "Nobody knows {{0}} invented spectacles. {{1}} it was almost certainly lived in northern Italy towards the end of the thirteenth century, and seems to have made no attempt to become famous. To begin {{2}}, glasses helped only those who had trouble with close work such as reading or sewing. The short-sighted, who needed a different kind of lens, had to manage without them for the time {{3}}: theirs did not arrive until the fifteenth century.",
+    "Nobody tested your eyes. Pedlars carried a selection of spectacles, and buyers tried on one pair {{4}} another until the page came into focus. Keeping them on was the difficult part. Funnily {{5}}, it took more than four hundred years for somebody to come up with arms that rested on the ears. Until then, wearers held their glasses up or balanced them on the nose.",
+    "The spread of printing made spectacles {{6}} the more necessary, but it did not make them popular. Some people would {{7}} squint than be seen in public with a pair on, an attitude that lasted well into the twentieth century. By then, at least, cost was less of an obstacle. Factories were turning out frames by the thousand, and a basic pair could be bought for next {{8}} nothing."
+  ],
+  "example": "who",
+  "questions": [
+    {
+      "n": 1,
+      "answers": [
+        "whoever"
+      ],
+      "why": "«Whoever it was» significa quienquiera que fuese. Toda la expresión es el sujeto de «lived»: no sabemos quién fue, pero sí dónde vivió.",
+      "others": "«Who» o «he» dejarían dos verbos («was» y «lived») sin unir. «Whatever» no se refiere a personas.",
+      "grammar": "relatives"
+    },
+    {
+      "n": 2,
+      "answers": [
+        "with"
+      ],
+      "why": "«To begin with» significa al principio. Prepara el contraste con lo que vino después, las lentes para miopes.",
+      "others": "«To begin» sin «with» expresaría finalidad (para empezar algo) y no encajaría con «glasses helped».",
+      "grammar": "linkers"
+    },
+    {
+      "n": 3,
+      "answers": [
+        "being"
+      ],
+      "why": "«For the time being» significa por el momento, de momento. Los dos puntos explican cuánto duró esa espera.",
+      "others": "«For the time» sin «being» no es una expresión completa. «For a time» (durante un tiempo) lleva otro artículo."
+    },
+    {
+      "n": 4,
+      "answers": [
+        "after",
+        "then"
+      ],
+      "why": "«One pair after another» significa un par tras otro, probándolos sucesivamente hasta dar con el bueno. También se admite «then»: «one pair, then another».",
+      "others": "«By» se usa en «one by one», pero no antes de «another». «And» indicaría solo dos pares.",
+      "grammar": "prepositions"
+    },
+    {
+      "n": 5,
+      "answers": [
+        "enough"
+      ],
+      "why": "«Funnily enough» significa curiosamente. «Enough» va detrás de algunos adverbios para comentar que algo sorprende.",
+      "others": "«Too» va delante del adverbio, no detrás, y expresa exceso.",
+      "grammar": "adjectives-adverbs"
+    },
+    {
+      "n": 6,
+      "answers": [
+        "all"
+      ],
+      "why": "«All the more» más un adjetivo intensifica la comparación: tanto más necesarias. Al haber más libros, había más razones para llevar gafas.",
+      "others": "«Even», «far» y «much» también refuerzan un comparativo, pero sin «the»: «even more necessary».",
+      "grammar": "comparatives"
+    },
+    {
+      "n": 7,
+      "answers": [
+        "rather",
+        "sooner"
+      ],
+      "why": "«Would rather + infinitivo + than» expresa preferencia: preferían entrecerrar los ojos antes que llevar gafas. «Would sooner» equivale.",
+      "others": "«Prefer» no va con «than»: se diría «would prefer to squint rather than be seen».",
+      "grammar": "verb-patterns"
+    },
+    {
+      "n": 8,
+      "answers": [
+        "to"
+      ],
+      "why": "«Next to nothing» significa casi nada: unas gafas básicas costaban una miseria.",
+      "others": "«Next» necesita aquí «to»; «next of» o «next than» no existen. «Almost nothing» dice lo mismo, pero sin «next»."
+    }
+  ]
+}
