@@ -1,12 +1,19 @@
 # Prepara las muestras alegres y molestas de cada voz (tools/audio/emocion.py). Solo se lanza a mano.
 name: Emocion
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+    inputs:
+      rehacer:
+        description: Rehacer las muestras (si no, solo prueba las de tools/audio/voces)
+        type: boolean
+        default: false
 permissions:
   contents: read
 env:
   PIP_EXTRA_INDEX_URL: https://download.pytorch.org/whl/cpu
 jobs:
   tomas:
+    if: inputs.rehacer
     runs-on: ubuntu-latest
     timeout-minutes: 120
     strategy:
@@ -36,6 +43,7 @@ jobs:
         with: { name: muestras, path: muestras }
   probar:
     needs: elegir
+    if: ${{ !cancelled() && (needs.elegir.result == 'success' || !inputs.rehacer) }}
     runs-on: ubuntu-latest
     timeout-minutes: 120
     strategy:
@@ -45,7 +53,9 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
-      - uses: actions/download-artifact@v4
+      - run: mkdir muestras && cp tools/audio/voces/*-*.* muestras/
+      - if: inputs.rehacer
+        uses: actions/download-artifact@v4
         with: { name: muestras, path: muestras }
       - run: sudo apt-get update -q && sudo apt-get install -yq ffmpeg sox
       - run: pip install -q torch torchaudio qwen-tts soundfile
@@ -54,6 +64,7 @@ jobs:
         with: { name: 'v-${{ matrix.n }}', path: v }
   medir:
     needs: probar
+    if: ${{ !cancelled() && needs.probar.result == 'success' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

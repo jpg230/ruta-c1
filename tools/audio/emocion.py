@@ -103,7 +103,7 @@ def main():
         import torch
         from qwen_tts import Qwen3TTSModel
         m = Qwen3TTSModel.from_pretrained('Qwen/Qwen3-TTS-12Hz-1.7B-Base', device_map='cpu', dtype=torch.float32)
-        for v in VOICES[int(a[2])::4]:
+        for v in [v for v in VOICES if os.path.exists(f'{a[0]}/{v}-alegre.wav')][int(a[2])::4]:
             for name, ref in [('base', f'{HERE}/voces/{v}')] + [(mood, f'{a[0]}/{v}-{mood}') for mood in TEST]:
                 p = m.create_voice_clone_prompt(ref_audio=ref + '.wav', ref_text=open(ref + '.txt').read().strip(), x_vector_only_mode=True)
                 for mood, lines in TEST.items():

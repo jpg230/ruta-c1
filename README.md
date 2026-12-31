@@ -31,4 +31,4 @@ Cada cambio en `main` se valida, se prueba y se publica solo en GitHub Pages.
 - [DECISIONES.md](DECISIONES.md): decisiones tomadas y su motivo
 - [PROGRESO.md](PROGRESO.md): hecho y pendiente
 
-El código tiene licencia MIT. Cada fotografía conserva la suya, indicada en la app y en `content/speaking/`. Voces: sintéticas, creadas con Qwen3-TTS (Apache 2.0) a partir de muestras adaptadas del corpus CSTR VCTK 0.92 (CC BY 4.0); ver [`tools/audio/voces`](tools/audio/voces/LEEME.md).
+El código tiene licencia MIT. Cada fotografía conserva la suya, indicada en la app y en `content/speaking/`. Voces: sintéticas, creadas con Qwen3-TTS (Apache 2.0) a partir de muestras adaptadas del corpus CSTR VCTK 0.92 (CC BY 4.0), algunas de ellas con Chatterbox (MIT); ver [`tools/audio/voces`](tools/audio/voces/LEEME.md).

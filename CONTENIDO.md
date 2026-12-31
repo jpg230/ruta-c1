@@ -13,10 +13,13 @@ Todo el contenido son archivos JSON en `content/`. Para añadir algo basta con c
 | `content/lists/confusables.json` | Grupos de 2 a 4 palabras (`items`), cada una con un ejemplo en el que solo cabe ella |
 | `content/writing/` | Tareas de Writing |
 | `content/speaking/` | Juegos de Speaking; las fotos van en `public/photos/` |
+| `content/level-test.json` | Prueba de nivel: preguntas de lengua (`band` B2 o C1), una lectura y dos escuchas |
 
 ## Ejercicios de examen
 
 Campos comunes: `id`, `part`, `level` (`examen` o `exigente`), `title`, `topic` y, si se reserva a un simulacro, `mock: true`. Cada pregunta lleva `n` (desde 1), `why` (por qué es correcta) y `others` (por qué no las demás: un objeto por letra o un solo texto). `grammar` enlaza con un tema.
+
+Los simulacros son los ejercicios `-m1`, `-m2` y `-m3`: llevan `mock: true`, no salen en la práctica y el simulacro aparece cuando están todas sus partes (y, en Listening, sus audios).
 
 | `part` | Particularidades |
 |---|---|
@@ -39,7 +42,7 @@ Campos comunes: `id`, `part`, `level` (`examen` o `exigente`), `title`, `topic` 
 
 ## Audios
 
-En `script`, cada turno tiene `s` (quién habla), `t` (texto), `gap` (pausa previa, en segundos) y `say` si la voz debe leerlo de otra forma. `speakers` asigna nombre, voz (una de las muestras de `tools/audio/voces`) y, si hace falta, `speed`.
+En `script`, cada turno tiene `s` (quién habla), `t` (texto), `gap` (pausa previa, en segundos) `say` si la voz debe leerlo de otra forma y `mood` si se dice con un ánimo marcado (`alegre`, `divertido`, `molesto` o `triste`; esta última, de momento, suena como la voz normal). `speakers` asigna nombre, voz (una de las muestras de `tools/audio/voces`) y, si hace falta, `speed`.
 
 Los audios se generan con el flujo «Audios» de GitHub Actions, que solo rehace los que han cambiado, cada uno en una máquina, y los comprueba con Whisper. Tarda entre 15 minutos y una hora larga:
 
